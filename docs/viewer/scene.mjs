@@ -21,7 +21,7 @@ const center = points => [0, 1].map(axis => {
   return (Math.min(...values) + Math.max(...values)) / 2;
 });
 
-export function fieldRenderer(canvas, { boundary, items }, focal) {
+export function fieldRenderer(canvas, { boundary, items, chutes }, focal) {
   const layer = document.createElement('canvas');
   layer.width = canvas.width;
   layer.height = canvas.height;
@@ -29,7 +29,8 @@ export function fieldRenderer(canvas, { boundary, items }, focal) {
   const ctx = canvas.getContext('2d');
   const board = layer.getContext('2d');
   const origin = center(boundary);
-  const xBounds = boundary.map(point => point[0]);
+  const chuteStock = chutes.flatMap(chute => chute.positions);
+  const xBounds = [...boundary, ...chuteStock].map(point => point[0]);
   const yBounds = boundary.map(point => point[1]);
   const scale = Math.min((width - 36) / (Math.max(...xBounds) - Math.min(...xBounds)),
     (height - 42) / (Math.max(...yBounds) - Math.min(...yBounds)));
@@ -51,6 +52,18 @@ export function fieldRenderer(canvas, { boundary, items }, focal) {
     }
   }
   board.restore();
+  for (const chute of items.filter(item => item.of === 'thing.chute')) {
+    for (const piece of chute.pieces ?? []) {
+      polygon(board, piece.plan.map(view), '#385962', '#8ca6af');
+    }
+  }
+  for (const position of chuteStock) {
+    board.beginPath();
+    board.arc(...view(position), 2.9, 0, 2 * Math.PI);
+    board.strokeStyle = '#f4d476';
+    board.lineWidth = 1.4;
+    board.stroke();
+  }
 
   return function draw(snapshot, path) {
     ctx.clearRect(0, 0, width, height);

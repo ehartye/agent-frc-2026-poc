@@ -48,9 +48,10 @@
         </div>
         <div class="field-wrap">
           <canvas id="field" width="1024" height="516" role="img" aria-label="Six-robot match view with the path of the focal robot, B1"></canvas>
-          <div class="key"><span><i class="focus"></i> B1 concept</span><span><i></i> Blue</span><span><i class="red"></i> Red</span><span><i class="fuel"></i> FUEL</span></div>
+          <div class="key"><span><i class="focus"></i> B1 concept</span><span><i></i> Blue</span><span><i class="red"></i> Red</span><span><i class="fuel"></i> Floor FUEL</span><span><i class="chute"></i> Staged chute FUEL</span></div>
         </div>
         <div class="timeline">
+          <p id="stock" class="basis"></p>
           <div class="time-line"><label for="seek">Match time <output id="clock" for="seek"></output></label><span id="window-text"></span></div>
           <input id="seek" type="range" min="0" step="0.01" value="0">
           <div class="controls">
@@ -67,7 +68,7 @@
         </div>
       </section>
     </div>
-    <p class="footnote"><a id="kernel" href="https://ehartye.github.io/frc-design-kernel/rules-browser.html?year=2026&amp;section=scoring">Kernel rules and field</a><a href="../concept.html">Concept study and limit findings</a><a id="download" download>Download current replay</a></p>
+    <p class="footnote"><a id="kernel" href="https://ehartye.github.io/frc-design-kernel/rules-browser.html?year=2026&amp;section=scoring">Kernel rules and field</a><a href="../concept.html">Concept study and limit findings</a><a href="cad-staging.json">Chute staging coordinates</a><a id="download" download>Download current replay</a></p>
   </div>
 </main>
 </body>

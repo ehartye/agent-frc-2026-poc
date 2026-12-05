@@ -5,7 +5,7 @@
   "kernelRevision": "8f616019e5d189ba1d3036b6bf2dde248942622b",
   "roleDemand": {
     "path": "kickoff/role-demand.json",
-    "sha256": "d66f1241dd675cc31bc37040b57634117e8e0d4af1bd0f50698a4363d0a346b1"
+    "sha256": "538eaa42e891c60bbdbfa34d7dd0234df9e001d73771e17213d1a7189140fe79"
   },
   "contexts": [
     {
@@ -32,7 +32,7 @@
       "label": "Collect one from the depot",
       "at": [
         7.05,
-        -2.0
+        -2
       ],
       "notBefore": 34,
       "operation": "acquire",
@@ -66,7 +66,7 @@
       "label": "Collect one from the depot",
       "at": [
         7.05,
-        -2.0
+        -2
       ],
       "notBefore": 45,
       "operation": "acquire",
@@ -126,7 +126,7 @@
           "label": "Collect one from the depot",
           "at": [
             7.05,
-            -2.0
+            -2
           ],
           "notBefore": 34,
           "operation": "acquire",
@@ -160,7 +160,7 @@
           "label": "Collect one from the depot",
           "at": [
             7.05,
-            -2.0
+            -2
           ],
           "notBefore": 45,
           "operation": "acquire",

@@ -14,13 +14,17 @@
 
 Both candidates use the same chassis envelope and swerve assumptions, workload caps, game context and stock. Their port positions and internal transfer assumptions differ. The [paired native study](concept-study.json) varies acquisition dwell with the same three field contexts. The [result](concept-results.json) includes the official limit screen and any open findings.
 
+The replay uses the [CAD floor staging](game.md#cad-opening-and-simulation-scope) in every context. The same robot programs exercise the assigned DEPOT lane within that field.
+
 | Context | Same face | Opposed faces |
 | --- | ---: | ---: |
 | Lane clear | 2–3 | 2–3 |
-| Partner shares the approach | 3–3 | 6–3 |
+| Partner shares the approach | 6–3 | 6–3 |
 | Partner joins later from a holding pose | 6–3 | 6–3 |
 
-These are paid alliance scores, Blue–Red. Both candidates complete two focal cycles with the lane clear. In the conflicting case B1 earns one credited crossing with either design. The opposed-face run gives B2 room to resume its cycles, which accounts for the three additional Blue points. A later arrival also lets the same-face candidate clear the route. The two modeled pickup dwells yielded the same ordering.
+These are paid alliance scores, Blue–Red, with the nominal 0.5 s pickup dwell. Both candidates complete two focal cycles with the lane clear. In the shared-lane case, B1 earns one credited crossing and B2 resumes its cycles with either layout. At the 1.2 s pickup dwell, both layouts block B2 and finish the shared-lane case 3–3. The nominal results tie across all three contexts. The report orders the tie by candidate ID.
+
+In a controlled check of the same-face shared-lane case, restoring the earlier generated DEPOT positions brought back the 3–3 result with the midfield stock and full obstacles still present. Restoring only the earlier obstacle set preserved the 6–3 result. This comparison is sensitive to the initial DEPOT arrangement and pickup timing.
 
 Keep both candidates open. The deciding test is two robots approaching the DEPOT together, including a late pickup that forces the focal robot to leave the route without a second shot. Check exactly when the partner can move again and whether cargo stays controlled through a fast turn or a longer transfer.
 

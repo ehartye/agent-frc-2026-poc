@@ -4,6 +4,8 @@
 
 Compare the same focal robot (B1) under three roles. The baseline cycles regularly. The windowed role aims to cross during active windows. The support role yields the near approach to B2. Within each context, the other five robot programs, starting poses, stock, referee basis and physical shot assumptions stay fixed.
 
+The comparison uses the [CAD opening inventory](game.md#cad-opening-and-simulation-scope), including all 360 Neutral Zone floor pieces and both DEPOTs. Every role uses the same opening arrangement.
+
 | Context | Steady DEPOT | Windowed DEPOT | Yield to partner |
 | --- | ---: | ---: | ---: |
 | Lane clear | 4–3 | 6–3 | 0–3 |
