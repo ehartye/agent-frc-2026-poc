@@ -1,27 +1,9 @@
-# Student workflow and evidence
+# Project workflow
 
-Start with the [project site](https://ehartye.github.io/frc-2026-poc/), which opens the current preliminary design, and its [interactive lab](../kickoff/field-lab.html). The [three-on-three rehearsal](../kickoff/rehearsal/field-study.md) records physical stock, the six opening assignments, and the two staffed supply outlets. Each row identifies the actual project-owned file you can read or edit in this checkout. The January 10 V0 + TU00 boundary applies to game requirements; technical studies state their own assumptions.
-
-| Workflow skill | Project-owned document or artifact | What to check |
-|---|---|---|
-| Agent FRC project setup | [Project layout](../project-layout.json) | Kickoff inputs, experiments, CAD, docs and local restricted artifacts have separate homes. |
-| Agent FRC season and case study | [Release-day rule register](../kickoff/rule-register.json), [derived field model](../kickoff/rules-model.json) | Match the FIRST edition, evidence cutoff, locator and units. |
-| Agent FRC previsualization | [Editable field profile](../kickoff/field-profile.json), [field lab](../kickoff/field-lab.html), [saved trial results](../kickoff/trials.json), [three complete match rehearsals](../kickoff/match-series.md) | Change volume, traffic or supply assumptions. Compare the available scoring time. |
-| Agent FRC strategic narrative | [Kickoff comparison](../kickoff/study.md), [selected role and enabling requirements](../kickoff/selected-strategy.md), [replay input](../kickoff/selected-strategy.json) | The chosen own-zone plan requires 2.00 FUEL/s with stock at the source by second five. |
-| Agent FRC swerve and mechanism CAD | [Drive selection and native handoff](../cad/own-zone/design.md), [editable Fusion file](../cad/own-zone/own-zone-public.f3d), [module locations](../cad/own-zone/layout.json) | R1 is a chassis. The student master with the exact REV supplier geometry has four placements. Check the [native reopen receipt](../cad/own-zone/fusion-progress.json). |
-| Agent FRC mechanism CAD and previsualization | [R2C editable robot and nine-case mechanical study](../cad/own-zone-upper/design.md), [single-piece evidence](../experiments/own-zone-cycle/single-piece.json) | Follow the same ball from carpet to HUB contact. Compare the two opening passages against the seven low cases and three pickup controls. |
-| Agent FRC season, strategic narrative, mechanism CAD and modes | [TOWER rule and berth, editable R2C-T1 and loaded contact evidence](../experiments/tower-climb/study.md), [native slider inspection](../cad/tower-lift/student-reopen.json) | Compare the 100 mm working stroke with the 115 mm overtravel control. B2/R2 rehearse Level 1 and B1/R1 compare higher tiers. |
-| Agent FRC preliminary design | [Architecture decision and study](../experiments/preliminary-design/study.md), [comparison and rankings](../experiments/preliminary-design/architecture-comparison.json), [layout check receipt](../cad/preliminary-design/releases/1.0/receipt.json), [risk register and bench tests](../cad/preliminary-design/releases/1.0/missions.json), [design review](preliminary-design/index.html) | The Chute-fed hood shooter replaces the R2C upper and R2C-T1 lift for detailing. Version 1.0 is in progress: its blockout is layout-checked and its risk register closes each risk by design or lists its bench test. Rebuild and rerun the check after any change. |
-| Agent FRC robot highlights | [Showcase evidence manifest](../highlights.json), [selected CAD source](../cad-showcase.json), [still and mesh receipt](../cad/archived-views/robot/cad/receipt.json) | Play both R2C mechanism animations. Compare the earlier chassis and roller fixture through their archive links. |
-
-The historical differential-drive, roller and launch study remains reproducible from [its verification guide](VERIFICATION.md). Its results do not transfer to the new four-module robot. The [single-piece counter and phase study](../experiments/own-zone-cycle/counter-study.md) follows one FUEL through the active field sensor passage. The [24-piece packed service comparison](../experiments/batch-port/study.md) traces the candidate feeder and shared counter. The [DEPOT intake comparison](../experiments/depot-loading/study.md) traces two named ground pieces into storage alongside eight unspent preloads. The [sustained loading study](../experiments/sustained-loading/study.md) follows 16 distinct DEPOT pieces into storage with eight unspent preloads and preserves the two full-state checkpoints. Its eight uncollected pieces crossed an omitted end wall. The [corrected wall and loaded-transfer study](../experiments/loaded-transfer/study.md) carries 24 onboard and eight loose states through a proposed path. Traffic, drive tracking and repeated delivery remain open.
-
-The [whole-robot assembly engineering record](../cad/assembly-release/engineering.md) links the 159-body native material baseline, revised swerve mount and shop traveler. Historical game-piece and climb studies retain their own assembly revisions.
-
-## Chassis fabrication revision
-
-The **frc-swerve** and **frc-mechanism-cad** foundation work produced the [corrected student Fusion archive](../cad/assembly-release/foundation-student.f3d), [drawing and assembly record](../cad/assembly-release/engineering.md), [235-product inspection](../cad/assembly-release/reopened-products.json), and [CAD orbit](https://ehartye.github.io/frc-2026-poc/detailed-design/) (page withdrawn with the rough-draft showcase). The archive includes 126 inherited upper, bumper and electrical articles with their earlier material and verification limits.
-
-## Alliance role, collection and whole-robot support
-
-**frc-case-study**, **frc-strategic-narrative** and **frc-mechanism-cad** produced the [role, system-design and support comparison](../experiments/role-and-support/study.md). Its [interactive field rehearsal](https://ehartye.github.io/frc-2026-poc/depot-lanes/#rehearsal) preserves the baseline and changes the reserve route independently on each alliance. The comparison links the original per-piece runs, observed supply rates, full-weight support demands and the remaining anchors, hold ratings and cart support evidence.
+| Agent FRC skill | Project output | Supporting evidence |
+| --- | --- | --- |
+| frc-project-setup | [Project entry point](../README.md) | [Build and publication checks](../.github/workflows/ci.yml) |
+| frc-season | [Kickoff and native game selection](../kickoff/game.md) | [Team scenario](../kickoff/scenarios/open-depot.json) |
+| frc-season-meta | [Matched role comparison](strategy.html) | [Native comparison record](../kickoff/role-comparison.json) |
+| frc-strategic-narrative | [Working role and capability](../kickoff/strategy.md) | [Acquisition handoff](../kickoff/role-demand.json) and [scoring evidence](../kickoff/scoring-role-demand.json) |
+| frc-conceptual-design | [Concept of operations](../kickoff/conops.md) and [interactive replay](viewer/index.html) | [Concept review](concept.html) and [native results](../kickoff/concept-results.json) |

@@ -1,0 +1,17 @@
+{
+  "schema": "agent-frc/role-selection@2",
+  "comparison": {
+    "path": "kickoff/role-comparison.json",
+    "sha256": "b50a46b679b8d946bede4b0532e0bd13ebb151e5c84d6335f1575ece5aeb14a3"
+  },
+  "role": "window-depot",
+  "context": "open-depot",
+  "sample": "prescribed",
+  "phase": "period.teleop",
+  "windowS": [
+    10,
+    35
+  ],
+  "station": "thing.hub-opening blue 1",
+  "outcome": "credited"
+}

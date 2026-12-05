@@ -1,6 +1,6 @@
 artifacts/
-**/build/
-**/.gradle/
-**/__pycache__/
-*.pyc
-experiments/preliminary-design/receipt-partial.json
+.env
+.env.*
+.venv/
+__pycache__/
+.playwright-mcp/

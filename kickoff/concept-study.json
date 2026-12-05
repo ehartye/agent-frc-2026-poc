@@ -1,0 +1,233 @@
+{
+  "schema": "agent-frc/alliance-study@1",
+  "id": "turn-or-transfer",
+  "side": "blue",
+  "kernelRevision": "8f616019e5d189ba1d3036b6bf2dde248942622b",
+  "roleDemand": {
+    "path": "kickoff/role-demand.json",
+    "sha256": "d66f1241dd675cc31bc37040b57634117e8e0d4af1bd0f50698a4363d0a346b1"
+  },
+  "contexts": [
+    {
+      "id": "open-depot",
+      "basis": "B2 stays outside the focal depot route. The autonomous leader is an input to this teleop comparison.",
+      "scenario": "scenarios/open-depot.json",
+      "slot": 1
+    },
+    {
+      "id": "shared-depot",
+      "basis": "B2 takes its own depot cycles into the same approach. Keep its program fixed across roles.",
+      "scenario": "scenarios/shared-depot.json",
+      "slot": 1
+    },
+    {
+      "id": "offset-partner",
+      "basis": "Held-out context. B2 waits at an off-lane waypoint before taking the same approach.",
+      "scenario": "scenarios/offset-partner.json",
+      "slot": 1
+    }
+  ],
+  "program": [
+    {
+      "label": "Collect one from the depot",
+      "at": [
+        7.05,
+        -2.0
+      ],
+      "notBefore": 34,
+      "operation": "acquire",
+      "station": "thing.depot blue 1",
+      "requiredHeading": 0,
+      "quantity": 1,
+      "maxPieces": 1
+    },
+    {
+      "label": "Send one piece toward the opening",
+      "at": [
+        5.64,
+        -1.12
+      ],
+      "notBefore": 40,
+      "operation": "attempt",
+      "station": "thing.hub-opening blue 1",
+      "requiredHeading": 150.69121882929974,
+      "quantity": 1,
+      "launch": {
+        "heightM": 0.66,
+        "velocityMPerS": [
+          -1.6245024398106203,
+          0.9119556576552027,
+          6.072125
+        ]
+      },
+      "maxPieces": 1
+    },
+    {
+      "label": "Collect one from the depot",
+      "at": [
+        7.05,
+        -2.0
+      ],
+      "notBefore": 45,
+      "operation": "acquire",
+      "station": "thing.depot blue 1",
+      "requiredHeading": 0,
+      "quantity": 1,
+      "maxPieces": 1
+    },
+    {
+      "label": "Send one piece toward the opening",
+      "at": [
+        5.64,
+        -1.12
+      ],
+      "notBefore": 52,
+      "operation": "attempt",
+      "station": "thing.hub-opening blue 1",
+      "requiredHeading": 150.69121882929974,
+      "quantity": 1,
+      "launch": {
+        "heightM": 0.66,
+        "velocityMPerS": [
+          -1.6245024398106203,
+          0.9119556576552027,
+          6.072125
+        ]
+      },
+      "maxPieces": 1
+    },
+    {
+      "label": "Clear the lane after the cycle",
+      "at": [
+        5.6,
+        -2.95
+      ],
+      "notBefore": 55
+    }
+  ],
+  "roles": [
+    {
+      "id": "same-face",
+      "basis": "Keep intake, retention and release on the same side. The chassis rotates to aim.",
+      "concept": {
+        "file": "concepts/same-face.json",
+        "sha256": "3785514a3ad5a65710e8ac4cb075b92840500ba3f3939ce3bdbd31428a992e99"
+      }
+    },
+    {
+      "id": "opposed-face",
+      "basis": "Send cargo through the chassis to a rear outlet. Release facing away from the target to reduce chassis rotation.",
+      "concept": {
+        "file": "concepts/opposed-face.json",
+        "sha256": "b7a299a6d70dfe62b97f75a76006d2a7e7765b76378fc0acf710b28bb9a2b014"
+      },
+      "program": [
+        {
+          "label": "Collect one from the depot",
+          "at": [
+            7.05,
+            -2.0
+          ],
+          "notBefore": 34,
+          "operation": "acquire",
+          "station": "thing.depot blue 1",
+          "requiredHeading": 0,
+          "quantity": 1,
+          "maxPieces": 1
+        },
+        {
+          "label": "Send one piece toward the opening",
+          "at": [
+            5.64,
+            -1.12
+          ],
+          "notBefore": 40,
+          "operation": "attempt",
+          "station": "thing.hub-opening blue 1",
+          "requiredHeading": -29.308781170700257,
+          "quantity": 1,
+          "launch": {
+            "heightM": 0.66,
+            "velocityMPerS": [
+              -1.6245024398106203,
+              0.9119556576552027,
+              6.072125
+            ]
+          },
+          "maxPieces": 1
+        },
+        {
+          "label": "Collect one from the depot",
+          "at": [
+            7.05,
+            -2.0
+          ],
+          "notBefore": 45,
+          "operation": "acquire",
+          "station": "thing.depot blue 1",
+          "requiredHeading": 0,
+          "quantity": 1,
+          "maxPieces": 1
+        },
+        {
+          "label": "Send one piece toward the opening",
+          "at": [
+            5.64,
+            -1.12
+          ],
+          "notBefore": 52,
+          "operation": "attempt",
+          "station": "thing.hub-opening blue 1",
+          "requiredHeading": -29.308781170700257,
+          "quantity": 1,
+          "launch": {
+            "heightM": 0.66,
+            "velocityMPerS": [
+              -1.6245024398106203,
+              0.9119556576552027,
+              6.072125
+            ]
+          },
+          "maxPieces": 1
+        },
+        {
+          "label": "Clear the lane after the cycle",
+          "at": [
+            5.6,
+            -2.95
+          ],
+          "notBefore": 55
+        }
+      ]
+    }
+  ],
+  "samples": [
+    {
+      "id": "prescribed",
+      "draws": {}
+    }
+  ],
+  "conceptSweeps": {
+    "defaults": false,
+    "axes": {
+      "same-face": [
+        {
+          "pointer": "/inputs/0/secondsPerPiece/value",
+          "values": [
+            0.5,
+            1.2
+          ]
+        }
+      ],
+      "opposed-face": [
+        {
+          "pointer": "/inputs/0/secondsPerPiece/value",
+          "values": [
+            0.5,
+            1.2
+          ]
+        }
+      ]
+    }
+  }
+}
