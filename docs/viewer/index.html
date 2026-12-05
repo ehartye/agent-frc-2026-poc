@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concept replay · REBUILT 2026</title>
+<link rel="stylesheet" href="viewer.css">
+<script type="module" src="viewer.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#comparison">Skip to the comparison</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html">Agent FRC <span>REBUILT 2026</span></a>
+    <nav aria-label="Project"><a href="../strategy.html">Strategy</a><a href="../concept.html">Study results</a></nav>
+  </div>
+  <div class="wrap headline">
+    <h1>Concept replay</h1>
+    <p>Compare how two intake-to-release layouts move through the same six-robot match.</p>
+  </div>
+</header>
+<main id="comparison" class="wrap" tabindex="-1">
+  <p id="status" role="status">Loading the recorded match and kernel field…</p>
+  <div id="viewer" hidden>
+    <div class="selectors">
+      <label for="candidate">Concept candidate <select id="candidate"></select></label>
+      <label for="context">Match context <select id="context"></select></label>
+    </div>
+    <p id="context-basis" class="basis"></p>
+    <div class="review">
+      <section class="envelope" aria-labelledby="model-name">
+        <div class="panel-title">
+          <span class="label">Concept envelope</span>
+          <h2 id="model-name"></h2>
+        </div>
+        <canvas id="model" width="640" height="435" role="img" aria-describedby="model-basis"></canvas>
+        <div class="orbit" aria-label="Envelope view">
+          <button id="left" type="button">Rotate left</button>
+          <button id="right" type="button">Rotate right</button>
+        </div>
+        <dl id="dimensions"></dl>
+        <p id="model-basis" class="basis"></p>
+      </section>
+      <section class="playback" aria-labelledby="match-heading">
+        <div class="panel-title match-title">
+          <div><span class="label">Recorded simulation</span><h2 id="match-heading">Match replay</h2></div>
+          <p class="score"><span class="label">Final score</span> <strong id="score"></strong></p>
+        </div>
+        <div class="field-wrap">
+          <canvas id="field" width="1024" height="516" role="img" aria-label="Six-robot match view with the path of the focal robot, B1"></canvas>
+          <div class="key"><span><i class="focus"></i> B1 concept</span><span><i></i> Blue</span><span><i class="red"></i> Red</span><span><i class="fuel"></i> FUEL</span></div>
+        </div>
+        <div class="timeline">
+          <div class="time-line"><label for="seek">Match time <output id="clock" for="seek"></output></label><span id="window-text"></span></div>
+          <input id="seek" type="range" min="0" step="0.01" value="0">
+          <div class="controls">
+            <button id="play" class="primary" type="button">Play</button>
+            <button id="jump" type="button">Jump to role window</button>
+            <button id="reset" type="button">Reset</button>
+            <label for="rate">Speed <select id="rate"><option value="1">1×</option><option value="4" selected>4×</option><option value="10">10×</option></select></label>
+          </div>
+        </div>
+        <div class="events">
+          <h3>Focal robot events</h3>
+          <p id="event-now"></p>
+          <ol id="events"></ol>
+        </div>
+      </section>
+    </div>
+    <p class="footnote"><a id="kernel" href="https://ehartye.github.io/frc-design-kernel/rules-browser.html?year=2026&amp;section=scoring">Kernel rules and field</a><a href="../concept.html">Concept study and limit findings</a><a id="download" download>Download current replay</a></p>
+  </div>
+</main>
+</body>
+</html>
