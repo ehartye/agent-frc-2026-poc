@@ -1,0 +1,169 @@
+{
+  "schema": "agent-frc/concept-bot@1",
+  "id": "same-face",
+  "name": "Front intake, front release",
+  "basis": "Keep intake, retention and release on the same side. The chassis rotates to aim.",
+  "body": {
+    "frameLengthIn": {
+      "value": 27.559055118110237,
+      "label": "assumed",
+      "basis": "Match the generic robot plan envelope for the controlled lane comparison."
+    },
+    "frameWidthIn": {
+      "value": 26.377952755905515,
+      "label": "assumed",
+      "basis": "Match the generic robot plan envelope for the controlled lane comparison."
+    },
+    "bumperIn": {
+      "value": 2.952755905511811,
+      "label": "assumed",
+      "basis": "Starting envelope allowance for this conceptual replay. Verify the real bumper construction."
+    },
+    "stowedHeightIn": {
+      "value": 28.7,
+      "label": "assumed",
+      "basis": "Hold the modeled stowed body below the R107 height limit with the outlet at the trial height."
+    },
+    "maxHeightIn": {
+      "value": 29.5,
+      "label": "assumed",
+      "basis": "Keep a half-inch conceptual reserve to the R107 ceiling. Verify the complete moving envelope."
+    },
+    "maxReachIn": {
+      "value": 12,
+      "label": "assumed",
+      "basis": "Reserve the front pickup projection from the frame, including the bumper. Verify starting and extended configurations."
+    },
+    "frameProfile": {
+      "kind": "rear-chamfer",
+      "shortSideFractions": [
+        0.1,
+        0.1
+      ]
+    }
+  },
+  "massLb": {
+    "min": 86.25,
+    "max": 109.25,
+    "label": "assumed",
+    "basis": "Budget at 75 to 95 percent of the R103 inspection accounting limit, with its exclusions. Confirm installed mass by scale."
+  },
+  "drive": {
+    "type": "swerve",
+    "topSpeedInS": {
+      "value": 125,
+      "label": "assumed",
+      "basis": "Lower end of the default swerve planning envelope on a short, occupied route."
+    },
+    "accelInS2": {
+      "value": 160,
+      "label": "assumed",
+      "basis": "Lower end of the current-limited swerve planning range."
+    },
+    "rotationDegS": {
+      "value": 180,
+      "label": "assumed",
+      "basis": "Half-turn per second planning cap for aiming."
+    }
+  },
+  "inputs": [
+    {
+      "id": "ground-intake",
+      "face": "front",
+      "widthIn": {
+        "value": 25.98425196850394,
+        "label": "assumed",
+        "basis": "Hold the pickup opening used in the same-stock comparison."
+      },
+      "extensionIn": {
+        "value": 7.874015748031497,
+        "label": "assumed",
+        "basis": "Hold the reach used in the depot acquisition witness."
+      },
+      "pieces": [
+        "piece.fuel"
+      ],
+      "headingToleranceDeg": {
+        "value": 38,
+        "label": "assumed",
+        "basis": "Approach the stock from the west and admit lateral variation across the intake."
+      },
+      "acquireHeightIn": {
+        "min": 2,
+        "max": 4,
+        "label": "assumed",
+        "basis": "Covers the kernel floor-piece centre; the range is an assumed capture envelope."
+      },
+      "secondsPerPiece": {
+        "value": 0.5,
+        "label": "assumed",
+        "basis": "Trial dwell for a stopped pickup. Measure actual custody time."
+      },
+      "requiresStop": true
+    }
+  ],
+  "storage": {
+    "capacity": {
+      "piece.fuel": {
+        "value": 2,
+        "label": "assumed",
+        "basis": "Small buffer for separate acquisition and release. Capped at one per action in this comparison."
+      }
+    },
+    "transferS": {
+      "value": 0.25,
+      "label": "assumed",
+      "basis": "Assumed short internal transfer."
+    }
+  },
+  "outputs": [
+    {
+      "id": "target-release",
+      "face": "front",
+      "kind": "ranged",
+      "pieces": [
+        "piece.fuel"
+      ],
+      "secondsPerPiece": {
+        "value": 0.5,
+        "label": "assumed",
+        "basis": "Trial release dwell at the commanded stationary pose."
+      },
+      "requiresStop": true,
+      "successFraction": {
+        "value": 1,
+        "label": "assumed",
+        "basis": "Deterministic transport and trajectory comparison. No reliability claim is made."
+      },
+      "ranged": {
+        "releaseHeightIn": {
+          "value": 25.98425196850394,
+          "label": "assumed",
+          "basis": "Use the corrected geometry-led trial release height."
+        },
+        "launchSpeedInS": {
+          "min": 240.05616052426797,
+          "max": 260.060840567957,
+          "label": "assumed",
+          "basis": "Trial interval around the no-drag shot from the selected face."
+        },
+        "elevationDeg": {
+          "min": 72.94359131303099,
+          "max": 72.94359131303099,
+          "label": "assumed",
+          "basis": "Fixed elevation at the no-drag aiming point for this one pose."
+        },
+        "turret": null,
+        "aimToleranceDeg": {
+          "value": 4,
+          "label": "assumed",
+          "basis": "Allow a small aiming tolerance in the checked port envelope."
+        },
+        "firesWhileMoving": false
+      }
+    }
+  ],
+  "concurrency": {
+    "intakeWhileScoring": false
+  }
+}

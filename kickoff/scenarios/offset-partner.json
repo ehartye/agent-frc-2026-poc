@@ -1,0 +1,637 @@
+{
+  "id": "offset-partner",
+  "season": "2026",
+  "kernelRevision": "8f616019e5d189ba1d3036b6bf2dde248942622b",
+  "level": "QUALIFICATION",
+  "events": [
+    "event.regional-district",
+    "event.other"
+  ],
+  "ground": "thing.carpet none 1",
+  "basis": "Held-out context. B2 waits at an off-lane waypoint before taking the same approach.",
+  "supplies": [
+    {
+      "supply": "supply.depot",
+      "key": "thing.depot blue 1",
+      "piece": "piece.fuel",
+      "alliance": "BLUE"
+    },
+    {
+      "supply": "supply.depot",
+      "key": "thing.depot red 1",
+      "piece": "piece.fuel",
+      "alliance": "RED"
+    }
+  ],
+  "targets": [
+    "thing.hub-opening blue 1",
+    "thing.hub-opening red 1"
+  ],
+  "obstacles": [
+    "thing.hub blue 1",
+    "thing.hub red 1",
+    "thing.tower-base blue 1",
+    "thing.tower-base red 1",
+    "thing.bump blue 1",
+    "thing.bump blue 2",
+    "thing.bump red 1",
+    "thing.bump red 2"
+  ],
+  "body": {
+    "length": 0.7,
+    "width": 0.67,
+    "height": 0.7,
+    "speed": 2.7,
+    "bumper": 0.075,
+    "bumperBand": [
+      0.075,
+      0.145
+    ],
+    "capacity": 2,
+    "intake": {
+      "widthM": 0.66,
+      "extensionM": 0.2
+    }
+  },
+  "robots": [
+    {
+      "alliance": "BLUE",
+      "slot": 1,
+      "start": [
+        4.695,
+        -2.02
+      ],
+      "heading": 0,
+      "program": [
+        {
+          "label": "Collect one from the depot",
+          "at": [
+            7.05,
+            -2.0
+          ],
+          "notBefore": 24,
+          "operation": "acquire",
+          "station": "thing.depot blue 1",
+          "requiredHeading": 0,
+          "quantity": 1
+        },
+        {
+          "label": "Send one piece toward the opening",
+          "at": [
+            5.64,
+            -1.12
+          ],
+          "notBefore": 31,
+          "operation": "attempt",
+          "station": "thing.hub-opening blue 1",
+          "requiredHeading": 150.69121882929974,
+          "quantity": 1,
+          "launch": {
+            "heightM": 0.66,
+            "velocityMPerS": [
+              -1.9950999999999999,
+              1.12,
+              6.072125
+            ]
+          }
+        },
+        {
+          "label": "Collect one from the depot",
+          "at": [
+            7.05,
+            -2.0
+          ],
+          "notBefore": 34,
+          "operation": "acquire",
+          "station": "thing.depot blue 1",
+          "requiredHeading": 0,
+          "quantity": 1
+        },
+        {
+          "label": "Send one piece toward the opening",
+          "at": [
+            5.64,
+            -1.12
+          ],
+          "notBefore": 40,
+          "operation": "attempt",
+          "station": "thing.hub-opening blue 1",
+          "requiredHeading": 150.69121882929974,
+          "quantity": 1,
+          "launch": {
+            "heightM": 0.66,
+            "velocityMPerS": [
+              -1.9950999999999999,
+              1.12,
+              6.072125
+            ]
+          }
+        },
+        {
+          "label": "Collect one from the depot",
+          "at": [
+            7.05,
+            -2.0
+          ],
+          "notBefore": 45,
+          "operation": "acquire",
+          "station": "thing.depot blue 1",
+          "requiredHeading": 0,
+          "quantity": 1
+        },
+        {
+          "label": "Send one piece toward the opening",
+          "at": [
+            5.64,
+            -1.12
+          ],
+          "notBefore": 52,
+          "operation": "attempt",
+          "station": "thing.hub-opening blue 1",
+          "requiredHeading": 150.69121882929974,
+          "quantity": 1,
+          "launch": {
+            "heightM": 0.66,
+            "velocityMPerS": [
+              -1.9950999999999999,
+              1.12,
+              6.072125
+            ]
+          }
+        },
+        {
+          "label": "Collect one from the depot",
+          "at": [
+            7.05,
+            -2.0
+          ],
+          "notBefore": 79,
+          "operation": "acquire",
+          "station": "thing.depot blue 1",
+          "requiredHeading": 0,
+          "quantity": 1
+        },
+        {
+          "label": "Send one piece toward the opening",
+          "at": [
+            5.64,
+            -1.12
+          ],
+          "notBefore": 87,
+          "operation": "attempt",
+          "station": "thing.hub-opening blue 1",
+          "requiredHeading": 150.69121882929974,
+          "quantity": 1,
+          "launch": {
+            "heightM": 0.66,
+            "velocityMPerS": [
+              -1.9950999999999999,
+              1.12,
+              6.072125
+            ]
+          }
+        },
+        {
+          "label": "Collect one from the depot",
+          "at": [
+            7.05,
+            -2.0
+          ],
+          "notBefore": 95,
+          "operation": "acquire",
+          "station": "thing.depot blue 1",
+          "requiredHeading": 0,
+          "quantity": 1
+        },
+        {
+          "label": "Send one piece toward the opening",
+          "at": [
+            5.64,
+            -1.12
+          ],
+          "notBefore": 102,
+          "operation": "attempt",
+          "station": "thing.hub-opening blue 1",
+          "requiredHeading": 150.69121882929974,
+          "quantity": 1,
+          "launch": {
+            "heightM": 0.66,
+            "velocityMPerS": [
+              -1.9950999999999999,
+              1.12,
+              6.072125
+            ]
+          }
+        },
+        {
+          "label": "Collect one from the depot",
+          "at": [
+            7.05,
+            -2.0
+          ],
+          "notBefore": 132,
+          "operation": "acquire",
+          "station": "thing.depot blue 1",
+          "requiredHeading": 0,
+          "quantity": 1
+        },
+        {
+          "label": "Send one piece toward the opening",
+          "at": [
+            5.64,
+            -1.12
+          ],
+          "notBefore": 142,
+          "operation": "attempt",
+          "station": "thing.hub-opening blue 1",
+          "requiredHeading": 150.69121882929974,
+          "quantity": 1,
+          "launch": {
+            "heightM": 0.66,
+            "velocityMPerS": [
+              -1.9950999999999999,
+              1.12,
+              6.072125
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "alliance": "BLUE",
+      "slot": 2,
+      "start": [
+        4.695,
+        -0.15
+      ],
+      "heading": 0,
+      "program": [
+        {
+          "label": "Wait outside the approach until the assigned turn",
+          "at": [
+            5.2,
+            0.75
+          ],
+          "notBefore": 36
+        },
+        {
+          "label": "Collect one from the depot",
+          "at": [
+            7.05,
+            -1.73
+          ],
+          "notBefore": 38,
+          "operation": "acquire",
+          "station": "thing.depot blue 1",
+          "requiredHeading": 0,
+          "quantity": 1
+        },
+        {
+          "label": "Send one piece toward the opening",
+          "at": [
+            5.64,
+            -1.12
+          ],
+          "notBefore": 45,
+          "operation": "attempt",
+          "station": "thing.hub-opening blue 1",
+          "requiredHeading": 150.69121882929974,
+          "quantity": 1,
+          "launch": {
+            "heightM": 0.66,
+            "velocityMPerS": [
+              -1.9950999999999999,
+              1.12,
+              6.072125
+            ]
+          }
+        },
+        {
+          "label": "Collect one from the depot",
+          "at": [
+            7.05,
+            -1.73
+          ],
+          "notBefore": 51,
+          "operation": "acquire",
+          "station": "thing.depot blue 1",
+          "requiredHeading": 0,
+          "quantity": 1
+        },
+        {
+          "label": "Send one piece toward the opening",
+          "at": [
+            5.64,
+            -1.12
+          ],
+          "notBefore": 55,
+          "operation": "attempt",
+          "station": "thing.hub-opening blue 1",
+          "requiredHeading": 150.69121882929974,
+          "quantity": 1,
+          "launch": {
+            "heightM": 0.66,
+            "velocityMPerS": [
+              -1.9950999999999999,
+              1.12,
+              6.072125
+            ]
+          }
+        },
+        {
+          "label": "Collect one from the depot",
+          "at": [
+            7.05,
+            -1.73
+          ],
+          "notBefore": 85,
+          "operation": "acquire",
+          "station": "thing.depot blue 1",
+          "requiredHeading": 0,
+          "quantity": 1
+        },
+        {
+          "label": "Send one piece toward the opening",
+          "at": [
+            5.64,
+            -1.12
+          ],
+          "notBefore": 91,
+          "operation": "attempt",
+          "station": "thing.hub-opening blue 1",
+          "requiredHeading": 150.69121882929974,
+          "quantity": 1,
+          "launch": {
+            "heightM": 0.66,
+            "velocityMPerS": [
+              -1.9950999999999999,
+              1.12,
+              6.072125
+            ]
+          }
+        },
+        {
+          "label": "Collect one from the depot",
+          "at": [
+            7.05,
+            -1.73
+          ],
+          "notBefore": 101,
+          "operation": "acquire",
+          "station": "thing.depot blue 1",
+          "requiredHeading": 0,
+          "quantity": 1
+        },
+        {
+          "label": "Send one piece toward the opening",
+          "at": [
+            5.64,
+            -1.12
+          ],
+          "notBefore": 105,
+          "operation": "attempt",
+          "station": "thing.hub-opening blue 1",
+          "requiredHeading": 150.69121882929974,
+          "quantity": 1,
+          "launch": {
+            "heightM": 0.66,
+            "velocityMPerS": [
+              -1.9950999999999999,
+              1.12,
+              6.072125
+            ]
+          }
+        },
+        {
+          "label": "Collect one from the depot",
+          "at": [
+            7.05,
+            -1.73
+          ],
+          "notBefore": 133,
+          "operation": "acquire",
+          "station": "thing.depot blue 1",
+          "requiredHeading": 0,
+          "quantity": 1
+        },
+        {
+          "label": "Send one piece toward the opening",
+          "at": [
+            5.64,
+            -1.12
+          ],
+          "notBefore": 143,
+          "operation": "attempt",
+          "station": "thing.hub-opening blue 1",
+          "requiredHeading": 150.69121882929974,
+          "quantity": 1,
+          "launch": {
+            "heightM": 0.66,
+            "velocityMPerS": [
+              -1.9950999999999999,
+              1.12,
+              6.072125
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "alliance": "BLUE",
+      "slot": 3,
+      "start": [
+        4.695,
+        2.1
+      ],
+      "heading": 0,
+      "program": [
+        {
+          "label": "Hold the outside route",
+          "at": [
+            5.35,
+            2.7
+          ],
+          "notBefore": 29
+        },
+        {
+          "label": "Clear the outer finish lane",
+          "at": [
+            6.25,
+            2.65
+          ],
+          "notBefore": 132
+        }
+      ]
+    },
+    {
+      "alliance": "RED",
+      "slot": 1,
+      "start": [
+        -4.695,
+        2.02
+      ],
+      "heading": 180,
+      "program": [
+        {
+          "label": "Collect one from the depot",
+          "at": [
+            -7.05,
+            2.0
+          ],
+          "notBefore": 50,
+          "operation": "acquire",
+          "station": "thing.depot red 1",
+          "requiredHeading": 180,
+          "quantity": 1
+        },
+        {
+          "label": "Send one piece toward the opening",
+          "at": [
+            -5.64,
+            1.12
+          ],
+          "notBefore": 62,
+          "operation": "attempt",
+          "station": "thing.hub-opening red 1",
+          "requiredHeading": -29.308781170700257,
+          "quantity": 1,
+          "launch": {
+            "heightM": 0.66,
+            "velocityMPerS": [
+              1.9950999999999999,
+              -1.12,
+              6.072125
+            ]
+          }
+        },
+        {
+          "label": "Collect one from the depot",
+          "at": [
+            -7.05,
+            2.0
+          ],
+          "notBefore": 75,
+          "operation": "acquire",
+          "station": "thing.depot red 1",
+          "requiredHeading": 180,
+          "quantity": 1
+        },
+        {
+          "label": "Send one piece toward the opening",
+          "at": [
+            -5.64,
+            1.12
+          ],
+          "notBefore": 80,
+          "operation": "attempt",
+          "station": "thing.hub-opening red 1",
+          "requiredHeading": -29.308781170700257,
+          "quantity": 1,
+          "launch": {
+            "heightM": 0.66,
+            "velocityMPerS": [
+              1.9950999999999999,
+              -1.12,
+              6.072125
+            ]
+          }
+        },
+        {
+          "label": "Collect one from the depot",
+          "at": [
+            -7.05,
+            2.0
+          ],
+          "notBefore": 108,
+          "operation": "acquire",
+          "station": "thing.depot red 1",
+          "requiredHeading": 180,
+          "quantity": 1
+        },
+        {
+          "label": "Send one piece toward the opening",
+          "at": [
+            -5.64,
+            1.12
+          ],
+          "notBefore": 116,
+          "operation": "attempt",
+          "station": "thing.hub-opening red 1",
+          "requiredHeading": -29.308781170700257,
+          "quantity": 1,
+          "launch": {
+            "heightM": 0.66,
+            "velocityMPerS": [
+              1.9950999999999999,
+              -1.12,
+              6.072125
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "alliance": "RED",
+      "slot": 2,
+      "start": [
+        -4.695,
+        0.15
+      ],
+      "heading": 180,
+      "program": [
+        {
+          "label": "Clear the centre of the alliance zone",
+          "at": [
+            -5.0,
+            -0.75
+          ],
+          "notBefore": 24
+        }
+      ]
+    },
+    {
+      "alliance": "RED",
+      "slot": 3,
+      "start": [
+        -4.695,
+        -2.1
+      ],
+      "heading": 180,
+      "program": [
+        {
+          "label": "Travel in the far lane",
+          "at": [
+            -5.4,
+            -2.65
+          ],
+          "notBefore": 31
+        },
+        {
+          "label": "Clear the far finish lane",
+          "at": [
+            -6.3,
+            -2.8
+          ],
+          "notBefore": 132
+        }
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "t": 23,
+      "states": [
+        {
+          "state": "ach.auto-fuel-leader",
+          "holder": "RED",
+          "holds": true
+        },
+        {
+          "state": "ach.auto-fuel-leader",
+          "holder": "BLUE",
+          "holds": false
+        }
+      ]
+    }
+  ]
+}
