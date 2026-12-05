@@ -2,7 +2,13 @@
 
 **Selected game:** FIRST Robotics Competition 2026 REBUILT, TU22. The branch uses the kernel at [`8f61601`](https://github.com/ehartye/frc-design-kernel/tree/8f616019e5d189ba1d3036b6bf2dde248942622b). The [native snapshot](https://github.com/ehartye/frc-design-kernel/blob/8f616019e5d189ba1d3036b6bf2dde248942622b/seasons/2026/snapshot.json) identifies the read manual edition and the FE-2026 Rev B field drawing. [Browse the scoring rules](https://ehartye.github.io/frc-design-kernel/rules-browser.html?year=2026&section=scoring).
 
-**Scope:** Regional or district event outside China, qualification match. The selected event IDs, level and kernel revision are in the [six-robot scenario](scenarios/open-depot.json). Both sides use the same native reading. The scenarios bind their own DEPOT copies, the HUB openings, floor and obstacles by kernel key. The trials model selected DEPOT stock and routes. The report takes the AUTO leader as a supplied field-system observation and compares TELEOP under that condition.
+**Scope:** Regional or district event outside China, qualification match. The selected event IDs, level and kernel revision are in the [six-robot scenario](scenarios/open-depot.json). Both sides use the same native reading. The scenarios bind both DEPOTs, the NEUTRAL ZONE, the HUB openings and 32 fixed obstacles by kernel key. The report takes the AUTO leader as a supplied field-system observation and compares TELEOP under that condition.
+
+### CAD opening and simulation scope
+
+The kernel map pins FIRST’s welded 2026 STEP at SHA-256 `2ad90e42f2c2db0fab5b22bb65aa0851089e414d568d4ebd127624fa230c7671`. The kernel STEP reader resolved all 456 GE-26900 FUEL occurrences. The scenario uses the measured XY centres of the 360 Neutral Zone pieces and 24 pieces in each DEPOT. The simulator places them on the floor at the native piece radius. The viewer shows the other 48 at their measured CHUTE positions. [Kernel field CAD map](https://github.com/ehartye/frc-design-kernel/blob/8f616019e5d189ba1d3036b6bf2dde248942622b/seasons/2026/field/cad.json)
+
+This is the CAD opening. Event crews follow TU22 §6.3.4 and §6.3.4.1, where the Neutral Zone count depends on preloads and the arrangement varies. The modeled robot programs focus on the DEPOT role, with human-player deliveries, autonomous routes and climbs outside the prescribed trial actions. [2026 game manual and field setup](https://firstfrc.blob.core.windows.net/frc2026/Manual/2026GameManual.pdf#page=43)
 
 | Decision | Native source |
 | --- | --- |

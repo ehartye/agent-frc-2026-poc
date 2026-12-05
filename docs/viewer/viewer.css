@@ -55,7 +55,9 @@ dd{font-weight:700}
 .key .focus{background:transparent;border:2px solid var(--peach)}
 .key .red{background:var(--red)}
 .key .fuel{background:var(--fuel);border-radius:50%}
+.key .chute{background:transparent;border:1px solid var(--fuel);border-radius:50%}
 .timeline,.events{padding:.8rem 1rem}
+#stock{margin-bottom:.6rem}
 .time-line{justify-content:space-between;gap:.2rem .7rem}
 #clock{font-variant-numeric:tabular-nums;font-weight:700;margin-left:.35rem}
 #window-text{font-size:.88rem;color:var(--muted)}

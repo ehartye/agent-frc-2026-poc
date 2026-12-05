@@ -53,13 +53,16 @@ async function start() {
   const manifest = await json(new URL('index.json', replayFolder));
   const { kernelRevision, role, concepts, contexts, season } = manifest;
   const game = new URL('https://raw.githubusercontent.com/ehartye/frc-design-kernel/' + kernelRevision + '/seasons/' + season + '/field/');
-  const [authored, extracted] = await Promise.all([
+  const [authored, extracted, staging] = await Promise.all([
     json(new URL('authored.json', game)),
     json(new URL('extracted.json', game)),
+    json(new URL('./cad-staging.json', import.meta.url)),
   ]);
+  if (staging.cad.sha256 !== extracted.cad.sha256) throw Error('The chute layout belongs to a different field CAD revision.');
   const paintField = fieldRenderer(el('field'), {
     boundary: authored.boundary,
     items: extracted.items,
+    chutes: staging.chutes,
   }, role.robot);
   const candidate = el('candidate'), context = el('context');
   for (const { id, model } of concepts) {
@@ -73,7 +76,7 @@ async function start() {
   el('window-text').textContent = 'Study window ' + role.window.join('–') + ' s';
 
   const cache = new Map();
-  let current, time = role.window[0], yaw = 132, loading = 0, request, previous = 0;
+  let current, time = 0, yaw = 132, loading = 0, request, previous = 0;
   let eventControls = [];
   const seek = el('seek'), play = el('play');
 
@@ -132,6 +135,11 @@ async function start() {
       el('dimensions').append(entry);
     }
     el('score').textContent = 'Blue ' + replay.score.blue + ' · Red ' + replay.score.red;
+    const opening = Object.keys(replay.frames[0].pieces);
+    const midfield = opening.filter(id => id.startsWith('zone.neutral-zone/none/1/')).length;
+    const stored = staging.chutes.reduce((sum, chute) => sum + chute.positions.length, 0);
+    el('stock').textContent = 'CAD start · ' + midfield + ' midfield, ' + (opening.length - midfield) +
+      ' at the DEPOTs, ' + stored + ' staged in the chutes. Human-player releases are outside these trials.';
     seek.max = replay.observationHorizon;
     el('events').replaceChildren();
     eventControls = [];
