@@ -1,7 +1,0 @@
-{
-  "publicFusionHandoff": "cad/tower-lift/public-handoff.json",
-  "toolchainFiles": [
-    "config.json",
-    "PROVENANCE.json"
-  ]
-}
