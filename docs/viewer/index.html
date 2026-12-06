@@ -52,10 +52,12 @@
         </div>
         <div class="timeline">
           <p id="stock" class="basis"></p>
+          <p class="basis">Chute FUEL <span id="chute-status"></span></p>
           <div class="time-line"><label for="seek">Match time <output id="clock" for="seek"></output></label><span id="window-text"></span></div>
           <input id="seek" type="range" min="0" step="0.01" value="0">
           <div class="controls">
             <button id="play" class="primary" type="button">Play</button>
+            <button id="jump-chute" type="button">Jump to chute release</button>
             <button id="jump" type="button">Jump to role window</button>
             <button id="reset" type="button">Reset</button>
             <label for="rate">Speed <select id="rate"><option value="1">1×</option><option value="4" selected>4×</option><option value="10">10×</option></select></label>
@@ -68,7 +70,7 @@
         </div>
       </section>
     </div>
-    <p class="footnote"><a id="kernel" href="https://ehartye.github.io/frc-design-kernel/rules-browser.html?year=2026&amp;section=scoring">Kernel rules and field</a><a href="../concept.html">Concept study and limit findings</a><a href="cad-staging.json">Chute staging coordinates</a><a id="download" download>Download current replay</a></p>
+    <p class="footnote"><a id="kernel" href="https://ehartye.github.io/frc-design-kernel/rules-browser.html?year=2026&amp;section=scoring">Kernel rules and field</a><a href="../concept.html">Concept study and limit findings</a><a href="https://github.com/ehartye/frc-2026-poc/blob/main/kickoff/game.md#cad-opening-and-simulation-scope">Chute release assumptions</a><a id="download" download>Download current replay</a></p>
   </div>
 </main>
 </body>

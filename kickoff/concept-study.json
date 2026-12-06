@@ -5,7 +5,7 @@
   "kernelRevision": "8f616019e5d189ba1d3036b6bf2dde248942622b",
   "roleDemand": {
     "path": "kickoff/role-demand.json",
-    "sha256": "538eaa42e891c60bbdbfa34d7dd0234df9e001d73771e17213d1a7189140fe79"
+    "sha256": "65a11086c23268fd5b31797171b602152efc39cb92a655eced5ac4b5a2637d2e"
   },
   "contexts": [
     {

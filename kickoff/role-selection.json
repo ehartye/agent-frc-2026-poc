@@ -2,7 +2,7 @@
   "schema": "agent-frc/role-selection@2",
   "comparison": {
     "path": "kickoff/role-comparison.json",
-    "sha256": "af8cf0a965d2acce4202192af31b86f4f8f855f9ca345c8cedeb8efaf2e37b4a"
+    "sha256": "f9db906c96cdf153b8c6d2522763f7a31d2da8baef2dd31f9a196afc747535f3"
   },
   "role": "window-depot",
   "context": "open-depot",
