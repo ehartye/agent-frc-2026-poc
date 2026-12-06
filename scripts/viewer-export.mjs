@@ -39,6 +39,8 @@ for (const context of published.contexts) {
   assert(scenarioName, 'Every published context needs its native field scenario');
   const scenario = await read(source('kickoff/' + scenarioName));
   const staged = scenario.supplies.filter(supply => supply.positions);
+  const entries = scenario.supplies.filter(supply => supply.entry);
+  assert.equal(entries.length, 2, 'Bind both native chute supplies');
   assert(staged.some(supply => supply.supply === 'supply.neutral-zone'), 'Use the CAD midfield staging in every replay');
   const cases = {};
   for (const candidate of candidateSources) {
@@ -63,10 +65,29 @@ for (const context of published.contexts) {
           'Opening floor position from the CAD scenario at ' + key);
       }
     }
+    const stagedIds = [];
+    for (const { key, entry } of entries) {
+      const prefix = key.replaceAll(' ', '/') + '/';
+      const ids = entry.stagedAt.map((at,index) => {
+        const id = prefix + (index+1);
+        assert.deepEqual(match.frames[0].pieces[id].at, at, 'Opening staged centre for ' + id);
+        return id;
+      });
+      stagedIds.push(...ids);
+      const routeEvents = match.motion.events.filter(event => event.route === entry.route && event.piece?.startsWith(prefix));
+      for (const operation of ['staff-release','staff-passage','landed']) {
+        const count = routeEvents.filter(event => event.operation === operation);
+        assert.deepEqual(count.map(event => event.piece), ids.slice(0,entry.releases.length),
+          'Each scheduled piece must appear once in ' + operation + ' for ' + key);
+      }
+      assert.deepEqual(routeEvents.filter(event=>event.operation==='staff-release').map(event=>event.t),
+        entry.releases.map(release=>Number(release.t.toFixed(9))), 'Use the matched release schedule for ' + key);
+    }
     const reading = match.referee.readings.find(row => row.reading === match.modeledReading);
     const file = context.id + '-' + candidate.id + '.json';
     await write(file, {
       frames: match.frames,
+      stagedIds,
       events: match.motion.events,
       assessedEvents: reading.events,
       score,

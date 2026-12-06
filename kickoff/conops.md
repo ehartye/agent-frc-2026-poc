@@ -14,7 +14,7 @@
 
 Both candidates use the same chassis envelope and swerve assumptions, workload caps, game context and stock. Their port positions and internal transfer assumptions differ. The [paired native study](concept-study.json) varies acquisition dwell with the same three field contexts. The [result](concept-results.json) includes the official limit screen and any open findings.
 
-The replay uses the [CAD floor staging](game.md#cad-opening-and-simulation-scope) in every context. The same robot programs exercise the assigned DEPOT lane within that field.
+The replay uses the [CAD opening and matched CHUTE releases](game.md#cad-opening-and-simulation-scope) in every context. Each of the twelve runs tracked all 48 staged FUEL through the openings onto the floor. The DEPOT programs never attempted a CHUTE pickup, and the paid score stayed the same in every matched case. A separate pickup check confirmed a robot could acquire a released piece. A role that collects from the CHUTE needs its own matched comparison.
 
 | Context | Same face | Opposed faces |
 | --- | ---: | ---: |

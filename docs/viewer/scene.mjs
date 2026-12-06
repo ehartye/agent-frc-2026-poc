@@ -21,7 +21,7 @@ const center = points => [0, 1].map(axis => {
   return (Math.min(...values) + Math.max(...values)) / 2;
 });
 
-export function fieldRenderer(canvas, { boundary, items, chutes }, focal) {
+export function fieldRenderer(canvas, { boundary, items }, focal) {
   const layer = document.createElement('canvas');
   layer.width = canvas.width;
   layer.height = canvas.height;
@@ -29,8 +29,9 @@ export function fieldRenderer(canvas, { boundary, items, chutes }, focal) {
   const ctx = canvas.getContext('2d');
   const board = layer.getContext('2d');
   const origin = center(boundary);
-  const chuteStock = chutes.flatMap(chute => chute.positions);
-  const xBounds = [...boundary, ...chuteStock].map(point => point[0]);
+  const chutes = items.filter(item => item.of === 'thing.chute');
+  const chutePlans = chutes.flatMap(chute => chute.pieces?.flatMap(piece => piece.plan) ?? []);
+  const xBounds = [...boundary, ...chutePlans].map(point => point[0]);
   const yBounds = boundary.map(point => point[1]);
   const scale = Math.min((width - 36) / (Math.max(...xBounds) - Math.min(...xBounds)),
     (height - 42) / (Math.max(...yBounds) - Math.min(...yBounds)));
@@ -52,20 +53,13 @@ export function fieldRenderer(canvas, { boundary, items, chutes }, focal) {
     }
   }
   board.restore();
-  for (const chute of items.filter(item => item.of === 'thing.chute')) {
+  for (const chute of chutes) {
     for (const piece of chute.pieces ?? []) {
       polygon(board, piece.plan.map(view), '#385962', '#8ca6af');
     }
   }
-  for (const position of chuteStock) {
-    board.beginPath();
-    board.arc(...view(position), 2.9, 0, 2 * Math.PI);
-    board.strokeStyle = '#f4d476';
-    board.lineWidth = 1.4;
-    board.stroke();
-  }
 
-  return function draw(snapshot, path) {
+  return function draw(snapshot, path, staged) {
     ctx.clearRect(0, 0, width, height);
     ctx.drawImage(layer, 0, 0);
     if (path.length > 1) {
@@ -84,7 +78,7 @@ export function fieldRenderer(canvas, { boundary, items, chutes }, focal) {
       ctx.fillStyle = '#13283f';
       ctx.fillText(id, x, y);
     }
-    for (const piece of Object.values(snapshot.pieces)) {
+    for (const [id,piece] of Object.entries(snapshot.pieces)) {
       if (piece.holder && !snapshot.robots[piece.holder]) continue;
       const location = piece.holder
         ? center(snapshot.robots[piece.holder].parts.BUMPERS.plan)
@@ -94,8 +88,14 @@ export function fieldRenderer(canvas, { boundary, items, chutes }, focal) {
       ctx.beginPath();
       if (piece.holder) ctx.arc(x + 11, y - 12, 4.5, 0, Math.PI * 2);
       else ctx.arc(x, y, piece.at[2] > .2 ? 5.5 : 3.3, 0, Math.PI * 2);
-      ctx.fillStyle = '#f4d476';
-      ctx.fill();
+      if (staged.has(id)) {
+        ctx.strokeStyle = '#f4d476';
+        ctx.lineWidth = 1.4;
+        ctx.stroke();
+      } else {
+        ctx.fillStyle = '#f4d476';
+        ctx.fill();
+      }
     }
   };
 }

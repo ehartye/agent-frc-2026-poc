@@ -73,7 +73,7 @@
     "schema": "agent-frc/role-selection@2",
     "comparison": {
       "path": "kickoff/role-comparison.json",
-      "sha256": "af8cf0a965d2acce4202192af31b86f4f8f855f9ca345c8cedeb8efaf2e37b4a"
+      "sha256": "f9db906c96cdf153b8c6d2522763f7a31d2da8baef2dd31f9a196afc747535f3"
     },
     "role": "window-depot",
     "context": "open-depot",
@@ -121,7 +121,7 @@
       "missing": "ach.fuel-released-by-hub: a piece state with a history (officials see it)",
       "first": 24.95,
       "last": 142.65,
-      "ticks": 143
+      "ticks": 183
     },
     {
       "test": "limit.drive-coach-count",
@@ -130,7 +130,7 @@
       "missing": "the COUNT of thing.drive-coach as measured, per EACH_TEAM",
       "first": 0,
       "last": 143.75,
-      "ticks": 457
+      "ticks": 583
     },
     {
       "test": "limit.drive-team-size",
@@ -139,7 +139,7 @@
       "missing": "the COUNT of thing.drive-team as measured, per EACH_TEAM",
       "first": 0,
       "last": 143.75,
-      "ticks": 457
+      "ticks": 583
     },
     {
       "test": "limit.drivers-human-players-count",
@@ -148,7 +148,7 @@
       "missing": "the COUNT of thing.drivers-and-human-players as measured, per EACH_TEAM",
       "first": 0,
       "last": 143.75,
-      "ticks": 457
+      "ticks": 583
     },
     {
       "test": "limit.g302-b",
@@ -157,7 +157,7 @@
       "missing": "the TOP_ABOVE of thing.match-items leaving out ach.apparel-worn-by-tall-individual",
       "first": 0,
       "last": 143.75,
-      "ticks": 456
+      "ticks": 582
     },
     {
       "test": "limit.g409-b",
@@ -166,7 +166,7 @@
       "missing": "a count of ach.bumper-segment-detached",
       "first": 0,
       "last": 143.75,
-      "ticks": 456
+      "ticks": 582
     },
     {
       "test": "limit.g409-c",
@@ -175,7 +175,7 @@
       "missing": "a count of ach.perimeter-corner-exposed",
       "first": 0,
       "last": 143.75,
-      "ticks": 456
+      "ticks": 582
     },
     {
       "test": "limit.g409-e-bottom",
@@ -184,7 +184,7 @@
       "missing": "the BOTTOM_ABOVE of thing.bumper-padding from FLAT_FLOOR",
       "first": 0,
       "last": 143.75,
-      "ticks": 456
+      "ticks": 582
     },
     {
       "test": "limit.g409-e-top",
@@ -193,7 +193,7 @@
       "missing": "the TOP_ABOVE of thing.bumper-padding from FLAT_FLOOR",
       "first": 0,
       "last": 143.75,
-      "ticks": 456
+      "ticks": 582
     },
     {
       "test": "limit.g410-bottom",
@@ -202,7 +202,7 @@
       "missing": "the BOTTOM_ABOVE of thing.bumper-padding from FLAT_FLOOR",
       "first": 0,
       "last": 143.75,
-      "ticks": 456
+      "ticks": 582
     },
     {
       "test": "limit.g410-bottom",
@@ -211,7 +211,7 @@
       "missing": "which part touches: thing.robot-extension plays no part role a snapshot names",
       "first": 0,
       "last": 143.75,
-      "ticks": 456
+      "ticks": 582
     },
     {
       "test": "limit.g410-top",
@@ -220,7 +220,7 @@
       "missing": "the TOP_ABOVE of thing.bumper-padding from FLAT_FLOOR",
       "first": 0,
       "last": 143.75,
-      "ticks": 456
+      "ticks": 582
     },
     {
       "test": "limit.g410-top",
@@ -229,7 +229,7 @@
       "missing": "which part touches: thing.robot-extension plays no part role a snapshot names",
       "first": 0,
       "last": 143.75,
-      "ticks": 456
+      "ticks": 582
     },
     {
       "test": "limit.g413-r105",
@@ -238,7 +238,7 @@
       "missing": "the EXTENSION of thing.robot",
       "first": 0,
       "last": 143.75,
-      "ticks": 456
+      "ticks": 582
     },
     {
       "test": "limit.g413-r106",
@@ -247,7 +247,7 @@
       "missing": "the COUNT of thing.beyond-perimeter-side leaving out thing.flex-within-1-5in",
       "first": 0,
       "last": 143.75,
-      "ticks": 456
+      "ticks": 582
     },
     {
       "test": "limit.g413-r106-projection",
@@ -256,7 +256,7 @@
       "missing": "the EXTENSION of thing.beyond-perimeter-side leaving out thing.flex-within-1-5in",
       "first": 0,
       "last": 143.75,
-      "ticks": 456
+      "ticks": 582
     },
     {
       "test": "limit.g423-a",
@@ -265,7 +265,7 @@
       "missing": "ach.chute-door-open: its definition holds no typed condition (its judge decides; the engine may assert it for the field system or the officials: `explain StateFact`)",
       "first": 0,
       "last": 143.75,
-      "ticks": 457
+      "ticks": 583
     },
     {
       "test": "limit.g423-a",
@@ -274,7 +274,7 @@
       "missing": "the EXTENSION of thing.drive-team",
       "first": 0,
       "last": 143.75,
-      "ticks": 457
+      "ticks": 583
     },
     {
       "test": "limit.g423-b",
@@ -283,7 +283,7 @@
       "missing": "the EXTENSION of thing.drive-team",
       "first": 0,
       "last": 143.75,
-      "ticks": 457
+      "ticks": 583
     },
     {
       "test": "limit.g427",
@@ -292,7 +292,7 @@
       "missing": "the COUNT of ach.off-field-fuel-outside-storage leaving out ach.fuel-held-by-human-player, ach.fuel-being-entered",
       "first": 0,
       "last": 143.75,
-      "ticks": 457
+      "ticks": 583
     },
     {
       "test": "limit.g427-held",
@@ -301,7 +301,7 @@
       "missing": "the COUNT of ach.fuel-held-by-human-player leaving out ach.fuel-being-entered",
       "first": 0,
       "last": 143.75,
-      "ticks": 457
+      "ticks": 583
     },
     {
       "test": "limit.r108-bottom",
@@ -310,7 +310,7 @@
       "missing": "the BOTTOM_ABOVE of thing.bumper-padding from FLAT_FLOOR",
       "first": 0,
       "last": 143.75,
-      "ticks": 456
+      "ticks": 582
     },
     {
       "test": "limit.r108-bottom",
@@ -319,7 +319,7 @@
       "missing": "which part touches: thing.robot-extension plays no part role a snapshot names",
       "first": 0,
       "last": 143.75,
-      "ticks": 456
+      "ticks": 582
     },
     {
       "test": "limit.r108-top",
@@ -328,7 +328,7 @@
       "missing": "the TOP_ABOVE of thing.bumper-padding from FLAT_FLOOR",
       "first": 0,
       "last": 143.75,
-      "ticks": 456
+      "ticks": 582
     },
     {
       "test": "limit.r108-top",
@@ -337,7 +337,7 @@
       "missing": "which part touches: thing.robot-extension plays no part role a snapshot names",
       "first": 0,
       "last": 143.75,
-      "ticks": 456
+      "ticks": 582
     },
     {
       "test": "limit.technician-count",
@@ -346,7 +346,7 @@
       "missing": "the COUNT of thing.technician as measured, per EACH_TEAM",
       "first": 0,
       "last": 143.75,
-      "ticks": 457
+      "ticks": 583
     },
     {
       "test": "req.g409-a",
@@ -355,7 +355,7 @@
       "missing": "where the touch of B1 and thing.carpet none 1 is made",
       "first": 0,
       "last": 143.75,
-      "ticks": 456
+      "ticks": 582
     },
     {
       "test": "req.g409-a",
@@ -382,7 +382,7 @@
       "missing": "where the touch of B1 and thing.carpet none 1 is made",
       "first": 0,
       "last": 143.75,
-      "ticks": 456
+      "ticks": 582
     },
     {
       "test": "req.g409-a-chute",
@@ -409,7 +409,7 @@
       "missing": "ach.robot-identity-indeterminate: its definition holds no typed condition (its judge decides; the engine may assert it for the field system or the officials: `explain StateFact`)",
       "first": 0,
       "last": 143.75,
-      "ticks": 456
+      "ticks": 582
     },
     {
       "test": "req.g412-e",
@@ -418,7 +418,7 @@
       "missing": "whether B1 hangs from what it touches (a support from above)",
       "first": 0,
       "last": 143.75,
-      "ticks": 457
+      "ticks": 583
     },
     {
       "test": "req.g414",
@@ -427,7 +427,7 @@
       "missing": "the other robot of a state or rule between two robots (OTHER_ROBOT is not refereed in version 1)",
       "first": 0,
       "last": 143.75,
-      "ticks": 457
+      "ticks": 583
     }
   ],
   "alliancePoints": {

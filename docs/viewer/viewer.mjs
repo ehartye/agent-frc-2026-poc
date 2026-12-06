@@ -53,16 +53,13 @@ async function start() {
   const manifest = await json(new URL('index.json', replayFolder));
   const { kernelRevision, role, concepts, contexts, season } = manifest;
   const game = new URL('https://raw.githubusercontent.com/ehartye/frc-design-kernel/' + kernelRevision + '/seasons/' + season + '/field/');
-  const [authored, extracted, staging] = await Promise.all([
+  const [authored, extracted] = await Promise.all([
     json(new URL('authored.json', game)),
     json(new URL('extracted.json', game)),
-    json(new URL('./cad-staging.json', import.meta.url)),
   ]);
-  if (staging.cad.sha256 !== extracted.cad.sha256) throw Error('The chute layout belongs to a different field CAD revision.');
   const paintField = fieldRenderer(el('field'), {
     boundary: authored.boundary,
     items: extracted.items,
-    chutes: staging.chutes,
   }, role.robot);
   const candidate = el('candidate'), context = el('context');
   for (const { id, model } of concepts) {
@@ -91,7 +88,10 @@ async function start() {
     el('clock').textContent = seconds(time);
     seek.setAttribute('aria-valuetext', seconds(time));
     const index = frameIndex(current.frames, time);
-    paintField(current.frames[index], current.frames.slice(0, index + 1).map(frame => frame.position));
+    const staged = new Set(current.stagedIds.filter(id => (current.releases.get(id) ?? Infinity) > time));
+    paintField(current.frames[index], current.frames.slice(0, index + 1).map(frame => frame.position), staged);
+    const landed = current.landings.filter(event => event.t <= time).length;
+    el('chute-status').textContent = staged.size + ' staged · ' + landed + ' landed';
     const latest = eventControls.findLastIndex(({ event }) => event.t <= time);
     eventControls.forEach(({ button }, i) => {
       if (i === latest) button.setAttribute('aria-current', 'time');
@@ -137,9 +137,12 @@ async function start() {
     el('score').textContent = 'Blue ' + replay.score.blue + ' · Red ' + replay.score.red;
     const opening = Object.keys(replay.frames[0].pieces);
     const midfield = opening.filter(id => id.startsWith('zone.neutral-zone/none/1/')).length;
-    const stored = staging.chutes.reduce((sum, chute) => sum + chute.positions.length, 0);
-    el('stock').textContent = 'CAD start · ' + midfield + ' midfield, ' + (opening.length - midfield) +
-      ' at the DEPOTs, ' + stored + ' staged in the chutes. Human-player releases are outside these trials.';
+    const stored = replay.stagedIds.length;
+    el('stock').textContent = 'CAD start · ' + midfield + ' midfield, ' + (opening.length - midfield - stored) +
+      ' at the DEPOTs, ' + stored + ' staged in the chutes.';
+    const first = replay.events.find(event => event.operation === 'staff-release');
+    el('jump-chute').disabled = !first;
+    el('jump-chute').onclick = () => { stop(); render(first.t); };
     seek.max = replay.observationHorizon;
     el('events').replaceChildren();
     eventControls = [];
@@ -180,7 +183,10 @@ async function start() {
       if (!cache.has(url.href)) cache.set(url.href, await json(url));
       if (ticket !== loading) return;
       const replay = cache.get(url.href);
-      current = { ...replay, model, frames: unpack(replay.frames, role.robot) };
+      const releases = new Map(replay.events.filter(event => event.operation === 'staff-release')
+        .map(event => [event.piece,event.t]));
+      const landings = replay.events.filter(event => event.operation === 'landed' && releases.has(event.piece));
+      current = { ...replay, model, releases, landings, frames: unpack(replay.frames, role.robot) };
       el('status').hidden = true;
       el('viewer').hidden = false;
       el('context-basis').textContent = chart.basis;
