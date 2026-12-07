@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "label": "Ferry feeder (project role card)",
+  "arbiter": {
+    "decision_interval_s": 0.25,
+    "commitment_s": 0.45,
+    "confirm_s": 1.2,
+    "recovery_s": 1.0,
+    "cooldown_s": 1.5
+  },
+  "behaviors": [
+    {
+      "module": "ferry_stock",
+      "priority": 3.5,
+      "params": {
+        "min_batch": 1,
+        "only_when_window_closed": false
+      }
+    },
+    {
+      "module": "score_target",
+      "priority": 2.5,
+      "params": {
+        "min_batch": 1,
+        "when_closed": "defer"
+      }
+    },
+    {
+      "module": "collect_stock",
+      "priority": 2.0,
+      "params": {}
+    }
+  ],
+  "stock_selector": {
+    "module": "nearest",
+    "areas": {
+      "zone.neutral-zone": {
+        "priority": 2.0,
+        "max_route_m": 14.0
+      },
+      "zone.alliance-zone blue 1": {
+        "priority": 2.5,
+        "max_route_m": 8.0
+      }
+    }
+  }
+}

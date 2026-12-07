@@ -14,19 +14,19 @@
       "basis": "Fixed multi-stream drum, trench-fit, no climber",
       "concept": {
         "file": "concepts/trench-drum.json",
-        "sha256": "f1e104ad88e04f52fd30277d2cc743c4ef4de015266a8823ec2b32c6e7200f34"
+        "sha256": "e0a7df0eb165e623b9c8539267e96acbb8d02ba61f80e372c2e29f13e3ab98fd"
       },
       "behavior": {
         "file": "concepts/behaviors/cycler-no-climb.json",
-        "sha256": "dad377dff29234fcc8e23268827c8be42f1e9d9cf5cfdfc2d847d203a66f19f3"
+        "sha256": "18cff2508f8e8fc37fad94ab320cedc901e2f6eb29e14a6f93c41060eddab069"
       },
       "limitEvidence": {
         "path": "kickoff/limits/claims/trench-drum.coverage.json",
-        "sha256": "77cf42f56a69a032200f742cdc100369d5b370e5f2c53ee6d85d55bcf3703870"
+        "sha256": "abd88b47c41d4aa08fadfeccb1c76e0400071b1695ce93c242bf2fbcafff8028"
       },
       "claims": {
         "path": "kickoff/limits/claims/trench-drum.claims.json",
-        "sha256": "aa8007fc0496b1d7dea333424e8f5730dffe1ebf5d815e81f8f21b420082345a"
+        "sha256": "2139731215d9480fa6edf5da3828896cca3719c81089096db34206d992e19060"
       }
     },
     {
@@ -34,39 +34,39 @@
       "basis": "Turret firing while moving, trench-fit, LEVEL 1 climb",
       "concept": {
         "file": "concepts/turret-trench.json",
-        "sha256": "27fd845cc0b0aee5da8069669f0cb67cbb3c11112ce797b389b08eea28d8d76b"
+        "sha256": "7db55b1a1d18e175ba8b28f2d2e2b368b3f9fc43dc3549430b27d97393372f13"
       },
       "behavior": {
         "file": "concepts/behaviors/cycler-climb.json",
-        "sha256": "422475cd960e26e049f301425cdf432f7a385c19565f7e0e7cf9b1072df89d12"
+        "sha256": "42ea01d0703a46c963d5cb5bbfe27449c89c3c4bef3884c8294a03c8345cbf50"
       },
       "limitEvidence": {
         "path": "kickoff/limits/claims/turret-trench.coverage.json",
-        "sha256": "170f7444e3cbd23a44e8e13a1e13745821b2b05928e2644e898846ab6dbe0006"
+        "sha256": "e453bfa142d99ca08170aac96692d11f28e13fbbf1630b1a741dafa69dca13f9"
       },
       "claims": {
         "path": "kickoff/limits/claims/turret-trench.claims.json",
-        "sha256": "41275a060f5bef06f79fbf676ed6f72d243ae84794ea794f3bb188cfa747b7be"
+        "sha256": "2eb2243381dde1434c81c0a25d70af6d5601198c9718dc598e30587b84ae99dd"
       }
     },
     {
       "id": "bump-hauler",
-      "basis": "Maximum hopper, bump-only routes, LEVEL 1 climb",
+      "basis": "Maximum hopper, bump-only routes, no climber (v2)",
       "concept": {
         "file": "concepts/bump-hauler.json",
-        "sha256": "e884523f10d54b1d08cde8ad442c6292aaf0ac8cd79d52fe6c3846f39d924681"
+        "sha256": "667b98c710653c6f6693db32fd2fe5903607b6868834295ea8e4df29006844a9"
       },
       "behavior": {
-        "file": "concepts/behaviors/cycler-climb.json",
-        "sha256": "422475cd960e26e049f301425cdf432f7a385c19565f7e0e7cf9b1072df89d12"
+        "file": "concepts/behaviors/cycler-no-climb.json",
+        "sha256": "18cff2508f8e8fc37fad94ab320cedc901e2f6eb29e14a6f93c41060eddab069"
       },
       "limitEvidence": {
         "path": "kickoff/limits/claims/bump-hauler.coverage.json",
-        "sha256": "1e91fc21729893efe276f1a878ea5457e1956b924ee33fa31642dae8af50fef0"
+        "sha256": "5024e120a2017c913b01661fc11e8c0f44170c8e778333707b71974e42af9161"
       },
       "claims": {
         "path": "kickoff/limits/claims/bump-hauler.claims.json",
-        "sha256": "f1554584b760cfaa79164454f2d38be1a3b28f7abb7516c4b223e7731cc58a6e"
+        "sha256": "70481d52250aef9da09e9d6189082c58e468395ee175a7a2b088ab32be9fbee8"
       }
     }
   ],

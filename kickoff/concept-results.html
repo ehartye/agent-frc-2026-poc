@@ -228,7 +228,7 @@ svg{display:block;width:100%;height:auto}svg text{fill:var(--muted);font:11px va
 <tbody></tbody></table></div>
 <p class="muted">Margins are alliance points minus opponent points in paid match points, averaged over the contexts. Regret is against the best base candidate in each context. Pareto: no other candidate has an equal or higher mean margin with an equal or lower maximum mass and feature count and is better in one of them.</p>
 <section id="official-limits"><h2>Official robot-limit screening</h2>
-<p>Each candidate carries native findings and evidence coverage. The team reviews both when it records a choice.</p><details id="robot-limits-trench-drum"><summary><strong>trench-drum</strong> · 340 open</summary>
+<p>Each candidate carries native findings and evidence coverage. The team reviews both when it records a choice.</p><details id="robot-limits-trench-drum"><summary><strong>trench-drum</strong> · 327 open</summary>
 <p>Project mass budget 86.25 to 109.25 lb · assumed. 75-95% of the 115 lb robot limit (R103, kernel dbf91e7 limits.mass 52.16 kg); project mass budget premise</p>
 <h3>Base reading · selected</h3>
 <div class="scroll"><table><thead><tr><th>Rule</th><th>Kernel finding</th><th>Native margin</th><th>Evidence coverage</th><th>Basis and details</th></tr></thead>
@@ -584,17 +584,17 @@ svg{display:block;width:100%;height:auto}svg text{fill:var(--muted);font:11px va
 <td>—</td><td>open</td>
 <td>no claim for thing.branch-circuit-loads COUNT (MEASURED; per thing.branch-circuit, from NOT_APPLICABLE, excluding []); when ALWAYS<p>no claim for thing.branch-circuit-loads COUNT (MEASURED; per thing.branch-circuit, from NOT_APPLICABLE, excluding []); when ALWAYS</p>
 </td></tr>
-<tr><th scope="row"><code>limit.r616-a-count</code><br>VH-109 radio power sourced from at least one</th><td>CANNOT_TELL</td>
-<td>—</td><td>open</td>
-<td>no claim for thing.vh-109-power-sources COUNT (MEASURED; per thing.radio-vh-109, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.other<p>no claim for thing.vh-109-power-sources COUNT (MEASURED; per thing.radio-vh-109, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.other</p>
+<tr><th scope="row"><code>limit.r616-a-count</code><br>VH-109 radio power sourced from at least one</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when ALWAYS; only at event.other<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
-<tr><th scope="row"><code>limit.r616-b-count</code><br>only one of a, b</th><td>CANNOT_TELL</td>
-<td>—</td><td>open</td>
-<td>no claim for thing.om5p-power-sources COUNT (MEASURED; per thing.radio-om5p, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.china<p>no claim for thing.om5p-power-sources COUNT (MEASURED; per thing.radio-om5p, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.china</p>
+<tr><th scope="row"><code>limit.r616-b-count</code><br>only one of a, b</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when ALWAYS; only at event.china<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
-<tr><th scope="row"><code>limit.r616-b-only-load</code><br>the radio the only load on the VRM 12V/2A terminals</th><td>CANNOT_TELL</td>
-<td>—</td><td>open</td>
-<td>no claim for thing.vrm-12v-2a-loads COUNT (MEASURED; per thing.vrm-12v-2a-terminals, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.china<p>no claim for thing.vrm-12v-2a-loads COUNT (MEASURED; per thing.vrm-12v-2a-terminals, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.china</p>
+<tr><th scope="row"><code>limit.r616-b-only-load</code><br>the radio the only load on the VRM 12V/2A terminals</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when ALWAYS; only at event.china<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
 <tr><th scope="row"><code>limit.r617-breaker</code><br>radio supply circuit: 10A fuse or circuit breaker</th><td>CANNOT_TELL</td>
 <td>—</td><td>open</td>
@@ -812,17 +812,17 @@ svg{display:block;width:100%;height:auto}svg text{fill:var(--muted);font:11px va
 <td>—</td><td>open</td>
 <td>no claim for thing.roborio-image VERSION (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION<p>no claim for thing.roborio-image VERSION (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION</p>
 </td></tr>
-<tr><th scope="row"><code>limit.r702-count</code><br>1 Vivid Hosting wireless bridge</th><td>CANNOT_TELL</td>
-<td>—</td><td>open</td>
-<td>no claim for thing.radio-vh-109 COUNT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.other<p>no claim for thing.radio-vh-109 COUNT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.other</p>
+<tr><th scope="row"><code>limit.r702-count</code><br>1 Vivid Hosting wireless bridge</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when INSPECTION; only at event.other<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
-<tr><th scope="row"><code>limit.r704-a</code><br>7.0Mbits/second for Vivid Hosting wireless bridge radios</th><td>CANNOT_TELL</td>
-<td>—</td><td>open</td>
-<td>no claim for thing.robot-console-communication DATA_RATE (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.other<p>no claim for thing.robot-console-communication DATA_RATE (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.other</p>
+<tr><th scope="row"><code>limit.r704-a</code><br>7.0Mbits/second for Vivid Hosting wireless bridge radios</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when INSPECTION; only at event.other<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
-<tr><th scope="row"><code>limit.r704-b</code><br>4.0Mbits/second for OpenMesh radios</th><td>CANNOT_TELL</td>
-<td>—</td><td>open</td>
-<td>no claim for thing.robot-console-communication DATA_RATE (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.china<p>no claim for thing.robot-console-communication DATA_RATE (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.china</p>
+<tr><th scope="row"><code>limit.r704-b</code><br>4.0Mbits/second for OpenMesh radios</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when INSPECTION; only at event.china<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
 <tr><th scope="row"><code>limit.r704-ports</code><br>restricted to network ports listed in Table 8-5</th><td>CANNOT_TELL</td>
 <td>—</td><td>open</td>
@@ -1356,13 +1356,13 @@ svg{display:block;width:100%;height:auto}svg text{fill:var(--muted);font:11px va
 <td>—</td><td>open</td>
 <td>INSPECTORS judge; when ALWAYS<p>INSPECTORS judge; when ALWAYS</p>
 </td></tr>
-<tr><th scope="row"><code>req.r616-a</code><br>VH-109 radio power from one or both of a, b</th><td>NEEDS_JUDGMENT</td>
-<td>—</td><td>open</td>
-<td>INSPECTORS judge; when ALWAYS; only at event.other<p>INSPECTORS judge; when ALWAYS; only at event.other</p>
+<tr><th scope="row"><code>req.r616-a</code><br>VH-109 radio power from one or both of a, b</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when ALWAYS; only at event.other<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
-<tr><th scope="row"><code>req.r616-b</code><br>OM5P radio power from only one of a, b (China events only)</th><td>NEEDS_JUDGMENT</td>
-<td>—</td><td>open</td>
-<td>INSPECTORS judge; when ALWAYS; only at event.china<p>INSPECTORS judge; when ALWAYS; only at event.china</p>
+<tr><th scope="row"><code>req.r616-b</code><br>OM5P radio power from only one of a, b (China events only)</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when ALWAYS; only at event.china<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
 <tr><th scope="row"><code>req.r617</code><br>radio supply connected directly to a non-switched pair of protected PD terminals</th><td>NEEDS_JUDGMENT</td>
 <td>—</td><td>open</td>
@@ -1416,29 +1416,29 @@ svg{display:block;width:100%;height:auto}svg text{fill:var(--muted);font:11px va
 <td>—</td><td>open</td>
 <td>INSPECTORS judge; when INSPECTION<p>INSPECTORS judge; when INSPECTION</p>
 </td></tr>
-<tr><th scope="row"><code>req.r702</code><br>Communicate with the ROBOT with the specified radio: 1 Vivid Hosting VH-109</th><td>NEEDS_JUDGMENT</td>
-<td>—</td><td>open</td>
-<td>INSPECTORS judge; when INSPECTION; only at event.other<p>INSPECTORS judge; when INSPECTION; only at event.other</p>
+<tr><th scope="row"><code>req.r702</code><br>Communicate with the ROBOT with the specified radio: 1 Vivid Hosting VH-109</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when INSPECTION; only at event.other<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
-<tr><th scope="row"><code>req.r702-china</code><br>Events held in China: an OpenMesh (OM5P-AN or OM5P-AC) radio</th><td>NEEDS_JUDGMENT</td>
-<td>—</td><td>open</td>
-<td>INSPECTORS judge; when INSPECTION; only at event.china<p>INSPECTORS judge; when INSPECTION; only at event.china</p>
+<tr><th scope="row"><code>req.r702-china</code><br>Events held in China: an OpenMesh (OM5P-AN or OM5P-AC) radio</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when INSPECTION; only at event.china<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
 <tr><th scope="row"><code>req.r702-key</code><br>wireless bridge configured with the encryption key for the team number</th><td>NEEDS_JUDGMENT</td>
 <td>—</td><td>open</td>
 <td>INSPECTORS judge; when INSPECTION<p>INSPECTORS judge; when INSPECTION</p>
 </td></tr>
-<tr><th scope="row"><code>req.r703-a</code><br>VH-109 v1.5: to the port labeled RIO</th><td>NEEDS_JUDGMENT</td>
-<td>—</td><td>open</td>
-<td>INSPECTORS judge; when INSPECTION; only at event.other<p>INSPECTORS judge; when INSPECTION; only at event.other</p>
+<tr><th scope="row"><code>req.r703-a</code><br>VH-109 v1.5: to the port labeled RIO</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when INSPECTION; only at event.other<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
-<tr><th scope="row"><code>req.r703-b</code><br>VH-109 v1.0: RIO port via injector or trimmed cable, or AUX 1/AUX 2 with the DIP switch off</th><td>NEEDS_JUDGMENT</td>
-<td>—</td><td>open</td>
-<td>INSPECTORS judge; when INSPECTION; only at event.other<p>INSPECTORS judge; when INSPECTION; only at event.other</p>
+<tr><th scope="row"><code>req.r703-b</code><br>VH-109 v1.0: RIO port via injector or trimmed cable, or AUX 1/AUX 2 with the DIP switch off</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when INSPECTION; only at event.other<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
-<tr><th scope="row"><code>req.r703-c</code><br>OM5P radios (China events only): to the 18-24v PoE port</th><td>NEEDS_JUDGMENT</td>
-<td>—</td><td>open</td>
-<td>INSPECTORS judge; when INSPECTION; only at event.china<p>INSPECTORS judge; when INSPECTION; only at event.china</p>
+<tr><th scope="row"><code>req.r703-c</code><br>OM5P radios (China events only): to the 18-24v PoE port</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when INSPECTION; only at event.china<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
 <tr><th scope="row"><code>req.r705</code><br>Configure devices for your team number</th><td>NEEDS_JUDGMENT</td>
 <td>—</td><td>open</td>
@@ -1592,7 +1592,7 @@ svg{display:block;width:100%;height:auto}svg text{fill:var(--muted);font:11px va
 <td>—</td><td>open</td>
 <td>INSPECTORS judge; when INSPECTION<p>INSPECTORS judge; when INSPECTION</p>
 </td></tr></tbody></table></div></details>
-<details id="robot-limits-turret-trench"><summary><strong>turret-trench</strong> · 340 open</summary>
+<details id="robot-limits-turret-trench"><summary><strong>turret-trench</strong> · 327 open</summary>
 <p>Project mass budget 86.25 to 109.25 lb · assumed. 75-95% of the 115 lb robot limit (R103, kernel dbf91e7 limits.mass 52.16 kg); project mass budget premise</p>
 <h3>Base reading · selected</h3>
 <div class="scroll"><table><thead><tr><th>Rule</th><th>Kernel finding</th><th>Native margin</th><th>Evidence coverage</th><th>Basis and details</th></tr></thead>
@@ -1948,17 +1948,17 @@ svg{display:block;width:100%;height:auto}svg text{fill:var(--muted);font:11px va
 <td>—</td><td>open</td>
 <td>no claim for thing.branch-circuit-loads COUNT (MEASURED; per thing.branch-circuit, from NOT_APPLICABLE, excluding []); when ALWAYS<p>no claim for thing.branch-circuit-loads COUNT (MEASURED; per thing.branch-circuit, from NOT_APPLICABLE, excluding []); when ALWAYS</p>
 </td></tr>
-<tr><th scope="row"><code>limit.r616-a-count</code><br>VH-109 radio power sourced from at least one</th><td>CANNOT_TELL</td>
-<td>—</td><td>open</td>
-<td>no claim for thing.vh-109-power-sources COUNT (MEASURED; per thing.radio-vh-109, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.other<p>no claim for thing.vh-109-power-sources COUNT (MEASURED; per thing.radio-vh-109, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.other</p>
+<tr><th scope="row"><code>limit.r616-a-count</code><br>VH-109 radio power sourced from at least one</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when ALWAYS; only at event.other<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
-<tr><th scope="row"><code>limit.r616-b-count</code><br>only one of a, b</th><td>CANNOT_TELL</td>
-<td>—</td><td>open</td>
-<td>no claim for thing.om5p-power-sources COUNT (MEASURED; per thing.radio-om5p, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.china<p>no claim for thing.om5p-power-sources COUNT (MEASURED; per thing.radio-om5p, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.china</p>
+<tr><th scope="row"><code>limit.r616-b-count</code><br>only one of a, b</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when ALWAYS; only at event.china<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
-<tr><th scope="row"><code>limit.r616-b-only-load</code><br>the radio the only load on the VRM 12V/2A terminals</th><td>CANNOT_TELL</td>
-<td>—</td><td>open</td>
-<td>no claim for thing.vrm-12v-2a-loads COUNT (MEASURED; per thing.vrm-12v-2a-terminals, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.china<p>no claim for thing.vrm-12v-2a-loads COUNT (MEASURED; per thing.vrm-12v-2a-terminals, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.china</p>
+<tr><th scope="row"><code>limit.r616-b-only-load</code><br>the radio the only load on the VRM 12V/2A terminals</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when ALWAYS; only at event.china<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
 <tr><th scope="row"><code>limit.r617-breaker</code><br>radio supply circuit: 10A fuse or circuit breaker</th><td>CANNOT_TELL</td>
 <td>—</td><td>open</td>
@@ -2176,17 +2176,17 @@ svg{display:block;width:100%;height:auto}svg text{fill:var(--muted);font:11px va
 <td>—</td><td>open</td>
 <td>no claim for thing.roborio-image VERSION (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION<p>no claim for thing.roborio-image VERSION (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION</p>
 </td></tr>
-<tr><th scope="row"><code>limit.r702-count</code><br>1 Vivid Hosting wireless bridge</th><td>CANNOT_TELL</td>
-<td>—</td><td>open</td>
-<td>no claim for thing.radio-vh-109 COUNT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.other<p>no claim for thing.radio-vh-109 COUNT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.other</p>
+<tr><th scope="row"><code>limit.r702-count</code><br>1 Vivid Hosting wireless bridge</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when INSPECTION; only at event.other<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
-<tr><th scope="row"><code>limit.r704-a</code><br>7.0Mbits/second for Vivid Hosting wireless bridge radios</th><td>CANNOT_TELL</td>
-<td>—</td><td>open</td>
-<td>no claim for thing.robot-console-communication DATA_RATE (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.other<p>no claim for thing.robot-console-communication DATA_RATE (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.other</p>
+<tr><th scope="row"><code>limit.r704-a</code><br>7.0Mbits/second for Vivid Hosting wireless bridge radios</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when INSPECTION; only at event.other<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
-<tr><th scope="row"><code>limit.r704-b</code><br>4.0Mbits/second for OpenMesh radios</th><td>CANNOT_TELL</td>
-<td>—</td><td>open</td>
-<td>no claim for thing.robot-console-communication DATA_RATE (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.china<p>no claim for thing.robot-console-communication DATA_RATE (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.china</p>
+<tr><th scope="row"><code>limit.r704-b</code><br>4.0Mbits/second for OpenMesh radios</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when INSPECTION; only at event.china<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
 <tr><th scope="row"><code>limit.r704-ports</code><br>restricted to network ports listed in Table 8-5</th><td>CANNOT_TELL</td>
 <td>—</td><td>open</td>
@@ -2720,13 +2720,13 @@ svg{display:block;width:100%;height:auto}svg text{fill:var(--muted);font:11px va
 <td>—</td><td>open</td>
 <td>INSPECTORS judge; when ALWAYS<p>INSPECTORS judge; when ALWAYS</p>
 </td></tr>
-<tr><th scope="row"><code>req.r616-a</code><br>VH-109 radio power from one or both of a, b</th><td>NEEDS_JUDGMENT</td>
-<td>—</td><td>open</td>
-<td>INSPECTORS judge; when ALWAYS; only at event.other<p>INSPECTORS judge; when ALWAYS; only at event.other</p>
+<tr><th scope="row"><code>req.r616-a</code><br>VH-109 radio power from one or both of a, b</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when ALWAYS; only at event.other<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
-<tr><th scope="row"><code>req.r616-b</code><br>OM5P radio power from only one of a, b (China events only)</th><td>NEEDS_JUDGMENT</td>
-<td>—</td><td>open</td>
-<td>INSPECTORS judge; when ALWAYS; only at event.china<p>INSPECTORS judge; when ALWAYS; only at event.china</p>
+<tr><th scope="row"><code>req.r616-b</code><br>OM5P radio power from only one of a, b (China events only)</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when ALWAYS; only at event.china<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
 <tr><th scope="row"><code>req.r617</code><br>radio supply connected directly to a non-switched pair of protected PD terminals</th><td>NEEDS_JUDGMENT</td>
 <td>—</td><td>open</td>
@@ -2780,29 +2780,29 @@ svg{display:block;width:100%;height:auto}svg text{fill:var(--muted);font:11px va
 <td>—</td><td>open</td>
 <td>INSPECTORS judge; when INSPECTION<p>INSPECTORS judge; when INSPECTION</p>
 </td></tr>
-<tr><th scope="row"><code>req.r702</code><br>Communicate with the ROBOT with the specified radio: 1 Vivid Hosting VH-109</th><td>NEEDS_JUDGMENT</td>
-<td>—</td><td>open</td>
-<td>INSPECTORS judge; when INSPECTION; only at event.other<p>INSPECTORS judge; when INSPECTION; only at event.other</p>
+<tr><th scope="row"><code>req.r702</code><br>Communicate with the ROBOT with the specified radio: 1 Vivid Hosting VH-109</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when INSPECTION; only at event.other<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
-<tr><th scope="row"><code>req.r702-china</code><br>Events held in China: an OpenMesh (OM5P-AN or OM5P-AC) radio</th><td>NEEDS_JUDGMENT</td>
-<td>—</td><td>open</td>
-<td>INSPECTORS judge; when INSPECTION; only at event.china<p>INSPECTORS judge; when INSPECTION; only at event.china</p>
+<tr><th scope="row"><code>req.r702-china</code><br>Events held in China: an OpenMesh (OM5P-AN or OM5P-AC) radio</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when INSPECTION; only at event.china<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
 <tr><th scope="row"><code>req.r702-key</code><br>wireless bridge configured with the encryption key for the team number</th><td>NEEDS_JUDGMENT</td>
 <td>—</td><td>open</td>
 <td>INSPECTORS judge; when INSPECTION<p>INSPECTORS judge; when INSPECTION</p>
 </td></tr>
-<tr><th scope="row"><code>req.r703-a</code><br>VH-109 v1.5: to the port labeled RIO</th><td>NEEDS_JUDGMENT</td>
-<td>—</td><td>open</td>
-<td>INSPECTORS judge; when INSPECTION; only at event.other<p>INSPECTORS judge; when INSPECTION; only at event.other</p>
+<tr><th scope="row"><code>req.r703-a</code><br>VH-109 v1.5: to the port labeled RIO</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when INSPECTION; only at event.other<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
-<tr><th scope="row"><code>req.r703-b</code><br>VH-109 v1.0: RIO port via injector or trimmed cable, or AUX 1/AUX 2 with the DIP switch off</th><td>NEEDS_JUDGMENT</td>
-<td>—</td><td>open</td>
-<td>INSPECTORS judge; when INSPECTION; only at event.other<p>INSPECTORS judge; when INSPECTION; only at event.other</p>
+<tr><th scope="row"><code>req.r703-b</code><br>VH-109 v1.0: RIO port via injector or trimmed cable, or AUX 1/AUX 2 with the DIP switch off</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when INSPECTION; only at event.other<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
-<tr><th scope="row"><code>req.r703-c</code><br>OM5P radios (China events only): to the 18-24v PoE port</th><td>NEEDS_JUDGMENT</td>
-<td>—</td><td>open</td>
-<td>INSPECTORS judge; when INSPECTION; only at event.china<p>INSPECTORS judge; when INSPECTION; only at event.china</p>
+<tr><th scope="row"><code>req.r703-c</code><br>OM5P radios (China events only): to the 18-24v PoE port</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when INSPECTION; only at event.china<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
 <tr><th scope="row"><code>req.r705</code><br>Configure devices for your team number</th><td>NEEDS_JUDGMENT</td>
 <td>—</td><td>open</td>
@@ -2956,7 +2956,7 @@ svg{display:block;width:100%;height:auto}svg text{fill:var(--muted);font:11px va
 <td>—</td><td>open</td>
 <td>INSPECTORS judge; when INSPECTION<p>INSPECTORS judge; when INSPECTION</p>
 </td></tr></tbody></table></div></details>
-<details id="robot-limits-bump-hauler"><summary><strong>bump-hauler</strong> · 340 open</summary>
+<details id="robot-limits-bump-hauler"><summary><strong>bump-hauler</strong> · 327 open</summary>
 <p>Project mass budget 86.25 to 109.25 lb · assumed. 75-95% of the 115 lb robot limit (R103, kernel dbf91e7 limits.mass 52.16 kg); project mass budget premise</p>
 <h3>Base reading · selected</h3>
 <div class="scroll"><table><thead><tr><th>Rule</th><th>Kernel finding</th><th>Native margin</th><th>Evidence coverage</th><th>Basis and details</th></tr></thead>
@@ -3312,17 +3312,17 @@ svg{display:block;width:100%;height:auto}svg text{fill:var(--muted);font:11px va
 <td>—</td><td>open</td>
 <td>no claim for thing.branch-circuit-loads COUNT (MEASURED; per thing.branch-circuit, from NOT_APPLICABLE, excluding []); when ALWAYS<p>no claim for thing.branch-circuit-loads COUNT (MEASURED; per thing.branch-circuit, from NOT_APPLICABLE, excluding []); when ALWAYS</p>
 </td></tr>
-<tr><th scope="row"><code>limit.r616-a-count</code><br>VH-109 radio power sourced from at least one</th><td>CANNOT_TELL</td>
-<td>—</td><td>open</td>
-<td>no claim for thing.vh-109-power-sources COUNT (MEASURED; per thing.radio-vh-109, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.other<p>no claim for thing.vh-109-power-sources COUNT (MEASURED; per thing.radio-vh-109, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.other</p>
+<tr><th scope="row"><code>limit.r616-a-count</code><br>VH-109 radio power sourced from at least one</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when ALWAYS; only at event.other<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
-<tr><th scope="row"><code>limit.r616-b-count</code><br>only one of a, b</th><td>CANNOT_TELL</td>
-<td>—</td><td>open</td>
-<td>no claim for thing.om5p-power-sources COUNT (MEASURED; per thing.radio-om5p, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.china<p>no claim for thing.om5p-power-sources COUNT (MEASURED; per thing.radio-om5p, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.china</p>
+<tr><th scope="row"><code>limit.r616-b-count</code><br>only one of a, b</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when ALWAYS; only at event.china<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
-<tr><th scope="row"><code>limit.r616-b-only-load</code><br>the radio the only load on the VRM 12V/2A terminals</th><td>CANNOT_TELL</td>
-<td>—</td><td>open</td>
-<td>no claim for thing.vrm-12v-2a-loads COUNT (MEASURED; per thing.vrm-12v-2a-terminals, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.china<p>no claim for thing.vrm-12v-2a-loads COUNT (MEASURED; per thing.vrm-12v-2a-terminals, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.china</p>
+<tr><th scope="row"><code>limit.r616-b-only-load</code><br>the radio the only load on the VRM 12V/2A terminals</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when ALWAYS; only at event.china<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
 <tr><th scope="row"><code>limit.r617-breaker</code><br>radio supply circuit: 10A fuse or circuit breaker</th><td>CANNOT_TELL</td>
 <td>—</td><td>open</td>
@@ -3540,17 +3540,17 @@ svg{display:block;width:100%;height:auto}svg text{fill:var(--muted);font:11px va
 <td>—</td><td>open</td>
 <td>no claim for thing.roborio-image VERSION (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION<p>no claim for thing.roborio-image VERSION (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION</p>
 </td></tr>
-<tr><th scope="row"><code>limit.r702-count</code><br>1 Vivid Hosting wireless bridge</th><td>CANNOT_TELL</td>
-<td>—</td><td>open</td>
-<td>no claim for thing.radio-vh-109 COUNT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.other<p>no claim for thing.radio-vh-109 COUNT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.other</p>
+<tr><th scope="row"><code>limit.r702-count</code><br>1 Vivid Hosting wireless bridge</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when INSPECTION; only at event.other<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
-<tr><th scope="row"><code>limit.r704-a</code><br>7.0Mbits/second for Vivid Hosting wireless bridge radios</th><td>CANNOT_TELL</td>
-<td>—</td><td>open</td>
-<td>no claim for thing.robot-console-communication DATA_RATE (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.other<p>no claim for thing.robot-console-communication DATA_RATE (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.other</p>
+<tr><th scope="row"><code>limit.r704-a</code><br>7.0Mbits/second for Vivid Hosting wireless bridge radios</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when INSPECTION; only at event.other<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
-<tr><th scope="row"><code>limit.r704-b</code><br>4.0Mbits/second for OpenMesh radios</th><td>CANNOT_TELL</td>
-<td>—</td><td>open</td>
-<td>no claim for thing.robot-console-communication DATA_RATE (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.china<p>no claim for thing.robot-console-communication DATA_RATE (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.china</p>
+<tr><th scope="row"><code>limit.r704-b</code><br>4.0Mbits/second for OpenMesh radios</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when INSPECTION; only at event.china<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
 <tr><th scope="row"><code>limit.r704-ports</code><br>restricted to network ports listed in Table 8-5</th><td>CANNOT_TELL</td>
 <td>—</td><td>open</td>
@@ -4084,13 +4084,13 @@ svg{display:block;width:100%;height:auto}svg text{fill:var(--muted);font:11px va
 <td>—</td><td>open</td>
 <td>INSPECTORS judge; when ALWAYS<p>INSPECTORS judge; when ALWAYS</p>
 </td></tr>
-<tr><th scope="row"><code>req.r616-a</code><br>VH-109 radio power from one or both of a, b</th><td>NEEDS_JUDGMENT</td>
-<td>—</td><td>open</td>
-<td>INSPECTORS judge; when ALWAYS; only at event.other<p>INSPECTORS judge; when ALWAYS; only at event.other</p>
+<tr><th scope="row"><code>req.r616-a</code><br>VH-109 radio power from one or both of a, b</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when ALWAYS; only at event.other<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
-<tr><th scope="row"><code>req.r616-b</code><br>OM5P radio power from only one of a, b (China events only)</th><td>NEEDS_JUDGMENT</td>
-<td>—</td><td>open</td>
-<td>INSPECTORS judge; when ALWAYS; only at event.china<p>INSPECTORS judge; when ALWAYS; only at event.china</p>
+<tr><th scope="row"><code>req.r616-b</code><br>OM5P radio power from only one of a, b (China events only)</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when ALWAYS; only at event.china<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
 <tr><th scope="row"><code>req.r617</code><br>radio supply connected directly to a non-switched pair of protected PD terminals</th><td>NEEDS_JUDGMENT</td>
 <td>—</td><td>open</td>
@@ -4144,29 +4144,29 @@ svg{display:block;width:100%;height:auto}svg text{fill:var(--muted);font:11px va
 <td>—</td><td>open</td>
 <td>INSPECTORS judge; when INSPECTION<p>INSPECTORS judge; when INSPECTION</p>
 </td></tr>
-<tr><th scope="row"><code>req.r702</code><br>Communicate with the ROBOT with the specified radio: 1 Vivid Hosting VH-109</th><td>NEEDS_JUDGMENT</td>
-<td>—</td><td>open</td>
-<td>INSPECTORS judge; when INSPECTION; only at event.other<p>INSPECTORS judge; when INSPECTION; only at event.other</p>
+<tr><th scope="row"><code>req.r702</code><br>Communicate with the ROBOT with the specified radio: 1 Vivid Hosting VH-109</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when INSPECTION; only at event.other<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
-<tr><th scope="row"><code>req.r702-china</code><br>Events held in China: an OpenMesh (OM5P-AN or OM5P-AC) radio</th><td>NEEDS_JUDGMENT</td>
-<td>—</td><td>open</td>
-<td>INSPECTORS judge; when INSPECTION; only at event.china<p>INSPECTORS judge; when INSPECTION; only at event.china</p>
+<tr><th scope="row"><code>req.r702-china</code><br>Events held in China: an OpenMesh (OM5P-AN or OM5P-AC) radio</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when INSPECTION; only at event.china<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
 <tr><th scope="row"><code>req.r702-key</code><br>wireless bridge configured with the encryption key for the team number</th><td>NEEDS_JUDGMENT</td>
 <td>—</td><td>open</td>
 <td>INSPECTORS judge; when INSPECTION<p>INSPECTORS judge; when INSPECTION</p>
 </td></tr>
-<tr><th scope="row"><code>req.r703-a</code><br>VH-109 v1.5: to the port labeled RIO</th><td>NEEDS_JUDGMENT</td>
-<td>—</td><td>open</td>
-<td>INSPECTORS judge; when INSPECTION; only at event.other<p>INSPECTORS judge; when INSPECTION; only at event.other</p>
+<tr><th scope="row"><code>req.r703-a</code><br>VH-109 v1.5: to the port labeled RIO</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when INSPECTION; only at event.other<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
-<tr><th scope="row"><code>req.r703-b</code><br>VH-109 v1.0: RIO port via injector or trimmed cable, or AUX 1/AUX 2 with the DIP switch off</th><td>NEEDS_JUDGMENT</td>
-<td>—</td><td>open</td>
-<td>INSPECTORS judge; when INSPECTION; only at event.other<p>INSPECTORS judge; when INSPECTION; only at event.other</p>
+<tr><th scope="row"><code>req.r703-b</code><br>VH-109 v1.0: RIO port via injector or trimmed cable, or AUX 1/AUX 2 with the DIP switch off</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when INSPECTION; only at event.other<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
-<tr><th scope="row"><code>req.r703-c</code><br>OM5P radios (China events only): to the 18-24v PoE port</th><td>NEEDS_JUDGMENT</td>
-<td>—</td><td>open</td>
-<td>INSPECTORS judge; when INSPECTION; only at event.china<p>INSPECTORS judge; when INSPECTION; only at event.china</p>
+<tr><th scope="row"><code>req.r703-c</code><br>OM5P radios (China events only): to the 18-24v PoE port</th><td>DOES_NOT_APPLY</td>
+<td>—</td><td>not applicable</td>
+<td>when INSPECTION; only at event.china<p>The explicitly selected event context falls outside this rule.</p>
 </td></tr>
 <tr><th scope="row"><code>req.r705</code><br>Configure devices for your team number</th><td>NEEDS_JUDGMENT</td>
 <td>—</td><td>open</td>

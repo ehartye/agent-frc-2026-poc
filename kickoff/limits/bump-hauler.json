@@ -1,10 +1,10 @@
 {
   "valid": true,
   "concept": "bump-hauler",
-  "digest": "5499c2e2a18e16a890e75d47d5be66506471496f81b41676f66402a32a7baf75",
+  "digest": "7598aa276c84b0000d82b70a447c357de214b223a315f09fbb31d60016754570",
   "labels": {
     "required": 0,
-    "assumed": 27,
+    "assumed": 25,
     "observed": 0
   },
   "limits": {

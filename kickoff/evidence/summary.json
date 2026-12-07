@@ -1,0 +1,303 @@
+{
+ "schema": "agent-frc-2026-poc/concept-evidence-summary@1",
+ "kernelRevision": "dbf91e7e05d74f64ea184ec51bedd8c72eb46eae",
+ "plugin": "agent-frc 0.165.0, concept-rehearsal.mjs match --mode kinematic",
+ "focal": "B1 (BLUE slot 1)",
+ "method": "Each row plays the same native 2026 field, 408 FUEL, peers and opponents; only B1 changes. Two contexts x six field seeds = 12 paired matches per role. Margin = BLUE paid match points - RED paid match points from the native game_model referee (score complete in every match). Concepts that are not in kickoff/concepts are role cards played by the reference cycler.",
+ "sources": [
+  "kickoff/evidence/matrix.json (seeds 1-3; bump-hauler v1 rows superseded)",
+  "kickoff/evidence/final.json (seeds 4-6 and role cards)",
+  "kickoff/evidence/final-bump-hauler.json (bump-hauler v2, seeds 1-6)"
+ ],
+ "pins": {
+  "kickoff/concepts/trench-drum.json": "e0a7df0eb165e623b9c8539267e96acbb8d02ba61f80e372c2e29f13e3ab98fd",
+  "kickoff/concepts/turret-trench.json": "7db55b1a1d18e175ba8b28f2d2e2b368b3f9fc43dc3549430b27d97393372f13",
+  "kickoff/concepts/bump-hauler.json": "667b98c710653c6f6693db32fd2fe5903607b6868834295ea8e4df29006844a9",
+  "kickoff/cast/bots/regional-cycler.json": "de8906b48d84af4b8d8b6e7378194a52939162e073f61e7b73c54cd40081e8dc",
+  "kickoff/cast/bots/champ-cycler.json": "0293ebaf9e9e575b544d446dc7ce4cc237a118a4756197865114eb89017736ed",
+  "kickoff/scenario.json": "a41ce46e372861315e002008858c1447bfc8df6128ca3356538f044daee58097",
+  "kickoff/scenario-strong-defended.json": "3bcd9e4eba4e38518a5cb5e37a0f701787c4c5ad2245a98921e1c6256ce48abb",
+  "kickoff/concepts/behaviors/cycler-climb.json": "42ea01d0703a46c963d5cb5bbfe27449c89c3c4bef3884c8294a03c8345cbf50",
+  "kickoff/concepts/behaviors/cycler-no-climb.json": "18cff2508f8e8fc37fad94ab320cedc901e2f6eb29e14a6f93c41060eddab069",
+  "kickoff/cast/behaviors/hub-cycler.json": "1368e018cb02327fd1823731425de3d2b98e895f1b63fa4951145392c2eae5fc",
+  "kickoff/cast/behaviors/ferry-feeder.json": "002046673baf81b663dab85d234e098639aedb5a6d0ae09014a159ec8abd38e2",
+  "kickoff/cast/behaviors/corridor-warden.json": "ca0ad7dd8a2b872c9e9179d09fe32670b65552351789719db9ea7d9bbfa23ca0"
+ },
+ "roles": {
+  "trench-drum": {
+   "margins": {
+    "regional-peers/s1": 68.0,
+    "regional-peers/s2": 28.0,
+    "regional-peers/s3": 69.0,
+    "regional-peers/s4": 95.0,
+    "regional-peers/s5": 94.0,
+    "regional-peers/s6": 30.0,
+    "strong-defended/s1": 93.0,
+    "strong-defended/s2": 16.0,
+    "strong-defended/s3": 71.0,
+    "strong-defended/s4": 82.0,
+    "strong-defended/s5": 63.0,
+    "strong-defended/s6": 32.0
+   },
+   "mean": 61.8,
+   "sd": 28.3,
+   "worst": 16.0,
+   "meanRegional": 64.0,
+   "meanStrongDefended": 59.5,
+   "meanBlue": 283.5,
+   "b1MeanShots": 170.2,
+   "latched": 0,
+   "deliverFramesOutsideAllianceZone": 0,
+   "scoreCompleteAll": true,
+   "b1TimeRegionalSeed1": {
+    "travelEmptyS": 24.6,
+    "acquireS": 3.9,
+    "travelLoadedS": 67.7,
+    "windowWaitS": 43.8,
+    "deliverS": 19.2,
+    "endgameS": 0.0,
+    "avgSecPerDeliveredPiece": 0.89,
+    "bottleneckHint": "Window-wait bound (44s sitting full): test larger capacity or ferry_stock"
+   }
+  },
+  "turret-trench": {
+   "margins": {
+    "regional-peers/s1": 53.0,
+    "regional-peers/s2": 19.0,
+    "regional-peers/s3": 75.0,
+    "regional-peers/s4": 76.0,
+    "regional-peers/s5": 47.0,
+    "regional-peers/s6": 61.0,
+    "strong-defended/s1": 8.0,
+    "strong-defended/s2": 48.0,
+    "strong-defended/s3": 15.0,
+    "strong-defended/s4": 26.0,
+    "strong-defended/s5": 40.0,
+    "strong-defended/s6": 43.0
+   },
+   "mean": 42.6,
+   "sd": 22.3,
+   "worst": 8.0,
+   "meanRegional": 55.2,
+   "meanStrongDefended": 30.0,
+   "meanBlue": 259.0,
+   "b1MeanShots": 149.7,
+   "latched": 12,
+   "deliverFramesOutsideAllianceZone": 0,
+   "scoreCompleteAll": true,
+   "b1TimeRegionalSeed1": {
+    "travelEmptyS": 25.8,
+    "acquireS": 3.9,
+    "travelLoadedS": 81.8,
+    "windowWaitS": 21.6,
+    "deliverS": 16.2,
+    "endgameS": 9.9,
+    "avgSecPerDeliveredPiece": 1.04,
+    "bottleneckHint": "Window-wait bound (22s sitting full): test larger capacity or ferry_stock"
+   }
+  },
+  "bump-hauler": {
+   "margins": {
+    "regional-peers/s1": 104.0,
+    "regional-peers/s2": 74.0,
+    "regional-peers/s3": 46.0,
+    "regional-peers/s4": 58.0,
+    "regional-peers/s5": 62.0,
+    "regional-peers/s6": 50.0,
+    "strong-defended/s1": 3.0,
+    "strong-defended/s2": 61.0,
+    "strong-defended/s3": 84.0,
+    "strong-defended/s4": 67.0,
+    "strong-defended/s5": 58.0,
+    "strong-defended/s6": 53.0
+   },
+   "mean": 60.0,
+   "sd": 24.1,
+   "worst": 3.0,
+   "meanRegional": 65.7,
+   "meanStrongDefended": 54.3,
+   "meanBlue": 277.8,
+   "b1MeanShots": 169.9,
+   "latched": 0,
+   "deliverFramesOutsideAllianceZone": 0,
+   "scoreCompleteAll": true,
+   "b1TimeRegionalSeed1": {
+    "travelEmptyS": 26.7,
+    "acquireS": 2.7,
+    "travelLoadedS": 81.5,
+    "windowWaitS": 21.9,
+    "deliverS": 20.7,
+    "endgameS": 0.0,
+    "avgSecPerDeliveredPiece": 0.78,
+    "bottleneckHint": "Window-wait bound (22s sitting full): test larger capacity or ferry_stock"
+   }
+  },
+  "reference-cycler": {
+   "margins": {
+    "regional-peers/s1": -4.0,
+    "regional-peers/s2": 19.0,
+    "regional-peers/s3": -16.0,
+    "regional-peers/s4": -4.0,
+    "regional-peers/s5": 0.0,
+    "regional-peers/s6": 30.0,
+    "strong-defended/s1": -22.0,
+    "strong-defended/s2": -4.0,
+    "strong-defended/s3": -49.0,
+    "strong-defended/s4": -33.0,
+    "strong-defended/s5": -114.0,
+    "strong-defended/s6": -11.0
+   },
+   "mean": -17.3,
+   "sd": 37.0,
+   "worst": -114.0,
+   "meanRegional": 4.2,
+   "meanStrongDefended": -38.8,
+   "meanBlue": 203.4,
+   "b1MeanShots": 92.8,
+   "latched": 0,
+   "deliverFramesOutsideAllianceZone": 0,
+   "scoreCompleteAll": true,
+   "b1TimeRegionalSeed1": {
+    "travelEmptyS": 23.7,
+    "acquireS": 1.8,
+    "travelLoadedS": 109.7,
+    "windowWaitS": 0.0,
+    "deliverS": 24.0,
+    "endgameS": 0.0,
+    "avgSecPerDeliveredPiece": 1.99,
+    "bottleneckHint": "Loaded-return bound (110s): test low-clearance corridor envelope or shoot-on-the-move"
+   }
+  },
+  "role-ferry": {
+   "margins": {
+    "regional-peers/s1": -30.0,
+    "regional-peers/s2": -14.0,
+    "regional-peers/s3": -34.0,
+    "regional-peers/s4": -22.0,
+    "regional-peers/s5": -10.0,
+    "regional-peers/s6": -31.0,
+    "strong-defended/s1": -91.0,
+    "strong-defended/s2": -10.0,
+    "strong-defended/s3": -42.0,
+    "strong-defended/s4": -142.0,
+    "strong-defended/s5": -22.0,
+    "strong-defended/s6": -37.0
+   },
+   "mean": -40.4,
+   "sd": 38.6,
+   "worst": -142.0,
+   "meanRegional": -23.5,
+   "meanStrongDefended": -57.3,
+   "meanBlue": 168.8,
+   "b1MeanShots": 0,
+   "latched": 0,
+   "deliverFramesOutsideAllianceZone": 0,
+   "scoreCompleteAll": true,
+   "b1TimeRegionalSeed1": {
+    "travelEmptyS": 17.4,
+    "acquireS": 32.7,
+    "travelLoadedS": 16.5,
+    "windowWaitS": 0.0,
+    "deliverS": 84.5,
+    "endgameS": 0.0,
+    "avgSecPerDeliveredPiece": 0.54,
+    "bottleneckHint": "Driver hesitation loss (9 mode-switch stalls): simplify behavior stack or increase arbiter commitment_s"
+   }
+  },
+  "role-defender": {
+   "margins": {
+    "regional-peers/s1": -9.0,
+    "regional-peers/s2": -24.0,
+    "regional-peers/s3": -20.0,
+    "regional-peers/s4": -10.0,
+    "regional-peers/s5": -3.0,
+    "regional-peers/s6": -40.0,
+    "strong-defended/s1": -96.0,
+    "strong-defended/s2": -127.0,
+    "strong-defended/s3": -53.0,
+    "strong-defended/s4": -60.0,
+    "strong-defended/s5": 1.0,
+    "strong-defended/s6": -38.0
+   },
+   "mean": -39.9,
+   "sd": 39.1,
+   "worst": -127.0,
+   "meanRegional": -17.7,
+   "meanStrongDefended": -62.2,
+   "meanBlue": 203.2,
+   "b1MeanShots": 0,
+   "latched": 0,
+   "deliverFramesOutsideAllianceZone": 0,
+   "scoreCompleteAll": true,
+   "b1TimeRegionalSeed1": {
+    "travelEmptyS": 0.0,
+    "acquireS": 0.0,
+    "travelLoadedS": 0.0,
+    "windowWaitS": 0.0,
+    "deliverS": 0.0,
+    "endgameS": 0.0,
+    "avgSecPerDeliveredPiece": null,
+    "bottleneckHint": "Choke-point denial (1598 corridor blocks): test alternate passage envelope, ferrying over traffic, or ranged output"
+   }
+  }
+ },
+ "paired": {
+  "trench-drum - turret-trench": {
+   "mean": 19.2,
+   "se": 10.5,
+   "min": -32.0,
+   "max": 85.0,
+   "wins": "8/12"
+  },
+  "trench-drum - bump-hauler": {
+   "mean": 1.8,
+   "se": 11.6,
+   "min": -46.0,
+   "max": 90.0,
+   "wins": "6/12"
+  },
+  "bump-hauler - turret-trench": {
+   "mean": 17.4,
+   "se": 8.9,
+   "min": -29.0,
+   "max": 69.0,
+   "wins": "8/12"
+  },
+  "trench-drum - reference-cycler": {
+   "mean": 79.1,
+   "se": 15.2,
+   "min": 0.0,
+   "max": 177.0,
+   "wins": "11/12"
+  },
+  "turret-trench - reference-cycler": {
+   "mean": 59.9,
+   "se": 11.0,
+   "min": 0.0,
+   "max": 154.0,
+   "wins": "11/12"
+  },
+  "bump-hauler - reference-cycler": {
+   "mean": 77.3,
+   "se": 12.6,
+   "min": 20.0,
+   "max": 172.0,
+   "wins": "12/12"
+  },
+  "reference-cycler - role-ferry": {
+   "mean": 23.1,
+   "se": 14.0,
+   "min": -92.0,
+   "max": 109.0,
+   "wins": "10/12"
+  },
+  "reference-cycler - role-defender": {
+   "mean": 22.6,
+   "se": 16.5,
+   "min": -115.0,
+   "max": 123.0,
+   "wins": "11/12"
+  }
+ },
+ "pinNote": "pins hash the committed LF bytes. The run records (matrix.json, final.json, final-bump-hauler.json, sweeps.json, climb-contrast.json) hashed the same files as written on Windows with CRLF line endings at run time; content is identical."
+}

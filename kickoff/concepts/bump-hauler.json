@@ -2,7 +2,7 @@
   "schema": "frc-design-kernel/concept@1",
   "id": "bump-hauler",
   "name": "Bump hauler",
-  "basis": "Allocation C: tall net hopper at the validator maximum, fixed high-rate dumper, crosses the BUMPS only (too tall for the TRENCH), LEVEL 1 climb using the hopper lift. Gives up the trench routes for the largest load per trip. Modelled on the 2026 capacity archetype (7769, 6369, 1678 in the frc vault compendium).",
+  "basis": "Allocation C (v2): tall net hopper at the validator maximum, fixed high-rate dumper, crosses the BUMPS only (too tall for the TRENCH), no climber. v1 carried a LEVEL 1 lift climb; in rehearsal the 27 in body plus the climb lift reached 0.856 m, over the 30 in R107 limit (G413 MAJOR FOUL every climb), and climbing cost 24.5 margin points on average (0 of 6 paired trials better). Modelled on the 2026 capacity archetype (7769, 6369) and the no-climb choice of 254, 2910 and 9470 (frc vault compendium).",
   "body": {
     "frameLength": {
       "value": 27,
@@ -191,20 +191,5 @@
   ],
   "concurrency": {
     "intakeWhileScoring": false
-  },
-  "endgame": {
-    "climbTime": {
-      "value": 2.5,
-      "unit": "s",
-      "label": "assumed",
-      "basis": "Hopper lift doubles as the LEVEL 1 climber (1678)"
-    },
-    "reachHeight": {
-      "value": 0.75,
-      "unit": "m",
-      "label": "assumed",
-      "basis": "Lift reaches the LOW RUNG at 0.686 m"
-    },
-    "targetKey": "thing.rung-low"
   }
 }

@@ -1,0 +1,932 @@
+{
+ "schema": "agent-frc-2026-poc/concept-evidence@1",
+ "kernelRevision": "dbf91e7e05d74f64ea184ec51bedd8c72eb46eae",
+ "plugin": "agent-frc 0.165.0 concept-rehearsal.mjs match (kinematic)",
+ "focal": "B1",
+ "pins": {
+  "kickoff/cast/bots/regional-cycler.json": "1bc2d85e6f66633bd9ac16f792798ca6656a72a49381b35064783ad4939847c2",
+  "kickoff/cast/behaviors/hub-cycler.json": "dbf19c0102268f28a971a19371bc17e348382c6351c9296fe270524999384067",
+  "kickoff/concepts/trench-drum.json": "4ae85f7afb3c37048d9a87d9b80bbb3134c7b73f943224b7402061a990fab922",
+  "kickoff/concepts/behaviors/cycler-no-climb.json": "dad377dff29234fcc8e23268827c8be42f1e9d9cf5cfdfc2d847d203a66f19f3",
+  "kickoff/concepts/turret-trench.json": "10fdbc3aece5c179f1196618e30d855255dac408fb35d0f744554ad0a532491f",
+  "kickoff/concepts/behaviors/cycler-climb.json": "422475cd960e26e049f301425cdf432f7a385c19565f7e0e7cf9b1072df89d12",
+  "kickoff/concepts/bump-hauler.json": "64dad56bddde28c5501f50d50b87cc56e6b08423ddc00dfc18ff8a0e24766d97",
+  "kickoff/scenario.json": "d37b951196e6e004454e078e2f93330251daaacdfd748779597e06dd56b59ede",
+  "kickoff/scenario-strong-defended.json": "76535600545c0b1ebaed2d57025a1d12ac7f540e5ba53fff93a92ea275e6be61"
+ },
+ "wallClockS": 262.9,
+ "rows": [
+  {
+   "role": "reference-cycler",
+   "context": "regional-peers",
+   "seed": 1,
+   "set": null,
+   "elapsedS": 62.0,
+   "blue": 186.0,
+   "red": 190.0,
+   "margin": -4.0,
+   "scoreComplete": true,
+   "undecided": 647,
+   "violations": 0,
+   "b1": {
+    "captured": 87,
+    "shots": 80,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 240,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 23.7,
+     "acquireS": 1.8,
+     "travelLoadedS": 109.7,
+     "windowWaitS": 0.0,
+     "deliverS": 24.0,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 1.99,
+     "bottleneckHint": "Loaded-return bound (110s): test low-clearance corridor envelope or shoot-on-the-move"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 192,
+    "ach.fuel-scored-auto-leader": 91,
+    "ach.fuel-scored-not-auto-leader": 93
+   }
+  },
+  {
+   "role": "reference-cycler",
+   "context": "regional-peers",
+   "seed": 2,
+   "set": null,
+   "elapsedS": 62.4,
+   "blue": 190.0,
+   "red": 171.0,
+   "margin": 19.0,
+   "scoreComplete": true,
+   "undecided": 653,
+   "violations": 0,
+   "b1": {
+    "captured": 105,
+    "shots": 99,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 297,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 31.5,
+     "acquireS": 2.1,
+     "travelLoadedS": 87.5,
+     "windowWaitS": 7.8,
+     "deliverS": 29.7,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 1.6,
+     "bottleneckHint": "Loaded-return bound (88s): test low-clearance corridor envelope or shoot-on-the-move"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 190,
+    "ach.fuel-scored-auto-leader": 86,
+    "ach.fuel-scored-not-auto-leader": 85
+   }
+  },
+  {
+   "role": "reference-cycler",
+   "context": "regional-peers",
+   "seed": 3,
+   "set": null,
+   "elapsedS": 65.0,
+   "blue": 186.0,
+   "red": 202.0,
+   "margin": -16.0,
+   "scoreComplete": true,
+   "undecided": 677,
+   "violations": 0,
+   "b1": {
+    "captured": 80,
+    "shots": 80,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 240,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 21.0,
+     "acquireS": 1.5,
+     "travelLoadedS": 106.4,
+     "windowWaitS": 0.0,
+     "deliverS": 24.0,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 1.91,
+     "bottleneckHint": "Loaded-return bound (106s): test low-clearance corridor envelope or shoot-on-the-move"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 210,
+    "ach.fuel-scored-auto-leader": 84,
+    "ach.fuel-scored-not-auto-leader": 94
+   }
+  },
+  {
+   "role": "reference-cycler",
+   "context": "strong-defended",
+   "seed": 1,
+   "set": null,
+   "elapsedS": 61.1,
+   "blue": 219.0,
+   "red": 241.0,
+   "margin": -22.0,
+   "scoreComplete": true,
+   "undecided": 580,
+   "violations": 1,
+   "b1": {
+    "captured": 107,
+    "shots": 107,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 320,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 20.1,
+     "acquireS": 1.5,
+     "travelLoadedS": 79.2,
+     "windowWaitS": 21.9,
+     "deliverS": 32.0,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 1.45,
+     "bottleneckHint": "Window-wait bound (22s sitting full): test larger capacity or ferry_stock"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 227,
+    "ach.fuel-scored-auto-leader": 115,
+    "ach.fuel-scored-not-auto-leader": 103
+   }
+  },
+  {
+   "role": "reference-cycler",
+   "context": "strong-defended",
+   "seed": 2,
+   "set": null,
+   "elapsedS": 63.1,
+   "blue": 231.0,
+   "red": 235.0,
+   "margin": -4.0,
+   "scoreComplete": true,
+   "undecided": 536,
+   "violations": 1,
+   "b1": {
+    "captured": 87,
+    "shots": 87,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 260,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 21.9,
+     "acquireS": 1.8,
+     "travelLoadedS": 81.0,
+     "windowWaitS": 22.2,
+     "deliverS": 26.0,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 1.76,
+     "bottleneckHint": "Window-wait bound (22s sitting full): test larger capacity or ferry_stock"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 234,
+    "ach.fuel-scored-auto-leader": 115,
+    "ach.fuel-scored-not-auto-leader": 102
+   }
+  },
+  {
+   "role": "reference-cycler",
+   "context": "strong-defended",
+   "seed": 3,
+   "set": null,
+   "elapsedS": 57.6,
+   "blue": 223.0,
+   "red": 272.0,
+   "margin": -49.0,
+   "scoreComplete": true,
+   "undecided": 574,
+   "violations": 1,
+   "b1": {
+    "captured": 95,
+    "shots": 83,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 249,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 21.2,
+     "acquireS": 2.7,
+     "travelLoadedS": 68.1,
+     "windowWaitS": 42.9,
+     "deliverS": 24.9,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 1.93,
+     "bottleneckHint": "Window-wait bound (43s sitting full): test larger capacity or ferry_stock"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 247,
+    "ach.fuel-scored-auto-leader": 126,
+    "ach.fuel-scored-not-auto-leader": 107
+   }
+  },
+  {
+   "role": "trench-drum",
+   "context": "regional-peers",
+   "seed": 1,
+   "set": null,
+   "elapsedS": 66.1,
+   "blue": 268.0,
+   "red": 200.0,
+   "margin": 68.0,
+   "scoreComplete": true,
+   "undecided": 663,
+   "violations": 0,
+   "b1": {
+    "captured": 192,
+    "shots": 179,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 192,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 24.6,
+     "acquireS": 3.9,
+     "travelLoadedS": 67.7,
+     "windowWaitS": 43.8,
+     "deliverS": 19.2,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 0.89,
+     "bottleneckHint": "Window-wait bound (44s sitting full): test larger capacity or ferry_stock"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 241,
+    "ach.fuel-scored-auto-leader": 128,
+    "ach.fuel-scored-not-auto-leader": 99
+   }
+  },
+  {
+   "role": "trench-drum",
+   "context": "regional-peers",
+   "seed": 2,
+   "set": null,
+   "elapsedS": 68.1,
+   "blue": 245.0,
+   "red": 217.0,
+   "margin": 28.0,
+   "scoreComplete": true,
+   "undecided": 735,
+   "violations": 0,
+   "b1": {
+    "captured": 162,
+    "shots": 147,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 156,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 23.4,
+     "acquireS": 3.0,
+     "travelLoadedS": 117.2,
+     "windowWaitS": 0.0,
+     "deliverS": 15.6,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 1.08,
+     "bottleneckHint": "Loaded-return bound (117s): test low-clearance corridor envelope or shoot-on-the-move"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 241,
+    "ach.fuel-scored-auto-leader": 107,
+    "ach.fuel-scored-not-auto-leader": 114
+   }
+  },
+  {
+   "role": "trench-drum",
+   "context": "regional-peers",
+   "seed": 3,
+   "set": null,
+   "elapsedS": 71.5,
+   "blue": 269.0,
+   "red": 200.0,
+   "margin": 69.0,
+   "scoreComplete": true,
+   "undecided": 701,
+   "violations": 0,
+   "b1": {
+    "captured": 178,
+    "shots": 155,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 168,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 29.3,
+     "acquireS": 3.3,
+     "travelLoadedS": 109.2,
+     "windowWaitS": 0.0,
+     "deliverS": 16.8,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 1.02,
+     "bottleneckHint": "Loaded-return bound (109s): test low-clearance corridor envelope or shoot-on-the-move"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 226,
+    "ach.fuel-scored-auto-leader": 138,
+    "ach.fuel-scored-not-auto-leader": 105
+   }
+  },
+  {
+   "role": "trench-drum",
+   "context": "strong-defended",
+   "seed": 1,
+   "set": null,
+   "elapsedS": 65.7,
+   "blue": 320.0,
+   "red": 227.0,
+   "margin": 93.0,
+   "scoreComplete": true,
+   "undecided": 668,
+   "violations": 1,
+   "b1": {
+    "captured": 190,
+    "shots": 190,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 198,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 21.0,
+     "acquireS": 3.9,
+     "travelLoadedS": 92.4,
+     "windowWaitS": 20.4,
+     "deliverS": 19.8,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 0.83,
+     "bottleneckHint": "Window-wait bound (20s sitting full): test larger capacity or ferry_stock"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 267,
+    "ach.fuel-scored-auto-leader": 115,
+    "ach.fuel-scored-not-auto-leader": 150
+   }
+  },
+  {
+   "role": "trench-drum",
+   "context": "strong-defended",
+   "seed": 2,
+   "set": null,
+   "elapsedS": 62.4,
+   "blue": 289.0,
+   "red": 273.0,
+   "margin": 16.0,
+   "scoreComplete": true,
+   "undecided": 606,
+   "violations": 1,
+   "b1": {
+    "captured": 199,
+    "shots": 191,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 204,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 25.9,
+     "acquireS": 3.6,
+     "travelLoadedS": 68.2,
+     "windowWaitS": 41.1,
+     "deliverS": 20.4,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 0.83,
+     "bottleneckHint": "Window-wait bound (41s sitting full): test larger capacity or ferry_stock"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 277,
+    "ach.fuel-scored-auto-leader": 134,
+    "ach.fuel-scored-not-auto-leader": 136
+   }
+  },
+  {
+   "role": "trench-drum",
+   "context": "strong-defended",
+   "seed": 3,
+   "set": null,
+   "elapsedS": 64.8,
+   "blue": 319.0,
+   "red": 248.0,
+   "margin": 71.0,
+   "scoreComplete": true,
+   "undecided": 630,
+   "violations": 1,
+   "b1": {
+    "captured": 201,
+    "shots": 179,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 186,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 20.3,
+     "acquireS": 3.6,
+     "travelLoadedS": 95.4,
+     "windowWaitS": 21.9,
+     "deliverS": 18.6,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 0.89,
+     "bottleneckHint": "Window-wait bound (22s sitting full): test larger capacity or ferry_stock"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 289,
+    "ach.fuel-scored-auto-leader": 152,
+    "ach.fuel-scored-not-auto-leader": 111
+   }
+  },
+  {
+   "role": "turret-trench",
+   "context": "regional-peers",
+   "seed": 1,
+   "set": null,
+   "elapsedS": 63.8,
+   "blue": 238.0,
+   "red": 185.0,
+   "margin": 53.0,
+   "scoreComplete": true,
+   "undecided": 635,
+   "violations": 0,
+   "b1": {
+    "captured": 153,
+    "shots": 153,
+    "latchedAtS": 158.4,
+    "deliverZones": {
+     "alliance-zone": 162,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 25.8,
+     "acquireS": 3.9,
+     "travelLoadedS": 81.8,
+     "windowWaitS": 21.6,
+     "deliverS": 16.2,
+     "endgameS": 9.9,
+     "avgSecPerDeliveredPiece": 1.04,
+     "bottleneckHint": "Window-wait bound (22s sitting full): test larger capacity or ferry_stock"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 220,
+    "ach.fuel-scored-auto-leader": 115,
+    "ach.fuel-scored-not-auto-leader": 88
+   }
+  },
+  {
+   "role": "turret-trench",
+   "context": "regional-peers",
+   "seed": 2,
+   "set": null,
+   "elapsedS": 70.8,
+   "blue": 233.0,
+   "red": 214.0,
+   "margin": 19.0,
+   "scoreComplete": true,
+   "undecided": 761,
+   "violations": 0,
+   "b1": {
+    "captured": 141,
+    "shots": 137,
+    "latchedAtS": 156.1,
+    "deliverZones": {
+     "alliance-zone": 144,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 25.8,
+     "acquireS": 3.6,
+     "travelLoadedS": 84.0,
+     "windowWaitS": 21.0,
+     "deliverS": 14.4,
+     "endgameS": 9.8,
+     "avgSecPerDeliveredPiece": 1.16,
+     "bottleneckHint": "Window-wait bound (21s sitting full): test larger capacity or ferry_stock"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 235,
+    "ach.fuel-scored-auto-leader": 110,
+    "ach.fuel-scored-not-auto-leader": 102
+   }
+  },
+  {
+   "role": "turret-trench",
+   "context": "regional-peers",
+   "seed": 3,
+   "set": null,
+   "elapsedS": 67.0,
+   "blue": 261.0,
+   "red": 186.0,
+   "margin": 75.0,
+   "scoreComplete": true,
+   "undecided": 687,
+   "violations": 0,
+   "b1": {
+    "captured": 194,
+    "shots": 176,
+    "latchedAtS": 156.6,
+    "deliverZones": {
+     "alliance-zone": 182,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 27.0,
+     "acquireS": 2.7,
+     "travelLoadedS": 102.0,
+     "windowWaitS": 0.0,
+     "deliverS": 18.2,
+     "endgameS": 9.9,
+     "avgSecPerDeliveredPiece": 0.91,
+     "bottleneckHint": "Loaded-return bound (102s): test low-clearance corridor envelope or shoot-on-the-move"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 226,
+    "ach.fuel-scored-auto-leader": 127,
+    "ach.fuel-scored-not-auto-leader": 94
+   }
+  },
+  {
+   "role": "turret-trench",
+   "context": "strong-defended",
+   "seed": 1,
+   "set": null,
+   "elapsedS": 69.4,
+   "blue": 285.0,
+   "red": 277.0,
+   "margin": 8.0,
+   "scoreComplete": true,
+   "undecided": 652,
+   "violations": 1,
+   "b1": {
+    "captured": 178,
+    "shots": 148,
+    "latchedAtS": 159.6,
+    "deliverZones": {
+     "alliance-zone": 156,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 19.2,
+     "acquireS": 3.3,
+     "travelLoadedS": 91.7,
+     "windowWaitS": 19.5,
+     "deliverS": 15.6,
+     "endgameS": 9.9,
+     "avgSecPerDeliveredPiece": 1.08,
+     "bottleneckHint": "Window-wait bound (20s sitting full): test larger capacity or ferry_stock"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 284,
+    "ach.fuel-scored-auto-leader": 121,
+    "ach.fuel-scored-not-auto-leader": 142
+   }
+  },
+  {
+   "role": "turret-trench",
+   "context": "strong-defended",
+   "seed": 2,
+   "set": null,
+   "elapsedS": 61.9,
+   "blue": 279.0,
+   "red": 231.0,
+   "margin": 48.0,
+   "scoreComplete": true,
+   "undecided": 652,
+   "violations": 1,
+   "b1": {
+    "captured": 194,
+    "shots": 174,
+    "latchedAtS": 158.1,
+    "deliverZones": {
+     "alliance-zone": 179,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 28.2,
+     "acquireS": 4.5,
+     "travelLoadedS": 98.7,
+     "windowWaitS": 0.0,
+     "deliverS": 17.9,
+     "endgameS": 9.9,
+     "avgSecPerDeliveredPiece": 0.91,
+     "bottleneckHint": "Loaded-return bound (99s): test low-clearance corridor envelope or shoot-on-the-move"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 262,
+    "ach.fuel-scored-auto-leader": 135,
+    "ach.fuel-scored-not-auto-leader": 98
+   }
+  },
+  {
+   "role": "turret-trench",
+   "context": "strong-defended",
+   "seed": 3,
+   "set": null,
+   "elapsedS": 59.4,
+   "blue": 270.0,
+   "red": 255.0,
+   "margin": 15.0,
+   "scoreComplete": true,
+   "undecided": 592,
+   "violations": 1,
+   "b1": {
+    "captured": 186,
+    "shots": 170,
+    "latchedAtS": 156.0,
+    "deliverZones": {
+     "alliance-zone": 177,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 24.6,
+     "acquireS": 4.7,
+     "travelLoadedS": 80.4,
+     "windowWaitS": 21.9,
+     "deliverS": 17.7,
+     "endgameS": 9.9,
+     "avgSecPerDeliveredPiece": 0.94,
+     "bottleneckHint": "Window-wait bound (22s sitting full): test larger capacity or ferry_stock"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 258,
+    "ach.fuel-scored-auto-leader": 111,
+    "ach.fuel-scored-not-auto-leader": 141
+   }
+  },
+  {
+   "role": "bump-hauler",
+   "context": "regional-peers",
+   "seed": 1,
+   "set": null,
+   "elapsedS": 74.9,
+   "blue": 284.0,
+   "red": 216.0,
+   "margin": 68.0,
+   "scoreComplete": true,
+   "undecided": 689,
+   "violations": 1,
+   "b1": {
+    "captured": 196,
+    "shots": 175,
+    "latchedAtS": 155.4,
+    "deliverZones": {
+     "alliance-zone": 186,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 26.4,
+     "acquireS": 2.7,
+     "travelLoadedS": 78.8,
+     "windowWaitS": 21.9,
+     "deliverS": 18.6,
+     "endgameS": 9.9,
+     "avgSecPerDeliveredPiece": 0.9,
+     "bottleneckHint": "Window-wait bound (22s sitting full): test larger capacity or ferry_stock"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 238,
+    "ach.fuel-scored-auto-leader": 141,
+    "ach.fuel-scored-not-auto-leader": 106
+   }
+  },
+  {
+   "role": "bump-hauler",
+   "context": "regional-peers",
+   "seed": 2,
+   "set": null,
+   "elapsedS": 66.4,
+   "blue": 262.0,
+   "red": 213.0,
+   "margin": 49.0,
+   "scoreComplete": true,
+   "undecided": 699,
+   "violations": 1,
+   "b1": {
+    "captured": 167,
+    "shots": 161,
+    "latchedAtS": 158.8,
+    "deliverZones": {
+     "alliance-zone": 174,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 27.3,
+     "acquireS": 2.4,
+     "travelLoadedS": 102.9,
+     "windowWaitS": 0.0,
+     "deliverS": 17.4,
+     "endgameS": 9.8,
+     "avgSecPerDeliveredPiece": 0.99,
+     "bottleneckHint": "Loaded-return bound (103s): test low-clearance corridor envelope or shoot-on-the-move"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 240,
+    "ach.fuel-scored-auto-leader": 124,
+    "ach.fuel-scored-not-auto-leader": 96
+   }
+  },
+  {
+   "role": "bump-hauler",
+   "context": "regional-peers",
+   "seed": 3,
+   "set": null,
+   "elapsedS": 69.9,
+   "blue": 251.0,
+   "red": 225.0,
+   "margin": 26.0,
+   "scoreComplete": true,
+   "undecided": 669,
+   "violations": 1,
+   "b1": {
+    "captured": 160,
+    "shots": 144,
+    "latchedAtS": 156.9,
+    "deliverZones": {
+     "alliance-zone": 153,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 25.5,
+     "acquireS": 4.2,
+     "travelLoadedS": 87.2,
+     "windowWaitS": 17.7,
+     "deliverS": 15.3,
+     "endgameS": 9.9,
+     "avgSecPerDeliveredPiece": 1.11,
+     "bottleneckHint": "Loaded-return bound (87s): test low-clearance corridor envelope or shoot-on-the-move"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 217,
+    "ach.fuel-scored-auto-leader": 138,
+    "ach.fuel-scored-not-auto-leader": 106
+   }
+  },
+  {
+   "role": "bump-hauler",
+   "context": "strong-defended",
+   "seed": 1,
+   "set": null,
+   "elapsedS": 56.6,
+   "blue": 241.0,
+   "red": 257.0,
+   "margin": -16.0,
+   "scoreComplete": true,
+   "undecided": 506,
+   "violations": 1,
+   "b1": {
+    "captured": 150,
+    "shots": 125,
+    "latchedAtS": 155.7,
+    "deliverZones": {
+     "alliance-zone": 132,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 23.1,
+     "acquireS": 2.4,
+     "travelLoadedS": 88.7,
+     "windowWaitS": 21.9,
+     "deliverS": 13.2,
+     "endgameS": 9.9,
+     "avgSecPerDeliveredPiece": 1.27,
+     "bottleneckHint": "Window-wait bound (22s sitting full): test larger capacity or ferry_stock"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 255,
+    "ach.fuel-scored-auto-leader": 99,
+    "ach.fuel-scored-not-auto-leader": 129
+   }
+  },
+  {
+   "role": "bump-hauler",
+   "context": "strong-defended",
+   "seed": 2,
+   "set": null,
+   "elapsedS": 58.5,
+   "blue": 282.0,
+   "red": 236.0,
+   "margin": 46.0,
+   "scoreComplete": true,
+   "undecided": 524,
+   "violations": 2,
+   "b1": {
+    "captured": 186,
+    "shots": 170,
+    "latchedAtS": 158.9,
+    "deliverZones": {
+     "alliance-zone": 180,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 36.0,
+     "acquireS": 5.7,
+     "travelLoadedS": 82.9,
+     "windowWaitS": 7.2,
+     "deliverS": 18.0,
+     "endgameS": 10.0,
+     "avgSecPerDeliveredPiece": 0.94,
+     "bottleneckHint": "Loaded-return bound (83s): test low-clearance corridor envelope or shoot-on-the-move"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 271,
+    "ach.fuel-scored-auto-leader": 122,
+    "ach.fuel-scored-not-auto-leader": 95
+   }
+  },
+  {
+   "role": "bump-hauler",
+   "context": "strong-defended",
+   "seed": 3,
+   "set": null,
+   "elapsedS": 58.2,
+   "blue": 295.0,
+   "red": 243.0,
+   "margin": 52.0,
+   "scoreComplete": true,
+   "undecided": 518,
+   "violations": 2,
+   "b1": {
+    "captured": 181,
+    "shots": 164,
+    "latchedAtS": 158.7,
+    "deliverZones": {
+     "alliance-zone": 177,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 24.5,
+     "acquireS": 4.5,
+     "travelLoadedS": 59.4,
+     "windowWaitS": 43.2,
+     "deliverS": 17.7,
+     "endgameS": 9.9,
+     "avgSecPerDeliveredPiece": 0.97,
+     "bottleneckHint": "Window-wait bound (43s sitting full): test larger capacity or ferry_stock"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 247,
+    "ach.fuel-scored-auto-leader": 134,
+    "ach.fuel-scored-not-auto-leader": 112
+   }
+  }
+ ]
+}

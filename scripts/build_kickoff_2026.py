@@ -33,6 +33,11 @@ FUEL_RADIUS_M = 0.075057  # dim.fuel-diameter 5.91 in nominal (manual 5.1, 5.10.
 FUEL_MASS_KG = 0.215  # ASSUMPTION, unverified: kernel answers give FUEL mass as not_stated; check the manual before relying on it
 
 
+def write_lf(path: Path, text: str) -> None:
+    """Write UTF-8 with LF line ends on every OS, so the sha256 pins match the committed bytes."""
+    path.write_bytes(text.encode("utf-8"))
+
+
 def sha256(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
@@ -55,7 +60,7 @@ def copy_game() -> dict:
                  "concept-rehearsal scenarios name a snapshot path and field directory, not a season key.",
         "files": files,
     }
-    (out / "provenance.json").write_text(json.dumps(prov, indent=2) + "\n", encoding="utf-8")
+    write_lf(out / "provenance.json", json.dumps(prov, indent=2) + "\n")
     return prov
 
 
@@ -208,7 +213,7 @@ def main() -> None:
     check_geometry()
     prov = copy_game()
     (KICKOFF / "field").mkdir(parents=True, exist_ok=True)
-    (KICKOFF / "field" / "corridor-graph.json").write_text(json.dumps(corridor_graph(), indent=1) + "\n", encoding="utf-8")
+    write_lf(KICKOFF / "field" / "corridor-graph.json", json.dumps(corridor_graph(), indent=1) + "\n")
     cast = "cast"
     starts = {  # robot starting line x = 4.2418; probe.jsonl starts B1..B3 at x 4.25-5.15, y -2, 0, 2
         "B1": ([4.75, -2.0], "BLUE", 1), "B2": ([4.75, 0.0], "BLUE", 2), "B3": ([4.75, 2.0], "BLUE", 3),
@@ -219,7 +224,7 @@ def main() -> None:
         robots.append({"id": rid, "alliance": alliance, "slot": slot,
                        "bot": f"{cast}/bots/regional-cycler.json", "behavior": f"{cast}/behaviors/hub-cycler.json",
                        "driver": "veteran", "startXY": xy})
-    (KICKOFF / "scenario.json").write_text(json.dumps(scenario(robots), indent=1) + "\n", encoding="utf-8")
+    write_lf(KICKOFF / "scenario.json", json.dumps(scenario(robots), indent=1) + "\n")
     # Context 2: the same field and BLUE peers against a stronger, defending RED alliance.
     hard = scenario([dict(r) for r in robots])
     hard["id"] = "rebuilt-2026-strong-defended"
@@ -229,7 +234,7 @@ def main() -> None:
             r["bot"], r["driver"] = f"{cast}/bots/champ-cycler.json", "elite"
         if r["id"] == "R3":
             r["behavior"] = f"{cast}/behaviors/corridor-warden.json"
-    (KICKOFF / "scenario-strong-defended.json").write_text(json.dumps(hard, indent=1) + "\n", encoding="utf-8")
+    write_lf(KICKOFF / "scenario-strong-defended.json", json.dumps(hard, indent=1) + "\n")
     print(json.dumps({"wrote": ["kickoff/game/2026", "kickoff/field/corridor-graph.json", "kickoff/scenario.json",
                                 "kickoff/scenario-strong-defended.json"],
                       "kernelRevision": prov["kernelRevision"], "stock": len(stock())}, indent=1))

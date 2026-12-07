@@ -1,0 +1,1702 @@
+{
+ "schema": "agent-frc-2026-poc/concept-evidence@1",
+ "kernelRevision": "dbf91e7e05d74f64ea184ec51bedd8c72eb46eae",
+ "plugin": "agent-frc 0.165.0 concept-rehearsal.mjs match (kinematic)",
+ "focal": "B1",
+ "pins": {
+  "kickoff/cast/bots/regional-cycler.json": "1bc2d85e6f66633bd9ac16f792798ca6656a72a49381b35064783ad4939847c2",
+  "kickoff/cast/behaviors/hub-cycler.json": "dbf19c0102268f28a971a19371bc17e348382c6351c9296fe270524999384067",
+  "kickoff/concepts/trench-drum.json": "4ae85f7afb3c37048d9a87d9b80bbb3134c7b73f943224b7402061a990fab922",
+  "kickoff/concepts/behaviors/cycler-no-climb.json": "dad377dff29234fcc8e23268827c8be42f1e9d9cf5cfdfc2d847d203a66f19f3",
+  "kickoff/concepts/turret-trench.json": "10fdbc3aece5c179f1196618e30d855255dac408fb35d0f744554ad0a532491f",
+  "kickoff/concepts/behaviors/cycler-climb.json": "422475cd960e26e049f301425cdf432f7a385c19565f7e0e7cf9b1072df89d12",
+  "kickoff/concepts/bump-hauler.json": "4aaa7c06aa3c0501c537dd5fd05cebd341877aad5e977019dedff9f0e5602261",
+  "kickoff/cast/behaviors/ferry-feeder.json": "4117d0bef798f9c6ddbd3d0b2a49ba13ee2f9a30657ec46a9a4440bfab689618",
+  "kickoff/cast/behaviors/corridor-warden.json": "b8547fe812b5a99aec281561d2376365437ee0ae5f537751dfcf0be25c8c9653",
+  "kickoff/scenario.json": "d37b951196e6e004454e078e2f93330251daaacdfd748779597e06dd56b59ede",
+  "kickoff/scenario-strong-defended.json": "76535600545c0b1ebaed2d57025a1d12ac7f540e5ba53fff93a92ea275e6be61"
+ },
+ "wallClockS": 375.4,
+ "rows": [
+  {
+   "role": "bump-hauler",
+   "context": "regional-peers",
+   "seed": 1,
+   "set": null,
+   "error": "  File \"C:\\Users\\ehart\\.claude\\plugins\\cache\\agent-frc-marketplace\\agent-frc\\0.165.0\\scripts\\concept_rehearsal.py\", line 310, in _load_scenario_and_run\n    policy = load_role_policy(pol_raw, native_areas=native_areas, capabilities=caps, base_dir=beh_path.parent)\n  File \"C:\\Users\\ehart\\.agent-frc\\game-runtime\\runtime-7XL6OE\\python\\Lib\\site-packages\\frc_design_kernel\\trials\\role_ai.py\", line 208, in load_role_policy\n    raise ValueError(f\"module '{mod}' requires unsupported capabilities: {', '.join(sorted(missing))}\")\nValueError: module 'endgame_climb' requires unsupported capabilities: climber\n"
+  },
+  {
+   "role": "bump-hauler",
+   "context": "regional-peers",
+   "seed": 2,
+   "set": null,
+   "error": "  File \"C:\\Users\\ehart\\.claude\\plugins\\cache\\agent-frc-marketplace\\agent-frc\\0.165.0\\scripts\\concept_rehearsal.py\", line 310, in _load_scenario_and_run\n    policy = load_role_policy(pol_raw, native_areas=native_areas, capabilities=caps, base_dir=beh_path.parent)\n  File \"C:\\Users\\ehart\\.agent-frc\\game-runtime\\runtime-7XL6OE\\python\\Lib\\site-packages\\frc_design_kernel\\trials\\role_ai.py\", line 208, in load_role_policy\n    raise ValueError(f\"module '{mod}' requires unsupported capabilities: {', '.join(sorted(missing))}\")\nValueError: module 'endgame_climb' requires unsupported capabilities: climber\n"
+  },
+  {
+   "role": "bump-hauler",
+   "context": "regional-peers",
+   "seed": 3,
+   "set": null,
+   "error": "  File \"C:\\Users\\ehart\\.claude\\plugins\\cache\\agent-frc-marketplace\\agent-frc\\0.165.0\\scripts\\concept_rehearsal.py\", line 310, in _load_scenario_and_run\n    policy = load_role_policy(pol_raw, native_areas=native_areas, capabilities=caps, base_dir=beh_path.parent)\n  File \"C:\\Users\\ehart\\.agent-frc\\game-runtime\\runtime-7XL6OE\\python\\Lib\\site-packages\\frc_design_kernel\\trials\\role_ai.py\", line 208, in load_role_policy\n    raise ValueError(f\"module '{mod}' requires unsupported capabilities: {', '.join(sorted(missing))}\")\nValueError: module 'endgame_climb' requires unsupported capabilities: climber\n"
+  },
+  {
+   "role": "bump-hauler",
+   "context": "regional-peers",
+   "seed": 4,
+   "set": null,
+   "error": "  File \"C:\\Users\\ehart\\.claude\\plugins\\cache\\agent-frc-marketplace\\agent-frc\\0.165.0\\scripts\\concept_rehearsal.py\", line 310, in _load_scenario_and_run\n    policy = load_role_policy(pol_raw, native_areas=native_areas, capabilities=caps, base_dir=beh_path.parent)\n  File \"C:\\Users\\ehart\\.agent-frc\\game-runtime\\runtime-7XL6OE\\python\\Lib\\site-packages\\frc_design_kernel\\trials\\role_ai.py\", line 208, in load_role_policy\n    raise ValueError(f\"module '{mod}' requires unsupported capabilities: {', '.join(sorted(missing))}\")\nValueError: module 'endgame_climb' requires unsupported capabilities: climber\n"
+  },
+  {
+   "role": "bump-hauler",
+   "context": "regional-peers",
+   "seed": 5,
+   "set": null,
+   "error": "  File \"C:\\Users\\ehart\\.claude\\plugins\\cache\\agent-frc-marketplace\\agent-frc\\0.165.0\\scripts\\concept_rehearsal.py\", line 310, in _load_scenario_and_run\n    policy = load_role_policy(pol_raw, native_areas=native_areas, capabilities=caps, base_dir=beh_path.parent)\n  File \"C:\\Users\\ehart\\.agent-frc\\game-runtime\\runtime-7XL6OE\\python\\Lib\\site-packages\\frc_design_kernel\\trials\\role_ai.py\", line 208, in load_role_policy\n    raise ValueError(f\"module '{mod}' requires unsupported capabilities: {', '.join(sorted(missing))}\")\nValueError: module 'endgame_climb' requires unsupported capabilities: climber\n"
+  },
+  {
+   "role": "bump-hauler",
+   "context": "regional-peers",
+   "seed": 6,
+   "set": null,
+   "error": "  File \"C:\\Users\\ehart\\.claude\\plugins\\cache\\agent-frc-marketplace\\agent-frc\\0.165.0\\scripts\\concept_rehearsal.py\", line 310, in _load_scenario_and_run\n    policy = load_role_policy(pol_raw, native_areas=native_areas, capabilities=caps, base_dir=beh_path.parent)\n  File \"C:\\Users\\ehart\\.agent-frc\\game-runtime\\runtime-7XL6OE\\python\\Lib\\site-packages\\frc_design_kernel\\trials\\role_ai.py\", line 208, in load_role_policy\n    raise ValueError(f\"module '{mod}' requires unsupported capabilities: {', '.join(sorted(missing))}\")\nValueError: module 'endgame_climb' requires unsupported capabilities: climber\n"
+  },
+  {
+   "role": "bump-hauler",
+   "context": "strong-defended",
+   "seed": 1,
+   "set": null,
+   "error": "  File \"C:\\Users\\ehart\\.claude\\plugins\\cache\\agent-frc-marketplace\\agent-frc\\0.165.0\\scripts\\concept_rehearsal.py\", line 310, in _load_scenario_and_run\n    policy = load_role_policy(pol_raw, native_areas=native_areas, capabilities=caps, base_dir=beh_path.parent)\n  File \"C:\\Users\\ehart\\.agent-frc\\game-runtime\\runtime-7XL6OE\\python\\Lib\\site-packages\\frc_design_kernel\\trials\\role_ai.py\", line 208, in load_role_policy\n    raise ValueError(f\"module '{mod}' requires unsupported capabilities: {', '.join(sorted(missing))}\")\nValueError: module 'endgame_climb' requires unsupported capabilities: climber\n"
+  },
+  {
+   "role": "bump-hauler",
+   "context": "strong-defended",
+   "seed": 2,
+   "set": null,
+   "error": "  File \"C:\\Users\\ehart\\.claude\\plugins\\cache\\agent-frc-marketplace\\agent-frc\\0.165.0\\scripts\\concept_rehearsal.py\", line 310, in _load_scenario_and_run\n    policy = load_role_policy(pol_raw, native_areas=native_areas, capabilities=caps, base_dir=beh_path.parent)\n  File \"C:\\Users\\ehart\\.agent-frc\\game-runtime\\runtime-7XL6OE\\python\\Lib\\site-packages\\frc_design_kernel\\trials\\role_ai.py\", line 208, in load_role_policy\n    raise ValueError(f\"module '{mod}' requires unsupported capabilities: {', '.join(sorted(missing))}\")\nValueError: module 'endgame_climb' requires unsupported capabilities: climber\n"
+  },
+  {
+   "role": "bump-hauler",
+   "context": "strong-defended",
+   "seed": 3,
+   "set": null,
+   "error": "  File \"C:\\Users\\ehart\\.claude\\plugins\\cache\\agent-frc-marketplace\\agent-frc\\0.165.0\\scripts\\concept_rehearsal.py\", line 310, in _load_scenario_and_run\n    policy = load_role_policy(pol_raw, native_areas=native_areas, capabilities=caps, base_dir=beh_path.parent)\n  File \"C:\\Users\\ehart\\.agent-frc\\game-runtime\\runtime-7XL6OE\\python\\Lib\\site-packages\\frc_design_kernel\\trials\\role_ai.py\", line 208, in load_role_policy\n    raise ValueError(f\"module '{mod}' requires unsupported capabilities: {', '.join(sorted(missing))}\")\nValueError: module 'endgame_climb' requires unsupported capabilities: climber\n"
+  },
+  {
+   "role": "bump-hauler",
+   "context": "strong-defended",
+   "seed": 4,
+   "set": null,
+   "error": "  File \"C:\\Users\\ehart\\.claude\\plugins\\cache\\agent-frc-marketplace\\agent-frc\\0.165.0\\scripts\\concept_rehearsal.py\", line 310, in _load_scenario_and_run\n    policy = load_role_policy(pol_raw, native_areas=native_areas, capabilities=caps, base_dir=beh_path.parent)\n  File \"C:\\Users\\ehart\\.agent-frc\\game-runtime\\runtime-7XL6OE\\python\\Lib\\site-packages\\frc_design_kernel\\trials\\role_ai.py\", line 208, in load_role_policy\n    raise ValueError(f\"module '{mod}' requires unsupported capabilities: {', '.join(sorted(missing))}\")\nValueError: module 'endgame_climb' requires unsupported capabilities: climber\n"
+  },
+  {
+   "role": "bump-hauler",
+   "context": "strong-defended",
+   "seed": 5,
+   "set": null,
+   "error": "  File \"C:\\Users\\ehart\\.claude\\plugins\\cache\\agent-frc-marketplace\\agent-frc\\0.165.0\\scripts\\concept_rehearsal.py\", line 310, in _load_scenario_and_run\n    policy = load_role_policy(pol_raw, native_areas=native_areas, capabilities=caps, base_dir=beh_path.parent)\n  File \"C:\\Users\\ehart\\.agent-frc\\game-runtime\\runtime-7XL6OE\\python\\Lib\\site-packages\\frc_design_kernel\\trials\\role_ai.py\", line 208, in load_role_policy\n    raise ValueError(f\"module '{mod}' requires unsupported capabilities: {', '.join(sorted(missing))}\")\nValueError: module 'endgame_climb' requires unsupported capabilities: climber\n"
+  },
+  {
+   "role": "bump-hauler",
+   "context": "strong-defended",
+   "seed": 6,
+   "set": null,
+   "error": "  File \"C:\\Users\\ehart\\.claude\\plugins\\cache\\agent-frc-marketplace\\agent-frc\\0.165.0\\scripts\\concept_rehearsal.py\", line 310, in _load_scenario_and_run\n    policy = load_role_policy(pol_raw, native_areas=native_areas, capabilities=caps, base_dir=beh_path.parent)\n  File \"C:\\Users\\ehart\\.agent-frc\\game-runtime\\runtime-7XL6OE\\python\\Lib\\site-packages\\frc_design_kernel\\trials\\role_ai.py\", line 208, in load_role_policy\n    raise ValueError(f\"module '{mod}' requires unsupported capabilities: {', '.join(sorted(missing))}\")\nValueError: module 'endgame_climb' requires unsupported capabilities: climber\n"
+  },
+  {
+   "role": "role-ferry",
+   "context": "regional-peers",
+   "seed": 1,
+   "set": null,
+   "elapsedS": 59.2,
+   "blue": 150.0,
+   "red": 180.0,
+   "margin": -30.0,
+   "scoreComplete": true,
+   "undecided": 645,
+   "violations": 0,
+   "b1": {
+    "captured": 282,
+    "shots": 0,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 0,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 17.4,
+     "acquireS": 32.7,
+     "travelLoadedS": 16.5,
+     "windowWaitS": 0.0,
+     "deliverS": 84.5,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 0.54,
+     "bottleneckHint": "Driver hesitation loss (9 mode-switch stalls): simplify behavior stack or increase arbiter commitment_s"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 163,
+    "ach.fuel-scored-auto-leader": 87,
+    "ach.fuel-scored-not-auto-leader": 80
+   }
+  },
+  {
+   "role": "role-ferry",
+   "context": "regional-peers",
+   "seed": 2,
+   "set": null,
+   "elapsedS": 64.6,
+   "blue": 174.0,
+   "red": 188.0,
+   "margin": -14.0,
+   "scoreComplete": true,
+   "undecided": 671,
+   "violations": 0,
+   "b1": {
+    "captured": 285,
+    "shots": 0,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 0,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 18.0,
+     "acquireS": 33.6,
+     "travelLoadedS": 15.6,
+     "windowWaitS": 0.0,
+     "deliverS": 85.4,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 0.54,
+     "bottleneckHint": "Driver hesitation loss (7 mode-switch stalls): simplify behavior stack or increase arbiter commitment_s"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 192,
+    "ach.fuel-scored-auto-leader": 76,
+    "ach.fuel-scored-not-auto-leader": 94
+   }
+  },
+  {
+   "role": "role-ferry",
+   "context": "regional-peers",
+   "seed": 3,
+   "set": null,
+   "elapsedS": 60.3,
+   "blue": 158.0,
+   "red": 192.0,
+   "margin": -34.0,
+   "scoreComplete": true,
+   "undecided": 693,
+   "violations": 0,
+   "b1": {
+    "captured": 259,
+    "shots": 0,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 0,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 23.7,
+     "acquireS": 25.1,
+     "travelLoadedS": 24.0,
+     "windowWaitS": 0.0,
+     "deliverS": 77.7,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 0.58,
+     "bottleneckHint": "Driver hesitation loss (10 mode-switch stalls): simplify behavior stack or increase arbiter commitment_s"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 187,
+    "ach.fuel-scored-auto-leader": 85,
+    "ach.fuel-scored-not-auto-leader": 78
+   }
+  },
+  {
+   "role": "role-ferry",
+   "context": "regional-peers",
+   "seed": 4,
+   "set": null,
+   "elapsedS": 58.7,
+   "blue": 156.0,
+   "red": 178.0,
+   "margin": -22.0,
+   "scoreComplete": true,
+   "undecided": 679,
+   "violations": 0,
+   "b1": {
+    "captured": 331,
+    "shots": 0,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 0,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 9.6,
+     "acquireS": 30.9,
+     "travelLoadedS": 11.7,
+     "windowWaitS": 0.0,
+     "deliverS": 99.3,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 0.46,
+     "bottleneckHint": "Driver hesitation loss (8 mode-switch stalls): simplify behavior stack or increase arbiter commitment_s"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 174,
+    "ach.fuel-scored-auto-leader": 85,
+    "ach.fuel-scored-not-auto-leader": 75
+   }
+  },
+  {
+   "role": "role-ferry",
+   "context": "regional-peers",
+   "seed": 5,
+   "set": null,
+   "elapsedS": 59.7,
+   "blue": 166.0,
+   "red": 176.0,
+   "margin": -10.0,
+   "scoreComplete": true,
+   "undecided": 697,
+   "violations": 0,
+   "b1": {
+    "captured": 281,
+    "shots": 0,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 0,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 17.7,
+     "acquireS": 38.7,
+     "travelLoadedS": 15.3,
+     "windowWaitS": 0.0,
+     "deliverS": 83.3,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 0.56,
+     "bottleneckHint": "Driver hesitation loss (8 mode-switch stalls): simplify behavior stack or increase arbiter commitment_s"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 176,
+    "ach.fuel-scored-auto-leader": 84,
+    "ach.fuel-scored-not-auto-leader": 82
+   }
+  },
+  {
+   "role": "role-ferry",
+   "context": "regional-peers",
+   "seed": 6,
+   "set": null,
+   "elapsedS": 58.8,
+   "blue": 148.0,
+   "red": 179.0,
+   "margin": -31.0,
+   "scoreComplete": true,
+   "undecided": 669,
+   "violations": 0,
+   "b1": {
+    "captured": 264,
+    "shots": 0,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 0,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 8.4,
+     "acquireS": 53.4,
+     "travelLoadedS": 9.6,
+     "windowWaitS": 0.0,
+     "deliverS": 79.2,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 0.57,
+     "bottleneckHint": "Driver hesitation loss (11 mode-switch stalls): simplify behavior stack or increase arbiter commitment_s"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 165,
+    "ach.fuel-scored-auto-leader": 87,
+    "ach.fuel-scored-not-auto-leader": 75
+   }
+  },
+  {
+   "role": "role-ferry",
+   "context": "strong-defended",
+   "seed": 1,
+   "set": null,
+   "elapsedS": 50.0,
+   "blue": 143.0,
+   "red": 234.0,
+   "margin": -91.0,
+   "scoreComplete": true,
+   "undecided": 452,
+   "violations": 1,
+   "b1": {
+    "captured": 226,
+    "shots": 0,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 0,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 11.4,
+     "acquireS": 58.1,
+     "travelLoadedS": 11.1,
+     "windowWaitS": 0.0,
+     "deliverS": 67.8,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 0.66,
+     "bottleneckHint": "Driver hesitation loss (13 mode-switch stalls): simplify behavior stack or increase arbiter commitment_s"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 198,
+    "ach.fuel-scored-auto-leader": 100,
+    "ach.fuel-scored-not-auto-leader": 64
+   }
+  },
+  {
+   "role": "role-ferry",
+   "context": "strong-defended",
+   "seed": 2,
+   "set": null,
+   "elapsedS": 58.4,
+   "blue": 201.0,
+   "red": 211.0,
+   "margin": -10.0,
+   "scoreComplete": true,
+   "undecided": 552,
+   "violations": 1,
+   "b1": {
+    "captured": 286,
+    "shots": 0,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 0,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 15.9,
+     "acquireS": 36.2,
+     "travelLoadedS": 16.2,
+     "windowWaitS": 0.0,
+     "deliverS": 85.8,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 0.54,
+     "bottleneckHint": "Driver hesitation loss (7 mode-switch stalls): simplify behavior stack or increase arbiter commitment_s"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 206,
+    "ach.fuel-scored-auto-leader": 99,
+    "ach.fuel-scored-not-auto-leader": 92
+   }
+  },
+  {
+   "role": "role-ferry",
+   "context": "strong-defended",
+   "seed": 3,
+   "set": null,
+   "elapsedS": 55.2,
+   "blue": 195.0,
+   "red": 237.0,
+   "margin": -42.0,
+   "scoreComplete": true,
+   "undecided": 468,
+   "violations": 1,
+   "b1": {
+    "captured": 243,
+    "shots": 0,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 0,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 5.4,
+     "acquireS": 61.5,
+     "travelLoadedS": 4.8,
+     "windowWaitS": 0.0,
+     "deliverS": 72.8,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 0.59,
+     "bottleneckHint": "Driver hesitation loss (19 mode-switch stalls): simplify behavior stack or increase arbiter commitment_s"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 189,
+    "ach.fuel-scored-auto-leader": 125,
+    "ach.fuel-scored-not-auto-leader": 103
+   }
+  },
+  {
+   "role": "role-ferry",
+   "context": "strong-defended",
+   "seed": 4,
+   "set": null,
+   "elapsedS": 56.0,
+   "blue": 158.0,
+   "red": 300.0,
+   "margin": -142.0,
+   "scoreComplete": true,
+   "undecided": 580,
+   "violations": 1,
+   "b1": {
+    "captured": 296,
+    "shots": 0,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 0,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 11.1,
+     "acquireS": 36.6,
+     "travelLoadedS": 13.8,
+     "windowWaitS": 0.0,
+     "deliverS": 88.8,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 0.51,
+     "bottleneckHint": "Driver hesitation loss (11 mode-switch stalls): simplify behavior stack or increase arbiter commitment_s"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 211,
+    "ach.fuel-scored-auto-leader": 163,
+    "ach.fuel-scored-not-auto-leader": 69
+   }
+  },
+  {
+   "role": "role-ferry",
+   "context": "strong-defended",
+   "seed": 5,
+   "set": null,
+   "elapsedS": 59.0,
+   "blue": 202.0,
+   "red": 224.0,
+   "margin": -22.0,
+   "scoreComplete": true,
+   "undecided": 542,
+   "violations": 1,
+   "b1": {
+    "captured": 291,
+    "shots": 0,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 0,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 16.2,
+     "acquireS": 33.9,
+     "travelLoadedS": 14.4,
+     "windowWaitS": 0.0,
+     "deliverS": 87.2,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 0.52,
+     "bottleneckHint": "Driver hesitation loss (8 mode-switch stalls): simplify behavior stack or increase arbiter commitment_s"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 207,
+    "ach.fuel-scored-auto-leader": 110,
+    "ach.fuel-scored-not-auto-leader": 94
+   }
+  },
+  {
+   "role": "role-ferry",
+   "context": "strong-defended",
+   "seed": 6,
+   "set": null,
+   "elapsedS": 54.9,
+   "blue": 174.0,
+   "red": 211.0,
+   "margin": -37.0,
+   "scoreComplete": true,
+   "undecided": 556,
+   "violations": 1,
+   "b1": {
+    "captured": 290,
+    "shots": 0,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 0,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 9.9,
+     "acquireS": 45.6,
+     "travelLoadedS": 8.7,
+     "windowWaitS": 0.0,
+     "deliverS": 87.0,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 0.52,
+     "bottleneckHint": "Driver hesitation loss (10 mode-switch stalls): simplify behavior stack or increase arbiter commitment_s"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 188,
+    "ach.fuel-scored-auto-leader": 98,
+    "ach.fuel-scored-not-auto-leader": 84
+   }
+  },
+  {
+   "role": "role-defender",
+   "context": "regional-peers",
+   "seed": 1,
+   "set": null,
+   "elapsedS": 65.8,
+   "blue": 200.0,
+   "red": 209.0,
+   "margin": -9.0,
+   "scoreComplete": true,
+   "undecided": 572,
+   "violations": 1,
+   "b1": {
+    "captured": 0,
+    "shots": 0,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 0,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 0.0,
+     "acquireS": 0.0,
+     "travelLoadedS": 0.0,
+     "windowWaitS": 0.0,
+     "deliverS": 0.0,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": null,
+     "bottleneckHint": "Choke-point denial (1598 corridor blocks): test alternate passage envelope, ferrying over traffic, or ranged output"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 194,
+    "ach.fuel-scored-auto-leader": 94,
+    "ach.fuel-scored-not-auto-leader": 106
+   }
+  },
+  {
+   "role": "role-defender",
+   "context": "regional-peers",
+   "seed": 2,
+   "set": null,
+   "elapsedS": 65.2,
+   "blue": 192.0,
+   "red": 216.0,
+   "margin": -24.0,
+   "scoreComplete": true,
+   "undecided": 578,
+   "violations": 1,
+   "b1": {
+    "captured": 0,
+    "shots": 0,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 0,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 0.0,
+     "acquireS": 0.0,
+     "travelLoadedS": 0.0,
+     "windowWaitS": 0.0,
+     "deliverS": 0.0,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": null,
+     "bottleneckHint": "Choke-point denial (1598 corridor blocks): test alternate passage envelope, ferrying over traffic, or ranged output"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 203,
+    "ach.fuel-scored-auto-leader": 97,
+    "ach.fuel-scored-not-auto-leader": 93
+   }
+  },
+  {
+   "role": "role-defender",
+   "context": "regional-peers",
+   "seed": 3,
+   "set": null,
+   "elapsedS": 68.2,
+   "blue": 207.0,
+   "red": 227.0,
+   "margin": -20.0,
+   "scoreComplete": true,
+   "undecided": 624,
+   "violations": 1,
+   "b1": {
+    "captured": 0,
+    "shots": 0,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 0,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 0.0,
+     "acquireS": 0.0,
+     "travelLoadedS": 0.0,
+     "windowWaitS": 0.0,
+     "deliverS": 0.0,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": null,
+     "bottleneckHint": "Choke-point denial (1598 corridor blocks): test alternate passage envelope, ferrying over traffic, or ranged output"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 216,
+    "ach.fuel-scored-auto-leader": 92,
+    "ach.fuel-scored-not-auto-leader": 111
+   }
+  },
+  {
+   "role": "role-defender",
+   "context": "regional-peers",
+   "seed": 4,
+   "set": null,
+   "elapsedS": 66.7,
+   "blue": 206.0,
+   "red": 216.0,
+   "margin": -10.0,
+   "scoreComplete": true,
+   "undecided": 690,
+   "violations": 1,
+   "b1": {
+    "captured": 0,
+    "shots": 0,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 0,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 0.0,
+     "acquireS": 0.0,
+     "travelLoadedS": 0.0,
+     "windowWaitS": 0.0,
+     "deliverS": 0.0,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": null,
+     "bottleneckHint": "Choke-point denial (1598 corridor blocks): test alternate passage envelope, ferrying over traffic, or ranged output"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 212,
+    "ach.fuel-scored-auto-leader": 95,
+    "ach.fuel-scored-not-auto-leader": 100
+   }
+  },
+  {
+   "role": "role-defender",
+   "context": "regional-peers",
+   "seed": 5,
+   "set": null,
+   "elapsedS": 66.4,
+   "blue": 206.0,
+   "red": 209.0,
+   "margin": -3.0,
+   "scoreComplete": true,
+   "undecided": 614,
+   "violations": 1,
+   "b1": {
+    "captured": 0,
+    "shots": 0,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 0,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 0.0,
+     "acquireS": 0.0,
+     "travelLoadedS": 0.0,
+     "windowWaitS": 0.0,
+     "deliverS": 0.0,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": null,
+     "bottleneckHint": "Choke-point denial (1598 corridor blocks): test alternate passage envelope, ferrying over traffic, or ranged output"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 215,
+    "ach.fuel-scored-auto-leader": 90,
+    "ach.fuel-scored-not-auto-leader": 95
+   }
+  },
+  {
+   "role": "role-defender",
+   "context": "regional-peers",
+   "seed": 6,
+   "set": null,
+   "elapsedS": 67.3,
+   "blue": 192.0,
+   "red": 232.0,
+   "margin": -40.0,
+   "scoreComplete": true,
+   "undecided": 664,
+   "violations": 1,
+   "b1": {
+    "captured": 0,
+    "shots": 0,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 0,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 0.0,
+     "acquireS": 0.0,
+     "travelLoadedS": 0.0,
+     "windowWaitS": 0.0,
+     "deliverS": 0.0,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": null,
+     "bottleneckHint": "Choke-point denial (1598 corridor blocks): test alternate passage envelope, ferrying over traffic, or ranged output"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 205,
+    "ach.fuel-scored-auto-leader": 108,
+    "ach.fuel-scored-not-auto-leader": 96
+   }
+  },
+  {
+   "role": "role-defender",
+   "context": "strong-defended",
+   "seed": 1,
+   "set": null,
+   "elapsedS": 53.7,
+   "blue": 179.0,
+   "red": 275.0,
+   "margin": -96.0,
+   "scoreComplete": true,
+   "undecided": 529,
+   "violations": 2,
+   "b1": {
+    "captured": 0,
+    "shots": 0,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 0,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 0.0,
+     "acquireS": 0.0,
+     "travelLoadedS": 0.0,
+     "windowWaitS": 0.0,
+     "deliverS": 0.0,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": null,
+     "bottleneckHint": "Choke-point denial (1598 corridor blocks): test alternate passage envelope, ferrying over traffic, or ranged output"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 196,
+    "ach.fuel-scored-auto-leader": 145,
+    "ach.fuel-scored-not-auto-leader": 83
+   }
+  },
+  {
+   "role": "role-defender",
+   "context": "strong-defended",
+   "seed": 2,
+   "set": null,
+   "elapsedS": 59.7,
+   "blue": 202.0,
+   "red": 329.0,
+   "margin": -127.0,
+   "scoreComplete": true,
+   "undecided": 579,
+   "violations": 2,
+   "b1": {
+    "captured": 0,
+    "shots": 0,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 0,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 0.0,
+     "acquireS": 0.0,
+     "travelLoadedS": 0.0,
+     "windowWaitS": 0.0,
+     "deliverS": 0.0,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": null,
+     "bottleneckHint": "Choke-point denial (1598 corridor blocks): test alternate passage envelope, ferrying over traffic, or ranged output"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 279,
+    "ach.fuel-scored-auto-leader": 139,
+    "ach.fuel-scored-not-auto-leader": 83
+   }
+  },
+  {
+   "role": "role-defender",
+   "context": "strong-defended",
+   "seed": 3,
+   "set": null,
+   "elapsedS": 62.4,
+   "blue": 222.0,
+   "red": 275.0,
+   "margin": -53.0,
+   "scoreComplete": true,
+   "undecided": 531,
+   "violations": 2,
+   "b1": {
+    "captured": 0,
+    "shots": 0,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 0,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 0.0,
+     "acquireS": 0.0,
+     "travelLoadedS": 0.0,
+     "windowWaitS": 0.0,
+     "deliverS": 0.0,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": null,
+     "bottleneckHint": "Choke-point denial (1598 corridor blocks): test alternate passage envelope, ferrying over traffic, or ranged output"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 234,
+    "ach.fuel-scored-auto-leader": 123,
+    "ach.fuel-scored-not-auto-leader": 110
+   }
+  },
+  {
+   "role": "role-defender",
+   "context": "strong-defended",
+   "seed": 4,
+   "set": null,
+   "elapsedS": 57.6,
+   "blue": 207.0,
+   "red": 267.0,
+   "margin": -60.0,
+   "scoreComplete": true,
+   "undecided": 527,
+   "violations": 2,
+   "b1": {
+    "captured": 0,
+    "shots": 0,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 0,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 0.0,
+     "acquireS": 0.0,
+     "travelLoadedS": 0.0,
+     "windowWaitS": 0.0,
+     "deliverS": 0.0,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": null,
+     "bottleneckHint": "Choke-point denial (1598 corridor blocks): test alternate passage envelope, ferrying over traffic, or ranged output"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 215,
+    "ach.fuel-scored-auto-leader": 123,
+    "ach.fuel-scored-not-auto-leader": 91
+   }
+  },
+  {
+   "role": "role-defender",
+   "context": "strong-defended",
+   "seed": 5,
+   "set": null,
+   "elapsedS": 52.4,
+   "blue": 210.0,
+   "red": 209.0,
+   "margin": 1.0,
+   "scoreComplete": true,
+   "undecided": 439,
+   "violations": 2,
+   "b1": {
+    "captured": 0,
+    "shots": 0,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 0,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 0.0,
+     "acquireS": 0.0,
+     "travelLoadedS": 0.0,
+     "windowWaitS": 0.0,
+     "deliverS": 0.0,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": null,
+     "bottleneckHint": "Choke-point denial (1598 corridor blocks): test alternate passage envelope, ferrying over traffic, or ranged output"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 184,
+    "ach.fuel-scored-auto-leader": 94,
+    "ach.fuel-scored-not-auto-leader": 96
+   }
+  },
+  {
+   "role": "role-defender",
+   "context": "strong-defended",
+   "seed": 6,
+   "set": null,
+   "elapsedS": 54.0,
+   "blue": 216.0,
+   "red": 254.0,
+   "margin": -38.0,
+   "scoreComplete": true,
+   "undecided": 477,
+   "violations": 2,
+   "b1": {
+    "captured": 0,
+    "shots": 0,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 0,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 0.0,
+     "acquireS": 0.0,
+     "travelLoadedS": 0.0,
+     "windowWaitS": 0.0,
+     "deliverS": 0.0,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": null,
+     "bottleneckHint": "Choke-point denial (1598 corridor blocks): test alternate passage envelope, ferrying over traffic, or ranged output"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 210,
+    "ach.fuel-scored-auto-leader": 119,
+    "ach.fuel-scored-not-auto-leader": 96
+   }
+  },
+  {
+   "role": "trench-drum",
+   "context": "regional-peers",
+   "seed": 4,
+   "set": null,
+   "elapsedS": 74.6,
+   "blue": 283.0,
+   "red": 188.0,
+   "margin": 95.0,
+   "scoreComplete": true,
+   "undecided": 763,
+   "violations": 0,
+   "b1": {
+    "captured": 164,
+    "shots": 164,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 170,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 18.3,
+     "acquireS": 2.7,
+     "travelLoadedS": 115.1,
+     "windowWaitS": 0.0,
+     "deliverS": 17.0,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 0.93,
+     "bottleneckHint": "Loaded-return bound (115s): test low-clearance corridor envelope or shoot-on-the-move"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 258,
+    "ach.fuel-scored-auto-leader": 128,
+    "ach.fuel-scored-not-auto-leader": 85
+   }
+  },
+  {
+   "role": "trench-drum",
+   "context": "regional-peers",
+   "seed": 5,
+   "set": null,
+   "elapsedS": 72.4,
+   "blue": 290.0,
+   "red": 196.0,
+   "margin": 94.0,
+   "scoreComplete": true,
+   "undecided": 701,
+   "violations": 0,
+   "b1": {
+    "captured": 200,
+    "shots": 182,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 191,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 27.3,
+     "acquireS": 3.9,
+     "travelLoadedS": 102.6,
+     "windowWaitS": 6.3,
+     "deliverS": 19.1,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 0.87,
+     "bottleneckHint": "Loaded-return bound (103s): test low-clearance corridor envelope or shoot-on-the-move"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 250,
+    "ach.fuel-scored-auto-leader": 136,
+    "ach.fuel-scored-not-auto-leader": 100
+   }
+  },
+  {
+   "role": "trench-drum",
+   "context": "regional-peers",
+   "seed": 6,
+   "set": null,
+   "elapsedS": 67.4,
+   "blue": 240.0,
+   "red": 210.0,
+   "margin": 30.0,
+   "scoreComplete": true,
+   "undecided": 695,
+   "violations": 0,
+   "b1": {
+    "captured": 160,
+    "shots": 133,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 141,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 24.8,
+     "acquireS": 3.3,
+     "travelLoadedS": 117.0,
+     "windowWaitS": 0.0,
+     "deliverS": 14.1,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 1.2,
+     "bottleneckHint": "Loaded-return bound (117s): test low-clearance corridor envelope or shoot-on-the-move"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 229,
+    "ach.fuel-scored-auto-leader": 102,
+    "ach.fuel-scored-not-auto-leader": 119
+   }
+  },
+  {
+   "role": "trench-drum",
+   "context": "strong-defended",
+   "seed": 4,
+   "set": null,
+   "elapsedS": 66.4,
+   "blue": 299.0,
+   "red": 217.0,
+   "margin": 82.0,
+   "scoreComplete": true,
+   "undecided": 554,
+   "violations": 1,
+   "b1": {
+    "captured": 190,
+    "shots": 178,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 189,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 29.4,
+     "acquireS": 3.8,
+     "travelLoadedS": 85.8,
+     "windowWaitS": 21.9,
+     "deliverS": 18.9,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 0.9,
+     "bottleneckHint": "Window-wait bound (22s sitting full): test larger capacity or ferry_stock"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 256,
+    "ach.fuel-scored-auto-leader": 134,
+    "ach.fuel-scored-not-auto-leader": 111
+   }
+  },
+  {
+   "role": "trench-drum",
+   "context": "strong-defended",
+   "seed": 5,
+   "set": null,
+   "elapsedS": 64.2,
+   "blue": 305.0,
+   "red": 242.0,
+   "margin": 63.0,
+   "scoreComplete": true,
+   "undecided": 558,
+   "violations": 1,
+   "b1": {
+    "captured": 203,
+    "shots": 203,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 216,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 27.3,
+     "acquireS": 3.6,
+     "travelLoadedS": 73.4,
+     "windowWaitS": 30.0,
+     "deliverS": 21.6,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 0.77,
+     "bottleneckHint": "Window-wait bound (30s sitting full): test larger capacity or ferry_stock"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 277,
+    "ach.fuel-scored-auto-leader": 116,
+    "ach.fuel-scored-not-auto-leader": 139
+   }
+  },
+  {
+   "role": "trench-drum",
+   "context": "strong-defended",
+   "seed": 6,
+   "set": null,
+   "elapsedS": 63.4,
+   "blue": 275.0,
+   "red": 243.0,
+   "margin": 32.0,
+   "scoreComplete": true,
+   "undecided": 520,
+   "violations": 1,
+   "b1": {
+    "captured": 161,
+    "shots": 142,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 151,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 29.3,
+     "acquireS": 3.3,
+     "travelLoadedS": 112.1,
+     "windowWaitS": 0.0,
+     "deliverS": 15.1,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 1.13,
+     "bottleneckHint": "Loaded-return bound (112s): test low-clearance corridor envelope or shoot-on-the-move"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 264,
+    "ach.fuel-scored-auto-leader": 121,
+    "ach.fuel-scored-not-auto-leader": 118
+   }
+  },
+  {
+   "role": "turret-trench",
+   "context": "regional-peers",
+   "seed": 4,
+   "set": null,
+   "elapsedS": 66.9,
+   "blue": 258.0,
+   "red": 182.0,
+   "margin": 76.0,
+   "scoreComplete": true,
+   "undecided": 651,
+   "violations": 0,
+   "b1": {
+    "captured": 147,
+    "shots": 144,
+    "latchedAtS": 159.3,
+    "deliverZones": {
+     "alliance-zone": 153,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 26.7,
+     "acquireS": 3.9,
+     "travelLoadedS": 103.4,
+     "windowWaitS": 0.0,
+     "deliverS": 15.3,
+     "endgameS": 9.9,
+     "avgSecPerDeliveredPiece": 1.11,
+     "bottleneckHint": "Loaded-return bound (103s): test low-clearance corridor envelope or shoot-on-the-move"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 218,
+    "ach.fuel-scored-auto-leader": 130,
+    "ach.fuel-scored-not-auto-leader": 92
+   }
+  },
+  {
+   "role": "turret-trench",
+   "context": "regional-peers",
+   "seed": 5,
+   "set": null,
+   "elapsedS": 67.3,
+   "blue": 238.0,
+   "red": 191.0,
+   "margin": 47.0,
+   "scoreComplete": true,
+   "undecided": 641,
+   "violations": 0,
+   "b1": {
+    "captured": 128,
+    "shots": 128,
+    "latchedAtS": 157.2,
+    "deliverZones": {
+     "alliance-zone": 135,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 22.2,
+     "acquireS": 3.3,
+     "travelLoadedS": 110.9,
+     "windowWaitS": 0.0,
+     "deliverS": 13.5,
+     "endgameS": 9.9,
+     "avgSecPerDeliveredPiece": 1.25,
+     "bottleneckHint": "Loaded-return bound (111s): test low-clearance corridor envelope or shoot-on-the-move"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 214,
+    "ach.fuel-scored-auto-leader": 106,
+    "ach.fuel-scored-not-auto-leader": 109
+   }
+  },
+  {
+   "role": "turret-trench",
+   "context": "regional-peers",
+   "seed": 6,
+   "set": null,
+   "elapsedS": 64.6,
+   "blue": 244.0,
+   "red": 183.0,
+   "margin": 61.0,
+   "scoreComplete": true,
+   "undecided": 695,
+   "violations": 0,
+   "b1": {
+    "captured": 130,
+    "shots": 117,
+    "latchedAtS": 156.8,
+    "deliverZones": {
+     "alliance-zone": 122,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 23.7,
+     "acquireS": 2.7,
+     "travelLoadedS": 89.3,
+     "windowWaitS": 21.9,
+     "deliverS": 12.2,
+     "endgameS": 10.0,
+     "avgSecPerDeliveredPiece": 1.37,
+     "bottleneckHint": "Window-wait bound (22s sitting full): test larger capacity or ferry_stock"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 227,
+    "ach.fuel-scored-auto-leader": 114,
+    "ach.fuel-scored-not-auto-leader": 86
+   }
+  },
+  {
+   "role": "turret-trench",
+   "context": "strong-defended",
+   "seed": 4,
+   "set": null,
+   "elapsedS": 63.2,
+   "blue": 271.0,
+   "red": 245.0,
+   "margin": 26.0,
+   "scoreComplete": true,
+   "undecided": 544,
+   "violations": 1,
+   "b1": {
+    "captured": 170,
+    "shots": 170,
+    "latchedAtS": 158.1,
+    "deliverZones": {
+     "alliance-zone": 180,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 29.1,
+     "acquireS": 2.4,
+     "travelLoadedS": 85.4,
+     "windowWaitS": 14.4,
+     "deliverS": 18.0,
+     "endgameS": 9.9,
+     "avgSecPerDeliveredPiece": 0.94,
+     "bottleneckHint": "Loaded-return bound (85s): test low-clearance corridor envelope or shoot-on-the-move"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 254,
+    "ach.fuel-scored-auto-leader": 123,
+    "ach.fuel-scored-not-auto-leader": 124
+   }
+  },
+  {
+   "role": "turret-trench",
+   "context": "strong-defended",
+   "seed": 5,
+   "set": null,
+   "elapsedS": 61.8,
+   "blue": 253.0,
+   "red": 213.0,
+   "margin": 40.0,
+   "scoreComplete": true,
+   "undecided": 528,
+   "violations": 1,
+   "b1": {
+    "captured": 149,
+    "shots": 133,
+    "latchedAtS": 159.0,
+    "deliverZones": {
+     "alliance-zone": 141,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 24.3,
+     "acquireS": 3.9,
+     "travelLoadedS": 85.7,
+     "windowWaitS": 21.3,
+     "deliverS": 14.1,
+     "endgameS": 9.9,
+     "avgSecPerDeliveredPiece": 1.2,
+     "bottleneckHint": "Window-wait bound (21s sitting full): test larger capacity or ferry_stock"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 250,
+    "ach.fuel-scored-auto-leader": 113,
+    "ach.fuel-scored-not-auto-leader": 88
+   }
+  },
+  {
+   "role": "turret-trench",
+   "context": "strong-defended",
+   "seed": 6,
+   "set": null,
+   "elapsedS": 64.6,
+   "blue": 278.0,
+   "red": 235.0,
+   "margin": 43.0,
+   "scoreComplete": true,
+   "undecided": 598,
+   "violations": 1,
+   "b1": {
+    "captured": 163,
+    "shots": 146,
+    "latchedAtS": 157.8,
+    "deliverZones": {
+     "alliance-zone": 153,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 25.8,
+     "acquireS": 3.6,
+     "travelLoadedS": 83.3,
+     "windowWaitS": 21.9,
+     "deliverS": 15.3,
+     "endgameS": 9.9,
+     "avgSecPerDeliveredPiece": 1.09,
+     "bottleneckHint": "Window-wait bound (22s sitting full): test larger capacity or ferry_stock"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 250,
+    "ach.fuel-scored-auto-leader": 120,
+    "ach.fuel-scored-not-auto-leader": 128
+   }
+  },
+  {
+   "role": "reference-cycler",
+   "context": "regional-peers",
+   "seed": 4,
+   "set": null,
+   "elapsedS": 62.4,
+   "blue": 178.0,
+   "red": 182.0,
+   "margin": -4.0,
+   "scoreComplete": true,
+   "undecided": 641,
+   "violations": 0,
+   "b1": {
+    "captured": 87,
+    "shots": 87,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 261,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 28.8,
+     "acquireS": 1.5,
+     "travelLoadedS": 78.2,
+     "windowWaitS": 21.9,
+     "deliverS": 26.1,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 1.8,
+     "bottleneckHint": "Window-wait bound (22s sitting full): test larger capacity or ferry_stock"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 183,
+    "ach.fuel-scored-auto-leader": 84,
+    "ach.fuel-scored-not-auto-leader": 93
+   }
+  },
+  {
+   "role": "reference-cycler",
+   "context": "regional-peers",
+   "seed": 5,
+   "set": null,
+   "elapsedS": 63.3,
+   "blue": 188.0,
+   "red": 188.0,
+   "margin": 0.0,
+   "scoreComplete": true,
+   "undecided": 643,
+   "violations": 0,
+   "b1": {
+    "captured": 99,
+    "shots": 90,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 270,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 25.8,
+     "acquireS": 2.4,
+     "travelLoadedS": 82.1,
+     "windowWaitS": 21.9,
+     "deliverS": 27.0,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 1.77,
+     "bottleneckHint": "Window-wait bound (22s sitting full): test larger capacity or ferry_stock"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 195,
+    "ach.fuel-scored-auto-leader": 82,
+    "ach.fuel-scored-not-auto-leader": 99
+   }
+  },
+  {
+   "role": "reference-cycler",
+   "context": "regional-peers",
+   "seed": 6,
+   "set": null,
+   "elapsedS": 62.1,
+   "blue": 209.0,
+   "red": 179.0,
+   "margin": 30.0,
+   "scoreComplete": true,
+   "undecided": 669,
+   "violations": 0,
+   "b1": {
+    "captured": 115,
+    "shots": 115,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 345,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 32.4,
+     "acquireS": 2.4,
+     "travelLoadedS": 60.3,
+     "windowWaitS": 28.5,
+     "deliverS": 34.5,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 1.37,
+     "bottleneckHint": "Window-wait bound (28s sitting full): test larger capacity or ferry_stock"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 192,
+    "ach.fuel-scored-auto-leader": 90,
+    "ach.fuel-scored-not-auto-leader": 106
+   }
+  },
+  {
+   "role": "reference-cycler",
+   "context": "strong-defended",
+   "seed": 4,
+   "set": null,
+   "elapsedS": 58.0,
+   "blue": 197.0,
+   "red": 230.0,
+   "margin": -33.0,
+   "scoreComplete": true,
+   "undecided": 512,
+   "violations": 1,
+   "b1": {
+    "captured": 93,
+    "shots": 93,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 278,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 27.6,
+     "acquireS": 1.8,
+     "travelLoadedS": 75.2,
+     "windowWaitS": 21.9,
+     "deliverS": 27.8,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 1.66,
+     "bottleneckHint": "Window-wait bound (22s sitting full): test larger capacity or ferry_stock"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 210,
+    "ach.fuel-scored-auto-leader": 108,
+    "ach.fuel-scored-not-auto-leader": 94
+   }
+  },
+  {
+   "role": "reference-cycler",
+   "context": "strong-defended",
+   "seed": 5,
+   "set": null,
+   "elapsedS": 66.7,
+   "blue": 207.0,
+   "red": 321.0,
+   "margin": -114.0,
+   "scoreComplete": true,
+   "undecided": 630,
+   "violations": 1,
+   "b1": {
+    "captured": 91,
+    "shots": 91,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 270,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 24.0,
+     "acquireS": 1.8,
+     "travelLoadedS": 63.2,
+     "windowWaitS": 43.8,
+     "deliverS": 27.0,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 1.76,
+     "bottleneckHint": "Window-wait bound (44s sitting full): test larger capacity or ferry_stock"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 273,
+    "ach.fuel-scored-auto-leader": 157,
+    "ach.fuel-scored-not-auto-leader": 83
+   }
+  },
+  {
+   "role": "reference-cycler",
+   "context": "strong-defended",
+   "seed": 6,
+   "set": null,
+   "elapsedS": 62.4,
+   "blue": 227.0,
+   "red": 238.0,
+   "margin": -11.0,
+   "scoreComplete": true,
+   "undecided": 510,
+   "violations": 1,
+   "b1": {
+    "captured": 102,
+    "shots": 102,
+    "latchedAtS": null,
+    "deliverZones": {
+     "alliance-zone": 306,
+     "outside": 0
+    },
+    "time": {
+     "travelEmptyS": 26.6,
+     "acquireS": 1.5,
+     "travelLoadedS": 79.3,
+     "windowWaitS": 16.8,
+     "deliverS": 30.6,
+     "endgameS": 0.0,
+     "avgSecPerDeliveredPiece": 1.52,
+     "bottleneckHint": "Loaded-return bound (79s): test low-clearance corridor envelope or shoot-on-the-move"
+    }
+   },
+   "credits": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 238,
+    "ach.fuel-scored-auto-leader": 101,
+    "ach.fuel-scored-not-auto-leader": 111
+   }
+  }
+ ]
+}
