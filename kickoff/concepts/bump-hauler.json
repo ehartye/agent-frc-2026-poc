@@ -1,0 +1,210 @@
+{
+  "schema": "frc-design-kernel/concept@1",
+  "id": "bump-hauler",
+  "name": "Bump hauler",
+  "basis": "Allocation C: tall net hopper at the validator maximum, fixed high-rate dumper, crosses the BUMPS only (too tall for the TRENCH), LEVEL 1 climb using the hopper lift. Gives up the trench routes for the largest load per trip. Modelled on the 2026 capacity archetype (7769, 6369, 1678 in the frc vault compendium).",
+  "body": {
+    "frameLength": {
+      "value": 27,
+      "unit": "in",
+      "label": "assumed",
+      "basis": "27 x 27 in square swerve frame: 108 in ROBOT PERIMETER inside the 110 in R104 limit (a first 28 x 28 in draft broke it)"
+    },
+    "frameWidth": {
+      "value": 27,
+      "unit": "in",
+      "label": "assumed",
+      "basis": "27 x 27 in square swerve frame: 108 in ROBOT PERIMETER inside the 110 in R104 limit (a first 28 x 28 in draft broke it)"
+    },
+    "bumper": {
+      "value": 3.25,
+      "unit": "in",
+      "label": "assumed",
+      "basis": "Backing plus pool-noodle padding plus cover; confirm against the bumper rules"
+    },
+    "stowedHeight": {
+      "value": 27,
+      "unit": "in",
+      "label": "assumed",
+      "basis": "Net hopper above the 22.25 in trench clearance: does NOT fit under the TRENCH"
+    },
+    "maxHeight": {
+      "value": 29.5,
+      "unit": "in",
+      "label": "assumed",
+      "basis": "Raised net; below the 30 in height limit used by the seeded cast (kernel limits.envelope 0.762 m)"
+    },
+    "maxReach": {
+      "value": 10,
+      "unit": "in",
+      "label": "assumed",
+      "basis": "Deployed over-bumper intake"
+    },
+    "groundClearance": {
+      "value": 0.4,
+      "unit": "in",
+      "label": "assumed",
+      "basis": "Swerve belly-pan clearance; bump crossing needs this checked in CAD"
+    }
+  },
+  "mass": {
+    "min": 86.25,
+    "max": 109.25,
+    "unit": "lb",
+    "label": "assumed",
+    "basis": "75-95% of the 115 lb robot limit (R103, kernel dbf91e7 limits.mass 52.16 kg); project mass budget premise"
+  },
+  "drive": {
+    "type": "swerve",
+    "topSpeed": {
+      "value": 4.4,
+      "unit": "m/s",
+      "label": "assumed",
+      "basis": "About 80% of a COTS swerve module free speed (MK4i/MK5n L2-L3 class); 2026 top robots ran SDS MK5n (254)"
+    },
+    "accel": {
+      "value": 4.5,
+      "unit": "m/s2",
+      "label": "assumed",
+      "basis": "Below wheel traction once current limits apply; same for every candidate"
+    },
+    "rotation": {
+      "value": 360,
+      "unit": "deg/s",
+      "label": "assumed",
+      "basis": "Typical tuned swerve rotation cap; same for every candidate"
+    }
+  },
+  "inputs": [
+    {
+      "id": "floor-intake",
+      "face": "front",
+      "pieces": [
+        "fuel"
+      ],
+      "width": {
+        "value": 25,
+        "unit": "in",
+        "label": "assumed",
+        "basis": "Full-width roller intake inside the bumpered front face; About 14 FUEL/s rack intake (7769); jostling helps feed a full hopper"
+      },
+      "extension": {
+        "value": 10,
+        "unit": "in",
+        "label": "assumed",
+        "basis": "Over-bumper deploy, as the 2026 four-bar and rack intakes (1768, 7769)"
+      },
+      "headingTolerance": {
+        "value": 45,
+        "unit": "deg",
+        "label": "assumed",
+        "basis": "Wide roller centers FUEL across most approach angles"
+      },
+      "acquireHeight": {
+        "min": 0,
+        "max": 6,
+        "unit": "in",
+        "label": "assumed",
+        "basis": "FUEL rests on the carpet; 5.91 in diameter"
+      },
+      "secondsPerPiece": {
+        "value": 0.07,
+        "unit": "s",
+        "label": "assumed",
+        "basis": "About 14 FUEL/s rack intake (7769); jostling helps feed a full hopper"
+      },
+      "requiresStop": false
+    }
+  ],
+  "storage": {
+    "capacity": {
+      "fuel": {
+        "value": 50,
+        "unit": "pieces",
+        "label": "assumed",
+        "basis": "Validator maximum (concept-bots.md storage.capacity 1-50); evidence is higher: 7769 almost 70 (50-60 in play), 6329 60-70"
+      }
+    },
+    "transferTime": {
+      "value": 0.1,
+      "unit": "s",
+      "label": "assumed",
+      "basis": "Powered floor lifts the last FUEL to the feeder (254, 6369)"
+    }
+  },
+  "outputs": [
+    {
+      "id": "dumper",
+      "face": "front",
+      "kind": "ranged",
+      "pieces": [
+        "fuel"
+      ],
+      "secondsPerPiece": {
+        "value": 0.04,
+        "unit": "s",
+        "label": "assumed",
+        "basis": "About 25 FUEL/s wide drum dump: 6329 drum about 23/s, 1768 about 28/s off-season (compendium)"
+      },
+      "requiresStop": true,
+      "successFraction": {
+        "value": 0.88,
+        "unit": "1",
+        "label": "assumed",
+        "basis": "Stationary aligned dump near the HUB"
+      },
+      "ranged": {
+        "releaseHeight": {
+          "value": 24,
+          "unit": "in",
+          "label": "assumed",
+          "basis": "Shooter exit height inside the stowed envelope"
+        },
+        "launchSpeed": {
+          "min": 4.5,
+          "max": 12,
+          "unit": "m/s",
+          "label": "assumed",
+          "basis": "Flywheel exit speed band for 1.5-4.5 m shots into the 72 in HUB opening (thing.hub-opening z 1.829 m); same band for every candidate. Note: the kinematic solver launches from stowed height + 0.05 m, not releaseHeight"
+        },
+        "elevation": {
+          "min": 45,
+          "max": 75,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "Adjustable hood band for 1.5-4.5 m shots"
+        },
+        "elevationSlew": {
+          "value": 90,
+          "unit": "deg/s",
+          "label": "assumed",
+          "basis": "Hood actuator rate"
+        },
+        "aimTolerance": {
+          "value": 4,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "HUB opening is a 1.22 m hexagon; small heading error still enters at 2-4 m"
+        }
+      }
+    }
+  ],
+  "concurrency": {
+    "intakeWhileScoring": false
+  },
+  "endgame": {
+    "climbTime": {
+      "value": 2.5,
+      "unit": "s",
+      "label": "assumed",
+      "basis": "Hopper lift doubles as the LEVEL 1 climber (1678)"
+    },
+    "reachHeight": {
+      "value": 0.75,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Lift reaches the LOW RUNG at 0.686 m"
+    },
+    "targetKey": "thing.rung-low"
+  }
+}

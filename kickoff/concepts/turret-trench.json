@@ -1,0 +1,223 @@
+{
+  "schema": "frc-design-kernel/concept@1",
+  "id": "turret-trench",
+  "name": "Turret trench",
+  "basis": "Allocation B: single-stream turret that fires while moving, smaller hopper, fits under the TRENCH, LEVEL 1 climb. Gives up peak throughput for continuous scoring, passing and defense resistance. Modelled on the 2026 turret archetype (2056, 125, 6800 Drizzle in the frc vault compendium). Moving fire is switched off in this rehearsal: the kinematic solver does not enforce G407 (launch only with BUMPERS in the ALLIANCE ZONE) and credited 387 deliver frames from the NEUTRAL ZONE. Firing while moving inside the ALLIANCE ZONE stays an open capability for Preliminary Design.",
+  "body": {
+    "frameLength": {
+      "value": 26,
+      "unit": "in",
+      "label": "assumed",
+      "basis": "Square-ish swerve frame 26 x 26 in"
+    },
+    "frameWidth": {
+      "value": 26,
+      "unit": "in",
+      "label": "assumed",
+      "basis": "Square-ish swerve frame 26 x 26 in"
+    },
+    "bumper": {
+      "value": 3.25,
+      "unit": "in",
+      "label": "assumed",
+      "basis": "Backing plus pool-noodle padding plus cover; confirm against the bumper rules"
+    },
+    "stowedHeight": {
+      "value": 21.75,
+      "unit": "in",
+      "label": "assumed",
+      "basis": "Fits under the TRENCH arm: zone.under-trench-arm clearance 0.565 m (22.25 in), kernel dbf91e7"
+    },
+    "maxHeight": {
+      "value": 21.75,
+      "unit": "in",
+      "label": "assumed",
+      "basis": "Turret and hood stay inside the trench height; Fits under the TRENCH arm: zone.under-trench-arm clearance 0.565 m (22.25 in), kernel dbf91e7"
+    },
+    "maxReach": {
+      "value": 10,
+      "unit": "in",
+      "label": "assumed",
+      "basis": "Deployed over-bumper intake"
+    },
+    "groundClearance": {
+      "value": 0.4,
+      "unit": "in",
+      "label": "assumed",
+      "basis": "Swerve belly-pan clearance; bump crossing needs this checked in CAD"
+    }
+  },
+  "mass": {
+    "min": 86.25,
+    "max": 109.25,
+    "unit": "lb",
+    "label": "assumed",
+    "basis": "75-95% of the 115 lb robot limit (R103, kernel dbf91e7 limits.mass 52.16 kg); project mass budget premise"
+  },
+  "drive": {
+    "type": "swerve",
+    "topSpeed": {
+      "value": 4.4,
+      "unit": "m/s",
+      "label": "assumed",
+      "basis": "About 80% of a COTS swerve module free speed (MK4i/MK5n L2-L3 class); 2026 top robots ran SDS MK5n (254)"
+    },
+    "accel": {
+      "value": 4.5,
+      "unit": "m/s2",
+      "label": "assumed",
+      "basis": "Below wheel traction once current limits apply; same for every candidate"
+    },
+    "rotation": {
+      "value": 360,
+      "unit": "deg/s",
+      "label": "assumed",
+      "basis": "Typical tuned swerve rotation cap; same for every candidate"
+    }
+  },
+  "inputs": [
+    {
+      "id": "floor-intake",
+      "face": "front",
+      "pieces": [
+        "fuel"
+      ],
+      "width": {
+        "value": 22,
+        "unit": "in",
+        "label": "assumed",
+        "basis": "Full-width roller intake inside the bumpered front face; About 11 FUEL/s intake feeding a singulator (2056)"
+      },
+      "extension": {
+        "value": 10,
+        "unit": "in",
+        "label": "assumed",
+        "basis": "Over-bumper deploy, as the 2026 four-bar and rack intakes (1768, 7769)"
+      },
+      "headingTolerance": {
+        "value": 45,
+        "unit": "deg",
+        "label": "assumed",
+        "basis": "Wide roller centers FUEL across most approach angles"
+      },
+      "acquireHeight": {
+        "min": 0,
+        "max": 6,
+        "unit": "in",
+        "label": "assumed",
+        "basis": "FUEL rests on the carpet; 5.91 in diameter"
+      },
+      "secondsPerPiece": {
+        "value": 0.09,
+        "unit": "s",
+        "label": "assumed",
+        "basis": "About 11 FUEL/s intake feeding a singulator (2056)"
+      },
+      "requiresStop": false
+    }
+  ],
+  "storage": {
+    "capacity": {
+      "fuel": {
+        "value": 30,
+        "unit": "pieces",
+        "label": "assumed",
+        "basis": "Hopper beside the turret ring; 2056 added storage to its turret robot; 6329 first robot about 35"
+      }
+    },
+    "transferTime": {
+      "value": 0.15,
+      "unit": "s",
+      "label": "assumed",
+      "basis": "Singulator into the turret"
+    }
+  },
+  "outputs": [
+    {
+      "id": "turret",
+      "face": "front",
+      "kind": "ranged",
+      "pieces": [
+        "fuel"
+      ],
+      "secondsPerPiece": {
+        "value": 0.083,
+        "unit": "s",
+        "label": "assumed",
+        "basis": "About 12 FUEL/s single stream: 2056 peaked near 14/s, 254 estimated 18/s for a turret, 6329 turret about 8/s (compendium)"
+      },
+      "requiresStop": false,
+      "successFraction": {
+        "value": 0.85,
+        "unit": "1",
+        "label": "assumed",
+        "basis": "Stationary turret shot"
+      },
+      "ranged": {
+        "releaseHeight": {
+          "value": 19,
+          "unit": "in",
+          "label": "assumed",
+          "basis": "Shooter exit height inside the stowed envelope"
+        },
+        "launchSpeed": {
+          "min": 4.5,
+          "max": 12,
+          "unit": "m/s",
+          "label": "assumed",
+          "basis": "Flywheel exit speed band for 1.5-4.5 m shots into the 72 in HUB opening (thing.hub-opening z 1.829 m); same band for every candidate. Note: the kinematic solver launches from stowed height + 0.05 m, not releaseHeight"
+        },
+        "elevation": {
+          "min": 45,
+          "max": 75,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "Adjustable hood band for 1.5-4.5 m shots"
+        },
+        "elevationSlew": {
+          "value": 90,
+          "unit": "deg/s",
+          "label": "assumed",
+          "basis": "Hood actuator rate"
+        },
+        "aimTolerance": {
+          "value": 4,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "HUB opening is a 1.22 m hexagon; small heading error still enters at 2-4 m"
+        },
+        "turret": {
+          "min": -170,
+          "max": 170,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "Near-full turret travel so the robot scores from anywhere in the alliance zone (2056)"
+        },
+        "turretSlew": {
+          "value": 360,
+          "unit": "deg/s",
+          "label": "assumed",
+          "basis": "Turret slew rate"
+        }
+      }
+    }
+  ],
+  "concurrency": {
+    "intakeWhileScoring": true
+  },
+  "endgame": {
+    "climbTime": {
+      "value": 3.0,
+      "unit": "s",
+      "label": "assumed",
+      "basis": "LEVEL 1 hook climb; 1678 calls its L1 very fast"
+    },
+    "reachHeight": {
+      "value": 0.75,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Hook reaches the LOW RUNG at 0.686 m (thing.rung-low-center)"
+    },
+    "targetKey": "thing.rung-low"
+  }
+}

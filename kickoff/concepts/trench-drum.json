@@ -1,0 +1,195 @@
+{
+  "schema": "frc-design-kernel/concept@1",
+  "id": "trench-drum",
+  "name": "Trench drum",
+  "basis": "Allocation A: fixed-angle multi-stream drum, mid hopper, fits under the TRENCH full, no climber. Gives up shooting on the move, a turret and the TOWER for the simplest high-throughput hub cycle. Modelled on the 2026 fixed-drum archetype (1768, 254, 9470, 2910 in the frc vault compendium).",
+  "body": {
+    "frameLength": {
+      "value": 27,
+      "unit": "in",
+      "label": "assumed",
+      "basis": "Square-ish swerve frame 27 x 27 in"
+    },
+    "frameWidth": {
+      "value": 27,
+      "unit": "in",
+      "label": "assumed",
+      "basis": "Square-ish swerve frame 27 x 27 in"
+    },
+    "bumper": {
+      "value": 3.25,
+      "unit": "in",
+      "label": "assumed",
+      "basis": "Backing plus pool-noodle padding plus cover; confirm against the bumper rules"
+    },
+    "stowedHeight": {
+      "value": 21.5,
+      "unit": "in",
+      "label": "assumed",
+      "basis": "Fits under the TRENCH arm: zone.under-trench-arm clearance 0.565 m (22.25 in), kernel dbf91e7"
+    },
+    "maxHeight": {
+      "value": 21.5,
+      "unit": "in",
+      "label": "assumed",
+      "basis": "Fixed hood: no deployable height above stowed; Fits under the TRENCH arm: zone.under-trench-arm clearance 0.565 m (22.25 in), kernel dbf91e7"
+    },
+    "maxReach": {
+      "value": 10,
+      "unit": "in",
+      "label": "assumed",
+      "basis": "Deployed over-bumper intake"
+    },
+    "groundClearance": {
+      "value": 0.4,
+      "unit": "in",
+      "label": "assumed",
+      "basis": "Swerve belly-pan clearance; bump crossing needs this checked in CAD"
+    }
+  },
+  "mass": {
+    "min": 86.25,
+    "max": 109.25,
+    "unit": "lb",
+    "label": "assumed",
+    "basis": "75-95% of the 115 lb robot limit (R103, kernel dbf91e7 limits.mass 52.16 kg); project mass budget premise"
+  },
+  "drive": {
+    "type": "swerve",
+    "topSpeed": {
+      "value": 4.4,
+      "unit": "m/s",
+      "label": "assumed",
+      "basis": "About 80% of a COTS swerve module free speed (MK4i/MK5n L2-L3 class); 2026 top robots ran SDS MK5n (254)"
+    },
+    "accel": {
+      "value": 4.5,
+      "unit": "m/s2",
+      "label": "assumed",
+      "basis": "Below wheel traction once current limits apply; same for every candidate"
+    },
+    "rotation": {
+      "value": 360,
+      "unit": "deg/s",
+      "label": "assumed",
+      "basis": "Typical tuned swerve rotation cap; same for every candidate"
+    }
+  },
+  "inputs": [
+    {
+      "id": "floor-intake",
+      "face": "front",
+      "pieces": [
+        "fuel"
+      ],
+      "width": {
+        "value": 24,
+        "unit": "in",
+        "label": "assumed",
+        "basis": "Full-width roller intake inside the bumpered front face; 12.5 FUEL/s full-width intake; 6800 takes four FUEL at once (compendium)"
+      },
+      "extension": {
+        "value": 10,
+        "unit": "in",
+        "label": "assumed",
+        "basis": "Over-bumper deploy, as the 2026 four-bar and rack intakes (1768, 7769)"
+      },
+      "headingTolerance": {
+        "value": 45,
+        "unit": "deg",
+        "label": "assumed",
+        "basis": "Wide roller centers FUEL across most approach angles"
+      },
+      "acquireHeight": {
+        "min": 0,
+        "max": 6,
+        "unit": "in",
+        "label": "assumed",
+        "basis": "FUEL rests on the carpet; 5.91 in diameter"
+      },
+      "secondsPerPiece": {
+        "value": 0.08,
+        "unit": "s",
+        "label": "assumed",
+        "basis": "12.5 FUEL/s full-width intake; 6800 takes four FUEL at once (compendium)"
+      },
+      "requiresStop": false
+    }
+  ],
+  "storage": {
+    "capacity": {
+      "fuel": {
+        "value": 40,
+        "unit": "pieces",
+        "label": "assumed",
+        "basis": "Trench-height hopper: below the 50-70 of tall net hoppers (7769, 6369) because the hopper must stay under 22.25 in"
+      }
+    },
+    "transferTime": {
+      "value": 0.1,
+      "unit": "s",
+      "label": "assumed",
+      "basis": "Powered roller floor to the drum (254, 1768)"
+    }
+  },
+  "outputs": [
+    {
+      "id": "drum",
+      "face": "front",
+      "kind": "ranged",
+      "pieces": [
+        "fuel"
+      ],
+      "secondsPerPiece": {
+        "value": 0.045,
+        "unit": "s",
+        "label": "assumed",
+        "basis": "About 22 FUEL/s multi-stream drum: 1768 23-26/s, 6329 drum about 23/s, 254 predicted 30-35/s (compendium)"
+      },
+      "requiresStop": true,
+      "successFraction": {
+        "value": 0.88,
+        "unit": "1",
+        "label": "assumed",
+        "basis": "Stationary aligned shot from a fixed spot; 254 aligned and shot stationary"
+      },
+      "ranged": {
+        "releaseHeight": {
+          "value": 18,
+          "unit": "in",
+          "label": "assumed",
+          "basis": "Shooter exit height inside the stowed envelope"
+        },
+        "launchSpeed": {
+          "min": 4.5,
+          "max": 12,
+          "unit": "m/s",
+          "label": "assumed",
+          "basis": "Flywheel exit speed band for 1.5-4.5 m shots into the 72 in HUB opening (thing.hub-opening z 1.829 m); same band for every candidate. Note: the kinematic solver launches from stowed height + 0.05 m, not releaseHeight"
+        },
+        "elevation": {
+          "min": 45,
+          "max": 75,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "Adjustable hood band for 1.5-4.5 m shots"
+        },
+        "elevationSlew": {
+          "value": 90,
+          "unit": "deg/s",
+          "label": "assumed",
+          "basis": "Hood actuator rate"
+        },
+        "aimTolerance": {
+          "value": 4,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "HUB opening is a 1.22 m hexagon; small heading error still enters at 2-4 m"
+        }
+      }
+    }
+  ],
+  "concurrency": {
+    "intakeWhileScoring": false
+  }
+}

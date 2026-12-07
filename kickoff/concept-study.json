@@ -1,0 +1,91 @@
+{
+  "schema": "agent-frc/concept-study@2",
+  "id": "rebuilt-2026-concepts-v1",
+  "side": "blue",
+  "mode": "kinematic",
+  "seeds": [
+    1
+  ],
+  "kernelRevision": "dbf91e7e05d74f64ea184ec51bedd8c72eb46eae",
+  "basis": "Provisional role: independent HUB scorer in slot B1 (see kickoff/strategy.md). Compare three allocations of intake, storage, shooter and climb on the full native field.",
+  "roles": [
+    {
+      "id": "trench-drum",
+      "basis": "Fixed multi-stream drum, trench-fit, no climber",
+      "concept": {
+        "file": "concepts/trench-drum.json",
+        "sha256": "f1e104ad88e04f52fd30277d2cc743c4ef4de015266a8823ec2b32c6e7200f34"
+      },
+      "behavior": {
+        "file": "concepts/behaviors/cycler-no-climb.json",
+        "sha256": "dad377dff29234fcc8e23268827c8be42f1e9d9cf5cfdfc2d847d203a66f19f3"
+      },
+      "limitEvidence": {
+        "path": "kickoff/limits/claims/trench-drum.coverage.json",
+        "sha256": "77cf42f56a69a032200f742cdc100369d5b370e5f2c53ee6d85d55bcf3703870"
+      },
+      "claims": {
+        "path": "kickoff/limits/claims/trench-drum.claims.json",
+        "sha256": "aa8007fc0496b1d7dea333424e8f5730dffe1ebf5d815e81f8f21b420082345a"
+      }
+    },
+    {
+      "id": "turret-trench",
+      "basis": "Turret firing while moving, trench-fit, LEVEL 1 climb",
+      "concept": {
+        "file": "concepts/turret-trench.json",
+        "sha256": "27fd845cc0b0aee5da8069669f0cb67cbb3c11112ce797b389b08eea28d8d76b"
+      },
+      "behavior": {
+        "file": "concepts/behaviors/cycler-climb.json",
+        "sha256": "422475cd960e26e049f301425cdf432f7a385c19565f7e0e7cf9b1072df89d12"
+      },
+      "limitEvidence": {
+        "path": "kickoff/limits/claims/turret-trench.coverage.json",
+        "sha256": "170f7444e3cbd23a44e8e13a1e13745821b2b05928e2644e898846ab6dbe0006"
+      },
+      "claims": {
+        "path": "kickoff/limits/claims/turret-trench.claims.json",
+        "sha256": "41275a060f5bef06f79fbf676ed6f72d243ae84794ea794f3bb188cfa747b7be"
+      }
+    },
+    {
+      "id": "bump-hauler",
+      "basis": "Maximum hopper, bump-only routes, LEVEL 1 climb",
+      "concept": {
+        "file": "concepts/bump-hauler.json",
+        "sha256": "e884523f10d54b1d08cde8ad442c6292aaf0ac8cd79d52fe6c3846f39d924681"
+      },
+      "behavior": {
+        "file": "concepts/behaviors/cycler-climb.json",
+        "sha256": "422475cd960e26e049f301425cdf432f7a385c19565f7e0e7cf9b1072df89d12"
+      },
+      "limitEvidence": {
+        "path": "kickoff/limits/claims/bump-hauler.coverage.json",
+        "sha256": "1e91fc21729893efe276f1a878ea5457e1956b924ee33fa31642dae8af50fef0"
+      },
+      "claims": {
+        "path": "kickoff/limits/claims/bump-hauler.claims.json",
+        "sha256": "f1554584b760cfaa79164454f2d38be1a3b28f7abb7516c4b223e7731cc58a6e"
+      }
+    }
+  ],
+  "contexts": [
+    {
+      "id": "regional-peers",
+      "scenario": "scenario.json",
+      "slot": 1,
+      "basis": "Two mid-pack partners against three mid-pack opponents; no defense."
+    },
+    {
+      "id": "strong-defended",
+      "scenario": "scenario-strong-defended.json",
+      "slot": 1,
+      "basis": "Same partners against two championship-class cyclers and a corridor-warden defender."
+    }
+  ],
+  "conceptSweeps": {
+    "defaults": false,
+    "axes": {}
+  }
+}
