@@ -19,90 +19,6 @@
  "wallClockS": 375.4,
  "rows": [
   {
-   "role": "bump-hauler",
-   "context": "regional-peers",
-   "seed": 1,
-   "set": null,
-   "error": "  File \"C:\\Users\\ehart\\.claude\\plugins\\cache\\agent-frc-marketplace\\agent-frc\\0.165.0\\scripts\\concept_rehearsal.py\", line 310, in _load_scenario_and_run\n    policy = load_role_policy(pol_raw, native_areas=native_areas, capabilities=caps, base_dir=beh_path.parent)\n  File \"C:\\Users\\ehart\\.agent-frc\\game-runtime\\runtime-7XL6OE\\python\\Lib\\site-packages\\frc_design_kernel\\trials\\role_ai.py\", line 208, in load_role_policy\n    raise ValueError(f\"module '{mod}' requires unsupported capabilities: {', '.join(sorted(missing))}\")\nValueError: module 'endgame_climb' requires unsupported capabilities: climber\n"
-  },
-  {
-   "role": "bump-hauler",
-   "context": "regional-peers",
-   "seed": 2,
-   "set": null,
-   "error": "  File \"C:\\Users\\ehart\\.claude\\plugins\\cache\\agent-frc-marketplace\\agent-frc\\0.165.0\\scripts\\concept_rehearsal.py\", line 310, in _load_scenario_and_run\n    policy = load_role_policy(pol_raw, native_areas=native_areas, capabilities=caps, base_dir=beh_path.parent)\n  File \"C:\\Users\\ehart\\.agent-frc\\game-runtime\\runtime-7XL6OE\\python\\Lib\\site-packages\\frc_design_kernel\\trials\\role_ai.py\", line 208, in load_role_policy\n    raise ValueError(f\"module '{mod}' requires unsupported capabilities: {', '.join(sorted(missing))}\")\nValueError: module 'endgame_climb' requires unsupported capabilities: climber\n"
-  },
-  {
-   "role": "bump-hauler",
-   "context": "regional-peers",
-   "seed": 3,
-   "set": null,
-   "error": "  File \"C:\\Users\\ehart\\.claude\\plugins\\cache\\agent-frc-marketplace\\agent-frc\\0.165.0\\scripts\\concept_rehearsal.py\", line 310, in _load_scenario_and_run\n    policy = load_role_policy(pol_raw, native_areas=native_areas, capabilities=caps, base_dir=beh_path.parent)\n  File \"C:\\Users\\ehart\\.agent-frc\\game-runtime\\runtime-7XL6OE\\python\\Lib\\site-packages\\frc_design_kernel\\trials\\role_ai.py\", line 208, in load_role_policy\n    raise ValueError(f\"module '{mod}' requires unsupported capabilities: {', '.join(sorted(missing))}\")\nValueError: module 'endgame_climb' requires unsupported capabilities: climber\n"
-  },
-  {
-   "role": "bump-hauler",
-   "context": "regional-peers",
-   "seed": 4,
-   "set": null,
-   "error": "  File \"C:\\Users\\ehart\\.claude\\plugins\\cache\\agent-frc-marketplace\\agent-frc\\0.165.0\\scripts\\concept_rehearsal.py\", line 310, in _load_scenario_and_run\n    policy = load_role_policy(pol_raw, native_areas=native_areas, capabilities=caps, base_dir=beh_path.parent)\n  File \"C:\\Users\\ehart\\.agent-frc\\game-runtime\\runtime-7XL6OE\\python\\Lib\\site-packages\\frc_design_kernel\\trials\\role_ai.py\", line 208, in load_role_policy\n    raise ValueError(f\"module '{mod}' requires unsupported capabilities: {', '.join(sorted(missing))}\")\nValueError: module 'endgame_climb' requires unsupported capabilities: climber\n"
-  },
-  {
-   "role": "bump-hauler",
-   "context": "regional-peers",
-   "seed": 5,
-   "set": null,
-   "error": "  File \"C:\\Users\\ehart\\.claude\\plugins\\cache\\agent-frc-marketplace\\agent-frc\\0.165.0\\scripts\\concept_rehearsal.py\", line 310, in _load_scenario_and_run\n    policy = load_role_policy(pol_raw, native_areas=native_areas, capabilities=caps, base_dir=beh_path.parent)\n  File \"C:\\Users\\ehart\\.agent-frc\\game-runtime\\runtime-7XL6OE\\python\\Lib\\site-packages\\frc_design_kernel\\trials\\role_ai.py\", line 208, in load_role_policy\n    raise ValueError(f\"module '{mod}' requires unsupported capabilities: {', '.join(sorted(missing))}\")\nValueError: module 'endgame_climb' requires unsupported capabilities: climber\n"
-  },
-  {
-   "role": "bump-hauler",
-   "context": "regional-peers",
-   "seed": 6,
-   "set": null,
-   "error": "  File \"C:\\Users\\ehart\\.claude\\plugins\\cache\\agent-frc-marketplace\\agent-frc\\0.165.0\\scripts\\concept_rehearsal.py\", line 310, in _load_scenario_and_run\n    policy = load_role_policy(pol_raw, native_areas=native_areas, capabilities=caps, base_dir=beh_path.parent)\n  File \"C:\\Users\\ehart\\.agent-frc\\game-runtime\\runtime-7XL6OE\\python\\Lib\\site-packages\\frc_design_kernel\\trials\\role_ai.py\", line 208, in load_role_policy\n    raise ValueError(f\"module '{mod}' requires unsupported capabilities: {', '.join(sorted(missing))}\")\nValueError: module 'endgame_climb' requires unsupported capabilities: climber\n"
-  },
-  {
-   "role": "bump-hauler",
-   "context": "strong-defended",
-   "seed": 1,
-   "set": null,
-   "error": "  File \"C:\\Users\\ehart\\.claude\\plugins\\cache\\agent-frc-marketplace\\agent-frc\\0.165.0\\scripts\\concept_rehearsal.py\", line 310, in _load_scenario_and_run\n    policy = load_role_policy(pol_raw, native_areas=native_areas, capabilities=caps, base_dir=beh_path.parent)\n  File \"C:\\Users\\ehart\\.agent-frc\\game-runtime\\runtime-7XL6OE\\python\\Lib\\site-packages\\frc_design_kernel\\trials\\role_ai.py\", line 208, in load_role_policy\n    raise ValueError(f\"module '{mod}' requires unsupported capabilities: {', '.join(sorted(missing))}\")\nValueError: module 'endgame_climb' requires unsupported capabilities: climber\n"
-  },
-  {
-   "role": "bump-hauler",
-   "context": "strong-defended",
-   "seed": 2,
-   "set": null,
-   "error": "  File \"C:\\Users\\ehart\\.claude\\plugins\\cache\\agent-frc-marketplace\\agent-frc\\0.165.0\\scripts\\concept_rehearsal.py\", line 310, in _load_scenario_and_run\n    policy = load_role_policy(pol_raw, native_areas=native_areas, capabilities=caps, base_dir=beh_path.parent)\n  File \"C:\\Users\\ehart\\.agent-frc\\game-runtime\\runtime-7XL6OE\\python\\Lib\\site-packages\\frc_design_kernel\\trials\\role_ai.py\", line 208, in load_role_policy\n    raise ValueError(f\"module '{mod}' requires unsupported capabilities: {', '.join(sorted(missing))}\")\nValueError: module 'endgame_climb' requires unsupported capabilities: climber\n"
-  },
-  {
-   "role": "bump-hauler",
-   "context": "strong-defended",
-   "seed": 3,
-   "set": null,
-   "error": "  File \"C:\\Users\\ehart\\.claude\\plugins\\cache\\agent-frc-marketplace\\agent-frc\\0.165.0\\scripts\\concept_rehearsal.py\", line 310, in _load_scenario_and_run\n    policy = load_role_policy(pol_raw, native_areas=native_areas, capabilities=caps, base_dir=beh_path.parent)\n  File \"C:\\Users\\ehart\\.agent-frc\\game-runtime\\runtime-7XL6OE\\python\\Lib\\site-packages\\frc_design_kernel\\trials\\role_ai.py\", line 208, in load_role_policy\n    raise ValueError(f\"module '{mod}' requires unsupported capabilities: {', '.join(sorted(missing))}\")\nValueError: module 'endgame_climb' requires unsupported capabilities: climber\n"
-  },
-  {
-   "role": "bump-hauler",
-   "context": "strong-defended",
-   "seed": 4,
-   "set": null,
-   "error": "  File \"C:\\Users\\ehart\\.claude\\plugins\\cache\\agent-frc-marketplace\\agent-frc\\0.165.0\\scripts\\concept_rehearsal.py\", line 310, in _load_scenario_and_run\n    policy = load_role_policy(pol_raw, native_areas=native_areas, capabilities=caps, base_dir=beh_path.parent)\n  File \"C:\\Users\\ehart\\.agent-frc\\game-runtime\\runtime-7XL6OE\\python\\Lib\\site-packages\\frc_design_kernel\\trials\\role_ai.py\", line 208, in load_role_policy\n    raise ValueError(f\"module '{mod}' requires unsupported capabilities: {', '.join(sorted(missing))}\")\nValueError: module 'endgame_climb' requires unsupported capabilities: climber\n"
-  },
-  {
-   "role": "bump-hauler",
-   "context": "strong-defended",
-   "seed": 5,
-   "set": null,
-   "error": "  File \"C:\\Users\\ehart\\.claude\\plugins\\cache\\agent-frc-marketplace\\agent-frc\\0.165.0\\scripts\\concept_rehearsal.py\", line 310, in _load_scenario_and_run\n    policy = load_role_policy(pol_raw, native_areas=native_areas, capabilities=caps, base_dir=beh_path.parent)\n  File \"C:\\Users\\ehart\\.agent-frc\\game-runtime\\runtime-7XL6OE\\python\\Lib\\site-packages\\frc_design_kernel\\trials\\role_ai.py\", line 208, in load_role_policy\n    raise ValueError(f\"module '{mod}' requires unsupported capabilities: {', '.join(sorted(missing))}\")\nValueError: module 'endgame_climb' requires unsupported capabilities: climber\n"
-  },
-  {
-   "role": "bump-hauler",
-   "context": "strong-defended",
-   "seed": 6,
-   "set": null,
-   "error": "  File \"C:\\Users\\ehart\\.claude\\plugins\\cache\\agent-frc-marketplace\\agent-frc\\0.165.0\\scripts\\concept_rehearsal.py\", line 310, in _load_scenario_and_run\n    policy = load_role_policy(pol_raw, native_areas=native_areas, capabilities=caps, base_dir=beh_path.parent)\n  File \"C:\\Users\\ehart\\.agent-frc\\game-runtime\\runtime-7XL6OE\\python\\Lib\\site-packages\\frc_design_kernel\\trials\\role_ai.py\", line 208, in load_role_policy\n    raise ValueError(f\"module '{mod}' requires unsupported capabilities: {', '.join(sorted(missing))}\")\nValueError: module 'endgame_climb' requires unsupported capabilities: climber\n"
-  },
-  {
    "role": "role-ferry",
    "context": "regional-peers",
    "seed": 1,
@@ -1698,5 +1614,6 @@
     "ach.fuel-scored-not-auto-leader": 111
    }
   }
- ]
+ ],
+ "note": "12 bump-hauler rows that failed (behavior still asked for endgame_climb after v2 removed the climber: 'module endgame_climb requires unsupported capabilities: climber') were removed; final-bump-hauler.json replays them."
 }
