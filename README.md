@@ -52,6 +52,6 @@ node <plugin>/scripts/concept-tournament.mjs kickoff/studies/ranking.json \
 ```
 
 `<runtime python>` is the `python` that `check-environment.mjs --task game-model` reports. A 2026
-full-field match takes about 130 s of solver time, and the studies in `kickoff/studies/` total about 110
-matches.
+full-field match takes about 130 s of solver time. The studies in `kickoff/studies/` played 192 matches,
+plus 25 in `meta:discover`.
 `python scripts/study_table.py kickoff/results/<study>.json` prints a study's ranking.
