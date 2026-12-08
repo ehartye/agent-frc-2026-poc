@@ -14,7 +14,7 @@
       "basis": "Fixed multi-stream drum, trench-fit, no climber",
       "concept": {
         "file": "concepts/trench-drum.json",
-        "sha256": "e0a7df0eb165e623b9c8539267e96acbb8d02ba61f80e372c2e29f13e3ab98fd"
+        "sha256": "c58a8174ff7f7ee9bfa10b263bdfd0f507b6b3d36913453e42c07d0cb6d78e16"
       },
       "behavior": {
         "file": "concepts/behaviors/cycler-no-climb.json",
@@ -26,7 +26,7 @@
       },
       "claims": {
         "path": "kickoff/limits/claims/trench-drum.claims.json",
-        "sha256": "2139731215d9480fa6edf5da3828896cca3719c81089096db34206d992e19060"
+        "sha256": "4388728be45cf881fe47fc59b3b93aafbcc3c131d60ba4f8a83254f6a62bb5bb"
       }
     },
     {
@@ -34,7 +34,7 @@
       "basis": "Turret firing while moving, trench-fit, LEVEL 1 climb",
       "concept": {
         "file": "concepts/turret-trench.json",
-        "sha256": "7db55b1a1d18e175ba8b28f2d2e2b368b3f9fc43dc3549430b27d97393372f13"
+        "sha256": "e1aa9209bc53ca29f1e1db9cd46aa0613e1842cd03a31d69fc0039c434267bc5"
       },
       "behavior": {
         "file": "concepts/behaviors/cycler-climb.json",
@@ -46,7 +46,7 @@
       },
       "claims": {
         "path": "kickoff/limits/claims/turret-trench.claims.json",
-        "sha256": "2eb2243381dde1434c81c0a25d70af6d5601198c9718dc598e30587b84ae99dd"
+        "sha256": "dd39cd270c5129a1f802cf061921aa3faf63425adf0940210cf52f4902ad97ac"
       }
     },
     {
@@ -82,6 +82,12 @@
       "scenario": "scenario-strong-defended.json",
       "slot": 1,
       "basis": "Same partners against two championship-class cyclers and a corridor-warden defender."
+    },
+    {
+      "id": "slow-bumps",
+      "scenario": "scenario-slow-bumps.json",
+      "slot": 1,
+      "basis": "Regional peers with loaded BUMP crossings at 30% speed."
     }
   ],
   "conceptSweeps": {

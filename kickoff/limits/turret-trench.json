@@ -1,10 +1,10 @@
 {
   "valid": true,
   "concept": "turret-trench",
-  "digest": "e34144a127419cd850455deb84d2608901f360b017a6677a25325a26d3e79035",
+  "digest": "7878ed5d1c72fa3e967bfb5e10783dfd571d968939c71b8cee3076987462df04",
   "labels": {
-    "required": 0,
-    "assumed": 31,
+    "required": 2,
+    "assumed": 27,
     "observed": 0
   },
   "limits": {
@@ -97,7 +97,7 @@
           "subject": "thing.robot",
           "measure": "HEIGHT",
           "value": [
-            "21.75",
+            "21",
             "in"
           ],
           "when": [],
@@ -295,9 +295,9 @@
               "status": "PASS",
               "margin": {
                 "q": "Length",
-                "si": 0.20955,
-                "num": 4191,
-                "den": 20000,
+                "si": 0.2286,
+                "num": 1143,
+                "den": 5000,
                 "base": "m",
                 "shown": "in"
               },
@@ -387,9 +387,9 @@
               "status": "PASS",
               "margin": {
                 "q": "Length",
-                "si": 0.20955,
-                "num": 4191,
-                "den": 20000,
+                "si": 0.2286,
+                "num": 1143,
+                "den": 5000,
                 "base": "m",
                 "shown": "in"
               },
@@ -404,9 +404,9 @@
               "status": "PASS",
               "margin": {
                 "q": "Length",
-                "si": 0.20955,
-                "num": 4191,
-                "den": 20000,
+                "si": 0.2286,
+                "num": 1143,
+                "den": 5000,
                 "base": "m",
                 "shown": "in"
               },

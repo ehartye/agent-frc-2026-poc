@@ -86,7 +86,7 @@ def mirror(p):
     return [-p[0], -p[1]]
 
 
-def corridor_graph() -> dict:
+def corridor_graph(bump_speed: float = 0.6) -> dict:
     # BLUE-half nodes; RED half is the point mirror. Heights from zone.under-trench-arm (0.565 m),
     # thing.bump band (0.165 m), widths from zone.under-trench-arm plan (1.279 m).
     blue = {
@@ -125,8 +125,8 @@ def corridor_graph() -> dict:
         ("tr-s-in", "tr-s-out", {"max_height_m": 0.565, "max_width_m": 1.279, "tag": "trench"}),
         ("az-n", "bp-n-in", {}), ("az-s", "bp-s-in", {}),
         # PREMISE: bump traversal as a 15 deg grade at 60% speed; the kernel gives the 0.165 m band, not a ramp model.
-        ("bp-n-in", "bp-n-out", {"grade_deg": 15.0, "speed_factor": 0.6, "tag": "bump"}),
-        ("bp-s-in", "bp-s-out", {"grade_deg": 15.0, "speed_factor": 0.6, "tag": "bump"}),
+        ("bp-n-in", "bp-n-out", {"grade_deg": 15.0, "speed_factor": bump_speed, "tag": "bump"}),
+        ("bp-s-in", "bp-s-out", {"grade_deg": 15.0, "speed_factor": bump_speed, "tag": "bump"}),
         ("tr-n-out", "nz-n", {}), ("tr-s-out", "nz-s", {}), ("bp-n-out", "nz-n", {}), ("bp-s-out", "nz-s", {}),
         ("bp-n-out", "nz-c", {}), ("bp-s-out", "nz-c", {}), ("nz-n", "nz-c", {}), ("nz-s", "nz-c", {}),
     ]
@@ -235,8 +235,19 @@ def main() -> None:
         if r["id"] == "R3":
             r["behavior"] = f"{cast}/behaviors/corridor-warden.json"
     write_lf(KICKOFF / "scenario-strong-defended.json", json.dumps(hard, indent=1) + "\n")
+    # Context 3: regional peers, but a loaded BUMP crossing at 30% speed. PREMISE: the kernel gives the
+    # 0.165 m bump band, not its traversal cost; 2910 went out under the TRENCH and back over the BUMP to
+    # preserve odometry (frc wiki compendium). This context tests whether fitting under the TRENCH pays.
+    graph_slow = corridor_graph(bump_speed=0.3)
+    graph_slow["basis"] += " Variant: loaded BUMP crossing at 30% speed."
+    write_lf(KICKOFF / "field" / "corridor-graph-slow-bumps.json", json.dumps(graph_slow, indent=1) + "\n")
+    slow = scenario([dict(r) for r in robots])
+    slow["id"] = "rebuilt-2026-regional-slow-bumps"
+    slow["title"] = "REBUILT 2026 regional match with slow BUMP crossings (kernel dbf91e7)"
+    slow["corridorGraph"] = "field/corridor-graph-slow-bumps.json"
+    write_lf(KICKOFF / "scenario-slow-bumps.json", json.dumps(slow, indent=1) + "\n")
     print(json.dumps({"wrote": ["kickoff/game/2026", "kickoff/field/corridor-graph.json", "kickoff/scenario.json",
-                                "kickoff/scenario-strong-defended.json"],
+                                "kickoff/scenario-strong-defended.json", "kickoff/scenario-slow-bumps.json"],
                       "kernelRevision": prov["kernelRevision"], "stock": len(stock())}, indent=1))
 
 

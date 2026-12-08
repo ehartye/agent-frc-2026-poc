@@ -23,16 +23,16 @@
       "basis": "Backing plus pool-noodle padding plus cover; confirm against the bumper rules"
     },
     "stowedHeight": {
-      "value": 21.5,
+      "value": 21,
       "unit": "in",
-      "label": "assumed",
-      "basis": "Fits under the TRENCH arm: zone.under-trench-arm clearance 0.565 m (22.25 in), kernel dbf91e7"
+      "label": "required",
+      "basis": "Fits under the TRENCH arm (zone.under-trench-arm 0.565 m = 22.25 in) with the route planner's 0.02 m margin: 21 in or lower. v1 at 21.5-21.75 in was refused every TRENCH edge (0.546 m + 0.02 m > 0.565 m) and never used the TRENCH in 30+ matches."
     },
     "maxHeight": {
-      "value": 21.5,
+      "value": 21,
       "unit": "in",
-      "label": "assumed",
-      "basis": "Fixed hood: no deployable height above stowed; Fits under the TRENCH arm: zone.under-trench-arm clearance 0.565 m (22.25 in), kernel dbf91e7"
+      "label": "required",
+      "basis": "Nothing deploys above the stowed height, so the robot can pass the TRENCH at any time. Fits under the TRENCH arm (zone.under-trench-arm 0.565 m = 22.25 in) with the route planner's 0.02 m margin: 21 in or lower. v1 at 21.5-21.75 in was refused every TRENCH edge (0.546 m + 0.02 m > 0.565 m) and never used the TRENCH in 30+ matches."
     },
     "maxReach": {
       "value": 10,

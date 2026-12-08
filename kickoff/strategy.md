@@ -16,15 +16,19 @@
 
 ## Role cards
 
-Each role was played by the same mid-pack reference robot ([`cast/bots/regional-cycler.json`](cast/bots/regional-cycler.json)) in BLUE slot 1. The field, partners and opponents were the same each time, over 2 contexts × 6 field seeds. Margin is BLUE minus RED paid match points from the native referee. Evidence: [`evidence/summary.json`](evidence/summary.json).
+Each role was played by the same mid-pack reference robot ([`cast/bots/regional-cycler.json`](cast/bots/regional-cycler.json)) in BLUE slot 1. The field, partners and opponents were the same each time, over 2 contexts × 6 field seeds. Margin is BLUE minus RED paid match points from the native referee. A 60 s behavior inspection confirmed each role does what its card says: the ferry releases FUEL at its ferry point, and the defender anchors on RED's corridors. Evidence: [`evidence/summary.json`](evidence/summary.json) (`roleCards`).
 
 | Role | What it does for partners | Consumes or blocks | Mean margin (12) | vs independent scorer | Fallback |
 | --- | --- | --- | --- | --- | --- |
 | **Independent HUB scorer** | Adds its own FUEL in every active window | NEUTRAL ZONE FUEL, the shooting spot in front of its HUB | −17.3 | — | Feed partners when its HUB is inactive |
-| Ferry feeder | Moves FUEL into the ALLIANCE ZONE for partners, mostly while its HUB is inactive | The same FUEL its partners would collect | −40.4 | −23.1, independent scorer better in 10 of 12 | Score its own load |
-| Corridor-warden defender | Holds the opponents' corridors | Its own scoring time | −39.9 | −22.6, independent scorer better in 11 of 12 | Return to scoring |
+| Ferry feeder | Moves FUEL into the ALLIANCE ZONE for partners, mostly while its HUB is inactive | The same FUEL its partners would collect | −40.4 | −23.1 ± 14.0, independent scorer better in 10 of 12 | Score its own load |
+| Corridor-warden defender | Holds the opponents' corridors | Its own scoring time | −39.9 | −22.6 ± 16.5, better in 11 of 12, **but see below** | Return to scoring |
 
-**Provisional role: independent HUB scorer**, a self-sufficient robot that carries its own load and empties it into an active HUB. The two partner-helping roles lost about 23 margin points against the same peers. The private FRC wiki page `compendium-2026-rebuilt` records the same choice by 2910, 2046 and 1678 ("self-sufficiency first", "score 360 fuel without relying on partners"). What would overturn it: a ferry or defender role that beats the independent scorer once FUEL scarcity is modelled. That includes the omitted PRELOADS and CHUTE FUEL, and opponents who starve the NEUTRAL ZONE.
+The defender's own G403 MAJOR FOUL (crossing into the opponents' side in AUTO, 15 points to RED) fired in every one of its 12 matches. Without it the defender is about 8 points behind the scorer, which this sample cannot tell apart. The seeded defense behavior, not the role, caused the foul.
+
+**Provisional role: independent HUB scorer**, a self-sufficient robot that carries its own load and empties it into an active HUB. The ferry lost about 23 margin points against the same peers. The defender comparison is inconclusive for the reason above. The private FRC wiki page `compendium-2026-rebuilt` records the same choice by 2910, 2046 and 1678 ("self-sufficiency first", "score 360 fuel without relying on partners"). What would overturn it: a ferry or a legal (AUTO-safe) defender that beats the independent scorer once FUEL scarcity is modelled. That includes the omitted PRELOADS and CHUTE FUEL, and opponents who starve the NEUTRAL ZONE.
+
+**Not run:** `meta:discover` (the alliance meta matrix). Its seeded alliances use the broken seeded robots (5–6 kg, 5 FUEL) and behaviors whose area keys do not match the 2026 field, so its matrix would measure the seeder, not the game.
 
 ## Open questions carried into conceptual design
 

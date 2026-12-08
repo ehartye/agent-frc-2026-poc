@@ -1,10 +1,10 @@
 {
   "valid": true,
   "concept": "trench-drum",
-  "digest": "75983906656251f54be254cd0ffe1d65eccc6e1ab87417e0f507b2bb45868fc2",
+  "digest": "72d65c534548f87be93c5ff0a4131aa634d2130f654068e95f0330d809e18445",
   "labels": {
-    "required": 0,
-    "assumed": 25,
+    "required": 2,
+    "assumed": 23,
     "observed": 0
   },
   "limits": {
@@ -97,7 +97,7 @@
           "subject": "thing.robot",
           "measure": "HEIGHT",
           "value": [
-            "21.5",
+            "21",
             "in"
           ],
           "when": [],
@@ -295,9 +295,9 @@
               "status": "PASS",
               "margin": {
                 "q": "Length",
-                "si": 0.2159,
-                "num": 2159,
-                "den": 10000,
+                "si": 0.2286,
+                "num": 1143,
+                "den": 5000,
                 "base": "m",
                 "shown": "in"
               },
@@ -387,9 +387,9 @@
               "status": "PASS",
               "margin": {
                 "q": "Length",
-                "si": 0.2159,
-                "num": 2159,
-                "den": 10000,
+                "si": 0.2286,
+                "num": 1143,
+                "den": 5000,
                 "base": "m",
                 "shown": "in"
               },
@@ -404,9 +404,9 @@
               "status": "PASS",
               "margin": {
                 "q": "Length",
-                "si": 0.2159,
-                "num": 2159,
-                "den": 10000,
+                "si": 0.2286,
+                "num": 1143,
+                "den": 5000,
                 "base": "m",
                 "shown": "in"
               },

@@ -1,0 +1,107 @@
+{
+  "schema": "agent-frc/proposal-check-result@1",
+  "proposalId": "trench-drum-regional-box-score",
+  "title": "Box score of the trench-drum alliance in the regional context (seed 1)",
+  "season": "2026",
+  "level": "QUALIFICATION",
+  "verdict": "PASS",
+  "officialScore": {
+    "RED": {
+      "matchPoints": 197.0,
+      "rankingPoints": 1.0,
+      "result": "LOSS",
+      "reached": [
+        "ach.energized-rp"
+      ],
+      "lines": [
+        {
+          "id": "award.fuel-auto",
+          "label": "FUEL scored in an active HUB (AUTO)",
+          "amount": "32 match points"
+        },
+        {
+          "id": "award.fuel-teleop-both-active",
+          "label": "FUEL scored in an active HUB (TRANSITION SHIFT, END GAME)",
+          "amount": "67 match points"
+        },
+        {
+          "id": "award.fuel-teleop-not-auto-leader",
+          "label": "FUEL scored in an active HUB (SHIFTS 1 and 3)",
+          "amount": "98 match points"
+        },
+        {
+          "id": "award.energized-rp",
+          "label": "ENERGIZED RP",
+          "amount": "1 ranking points"
+        }
+      ],
+      "notes": []
+    },
+    "BLUE": {
+      "matchPoints": 284.0,
+      "rankingPoints": 4.0,
+      "result": "WIN",
+      "reached": [
+        "ach.energized-rp",
+        "ach.win"
+      ],
+      "lines": [
+        {
+          "id": "award.fuel-auto",
+          "label": "FUEL scored in an active HUB (AUTO)",
+          "amount": "54 match points"
+        },
+        {
+          "id": "award.fuel-teleop-both-active",
+          "label": "FUEL scored in an active HUB (TRANSITION SHIFT, END GAME)",
+          "amount": "100 match points"
+        },
+        {
+          "id": "award.fuel-teleop-auto-leader",
+          "label": "FUEL scored in an active HUB (SHIFTS 2 and 4)",
+          "amount": "130 match points"
+        },
+        {
+          "id": "award.energized-rp",
+          "label": "ENERGIZED RP",
+          "amount": "1 ranking points"
+        },
+        {
+          "id": "award.win",
+          "label": "Win",
+          "amount": "3 ranking points"
+        }
+      ],
+      "notes": []
+    }
+  },
+  "incompleteRules": [],
+  "untoldTotals": [],
+  "conservation": {
+    "verdict": "PASS",
+    "robotsPerAlliance": 3,
+    "activeClockS": 160.0,
+    "defaultMinCycleS": 3.81,
+    "alliances": {
+      "RED": {
+        "proposedPieces": 197,
+        "finiteSupplyBound": 1104,
+        "recycledStock": true,
+        "inventoryTurnovers": 0.18,
+        "requiredRobotS": 59.1,
+        "availableRobotS": 480.0,
+        "clockUtilization": 0.123
+      },
+      "BLUE": {
+        "proposedPieces": 284,
+        "finiteSupplyBound": 1104,
+        "recycledStock": true,
+        "inventoryTurnovers": 0.26,
+        "requiredRobotS": 87.7,
+        "availableRobotS": 480.0,
+        "clockUtilization": 0.183
+      }
+    },
+    "findings": []
+  }
+}
