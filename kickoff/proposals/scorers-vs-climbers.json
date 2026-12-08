@@ -1,0 +1,137 @@
+{
+  "schema": "agent-frc/kickoff-proposal@1",
+  "id": "scorers-vs-climbers",
+  "title": "Whiteboard: three scorers vs three scorers that also climb",
+  "authors": [
+    "2026 rerun 3"
+  ],
+  "basis": "Box score scaled from the project's measured six-cycler match (about 270 points per alliance, 166 s). BLUE: three HUB scorers, 360 FUEL, AUTO leader. RED: 300 FUEL and three LEVEL 1 climbs. FUEL logged per shift as ach.fuel-scored; the checker derives the leader split.",
+  "feasibilityAssumptions": {
+    "freeSpeedMps": 4.4,
+    "efficiencyFactor": 0.72,
+    "defaultRoundTripM": 8.0,
+    "defaultHandlingS": 2.0,
+    "piecesPerTrip": 17,
+    "recycledStock": true
+  },
+  "matchLog": {
+    "level": "QUALIFICATION",
+    "events": [
+      "event.regional-district"
+    ],
+    "alliances": [
+      {
+        "alliance": "BLUE",
+        "happened": [
+          {
+            "achievement": "ach.fuel-scored",
+            "period": "period.auto",
+            "robot": null,
+            "count": 30
+          },
+          {
+            "achievement": "ach.fuel-scored",
+            "period": "period.transition-shift",
+            "robot": null,
+            "count": 30
+          },
+          {
+            "achievement": "ach.fuel-scored",
+            "period": "period.shift-1",
+            "robot": null,
+            "count": 60
+          },
+          {
+            "achievement": "ach.fuel-scored",
+            "period": "period.shift-2",
+            "robot": null,
+            "count": 60
+          },
+          {
+            "achievement": "ach.fuel-scored",
+            "period": "period.shift-3",
+            "robot": null,
+            "count": 60
+          },
+          {
+            "achievement": "ach.fuel-scored",
+            "period": "period.shift-4",
+            "robot": null,
+            "count": 60
+          },
+          {
+            "achievement": "ach.fuel-scored",
+            "period": "period.end-game",
+            "robot": null,
+            "count": 60
+          }
+        ]
+      },
+      {
+        "alliance": "RED",
+        "happened": [
+          {
+            "achievement": "ach.fuel-scored",
+            "period": "period.auto",
+            "robot": null,
+            "count": 24
+          },
+          {
+            "achievement": "ach.fuel-scored",
+            "period": "period.transition-shift",
+            "robot": null,
+            "count": 25
+          },
+          {
+            "achievement": "ach.fuel-scored",
+            "period": "period.shift-1",
+            "robot": null,
+            "count": 50
+          },
+          {
+            "achievement": "ach.fuel-scored",
+            "period": "period.shift-2",
+            "robot": null,
+            "count": 50
+          },
+          {
+            "achievement": "ach.fuel-scored",
+            "period": "period.shift-3",
+            "robot": null,
+            "count": 50
+          },
+          {
+            "achievement": "ach.fuel-scored",
+            "period": "period.shift-4",
+            "robot": null,
+            "count": 50
+          },
+          {
+            "achievement": "ach.fuel-scored",
+            "period": "period.end-game",
+            "robot": null,
+            "count": 51
+          },
+          {
+            "achievement": "ach.tower-level-1",
+            "period": "period.teleop",
+            "robot": 1,
+            "count": 1
+          },
+          {
+            "achievement": "ach.tower-level-1",
+            "period": "period.teleop",
+            "robot": 2,
+            "count": 1
+          },
+          {
+            "achievement": "ach.tower-level-1",
+            "period": "period.teleop",
+            "robot": 3,
+            "count": 1
+          }
+        ]
+      }
+    ]
+  }
+}
