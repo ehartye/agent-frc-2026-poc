@@ -3,6 +3,7 @@
   "side": "blue",
   "mode": "kinematic",
   "kernelRevision": "8bd82dfef428e8c203dbe37a765f139448c4a141",
+  "seconds": 167,
   "id": "rebuilt-2026-partners",
   "basis": "How each candidate's margin depends on its partners, relative to the median reference, with opponents held fixed.",
   "seeds": [
@@ -12,7 +13,7 @@
   "roles": [
     {
       "id": "trench-drum",
-      "basis": "Low fixed-drum scorer: TRENCH access, 40 FUEL, about 10 FUEL/s, no climb.",
+      "basis": "Low fixed-drum scorer (v2, 68 deg hood): TRENCH access, 40 FUEL, about 10 FUEL/s, no climb.",
       "concept": {
         "file": "../concepts/trench-drum.json",
         "sha256": "0923e469bed5a904c747621ce797964f4322f57a2f0de37a11d93c46e6c86859"
@@ -36,14 +37,14 @@
     },
     {
       "id": "trench-turret",
-      "basis": "Low turret: TRENCH access, 30 FUEL, fires while moving, LEVEL 1 climb.",
+      "basis": "Low turret (v2): TRENCH access, 40 FUEL, fires while moving, no climb.",
       "concept": {
         "file": "../concepts/trench-turret.json",
-        "sha256": "28bf1425e00bf6540192fec0cd2e24d20e47f151b28c6bb82f86ed27f832ad2e"
+        "sha256": "c60bd3119decd450671381e0459e95641d7a93c1ccecd6f8ff83db41c9255c57"
       },
       "behavior": {
-        "file": "../behaviors/hopper-cycler.json",
-        "sha256": "5457d87c89764eeb6110dce256578e6a27b8d2e827e825353f17267cb91f8c43"
+        "file": "../behaviors/hopper-cycler-no-climb.json",
+        "sha256": "e7a72027fcae81aba0e30326ea4cdb40ff6139381d5558929f562502ea55cce3"
       }
     },
     {
@@ -102,14 +103,6 @@
       "ecosystem": {
         "file": "../partners/mixed.json",
         "sha256": "44270832a7ee139c129c5380f64162e8ac9234ab74e9bce0494fe21bd615f4c3"
-      }
-    },
-    {
-      "id": "ferry",
-      "basis": "BLUE partners: ferry (kickoff/partners/ferry.json); RED fixed.",
-      "ecosystem": {
-        "file": "../partners/ferry.json",
-        "sha256": "aedbb32edc4c591cd07576e61d17e1606689e67dc2fea702051531bc883a305f"
       }
     },
     {

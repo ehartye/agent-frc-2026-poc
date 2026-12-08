@@ -22,11 +22,11 @@ def pin(rel_from_studies: str) -> dict:
 
 
 BEHAVIOR = "../behaviors/hopper-cycler.json"
-NO_CLIMB = {"trench-drum"}  # no climber: the kernel rejects a behavior with endgame_climb for it
+NO_CLIMB = {"trench-drum", "trench-turret"}  # no climber: the kernel rejects a behavior with endgame_climb for it
 ROLES = {
-    "trench-drum": ("../concepts/trench-drum.json", "Low fixed-drum scorer: TRENCH access, 40 FUEL, about 10 FUEL/s, no climb."),
+    "trench-drum": ("../concepts/trench-drum.json", "Low fixed-drum scorer (v2, 68 deg hood): TRENCH access, 40 FUEL, about 10 FUEL/s, no climb."),
     "bump-hopper": ("../concepts/bump-hopper.json", "Tall 60-FUEL hopper: BUMPS only, adjustable hood, LEVEL 1 climb."),
-    "trench-turret": ("../concepts/trench-turret.json", "Low turret: TRENCH access, 30 FUEL, fires while moving, LEVEL 1 climb."),
+    "trench-turret": ("../concepts/trench-turret.json", "Low turret (v2): TRENCH access, 40 FUEL, fires while moving, no climb."),
     "median-reference": ("../seeded-cast/bots/median-cycler.json",
                          "Reference: the seeded median regional cycler (18 FUEL, 0.549 m, no TRENCH) with the same behavior."),
 }
@@ -54,7 +54,9 @@ def main() -> None:
     (ROOT / "kickoff" / "contexts").mkdir(parents=True, exist_ok=True)
     (ROOT / "kickoff" / "contexts" / "strong-red.json").write_bytes((json.dumps(strong_red, indent=2) + "\n").encode("utf-8"))
 
-    common = {"schema": "agent-frc/concept-study@2", "side": "blue", "mode": "kinematic", "kernelRevision": KERNEL}
+    # 167 s: on Agent FRC 0.169.0 the trace otherwise stops at the 163 s match end, before the 166 s TOWER
+    # assessment deadline, so every LEVEL 1 climb stays undecided and pays nothing.
+    common = {"schema": "agent-frc/concept-study@2", "side": "blue", "mode": "kinematic", "kernelRevision": KERNEL, "seconds": 167}
 
     write("ranking.json", {**common, "id": "rebuilt-2026-ranking",
         "basis": "Rank the three candidates and the reference in two matched contexts over three seeds. No sweeps.",
@@ -86,7 +88,7 @@ def main() -> None:
 
     partner_sets = [{"id": sid, "basis": f"BLUE partners: {sid} (kickoff/partners/{sid}.json); RED fixed.",
                      **({"sameAsFocal": True} if sid == "same-role" else {"ecosystem": pin(f"../partners/{sid}.json")})}
-                    for sid in ("weak", "mid", "strong", "mixed", "ferry", "same-role")]
+                    for sid in ("weak", "mid", "strong", "mixed", "same-role")]
     write("partners.json", {**common, "id": "rebuilt-2026-partners",
         "basis": "How each candidate's margin depends on its partners, relative to the median reference, with opponents held fixed.",
         "seeds": [1, 2], "roles": roles(list(ROLES)), "contexts": [REGIONAL],

@@ -103,13 +103,13 @@ CONCEPTS = [
         60, ranged(26.0, 0.125, 0.9, elevation=(45.0, 70.0), basis="Dual flywheel at about 8 FUEL/s"),
         endgame=CLIMB),
     bot("trench-turret", "Trench Turret",
-        "Low turret robot that drives under the TRENCH and shoots while moving. 30-FUEL hopper, LEVEL 1 climber that folds flat.",
-        body(TRENCH_STOWED, q(29.0, "in", "Climber hook deploys to 29 in; stowed flat for the TRENCH")),
+        ("Low turret robot that drives under the TRENCH and shoots while moving. v2: the LEVEL 1 climber is dropped (worth 10 "
+         "points; the v1 robot spent about 8% of the match on it) and its volume goes to a 40-FUEL hopper and a second feeder."),
+        body(TRENCH_STOWED, q(21.25, "in", "Nothing deploys upward once the climber is gone")),
         drive(4.6, 6.5, 400.0),
         intake(24.0, 0.09, "Front roller, 24 in"),
-        30, ranged(18.0, 0.15, 0.88, turret=(-170.0, 170.0), moving=(2.5, 0.8), elevation=(40.0, 70.0),
-                   basis="Single flywheel turret at about 6.7 FUEL/s"),
-        endgame=CLIMB),
+        40, ranged(18.0, 0.12, 0.88, turret=(-170.0, 170.0), moving=(2.5, 0.8), elevation=(40.0, 70.0),
+                   basis="v2: dual-feed flywheel turret at about 8.3 FUEL/s (v1: single feed, 0.15 s)")),
 ]
 
 

@@ -2,7 +2,7 @@
   "schema": "frc-design-kernel/concept@1",
   "id": "trench-turret",
   "name": "Trench Turret",
-  "basis": "Low turret robot that drives under the TRENCH and shoots while moving. 30-FUEL hopper, LEVEL 1 climber that folds flat.",
+  "basis": "Low turret robot that drives under the TRENCH and shoots while moving. v2: the LEVEL 1 climber is dropped (worth 10 points; the v1 robot spent about 8% of the match on it) and its volume goes to a 40-FUEL hopper and a second feeder.",
   "body": {
     "frameLength": {
       "value": 27.0,
@@ -29,10 +29,10 @@
       "basis": "Fits under the TRENCH arm: 0.5398 m + the 0.02 m route margin <= 0.5652 m (kernel field, zone.under-trench-arm)"
     },
     "maxHeight": {
-      "value": 29.0,
+      "value": 21.25,
       "unit": "in",
       "label": "assumed",
-      "basis": "Climber hook deploys to 29 in; stowed flat for the TRENCH"
+      "basis": "Nothing deploys upward once the climber is gone"
     },
     "maxReach": {
       "value": 6.0,
@@ -119,7 +119,7 @@
   "storage": {
     "capacity": {
       "fuel": {
-        "value": 30,
+        "value": 40,
         "unit": "pieces",
         "label": "assumed",
         "basis": "Assumed clear hopper volume for 5.91 in FUEL in this body"
@@ -141,10 +141,10 @@
         "fuel"
       ],
       "secondsPerPiece": {
-        "value": 0.15,
+        "value": 0.12,
         "unit": "s",
         "label": "assumed",
-        "basis": "Single flywheel turret at about 6.7 FUEL/s"
+        "basis": "v2: dual-feed flywheel turret at about 8.3 FUEL/s (v1: single feed, 0.15 s)"
       },
       "requiresStop": false,
       "successFraction": {
@@ -218,19 +218,5 @@
   ],
   "concurrency": {
     "intakeWhileScoring": false
-  },
-  "endgame": {
-    "climbTime": {
-      "value": 3.0,
-      "unit": "s",
-      "label": "assumed",
-      "basis": "Assumed LEVEL 1 hook-and-lift time"
-    },
-    "reachHeight": {
-      "value": 29.0,
-      "unit": "in",
-      "label": "assumed",
-      "basis": "Hook reaches above the 27 in LOW RUNG centre (0.6858 m)"
-    }
   }
 }

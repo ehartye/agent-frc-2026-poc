@@ -1,10 +1,10 @@
 {
   "valid": true,
   "concept": "trench-turret",
-  "digest": "923441184e63203025c11787c0cccbcb08d459fb8e1ccc1ab52c7775a19bcb24",
+  "digest": "3b5e62db3ed20c6b10363e1a0405d7da6777128c85a532ac47ce3636be542d89",
   "labels": {
     "required": 1,
-    "assumed": 30,
+    "assumed": 28,
     "observed": 0
   },
   "limits": {
@@ -5233,9 +5233,9 @@
             "status": "PASS",
             "margin": {
               "q": "Length",
-              "si": 0.0254,
-              "num": 127,
-              "den": 5000,
+              "si": 0.22225,
+              "num": 889,
+              "den": 4000,
               "base": "m",
               "shown": "in"
             },
@@ -5272,9 +5272,9 @@
             "status": "PASS",
             "margin": {
               "q": "Length",
-              "si": 0.0254,
-              "num": 127,
-              "den": 5000,
+              "si": 0.22225,
+              "num": 889,
+              "den": 4000,
               "base": "m",
               "shown": "in"
             },
