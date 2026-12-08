@@ -17,16 +17,17 @@
   "pieceMassKg": 0.215,
   "fieldSeed": 1,
   "clearanceMarginM": 0.02,
+  "useFieldObstacles": false,
   "robots": [
     {
       "id": "B1",
       "alliance": "BLUE",
       "slot": 1,
       "bot": "../seeded-cast/bots/median-cycler.json",
-      "behavior": "../seeded-cast/behaviors/independent-cycler.json",
+      "behavior": "../behaviors/hopper-cycler.json",
       "driver": "veteran",
       "startXY": [
-        4.7118,
+        4.6898,
         -2.0
       ],
       "startYawRad": 3.14159
@@ -36,10 +37,10 @@
       "alliance": "BLUE",
       "slot": 2,
       "bot": "../seeded-cast/bots/median-cycler.json",
-      "behavior": "../seeded-cast/behaviors/independent-cycler.json",
+      "behavior": "../behaviors/hopper-cycler.json",
       "driver": "veteran",
       "startXY": [
-        4.7118,
+        4.6898,
         0.0
       ],
       "startYawRad": 3.14159
@@ -49,10 +50,10 @@
       "alliance": "BLUE",
       "slot": 3,
       "bot": "../seeded-cast/bots/median-cycler.json",
-      "behavior": "../seeded-cast/behaviors/independent-cycler.json",
+      "behavior": "../behaviors/hopper-cycler.json",
       "driver": "veteran",
       "startXY": [
-        4.7118,
+        4.6898,
         2.0
       ],
       "startYawRad": 3.14159
@@ -62,10 +63,10 @@
       "alliance": "RED",
       "slot": 1,
       "bot": "../seeded-cast/bots/median-cycler.json",
-      "behavior": "../seeded-cast/behaviors/independent-cycler.json",
+      "behavior": "../behaviors/hopper-cycler.json",
       "driver": "veteran",
       "startXY": [
-        -4.7118,
+        -4.6898,
         2.0
       ],
       "startYawRad": 0.0
@@ -75,10 +76,10 @@
       "alliance": "RED",
       "slot": 2,
       "bot": "../seeded-cast/bots/median-cycler.json",
-      "behavior": "../seeded-cast/behaviors/independent-cycler.json",
+      "behavior": "../behaviors/hopper-cycler.json",
       "driver": "veteran",
       "startXY": [
-        -4.7118,
+        -4.6898,
         -0.0
       ],
       "startYawRad": 0.0
@@ -88,10 +89,10 @@
       "alliance": "RED",
       "slot": 3,
       "bot": "../seeded-cast/bots/median-cycler.json",
-      "behavior": "../seeded-cast/behaviors/independent-cycler.json",
+      "behavior": "../behaviors/hopper-cycler.json",
       "driver": "veteran",
       "startXY": [
-        -4.7118,
+        -4.6898,
         -2.0
       ],
       "startYawRad": 0.0

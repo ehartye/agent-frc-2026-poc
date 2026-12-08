@@ -30,6 +30,8 @@ NEUTRAL_FUEL = 360            # native supply row: NEUTRAL ZONE 360-408, TEAMS_C
 BUMP_SPEED_FACTOR = 0.6       # assumed slow-down crossing a 0.165 m BUMP loaded; untested
 ROUTE_Y_TRENCH = 3.40         # lane centre under the TRENCH arm (arm spans |y| 2.756-4.035 m)
 ROUTE_Y_BUMP = 1.635          # lane centre over the BUMP (BUMP spans |y| 0.518-2.753 m)
+USE_FIELD_OBSTACLES = False   # the kernel makes every low solid a keep-out pillar, so a BUMP would be a wall;
+                              # HUB and TOWER are blocked through the corridor graph instead
 
 
 def _items(field):
@@ -110,10 +112,16 @@ def build():
         "neutral_c_n": (x_neutral, 0.9),
         "neutral_c_s": (x_neutral, -0.9),
     }
+    # The kernel planner drives straight to a goal when its anchor nodes share a region and lie within 1.6 m,
+    # so the NEUTRAL ZONE side of each crossing gets its own region: an ALLIANCE ZONE <-> NEUTRAL ZONE trip must
+    # then use a TRENCH or BUMP edge.
+    neutral_side = {"trench_n_out", "trench_s_out", "bump_n_out", "bump_s_out",
+                    "neutral_n", "neutral_s", "neutral_c_n", "neutral_c_s"}
     nodes = []
     for side, sign in (("blue", 1), ("red", -1)):
         for name, (x, y) in blue_nodes.items():
-            nodes.append({"id": f"{side}_{name}", "x_m": r(sign * x), "y_m": r(sign * y), "region": side})
+            region = "neutral" if name in neutral_side else side
+            nodes.append({"id": f"{side}_{name}", "x_m": r(sign * x), "y_m": r(sign * y), "region": region})
     nodes.append({"id": "mid_n", "x_m": 0.0, "y_m": 2.9, "region": "neutral"})
     nodes.append({"id": "mid_s", "x_m": 0.0, "y_m": -2.9, "region": "neutral"})
     nodes.append({"id": "mid_c", "x_m": 0.0, "y_m": 0.0, "region": "neutral"})
@@ -155,6 +163,12 @@ def build():
             b = _bbox(items[("zone.under-trench-arm", side, copy)])
             ceilings.append({"id": f"trench-arm-{side}-{copy}", "x_min_m": r(b[0]), "x_max_m": r(b[1]),
                              "y_min_m": r(b[2]), "y_max_m": r(b[3]), "max_height_m": r(b[5])})
+    # HUB and TOWER footprints as solid zones (no robot passes), so routes go around rather than through them.
+    for side in ("blue", "red"):
+        for thing in ("thing.hub", "thing.tower-wall", "thing.tower-base"):
+            b = _bbox(items[(thing, side, 1)])
+            ceilings.append({"id": f"{thing.split('.')[1]}-{side}", "x_min_m": r(b[0]), "x_max_m": r(b[1]),
+                             "y_min_m": r(b[2]), "y_max_m": r(b[3]), "max_height_m": 0.001})
 
     graph = {
         "basis": ("Project routing premise: node placement is authored; heights, ceilings and zone edges are read from "
@@ -204,7 +218,7 @@ def build():
         }
 
     cast = "../seeded-cast"
-    start_x = x_zone + 0.05 + 0.42
+    start_x = x_zone + 0.448   # bumper (0.4155 m half-depth) overlaps the 0.0508 m ROBOT STARTING LINE (G303-d), clear of the HUB
     starts = [(start_x, -2.0), (start_x, 0.0), (start_x, 2.0)]
     robots = []
     for side, sgn, yaw in (("BLUE", 1, 3.14159), ("RED", -1, 0.0)):
@@ -212,7 +226,7 @@ def build():
             robots.append({
                 "id": f"{side[0]}{k}", "alliance": side, "slot": k,
                 "bot": f"{cast}/bots/median-cycler.json",
-                "behavior": f"{cast}/behaviors/independent-cycler.json",
+                "behavior": "../behaviors/hopper-cycler.json",
                 "driver": "veteran",
                 "startXY": [r(sgn * x), r(sgn * y)], "startYawRad": yaw,
             })
@@ -231,6 +245,7 @@ def build():
         "pieceMassKg": 0.215,
         "fieldSeed": 1,
         "clearanceMarginM": 0.02,
+        "useFieldObstacles": USE_FIELD_OBSTACLES,
         "robots": robots,
         "stock": stock,
         "staffedSupplies": "season",
