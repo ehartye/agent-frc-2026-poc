@@ -1,7 +1,0 @@
-artifacts/
-.env
-.env.*
-.venv/
-__pycache__/
-.playwright-mcp/
-/.wiki-master.json
