@@ -1,0 +1,4314 @@
+{
+  "id": "rebuilt-2026-full-field",
+  "title": "REBUILT 2026 full field, six median cyclers",
+  "scope": "Full native 2026 field and rules (kernel season pack). Stock: 360 NEUTRAL ZONE FUEL, both DEPOTS, staffed CHUTE feeds and 8-FUEL preloads from native Supply rows. Corridor graph is a project premise.",
+  "season": "2026",
+  "corridorGraph": "corridor-graph.json",
+  "nativeAreas": [
+    "zone.alliance-zone blue 1",
+    "zone.alliance-zone red 1",
+    "zone.neutral-zone none 1",
+    "zone.neutral-zone-fuel-staging none 1"
+  ],
+  "matchLevel": "QUALIFICATION",
+  "physicalEvents": [
+    "event.regional-district"
+  ],
+  "pieceRadiusM": 0.075,
+  "pieceMassKg": 0.215,
+  "fieldSeed": 1,
+  "clearanceMarginM": 0.02,
+  "useFieldObstacles": true,
+  "robots": [
+    {
+      "id": "B1",
+      "alliance": "BLUE",
+      "slot": 1,
+      "bot": "../seeded-cast/bots/median-cycler.json",
+      "behavior": "../seeded-cast/behaviors/independent-cycler.json",
+      "driver": "veteran",
+      "startXY": [
+        4.6898,
+        -2.0
+      ],
+      "startYawRad": 3.14159
+    },
+    {
+      "id": "B2",
+      "alliance": "BLUE",
+      "slot": 2,
+      "bot": "../seeded-cast/bots/median-cycler.json",
+      "behavior": "../seeded-cast/behaviors/independent-cycler.json",
+      "driver": "veteran",
+      "startXY": [
+        4.6898,
+        0.0
+      ],
+      "startYawRad": 3.14159
+    },
+    {
+      "id": "B3",
+      "alliance": "BLUE",
+      "slot": 3,
+      "bot": "../seeded-cast/bots/median-cycler.json",
+      "behavior": "../seeded-cast/behaviors/independent-cycler.json",
+      "driver": "veteran",
+      "startXY": [
+        4.6898,
+        2.0
+      ],
+      "startYawRad": 3.14159
+    },
+    {
+      "id": "R1",
+      "alliance": "RED",
+      "slot": 1,
+      "bot": "../seeded-cast/bots/median-cycler.json",
+      "behavior": "../seeded-cast/behaviors/independent-cycler.json",
+      "driver": "veteran",
+      "startXY": [
+        -4.6898,
+        2.0
+      ],
+      "startYawRad": 0.0
+    },
+    {
+      "id": "R2",
+      "alliance": "RED",
+      "slot": 2,
+      "bot": "../seeded-cast/bots/median-cycler.json",
+      "behavior": "../seeded-cast/behaviors/independent-cycler.json",
+      "driver": "veteran",
+      "startXY": [
+        -4.6898,
+        -0.0
+      ],
+      "startYawRad": 0.0
+    },
+    {
+      "id": "R3",
+      "alliance": "RED",
+      "slot": 3,
+      "bot": "../seeded-cast/bots/median-cycler.json",
+      "behavior": "../seeded-cast/behaviors/independent-cycler.json",
+      "driver": "veteran",
+      "startXY": [
+        -4.6898,
+        -2.0
+      ],
+      "startYawRad": 0.0
+    }
+  ],
+  "stock": [
+    {
+      "id": "st-depot-blue-1",
+      "kind": "piece.fuel",
+      "at": [
+        7.6705,
+        -2.3749,
+        0.08
+      ],
+      "area": "zone.alliance-zone blue 1"
+    },
+    {
+      "id": "st-depot-blue-2",
+      "kind": "piece.fuel",
+      "at": [
+        7.8419,
+        -2.3749,
+        0.08
+      ],
+      "area": "zone.alliance-zone blue 1"
+    },
+    {
+      "id": "st-depot-blue-3",
+      "kind": "piece.fuel",
+      "at": [
+        8.0134,
+        -2.3749,
+        0.08
+      ],
+      "area": "zone.alliance-zone blue 1"
+    },
+    {
+      "id": "st-depot-blue-4",
+      "kind": "piece.fuel",
+      "at": [
+        8.1848,
+        -2.3749,
+        0.08
+      ],
+      "area": "zone.alliance-zone blue 1"
+    },
+    {
+      "id": "st-depot-blue-5",
+      "kind": "piece.fuel",
+      "at": [
+        7.6705,
+        -2.1971,
+        0.08
+      ],
+      "area": "zone.alliance-zone blue 1"
+    },
+    {
+      "id": "st-depot-blue-6",
+      "kind": "piece.fuel",
+      "at": [
+        7.8419,
+        -2.1971,
+        0.08
+      ],
+      "area": "zone.alliance-zone blue 1"
+    },
+    {
+      "id": "st-depot-blue-7",
+      "kind": "piece.fuel",
+      "at": [
+        8.0134,
+        -2.1971,
+        0.08
+      ],
+      "area": "zone.alliance-zone blue 1"
+    },
+    {
+      "id": "st-depot-blue-8",
+      "kind": "piece.fuel",
+      "at": [
+        8.1848,
+        -2.1971,
+        0.08
+      ],
+      "area": "zone.alliance-zone blue 1"
+    },
+    {
+      "id": "st-depot-blue-9",
+      "kind": "piece.fuel",
+      "at": [
+        7.6705,
+        -2.0193,
+        0.08
+      ],
+      "area": "zone.alliance-zone blue 1"
+    },
+    {
+      "id": "st-depot-blue-10",
+      "kind": "piece.fuel",
+      "at": [
+        7.8419,
+        -2.0193,
+        0.08
+      ],
+      "area": "zone.alliance-zone blue 1"
+    },
+    {
+      "id": "st-depot-blue-11",
+      "kind": "piece.fuel",
+      "at": [
+        8.0134,
+        -2.0193,
+        0.08
+      ],
+      "area": "zone.alliance-zone blue 1"
+    },
+    {
+      "id": "st-depot-blue-12",
+      "kind": "piece.fuel",
+      "at": [
+        8.1848,
+        -2.0193,
+        0.08
+      ],
+      "area": "zone.alliance-zone blue 1"
+    },
+    {
+      "id": "st-depot-blue-13",
+      "kind": "piece.fuel",
+      "at": [
+        7.6705,
+        -1.8415,
+        0.08
+      ],
+      "area": "zone.alliance-zone blue 1"
+    },
+    {
+      "id": "st-depot-blue-14",
+      "kind": "piece.fuel",
+      "at": [
+        7.8419,
+        -1.8415,
+        0.08
+      ],
+      "area": "zone.alliance-zone blue 1"
+    },
+    {
+      "id": "st-depot-blue-15",
+      "kind": "piece.fuel",
+      "at": [
+        8.0134,
+        -1.8415,
+        0.08
+      ],
+      "area": "zone.alliance-zone blue 1"
+    },
+    {
+      "id": "st-depot-blue-16",
+      "kind": "piece.fuel",
+      "at": [
+        8.1848,
+        -1.8415,
+        0.08
+      ],
+      "area": "zone.alliance-zone blue 1"
+    },
+    {
+      "id": "st-depot-blue-17",
+      "kind": "piece.fuel",
+      "at": [
+        7.6705,
+        -1.6637,
+        0.08
+      ],
+      "area": "zone.alliance-zone blue 1"
+    },
+    {
+      "id": "st-depot-blue-18",
+      "kind": "piece.fuel",
+      "at": [
+        7.8419,
+        -1.6637,
+        0.08
+      ],
+      "area": "zone.alliance-zone blue 1"
+    },
+    {
+      "id": "st-depot-blue-19",
+      "kind": "piece.fuel",
+      "at": [
+        8.0134,
+        -1.6637,
+        0.08
+      ],
+      "area": "zone.alliance-zone blue 1"
+    },
+    {
+      "id": "st-depot-blue-20",
+      "kind": "piece.fuel",
+      "at": [
+        8.1848,
+        -1.6637,
+        0.08
+      ],
+      "area": "zone.alliance-zone blue 1"
+    },
+    {
+      "id": "st-depot-blue-21",
+      "kind": "piece.fuel",
+      "at": [
+        7.6705,
+        -1.4859,
+        0.08
+      ],
+      "area": "zone.alliance-zone blue 1"
+    },
+    {
+      "id": "st-depot-blue-22",
+      "kind": "piece.fuel",
+      "at": [
+        7.8419,
+        -1.4859,
+        0.08
+      ],
+      "area": "zone.alliance-zone blue 1"
+    },
+    {
+      "id": "st-depot-blue-23",
+      "kind": "piece.fuel",
+      "at": [
+        8.0134,
+        -1.4859,
+        0.08
+      ],
+      "area": "zone.alliance-zone blue 1"
+    },
+    {
+      "id": "st-depot-blue-24",
+      "kind": "piece.fuel",
+      "at": [
+        8.1848,
+        -1.4859,
+        0.08
+      ],
+      "area": "zone.alliance-zone blue 1"
+    },
+    {
+      "id": "st-depot-red-1",
+      "kind": "piece.fuel",
+      "at": [
+        -8.1848,
+        1.4859,
+        0.08
+      ],
+      "area": "zone.alliance-zone red 1"
+    },
+    {
+      "id": "st-depot-red-2",
+      "kind": "piece.fuel",
+      "at": [
+        -8.0134,
+        1.4859,
+        0.08
+      ],
+      "area": "zone.alliance-zone red 1"
+    },
+    {
+      "id": "st-depot-red-3",
+      "kind": "piece.fuel",
+      "at": [
+        -7.8419,
+        1.4859,
+        0.08
+      ],
+      "area": "zone.alliance-zone red 1"
+    },
+    {
+      "id": "st-depot-red-4",
+      "kind": "piece.fuel",
+      "at": [
+        -7.6705,
+        1.4859,
+        0.08
+      ],
+      "area": "zone.alliance-zone red 1"
+    },
+    {
+      "id": "st-depot-red-5",
+      "kind": "piece.fuel",
+      "at": [
+        -8.1848,
+        1.6637,
+        0.08
+      ],
+      "area": "zone.alliance-zone red 1"
+    },
+    {
+      "id": "st-depot-red-6",
+      "kind": "piece.fuel",
+      "at": [
+        -8.0134,
+        1.6637,
+        0.08
+      ],
+      "area": "zone.alliance-zone red 1"
+    },
+    {
+      "id": "st-depot-red-7",
+      "kind": "piece.fuel",
+      "at": [
+        -7.8419,
+        1.6637,
+        0.08
+      ],
+      "area": "zone.alliance-zone red 1"
+    },
+    {
+      "id": "st-depot-red-8",
+      "kind": "piece.fuel",
+      "at": [
+        -7.6705,
+        1.6637,
+        0.08
+      ],
+      "area": "zone.alliance-zone red 1"
+    },
+    {
+      "id": "st-depot-red-9",
+      "kind": "piece.fuel",
+      "at": [
+        -8.1848,
+        1.8415,
+        0.08
+      ],
+      "area": "zone.alliance-zone red 1"
+    },
+    {
+      "id": "st-depot-red-10",
+      "kind": "piece.fuel",
+      "at": [
+        -8.0134,
+        1.8415,
+        0.08
+      ],
+      "area": "zone.alliance-zone red 1"
+    },
+    {
+      "id": "st-depot-red-11",
+      "kind": "piece.fuel",
+      "at": [
+        -7.8419,
+        1.8415,
+        0.08
+      ],
+      "area": "zone.alliance-zone red 1"
+    },
+    {
+      "id": "st-depot-red-12",
+      "kind": "piece.fuel",
+      "at": [
+        -7.6705,
+        1.8415,
+        0.08
+      ],
+      "area": "zone.alliance-zone red 1"
+    },
+    {
+      "id": "st-depot-red-13",
+      "kind": "piece.fuel",
+      "at": [
+        -8.1848,
+        2.0193,
+        0.08
+      ],
+      "area": "zone.alliance-zone red 1"
+    },
+    {
+      "id": "st-depot-red-14",
+      "kind": "piece.fuel",
+      "at": [
+        -8.0134,
+        2.0193,
+        0.08
+      ],
+      "area": "zone.alliance-zone red 1"
+    },
+    {
+      "id": "st-depot-red-15",
+      "kind": "piece.fuel",
+      "at": [
+        -7.8419,
+        2.0193,
+        0.08
+      ],
+      "area": "zone.alliance-zone red 1"
+    },
+    {
+      "id": "st-depot-red-16",
+      "kind": "piece.fuel",
+      "at": [
+        -7.6705,
+        2.0193,
+        0.08
+      ],
+      "area": "zone.alliance-zone red 1"
+    },
+    {
+      "id": "st-depot-red-17",
+      "kind": "piece.fuel",
+      "at": [
+        -8.1848,
+        2.1971,
+        0.08
+      ],
+      "area": "zone.alliance-zone red 1"
+    },
+    {
+      "id": "st-depot-red-18",
+      "kind": "piece.fuel",
+      "at": [
+        -8.0134,
+        2.1971,
+        0.08
+      ],
+      "area": "zone.alliance-zone red 1"
+    },
+    {
+      "id": "st-depot-red-19",
+      "kind": "piece.fuel",
+      "at": [
+        -7.8419,
+        2.1971,
+        0.08
+      ],
+      "area": "zone.alliance-zone red 1"
+    },
+    {
+      "id": "st-depot-red-20",
+      "kind": "piece.fuel",
+      "at": [
+        -7.6705,
+        2.1971,
+        0.08
+      ],
+      "area": "zone.alliance-zone red 1"
+    },
+    {
+      "id": "st-depot-red-21",
+      "kind": "piece.fuel",
+      "at": [
+        -8.1848,
+        2.3749,
+        0.08
+      ],
+      "area": "zone.alliance-zone red 1"
+    },
+    {
+      "id": "st-depot-red-22",
+      "kind": "piece.fuel",
+      "at": [
+        -8.0134,
+        2.3749,
+        0.08
+      ],
+      "area": "zone.alliance-zone red 1"
+    },
+    {
+      "id": "st-depot-red-23",
+      "kind": "piece.fuel",
+      "at": [
+        -7.8419,
+        2.3749,
+        0.08
+      ],
+      "area": "zone.alliance-zone red 1"
+    },
+    {
+      "id": "st-depot-red-24",
+      "kind": "piece.fuel",
+      "at": [
+        -7.6705,
+        2.3749,
+        0.08
+      ],
+      "area": "zone.alliance-zone red 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-1",
+      "kind": "piece.fuel",
+      "at": [
+        -2.8687,
+        -3.8512,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-2",
+      "kind": "piece.fuel",
+      "at": [
+        -2.5101,
+        -3.8512,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-3",
+      "kind": "piece.fuel",
+      "at": [
+        -2.1515,
+        -3.8512,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-4",
+      "kind": "piece.fuel",
+      "at": [
+        -1.7929,
+        -3.8512,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-5",
+      "kind": "piece.fuel",
+      "at": [
+        -1.4344,
+        -3.8512,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-6",
+      "kind": "piece.fuel",
+      "at": [
+        -1.0758,
+        -3.8512,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-7",
+      "kind": "piece.fuel",
+      "at": [
+        -0.7172,
+        -3.8512,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-8",
+      "kind": "piece.fuel",
+      "at": [
+        -0.3586,
+        -3.8512,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-9",
+      "kind": "piece.fuel",
+      "at": [
+        0.0,
+        -3.8512,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-10",
+      "kind": "piece.fuel",
+      "at": [
+        0.3586,
+        -3.8512,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-11",
+      "kind": "piece.fuel",
+      "at": [
+        0.7172,
+        -3.8512,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-12",
+      "kind": "piece.fuel",
+      "at": [
+        1.0758,
+        -3.8512,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-13",
+      "kind": "piece.fuel",
+      "at": [
+        1.4344,
+        -3.8512,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-14",
+      "kind": "piece.fuel",
+      "at": [
+        1.7929,
+        -3.8512,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-15",
+      "kind": "piece.fuel",
+      "at": [
+        2.1515,
+        -3.8512,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-16",
+      "kind": "piece.fuel",
+      "at": [
+        2.5101,
+        -3.8512,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-17",
+      "kind": "piece.fuel",
+      "at": [
+        2.8687,
+        -3.8512,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-18",
+      "kind": "piece.fuel",
+      "at": [
+        -2.8687,
+        -3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-19",
+      "kind": "piece.fuel",
+      "at": [
+        -2.5101,
+        -3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-20",
+      "kind": "piece.fuel",
+      "at": [
+        -2.1515,
+        -3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-21",
+      "kind": "piece.fuel",
+      "at": [
+        -1.7929,
+        -3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-22",
+      "kind": "piece.fuel",
+      "at": [
+        -1.4344,
+        -3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-23",
+      "kind": "piece.fuel",
+      "at": [
+        -1.0758,
+        -3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-24",
+      "kind": "piece.fuel",
+      "at": [
+        -0.7172,
+        -3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-25",
+      "kind": "piece.fuel",
+      "at": [
+        -0.3586,
+        -3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-26",
+      "kind": "piece.fuel",
+      "at": [
+        0.0,
+        -3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-27",
+      "kind": "piece.fuel",
+      "at": [
+        0.3586,
+        -3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-28",
+      "kind": "piece.fuel",
+      "at": [
+        0.7172,
+        -3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-29",
+      "kind": "piece.fuel",
+      "at": [
+        1.0758,
+        -3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-30",
+      "kind": "piece.fuel",
+      "at": [
+        1.4344,
+        -3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-31",
+      "kind": "piece.fuel",
+      "at": [
+        1.7929,
+        -3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-32",
+      "kind": "piece.fuel",
+      "at": [
+        2.1515,
+        -3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-33",
+      "kind": "piece.fuel",
+      "at": [
+        2.5101,
+        -3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-34",
+      "kind": "piece.fuel",
+      "at": [
+        2.8687,
+        -3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-35",
+      "kind": "piece.fuel",
+      "at": [
+        -2.8687,
+        -3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-36",
+      "kind": "piece.fuel",
+      "at": [
+        -2.5101,
+        -3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-37",
+      "kind": "piece.fuel",
+      "at": [
+        -2.1515,
+        -3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-38",
+      "kind": "piece.fuel",
+      "at": [
+        -1.7929,
+        -3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-39",
+      "kind": "piece.fuel",
+      "at": [
+        -1.4344,
+        -3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-40",
+      "kind": "piece.fuel",
+      "at": [
+        -1.0758,
+        -3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-41",
+      "kind": "piece.fuel",
+      "at": [
+        -0.7172,
+        -3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-42",
+      "kind": "piece.fuel",
+      "at": [
+        -0.3586,
+        -3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-43",
+      "kind": "piece.fuel",
+      "at": [
+        0.0,
+        -3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-44",
+      "kind": "piece.fuel",
+      "at": [
+        0.3586,
+        -3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-45",
+      "kind": "piece.fuel",
+      "at": [
+        0.7172,
+        -3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-46",
+      "kind": "piece.fuel",
+      "at": [
+        1.0758,
+        -3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-47",
+      "kind": "piece.fuel",
+      "at": [
+        1.4344,
+        -3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-48",
+      "kind": "piece.fuel",
+      "at": [
+        1.7929,
+        -3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-49",
+      "kind": "piece.fuel",
+      "at": [
+        2.1515,
+        -3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-50",
+      "kind": "piece.fuel",
+      "at": [
+        2.5101,
+        -3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-51",
+      "kind": "piece.fuel",
+      "at": [
+        2.8687,
+        -3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-52",
+      "kind": "piece.fuel",
+      "at": [
+        -2.8687,
+        -2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-53",
+      "kind": "piece.fuel",
+      "at": [
+        -2.5101,
+        -2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-54",
+      "kind": "piece.fuel",
+      "at": [
+        -2.1515,
+        -2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-55",
+      "kind": "piece.fuel",
+      "at": [
+        -1.7929,
+        -2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-56",
+      "kind": "piece.fuel",
+      "at": [
+        -1.4344,
+        -2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-57",
+      "kind": "piece.fuel",
+      "at": [
+        -1.0758,
+        -2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-58",
+      "kind": "piece.fuel",
+      "at": [
+        -0.7172,
+        -2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-59",
+      "kind": "piece.fuel",
+      "at": [
+        -0.3586,
+        -2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-60",
+      "kind": "piece.fuel",
+      "at": [
+        0.0,
+        -2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-61",
+      "kind": "piece.fuel",
+      "at": [
+        0.3586,
+        -2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-62",
+      "kind": "piece.fuel",
+      "at": [
+        0.7172,
+        -2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-63",
+      "kind": "piece.fuel",
+      "at": [
+        1.0758,
+        -2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-64",
+      "kind": "piece.fuel",
+      "at": [
+        1.4344,
+        -2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-65",
+      "kind": "piece.fuel",
+      "at": [
+        1.7929,
+        -2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-66",
+      "kind": "piece.fuel",
+      "at": [
+        2.1515,
+        -2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-67",
+      "kind": "piece.fuel",
+      "at": [
+        2.5101,
+        -2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-68",
+      "kind": "piece.fuel",
+      "at": [
+        2.8687,
+        -2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-69",
+      "kind": "piece.fuel",
+      "at": [
+        -2.8687,
+        -2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-70",
+      "kind": "piece.fuel",
+      "at": [
+        -2.5101,
+        -2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-71",
+      "kind": "piece.fuel",
+      "at": [
+        -2.1515,
+        -2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-72",
+      "kind": "piece.fuel",
+      "at": [
+        -1.7929,
+        -2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-73",
+      "kind": "piece.fuel",
+      "at": [
+        -1.4344,
+        -2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-74",
+      "kind": "piece.fuel",
+      "at": [
+        -1.0758,
+        -2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-75",
+      "kind": "piece.fuel",
+      "at": [
+        -0.7172,
+        -2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-76",
+      "kind": "piece.fuel",
+      "at": [
+        -0.3586,
+        -2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-77",
+      "kind": "piece.fuel",
+      "at": [
+        0.0,
+        -2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-78",
+      "kind": "piece.fuel",
+      "at": [
+        0.3586,
+        -2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-79",
+      "kind": "piece.fuel",
+      "at": [
+        0.7172,
+        -2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-80",
+      "kind": "piece.fuel",
+      "at": [
+        1.0758,
+        -2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-81",
+      "kind": "piece.fuel",
+      "at": [
+        1.4344,
+        -2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-82",
+      "kind": "piece.fuel",
+      "at": [
+        1.7929,
+        -2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-83",
+      "kind": "piece.fuel",
+      "at": [
+        2.1515,
+        -2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-84",
+      "kind": "piece.fuel",
+      "at": [
+        2.5101,
+        -2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-85",
+      "kind": "piece.fuel",
+      "at": [
+        2.8687,
+        -2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-86",
+      "kind": "piece.fuel",
+      "at": [
+        -2.8687,
+        -2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-87",
+      "kind": "piece.fuel",
+      "at": [
+        -2.5101,
+        -2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-88",
+      "kind": "piece.fuel",
+      "at": [
+        -2.1515,
+        -2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-89",
+      "kind": "piece.fuel",
+      "at": [
+        -1.7929,
+        -2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-90",
+      "kind": "piece.fuel",
+      "at": [
+        -1.4344,
+        -2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-91",
+      "kind": "piece.fuel",
+      "at": [
+        -1.0758,
+        -2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-92",
+      "kind": "piece.fuel",
+      "at": [
+        -0.7172,
+        -2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-93",
+      "kind": "piece.fuel",
+      "at": [
+        -0.3586,
+        -2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-94",
+      "kind": "piece.fuel",
+      "at": [
+        0.0,
+        -2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-95",
+      "kind": "piece.fuel",
+      "at": [
+        0.3586,
+        -2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-96",
+      "kind": "piece.fuel",
+      "at": [
+        0.7172,
+        -2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-97",
+      "kind": "piece.fuel",
+      "at": [
+        1.0758,
+        -2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-98",
+      "kind": "piece.fuel",
+      "at": [
+        1.4344,
+        -2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-99",
+      "kind": "piece.fuel",
+      "at": [
+        1.7929,
+        -2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-100",
+      "kind": "piece.fuel",
+      "at": [
+        2.1515,
+        -2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-101",
+      "kind": "piece.fuel",
+      "at": [
+        2.5101,
+        -2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-102",
+      "kind": "piece.fuel",
+      "at": [
+        2.8687,
+        -2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-103",
+      "kind": "piece.fuel",
+      "at": [
+        -2.8687,
+        -1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-104",
+      "kind": "piece.fuel",
+      "at": [
+        -2.5101,
+        -1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-105",
+      "kind": "piece.fuel",
+      "at": [
+        -2.1515,
+        -1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-106",
+      "kind": "piece.fuel",
+      "at": [
+        -1.7929,
+        -1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-107",
+      "kind": "piece.fuel",
+      "at": [
+        -1.4344,
+        -1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-108",
+      "kind": "piece.fuel",
+      "at": [
+        -1.0758,
+        -1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-109",
+      "kind": "piece.fuel",
+      "at": [
+        -0.7172,
+        -1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-110",
+      "kind": "piece.fuel",
+      "at": [
+        -0.3586,
+        -1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-111",
+      "kind": "piece.fuel",
+      "at": [
+        0.0,
+        -1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-112",
+      "kind": "piece.fuel",
+      "at": [
+        0.3586,
+        -1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-113",
+      "kind": "piece.fuel",
+      "at": [
+        0.7172,
+        -1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-114",
+      "kind": "piece.fuel",
+      "at": [
+        1.0758,
+        -1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-115",
+      "kind": "piece.fuel",
+      "at": [
+        1.4344,
+        -1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-116",
+      "kind": "piece.fuel",
+      "at": [
+        1.7929,
+        -1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-117",
+      "kind": "piece.fuel",
+      "at": [
+        2.1515,
+        -1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-118",
+      "kind": "piece.fuel",
+      "at": [
+        2.5101,
+        -1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-119",
+      "kind": "piece.fuel",
+      "at": [
+        2.8687,
+        -1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-120",
+      "kind": "piece.fuel",
+      "at": [
+        -2.8687,
+        -1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-121",
+      "kind": "piece.fuel",
+      "at": [
+        -2.5101,
+        -1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-122",
+      "kind": "piece.fuel",
+      "at": [
+        -2.1515,
+        -1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-123",
+      "kind": "piece.fuel",
+      "at": [
+        -1.7929,
+        -1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-124",
+      "kind": "piece.fuel",
+      "at": [
+        -1.4344,
+        -1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-125",
+      "kind": "piece.fuel",
+      "at": [
+        -1.0758,
+        -1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-126",
+      "kind": "piece.fuel",
+      "at": [
+        -0.7172,
+        -1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-127",
+      "kind": "piece.fuel",
+      "at": [
+        -0.3586,
+        -1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-128",
+      "kind": "piece.fuel",
+      "at": [
+        0.0,
+        -1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-129",
+      "kind": "piece.fuel",
+      "at": [
+        0.3586,
+        -1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-130",
+      "kind": "piece.fuel",
+      "at": [
+        0.7172,
+        -1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-131",
+      "kind": "piece.fuel",
+      "at": [
+        1.0758,
+        -1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-132",
+      "kind": "piece.fuel",
+      "at": [
+        1.4344,
+        -1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-133",
+      "kind": "piece.fuel",
+      "at": [
+        1.7929,
+        -1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-134",
+      "kind": "piece.fuel",
+      "at": [
+        2.1515,
+        -1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-135",
+      "kind": "piece.fuel",
+      "at": [
+        2.5101,
+        -1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-136",
+      "kind": "piece.fuel",
+      "at": [
+        2.8687,
+        -1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-137",
+      "kind": "piece.fuel",
+      "at": [
+        -2.8687,
+        -0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-138",
+      "kind": "piece.fuel",
+      "at": [
+        -2.5101,
+        -0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-139",
+      "kind": "piece.fuel",
+      "at": [
+        -2.1515,
+        -0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-140",
+      "kind": "piece.fuel",
+      "at": [
+        -1.7929,
+        -0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-141",
+      "kind": "piece.fuel",
+      "at": [
+        -1.4344,
+        -0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-142",
+      "kind": "piece.fuel",
+      "at": [
+        -1.0758,
+        -0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-143",
+      "kind": "piece.fuel",
+      "at": [
+        -0.7172,
+        -0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-144",
+      "kind": "piece.fuel",
+      "at": [
+        -0.3586,
+        -0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-145",
+      "kind": "piece.fuel",
+      "at": [
+        0.0,
+        -0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-146",
+      "kind": "piece.fuel",
+      "at": [
+        0.3586,
+        -0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-147",
+      "kind": "piece.fuel",
+      "at": [
+        0.7172,
+        -0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-148",
+      "kind": "piece.fuel",
+      "at": [
+        1.0758,
+        -0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-149",
+      "kind": "piece.fuel",
+      "at": [
+        1.4344,
+        -0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-150",
+      "kind": "piece.fuel",
+      "at": [
+        1.7929,
+        -0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-151",
+      "kind": "piece.fuel",
+      "at": [
+        2.1515,
+        -0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-152",
+      "kind": "piece.fuel",
+      "at": [
+        2.5101,
+        -0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-153",
+      "kind": "piece.fuel",
+      "at": [
+        2.8687,
+        -0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-154",
+      "kind": "piece.fuel",
+      "at": [
+        -2.8687,
+        -0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-155",
+      "kind": "piece.fuel",
+      "at": [
+        -2.5101,
+        -0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-156",
+      "kind": "piece.fuel",
+      "at": [
+        -2.1515,
+        -0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-157",
+      "kind": "piece.fuel",
+      "at": [
+        -1.7929,
+        -0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-158",
+      "kind": "piece.fuel",
+      "at": [
+        -1.4344,
+        -0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-159",
+      "kind": "piece.fuel",
+      "at": [
+        -1.0758,
+        -0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-160",
+      "kind": "piece.fuel",
+      "at": [
+        -0.7172,
+        -0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-161",
+      "kind": "piece.fuel",
+      "at": [
+        -0.3586,
+        -0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-162",
+      "kind": "piece.fuel",
+      "at": [
+        0.0,
+        -0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-163",
+      "kind": "piece.fuel",
+      "at": [
+        0.3586,
+        -0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-164",
+      "kind": "piece.fuel",
+      "at": [
+        0.7172,
+        -0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-165",
+      "kind": "piece.fuel",
+      "at": [
+        1.0758,
+        -0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-166",
+      "kind": "piece.fuel",
+      "at": [
+        1.4344,
+        -0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-167",
+      "kind": "piece.fuel",
+      "at": [
+        1.7929,
+        -0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-168",
+      "kind": "piece.fuel",
+      "at": [
+        2.1515,
+        -0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-169",
+      "kind": "piece.fuel",
+      "at": [
+        2.5101,
+        -0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-170",
+      "kind": "piece.fuel",
+      "at": [
+        2.8687,
+        -0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-171",
+      "kind": "piece.fuel",
+      "at": [
+        -2.8687,
+        -0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-172",
+      "kind": "piece.fuel",
+      "at": [
+        -2.5101,
+        -0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-173",
+      "kind": "piece.fuel",
+      "at": [
+        -2.1515,
+        -0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-174",
+      "kind": "piece.fuel",
+      "at": [
+        -1.7929,
+        -0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-175",
+      "kind": "piece.fuel",
+      "at": [
+        -1.4344,
+        -0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-176",
+      "kind": "piece.fuel",
+      "at": [
+        -1.0758,
+        -0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-177",
+      "kind": "piece.fuel",
+      "at": [
+        -0.7172,
+        -0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-178",
+      "kind": "piece.fuel",
+      "at": [
+        -0.3586,
+        -0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-179",
+      "kind": "piece.fuel",
+      "at": [
+        0.0,
+        -0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-180",
+      "kind": "piece.fuel",
+      "at": [
+        0.3586,
+        -0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-181",
+      "kind": "piece.fuel",
+      "at": [
+        0.7172,
+        -0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-182",
+      "kind": "piece.fuel",
+      "at": [
+        1.0758,
+        -0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-183",
+      "kind": "piece.fuel",
+      "at": [
+        1.4344,
+        -0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-184",
+      "kind": "piece.fuel",
+      "at": [
+        1.7929,
+        -0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-185",
+      "kind": "piece.fuel",
+      "at": [
+        2.1515,
+        -0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-186",
+      "kind": "piece.fuel",
+      "at": [
+        2.5101,
+        -0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-187",
+      "kind": "piece.fuel",
+      "at": [
+        2.8687,
+        -0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-188",
+      "kind": "piece.fuel",
+      "at": [
+        -2.8687,
+        0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-189",
+      "kind": "piece.fuel",
+      "at": [
+        -2.5101,
+        0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-190",
+      "kind": "piece.fuel",
+      "at": [
+        -2.1515,
+        0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-191",
+      "kind": "piece.fuel",
+      "at": [
+        -1.7929,
+        0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-192",
+      "kind": "piece.fuel",
+      "at": [
+        -1.4344,
+        0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-193",
+      "kind": "piece.fuel",
+      "at": [
+        -1.0758,
+        0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-194",
+      "kind": "piece.fuel",
+      "at": [
+        -0.7172,
+        0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-195",
+      "kind": "piece.fuel",
+      "at": [
+        -0.3586,
+        0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-196",
+      "kind": "piece.fuel",
+      "at": [
+        0.0,
+        0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-197",
+      "kind": "piece.fuel",
+      "at": [
+        0.3586,
+        0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-198",
+      "kind": "piece.fuel",
+      "at": [
+        0.7172,
+        0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-199",
+      "kind": "piece.fuel",
+      "at": [
+        1.0758,
+        0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-200",
+      "kind": "piece.fuel",
+      "at": [
+        1.4344,
+        0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-201",
+      "kind": "piece.fuel",
+      "at": [
+        1.7929,
+        0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-202",
+      "kind": "piece.fuel",
+      "at": [
+        2.1515,
+        0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-203",
+      "kind": "piece.fuel",
+      "at": [
+        2.5101,
+        0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-204",
+      "kind": "piece.fuel",
+      "at": [
+        2.8687,
+        0.1834,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-205",
+      "kind": "piece.fuel",
+      "at": [
+        -2.8687,
+        0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-206",
+      "kind": "piece.fuel",
+      "at": [
+        -2.5101,
+        0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-207",
+      "kind": "piece.fuel",
+      "at": [
+        -2.1515,
+        0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-208",
+      "kind": "piece.fuel",
+      "at": [
+        -1.7929,
+        0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-209",
+      "kind": "piece.fuel",
+      "at": [
+        -1.4344,
+        0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-210",
+      "kind": "piece.fuel",
+      "at": [
+        -1.0758,
+        0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-211",
+      "kind": "piece.fuel",
+      "at": [
+        -0.7172,
+        0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-212",
+      "kind": "piece.fuel",
+      "at": [
+        -0.3586,
+        0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-213",
+      "kind": "piece.fuel",
+      "at": [
+        0.0,
+        0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-214",
+      "kind": "piece.fuel",
+      "at": [
+        0.3586,
+        0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-215",
+      "kind": "piece.fuel",
+      "at": [
+        0.7172,
+        0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-216",
+      "kind": "piece.fuel",
+      "at": [
+        1.0758,
+        0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-217",
+      "kind": "piece.fuel",
+      "at": [
+        1.4344,
+        0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-218",
+      "kind": "piece.fuel",
+      "at": [
+        1.7929,
+        0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-219",
+      "kind": "piece.fuel",
+      "at": [
+        2.1515,
+        0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-220",
+      "kind": "piece.fuel",
+      "at": [
+        2.5101,
+        0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-221",
+      "kind": "piece.fuel",
+      "at": [
+        2.8687,
+        0.5502,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-222",
+      "kind": "piece.fuel",
+      "at": [
+        -2.8687,
+        0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-223",
+      "kind": "piece.fuel",
+      "at": [
+        -2.5101,
+        0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-224",
+      "kind": "piece.fuel",
+      "at": [
+        -2.1515,
+        0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-225",
+      "kind": "piece.fuel",
+      "at": [
+        -1.7929,
+        0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-226",
+      "kind": "piece.fuel",
+      "at": [
+        -1.4344,
+        0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-227",
+      "kind": "piece.fuel",
+      "at": [
+        -1.0758,
+        0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-228",
+      "kind": "piece.fuel",
+      "at": [
+        -0.7172,
+        0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-229",
+      "kind": "piece.fuel",
+      "at": [
+        -0.3586,
+        0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-230",
+      "kind": "piece.fuel",
+      "at": [
+        0.0,
+        0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-231",
+      "kind": "piece.fuel",
+      "at": [
+        0.3586,
+        0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-232",
+      "kind": "piece.fuel",
+      "at": [
+        0.7172,
+        0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-233",
+      "kind": "piece.fuel",
+      "at": [
+        1.0758,
+        0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-234",
+      "kind": "piece.fuel",
+      "at": [
+        1.4344,
+        0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-235",
+      "kind": "piece.fuel",
+      "at": [
+        1.7929,
+        0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-236",
+      "kind": "piece.fuel",
+      "at": [
+        2.1515,
+        0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-237",
+      "kind": "piece.fuel",
+      "at": [
+        2.5101,
+        0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-238",
+      "kind": "piece.fuel",
+      "at": [
+        2.8687,
+        0.9169,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-239",
+      "kind": "piece.fuel",
+      "at": [
+        -2.8687,
+        1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-240",
+      "kind": "piece.fuel",
+      "at": [
+        -2.5101,
+        1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-241",
+      "kind": "piece.fuel",
+      "at": [
+        -2.1515,
+        1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-242",
+      "kind": "piece.fuel",
+      "at": [
+        -1.7929,
+        1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-243",
+      "kind": "piece.fuel",
+      "at": [
+        -1.4344,
+        1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-244",
+      "kind": "piece.fuel",
+      "at": [
+        -1.0758,
+        1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-245",
+      "kind": "piece.fuel",
+      "at": [
+        -0.7172,
+        1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-246",
+      "kind": "piece.fuel",
+      "at": [
+        -0.3586,
+        1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-247",
+      "kind": "piece.fuel",
+      "at": [
+        0.0,
+        1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-248",
+      "kind": "piece.fuel",
+      "at": [
+        0.3586,
+        1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-249",
+      "kind": "piece.fuel",
+      "at": [
+        0.7172,
+        1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-250",
+      "kind": "piece.fuel",
+      "at": [
+        1.0758,
+        1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-251",
+      "kind": "piece.fuel",
+      "at": [
+        1.4344,
+        1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-252",
+      "kind": "piece.fuel",
+      "at": [
+        1.7929,
+        1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-253",
+      "kind": "piece.fuel",
+      "at": [
+        2.1515,
+        1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-254",
+      "kind": "piece.fuel",
+      "at": [
+        2.5101,
+        1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-255",
+      "kind": "piece.fuel",
+      "at": [
+        2.8687,
+        1.2837,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-256",
+      "kind": "piece.fuel",
+      "at": [
+        -2.8687,
+        1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-257",
+      "kind": "piece.fuel",
+      "at": [
+        -2.5101,
+        1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-258",
+      "kind": "piece.fuel",
+      "at": [
+        -2.1515,
+        1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-259",
+      "kind": "piece.fuel",
+      "at": [
+        -1.7929,
+        1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-260",
+      "kind": "piece.fuel",
+      "at": [
+        -1.4344,
+        1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-261",
+      "kind": "piece.fuel",
+      "at": [
+        -1.0758,
+        1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-262",
+      "kind": "piece.fuel",
+      "at": [
+        -0.7172,
+        1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-263",
+      "kind": "piece.fuel",
+      "at": [
+        -0.3586,
+        1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-264",
+      "kind": "piece.fuel",
+      "at": [
+        0.0,
+        1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-265",
+      "kind": "piece.fuel",
+      "at": [
+        0.3586,
+        1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-266",
+      "kind": "piece.fuel",
+      "at": [
+        0.7172,
+        1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-267",
+      "kind": "piece.fuel",
+      "at": [
+        1.0758,
+        1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-268",
+      "kind": "piece.fuel",
+      "at": [
+        1.4344,
+        1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-269",
+      "kind": "piece.fuel",
+      "at": [
+        1.7929,
+        1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-270",
+      "kind": "piece.fuel",
+      "at": [
+        2.1515,
+        1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-271",
+      "kind": "piece.fuel",
+      "at": [
+        2.5101,
+        1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-272",
+      "kind": "piece.fuel",
+      "at": [
+        2.8687,
+        1.6505,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-273",
+      "kind": "piece.fuel",
+      "at": [
+        -2.8687,
+        2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-274",
+      "kind": "piece.fuel",
+      "at": [
+        -2.5101,
+        2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-275",
+      "kind": "piece.fuel",
+      "at": [
+        -2.1515,
+        2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-276",
+      "kind": "piece.fuel",
+      "at": [
+        -1.7929,
+        2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-277",
+      "kind": "piece.fuel",
+      "at": [
+        -1.4344,
+        2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-278",
+      "kind": "piece.fuel",
+      "at": [
+        -1.0758,
+        2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-279",
+      "kind": "piece.fuel",
+      "at": [
+        -0.7172,
+        2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-280",
+      "kind": "piece.fuel",
+      "at": [
+        -0.3586,
+        2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-281",
+      "kind": "piece.fuel",
+      "at": [
+        0.0,
+        2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-282",
+      "kind": "piece.fuel",
+      "at": [
+        0.3586,
+        2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-283",
+      "kind": "piece.fuel",
+      "at": [
+        0.7172,
+        2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone-fuel-staging none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-284",
+      "kind": "piece.fuel",
+      "at": [
+        1.0758,
+        2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-285",
+      "kind": "piece.fuel",
+      "at": [
+        1.4344,
+        2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-286",
+      "kind": "piece.fuel",
+      "at": [
+        1.7929,
+        2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-287",
+      "kind": "piece.fuel",
+      "at": [
+        2.1515,
+        2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-288",
+      "kind": "piece.fuel",
+      "at": [
+        2.5101,
+        2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-289",
+      "kind": "piece.fuel",
+      "at": [
+        2.8687,
+        2.0173,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-290",
+      "kind": "piece.fuel",
+      "at": [
+        -2.8687,
+        2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-291",
+      "kind": "piece.fuel",
+      "at": [
+        -2.5101,
+        2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-292",
+      "kind": "piece.fuel",
+      "at": [
+        -2.1515,
+        2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-293",
+      "kind": "piece.fuel",
+      "at": [
+        -1.7929,
+        2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-294",
+      "kind": "piece.fuel",
+      "at": [
+        -1.4344,
+        2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-295",
+      "kind": "piece.fuel",
+      "at": [
+        -1.0758,
+        2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-296",
+      "kind": "piece.fuel",
+      "at": [
+        -0.7172,
+        2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-297",
+      "kind": "piece.fuel",
+      "at": [
+        -0.3586,
+        2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-298",
+      "kind": "piece.fuel",
+      "at": [
+        0.0,
+        2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-299",
+      "kind": "piece.fuel",
+      "at": [
+        0.3586,
+        2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-300",
+      "kind": "piece.fuel",
+      "at": [
+        0.7172,
+        2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-301",
+      "kind": "piece.fuel",
+      "at": [
+        1.0758,
+        2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-302",
+      "kind": "piece.fuel",
+      "at": [
+        1.4344,
+        2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-303",
+      "kind": "piece.fuel",
+      "at": [
+        1.7929,
+        2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-304",
+      "kind": "piece.fuel",
+      "at": [
+        2.1515,
+        2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-305",
+      "kind": "piece.fuel",
+      "at": [
+        2.5101,
+        2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-306",
+      "kind": "piece.fuel",
+      "at": [
+        2.8687,
+        2.384,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-307",
+      "kind": "piece.fuel",
+      "at": [
+        -2.8687,
+        2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-308",
+      "kind": "piece.fuel",
+      "at": [
+        -2.5101,
+        2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-309",
+      "kind": "piece.fuel",
+      "at": [
+        -2.1515,
+        2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-310",
+      "kind": "piece.fuel",
+      "at": [
+        -1.7929,
+        2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-311",
+      "kind": "piece.fuel",
+      "at": [
+        -1.4344,
+        2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-312",
+      "kind": "piece.fuel",
+      "at": [
+        -1.0758,
+        2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-313",
+      "kind": "piece.fuel",
+      "at": [
+        -0.7172,
+        2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-314",
+      "kind": "piece.fuel",
+      "at": [
+        -0.3586,
+        2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-315",
+      "kind": "piece.fuel",
+      "at": [
+        0.0,
+        2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-316",
+      "kind": "piece.fuel",
+      "at": [
+        0.3586,
+        2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-317",
+      "kind": "piece.fuel",
+      "at": [
+        0.7172,
+        2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-318",
+      "kind": "piece.fuel",
+      "at": [
+        1.0758,
+        2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-319",
+      "kind": "piece.fuel",
+      "at": [
+        1.4344,
+        2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-320",
+      "kind": "piece.fuel",
+      "at": [
+        1.7929,
+        2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-321",
+      "kind": "piece.fuel",
+      "at": [
+        2.1515,
+        2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-322",
+      "kind": "piece.fuel",
+      "at": [
+        2.5101,
+        2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-323",
+      "kind": "piece.fuel",
+      "at": [
+        2.8687,
+        2.7508,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-324",
+      "kind": "piece.fuel",
+      "at": [
+        -2.8687,
+        3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-325",
+      "kind": "piece.fuel",
+      "at": [
+        -2.5101,
+        3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-326",
+      "kind": "piece.fuel",
+      "at": [
+        -2.1515,
+        3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-327",
+      "kind": "piece.fuel",
+      "at": [
+        -1.7929,
+        3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-328",
+      "kind": "piece.fuel",
+      "at": [
+        -1.4344,
+        3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-329",
+      "kind": "piece.fuel",
+      "at": [
+        -1.0758,
+        3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-330",
+      "kind": "piece.fuel",
+      "at": [
+        -0.7172,
+        3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-331",
+      "kind": "piece.fuel",
+      "at": [
+        -0.3586,
+        3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-332",
+      "kind": "piece.fuel",
+      "at": [
+        0.0,
+        3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-333",
+      "kind": "piece.fuel",
+      "at": [
+        0.3586,
+        3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-334",
+      "kind": "piece.fuel",
+      "at": [
+        0.7172,
+        3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-335",
+      "kind": "piece.fuel",
+      "at": [
+        1.0758,
+        3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-336",
+      "kind": "piece.fuel",
+      "at": [
+        1.4344,
+        3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-337",
+      "kind": "piece.fuel",
+      "at": [
+        1.7929,
+        3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-338",
+      "kind": "piece.fuel",
+      "at": [
+        2.1515,
+        3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-339",
+      "kind": "piece.fuel",
+      "at": [
+        2.5101,
+        3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-340",
+      "kind": "piece.fuel",
+      "at": [
+        2.8687,
+        3.1176,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-341",
+      "kind": "piece.fuel",
+      "at": [
+        -2.8687,
+        3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-342",
+      "kind": "piece.fuel",
+      "at": [
+        -2.5101,
+        3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-343",
+      "kind": "piece.fuel",
+      "at": [
+        -2.1515,
+        3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-344",
+      "kind": "piece.fuel",
+      "at": [
+        -1.7929,
+        3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-345",
+      "kind": "piece.fuel",
+      "at": [
+        -1.4344,
+        3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-346",
+      "kind": "piece.fuel",
+      "at": [
+        -1.0758,
+        3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-347",
+      "kind": "piece.fuel",
+      "at": [
+        -0.7172,
+        3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-348",
+      "kind": "piece.fuel",
+      "at": [
+        -0.3586,
+        3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-349",
+      "kind": "piece.fuel",
+      "at": [
+        0.0,
+        3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-350",
+      "kind": "piece.fuel",
+      "at": [
+        0.3586,
+        3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-351",
+      "kind": "piece.fuel",
+      "at": [
+        0.7172,
+        3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-352",
+      "kind": "piece.fuel",
+      "at": [
+        1.0758,
+        3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-353",
+      "kind": "piece.fuel",
+      "at": [
+        1.4344,
+        3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-354",
+      "kind": "piece.fuel",
+      "at": [
+        1.7929,
+        3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-355",
+      "kind": "piece.fuel",
+      "at": [
+        2.1515,
+        3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-356",
+      "kind": "piece.fuel",
+      "at": [
+        2.5101,
+        3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-357",
+      "kind": "piece.fuel",
+      "at": [
+        2.8687,
+        3.4844,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-358",
+      "kind": "piece.fuel",
+      "at": [
+        -2.8687,
+        3.8512,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-359",
+      "kind": "piece.fuel",
+      "at": [
+        -2.5101,
+        3.8512,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    },
+    {
+      "id": "st-neutral-zone-shared-360",
+      "kind": "piece.fuel",
+      "at": [
+        -2.1515,
+        3.8512,
+        0.08
+      ],
+      "area": "zone.neutral-zone none 1"
+    }
+  ],
+  "staffedSupplies": "season",
+  "preload": "season",
+  "scoringTargets": {
+    "BLUE": {
+      "id": "hub-blue",
+      "mode": "ranged",
+      "openingKey": "thing.hub-opening blue 1",
+      "sensorKey": "thing.hub-sensor-array blue 1",
+      "centerXYZ": [
+        3.6449,
+        0.0,
+        1.8288
+      ],
+      "shootXY": [
+        4.9918,
+        0.0
+      ],
+      "shootPosesXY": [
+        [
+          4.9918,
+          0.0
+        ],
+        [
+          4.9918,
+          1.635
+        ],
+        [
+          4.9918,
+          -1.635
+        ]
+      ],
+      "shootZoneMinXM": 4.2418,
+      "returnXM": 2.432,
+      "ferryXY": [
+        5.6,
+        2.4
+      ],
+      "pieceKinds": [
+        "piece.fuel"
+      ]
+    },
+    "RED": {
+      "id": "hub-red",
+      "mode": "ranged",
+      "openingKey": "thing.hub-opening red 1",
+      "sensorKey": "thing.hub-sensor-array red 1",
+      "centerXYZ": [
+        -3.6449,
+        -0.0,
+        1.8288
+      ],
+      "shootXY": [
+        -4.9918,
+        -0.0
+      ],
+      "shootPosesXY": [
+        [
+          -4.9918,
+          -0.0
+        ],
+        [
+          -4.9918,
+          -1.635
+        ],
+        [
+          -4.9918,
+          1.635
+        ]
+      ],
+      "shootZoneMinXM": 4.2418,
+      "returnXM": -2.432,
+      "ferryXY": [
+        -5.6,
+        -2.4
+      ],
+      "pieceKinds": [
+        "piece.fuel"
+      ]
+    }
+  },
+  "endgameTargets": {
+    "BLUE": {
+      "key": "thing.rung-low blue 1",
+      "approachXY": [
+        6.5759,
+        0.2889
+      ],
+      "targetXYZ": [
+        7.2085,
+        0.2889,
+        0.6858
+      ],
+      "endsXYZ": [
+        [
+          7.1874,
+          -0.308,
+          0.6858
+        ],
+        [
+          7.1874,
+          0.8858,
+          0.6858
+        ]
+      ]
+    },
+    "RED": {
+      "key": "thing.rung-low red 1",
+      "approachXY": [
+        -6.5759,
+        -0.2889
+      ],
+      "targetXYZ": [
+        -7.2085,
+        -0.2889,
+        0.6858
+      ],
+      "endsXYZ": [
+        [
+          -7.1874,
+          0.308,
+          0.6858
+        ],
+        [
+          -7.1874,
+          -0.8858,
+          0.6858
+        ]
+      ]
+    }
+  }
+}

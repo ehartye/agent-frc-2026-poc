@@ -1,0 +1,222 @@
+{
+  "schema": "frc-design-kernel/concept@1",
+  "id": "trench-turret",
+  "name": "Trench Turret",
+  "basis": "Low robot that drives under the TRENCH arm (0.5652 m) and fires while moving from a full turret. Mid capacity, fastest cycle through the shortest lane.",
+  "body": {
+    "frameLength": {
+      "value": 0.671,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Seeded square swerve frame within 2.794 m perimeter limit"
+    },
+    "frameWidth": {
+      "value": 0.671,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Seeded square swerve frame within 2.794 m perimeter limit"
+    },
+    "bumper": {
+      "value": 0.08,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Seeded standard bumper depth"
+    },
+    "stowedHeight": {
+      "value": 0.5,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Under the 0.5652 m TRENCH arm with the 0.02 m scenario margin and 0.045 m spare"
+    },
+    "maxHeight": {
+      "value": 0.5,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Nothing extends upward; the robot must stay TRENCH-legal all match"
+    },
+    "maxReach": {
+      "value": 0.25,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Seeded intake/mechanism horizontal reach"
+    },
+    "groundClearance": {
+      "value": 0.05,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Seeded standard carpet clearance"
+    }
+  },
+  "mass": {
+    "min": 46.0,
+    "max": 51.0,
+    "unit": "kg",
+    "label": "assumed",
+    "basis": "Turret, two flywheels and a 35-FUEL hopper on a low swerve; 88-98 % of the 52.16 kg limit"
+  },
+  "drive": {
+    "type": "swerve",
+    "topSpeed": {
+      "value": 4.4,
+      "unit": "m/s",
+      "label": "assumed",
+      "basis": "Seeded swerve loaded cruise speed"
+    },
+    "accel": {
+      "value": 4.5,
+      "unit": "m/s2",
+      "label": "assumed",
+      "basis": "Seeded swerve acceleration"
+    },
+    "rotation": {
+      "value": 280.0,
+      "unit": "deg/s",
+      "label": "assumed",
+      "basis": "Seeded yaw rate"
+    }
+  },
+  "inputs": [
+    {
+      "id": "in",
+      "face": "front",
+      "pieces": [
+        "fuel"
+      ],
+      "width": {
+        "value": 0.62,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Full-width over-bumper roller intake"
+      },
+      "extension": {
+        "value": 0.16,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Seeded intake deployment reach"
+      },
+      "headingTolerance": {
+        "value": 40.0,
+        "unit": "deg",
+        "label": "assumed",
+        "basis": "Seeded acquisition heading tolerance"
+      },
+      "secondsPerPiece": {
+        "value": 0.2,
+        "unit": "s",
+        "label": "assumed",
+        "basis": "Full-width intake indexing about 5 FUEL/s"
+      },
+      "requiresStop": false,
+      "acquireHeight": {
+        "min": 0.0,
+        "max": 0.25,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Floor pickup height band"
+      }
+    }
+  ],
+  "storage": {
+    "capacity": {
+      "fuel": {
+        "value": 35.0,
+        "unit": "pieces",
+        "label": "assumed",
+        "basis": "Low wide hopper over the full 0.671 m frame below 0.50 m"
+      }
+    },
+    "transferTime": {
+      "value": 0.15,
+      "unit": "s",
+      "label": "assumed",
+      "basis": "Seeded internal transfer latency"
+    }
+  },
+  "outputs": [
+    {
+      "id": "out",
+      "face": "front",
+      "kind": "ranged",
+      "pieces": [
+        "fuel"
+      ],
+      "secondsPerPiece": {
+        "value": 0.2,
+        "unit": "s",
+        "label": "assumed",
+        "basis": "Dual-flywheel turret feeding about 5 FUEL/s"
+      },
+      "requiresStop": false,
+      "successFraction": {
+        "value": 0.88,
+        "unit": "1",
+        "label": "assumed",
+        "basis": "Assumed stationary accuracy; a premise to measure"
+      },
+      "ranged": {
+        "releaseHeight": {
+          "value": 0.48,
+          "unit": "m",
+          "label": "assumed",
+          "basis": "Turret exit just under the stowed height"
+        },
+        "launchSpeed": {
+          "min": 5.0,
+          "max": 10.5,
+          "unit": "m/s",
+          "label": "assumed",
+          "basis": "Seeded mid-range launch envelope"
+        },
+        "elevation": {
+          "min": 45.0,
+          "max": 72.0,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "Seeded launch elevation band"
+        },
+        "elevationSlew": {
+          "value": 90.0,
+          "unit": "deg/s",
+          "label": "assumed",
+          "basis": "Seeded hood elevation slew rate"
+        },
+        "aimTolerance": {
+          "value": 6.0,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "Seeded aiming tolerance"
+        },
+        "turret": {
+          "min": -180.0,
+          "max": 180.0,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "Full turret so it can fire on the move in any heading"
+        },
+        "turretSlew": {
+          "value": 360.0,
+          "unit": "deg/s",
+          "label": "assumed",
+          "basis": "Seeded turret slew rate"
+        },
+        "firesWhileMoving": {
+          "maxRobotSpeed": {
+            "value": 3.0,
+            "unit": "m/s",
+            "label": "assumed",
+            "basis": "Shoot-on-the-move speed limit"
+          },
+          "successFraction": {
+            "value": 0.8,
+            "unit": "1",
+            "label": "assumed",
+            "basis": "Assumed moving accuracy; a premise to measure"
+          }
+        }
+      }
+    }
+  ],
+  "concurrency": {
+    "intakeWhileScoring": false
+  }
+}
