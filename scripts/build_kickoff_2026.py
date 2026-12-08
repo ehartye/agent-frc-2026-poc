@@ -148,8 +148,8 @@ def build():
     for side in ("blue", "red"):
         for a, b, kw in blue_edges:
             kw = dict(kw)
-            if "tag" in kw:
-                kw["tag"] = f"{kw['tag']}_{side}"
+            if "tag" in kw:  # one tag per feature type ("bump", "trench") so a study can sweep every crossing at once
+                kw["tag"] = kw["tag"].split("_")[0]
             edges.append(e(f"{side}_{a}", f"{side}_{b}", **kw))
     for side, sgn in (("blue", 1), ("red", -1)):
         n, s = ("n", "s") if sgn == 1 else ("s", "n")

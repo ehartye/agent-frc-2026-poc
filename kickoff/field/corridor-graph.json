@@ -337,27 +337,27 @@
       "from": "blue_trench_n_in",
       "to": "blue_trench_n_out",
       "max_height_m": 0.5652,
-      "tag": "trench_n_blue"
+      "tag": "trench"
     },
     {
       "from": "blue_trench_s_in",
       "to": "blue_trench_s_out",
       "max_height_m": 0.5652,
-      "tag": "trench_s_blue"
+      "tag": "trench"
     },
     {
       "from": "blue_bump_n_in",
       "to": "blue_bump_n_out",
       "speed_factor": 0.6,
       "grade_deg": 10.0,
-      "tag": "bump_n_blue"
+      "tag": "bump"
     },
     {
       "from": "blue_bump_s_in",
       "to": "blue_bump_s_out",
       "speed_factor": 0.6,
       "grade_deg": 10.0,
-      "tag": "bump_s_blue"
+      "tag": "bump"
     },
     {
       "from": "blue_trench_n_out",
@@ -459,27 +459,27 @@
       "from": "red_trench_n_in",
       "to": "red_trench_n_out",
       "max_height_m": 0.5652,
-      "tag": "trench_n_red"
+      "tag": "trench"
     },
     {
       "from": "red_trench_s_in",
       "to": "red_trench_s_out",
       "max_height_m": 0.5652,
-      "tag": "trench_s_red"
+      "tag": "trench"
     },
     {
       "from": "red_bump_n_in",
       "to": "red_bump_n_out",
       "speed_factor": 0.6,
       "grade_deg": 10.0,
-      "tag": "bump_n_red"
+      "tag": "bump"
     },
     {
       "from": "red_bump_s_in",
       "to": "red_bump_s_out",
       "speed_factor": 0.6,
       "grade_deg": 10.0,
-      "tag": "bump_s_red"
+      "tag": "bump"
     },
     {
       "from": "red_trench_n_out",

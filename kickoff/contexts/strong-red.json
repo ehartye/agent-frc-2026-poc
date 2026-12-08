@@ -1,0 +1,23 @@
+{
+  "schema": "agent-frc/concept-ecosystem@1",
+  "id": "strong-red",
+  "name": "Strong opponents",
+  "basis": "RED is three strong cyclers (18 FUEL, 5.1 m/s, elite drivers) with the hopper-cycler behavior; BLUE partners unchanged.",
+  "slots": {
+    "R1": {
+      "bot": "../seeded-cast/bots/strong-cycler.json",
+      "behavior": "../behaviors/hopper-cycler.json",
+      "driver": "elite"
+    },
+    "R2": {
+      "bot": "../seeded-cast/bots/strong-cycler.json",
+      "behavior": "../behaviors/hopper-cycler.json",
+      "driver": "elite"
+    },
+    "R3": {
+      "bot": "../seeded-cast/bots/strong-cycler.json",
+      "behavior": "../behaviors/hopper-cycler.json",
+      "driver": "elite"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "label": "Hopper Cycler, no climber (fill, then score)",
+  "basis": "Same as hopper-cycler.json without the endgame_climb module: the kernel rejects a behavior whose modules need a capability the bot lacks, instead of skipping that module.",
+  "arbiter": {
+    "decision_interval_s": 0.25,
+    "commitment_s": 0.45,
+    "confirm_s": 1.2,
+    "recovery_s": 1.0,
+    "cooldown_s": 1.5
+  },
+  "behaviors": [
+    {
+      "module": "score_target",
+      "priority": 3.0,
+      "params": {
+        "min_batch": 200,
+        "when_closed": "stage"
+      }
+    },
+    {
+      "module": "collect_stock",
+      "priority": 2.0,
+      "params": {
+        "fill_target": 200
+      }
+    }
+  ],
+  "stock_selector": {
+    "module": "nearest",
+    "areas": {
+      "zone.alliance-zone": {
+        "priority": 2.0,
+        "max_route_m": 16.0
+      },
+      "zone.neutral-zone": {
+        "priority": 2.0,
+        "max_route_m": 16.0
+      }
+    }
+  }
+}
