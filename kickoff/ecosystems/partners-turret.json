@@ -1,0 +1,18 @@
+{
+  "schema": "agent-frc/concept-ecosystem@1",
+  "id": "partners-turret",
+  "name": "Two turret-trench partners",
+  "basis": "Role overlap for turret-trench: two more turret-trench robots (no climb, so the focal robot keeps the TOWER).",
+  "slots": {
+    "B2": {
+      "bot": "../concepts/turret-trench.json",
+      "behavior": "../concepts/behaviors/cycler-no-climb.json",
+      "driver": "veteran"
+    },
+    "B3": {
+      "bot": "../concepts/turret-trench.json",
+      "behavior": "../concepts/behaviors/cycler-no-climb.json",
+      "driver": "veteran"
+    }
+  }
+}

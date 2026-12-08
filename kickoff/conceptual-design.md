@@ -1,6 +1,6 @@
 # 2026 REBUILT conceptual design: three candidates
 
-**Status: three candidates ready for the team's selection. Nothing is selected.** The modelled field ranks them close together, inside its own uncertainty. It cannot decide between them; the premises listed under [What decides it](#what-decides-it) can. `concept:select` cannot record a choice yet, because `concept:study` withholds its ranking for every 2026 match (see [Tool limits](#tool-limits)). Read [the strategy brief](strategy.md) first. The role here is provisional.
+**Status: three candidates ready for the team's selection. Nothing is selected.** Break-even points and partner versatility: [break-even and versatility note](break-even-and-versatility.md). The modelled field ranks them close together, inside its own uncertainty. It cannot decide between them; the premises listed under [What decides it](#what-decides-it) can. `concept:select` cannot record a choice yet, because `concept:study` withholds its ranking for every 2026 match (see [Tool limits](#tool-limits)). Read [the strategy brief](strategy.md) first. The role here is provisional.
 
 ## Concept of operations
 
@@ -53,7 +53,7 @@ Each screen also lists 162 rules that need measured claims (CANNOT_TELL) and 158
 **Contexts.** Three contexts, six field seeds each, so 18 paired matches per candidate:
 - **regional-peers:** two mid-pack partners against three mid-pack opponents.
 - **strong-defended:** two championship-class cyclers and a corridor-warden defender on RED. That defender draws a 15-point MAJOR FOUL in AUTO every match, the same for every B1.
-- **slow-bumps:** regional peers, but loaded BUMP crossings run at 30% speed, an assumption.
+- **slow-bumps:** regional peers, with BUMP edges weighted at 30% speed in route planning. **Correction:** the engine uses that weight only to choose routes; robots still cross BUMPS at full speed ([break-even note](break-even-and-versatility.md#bump-crossing)). So this context tests TRENCH-capable robots routing through the TRENCH, not a slower BUMP.
 
 Every paid score was complete, and no candidate launched from outside its ALLIANCE ZONE. Inputs: [`scenario.json`](scenario.json), [`scenario-strong-defended.json`](scenario-strong-defended.json) and [`scenario-slow-bumps.json`](scenario-slow-bumps.json), built by [`../scripts/build_kickoff_2026.py`](../scripts/build_kickoff_2026.py). Runner: [`../experiments/concept-evidence/`](../experiments/concept-evidence/README.md). Results: [`evidence/summary.json`](evidence/summary.json).
 
@@ -75,7 +75,7 @@ Paired by context and seed:
 
 **Reading it.**
 - **All three candidates clearly beat a mid-pack cycler,** by 60–81 points in every pairing.
-- **trench-drum and bump-hauler are not separable** (+5.4 ± 7.4), even when slow bumps should favour the trench robot (+8.5 ± 14.1 over 6).
+- **trench-drum and bump-hauler are not separable** (+5.4 ± 7.4). The slow-bumps context could not favour the trench robot, because BUMP crossings are never actually slowed.
 - **turret-trench's gap comes from its premises, not its allocation.** Given the same 0.88 accuracy and no climb, it averaged 60.6 over 12 pairs: −1.2 ± 11.2 against trench-drum and +0.6 ± 12.0 against bump-hauler ([`evidence/turret-check.json`](evidence/turret-check.json), v1.4 height). Its lower assumed accuracy (0.85) and its climb account for the rest.
 - **Field seeds alone spread one candidate's margin by ±25 points.** Treat any single-match difference smaller than that as noise.
 
@@ -110,7 +110,7 @@ One seed against ±25 points of seed noise, so only the flat rows are findings. 
 | v1.3 | Reference partners stop climbing | One TOWER approach per alliance: the partner took it first, so the candidate never latched |
 | v1.4 | turret-trench moving fire off | 387 of its deliver frames were in the NEUTRAL ZONE, which G407 forbids; the engine does not enforce G407 |
 | v2 | bump-hauler drops its climber | Its climb drew an R107 foul (engine lift) and cost 24.5 margin points |
-| v3 | trench-drum and turret-trench at 21 in (required) | At 21.5–21.75 in the route planner never let them under the TRENCH; added the slow-bumps context to test trench fit |
+| v3 | trench-drum and turret-trench at 21 in (required) | At 21.5–21.75 in the route planner never let them under the TRENCH; added the slow-bumps context (which later turned out to change routing only) |
 
 ## What decides it
 

@@ -1,0 +1,42 @@
+{
+ "context": "regional-peers",
+ "seed": 3,
+ "roles": [
+  "turret-trench@/outputs/0/secondsPerPiece/value=0.1",
+  "turret-trench@/outputs/0/secondsPerPiece/value=0.125",
+  "turret-trench@/outputs/0/secondsPerPiece/value=0.166"
+ ],
+ "elapsedS": 359.345,
+ "cells": [
+  {
+   "role": "turret-trench@/outputs/0/secondsPerPiece/value=0.1",
+   "context": "regional-peers",
+   "seed": 3,
+   "blue": 253,
+   "red": 196,
+   "margin": 57,
+   "trialStatus": "open",
+   "violations": 0
+  },
+  {
+   "role": "turret-trench@/outputs/0/secondsPerPiece/value=0.125",
+   "context": "regional-peers",
+   "seed": 3,
+   "blue": 235,
+   "red": 188,
+   "margin": 47,
+   "trialStatus": "open",
+   "violations": 0
+  },
+  {
+   "role": "turret-trench@/outputs/0/secondsPerPiece/value=0.166",
+   "context": "regional-peers",
+   "seed": 3,
+   "blue": 235,
+   "red": 188,
+   "margin": 47,
+   "trialStatus": "open",
+   "violations": 0
+  }
+ ]
+}

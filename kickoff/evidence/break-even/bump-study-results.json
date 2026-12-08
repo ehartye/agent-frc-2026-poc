@@ -1,0 +1,331 @@
+{
+ "schema": "agent-frc-2026-poc/native-shard-analysis@1",
+ "study": "rebuilt-2026-bump-cost",
+ "studySha256": "4cde5b941fb20515f13f093474601c7d7d1fbbc17994e51d06007358a053d9cd",
+ "plugin": "agent-frc 0.165.0: expandConceptStudy, concept_study_eval.py evaluate, analyzeTournament (unchanged)",
+ "pairedContexts": 12,
+ "note": "Margins come from each trial's complete paid score; trials are \"open\" only for judge-only undecided observations.",
+ "native": {
+  "leader": "bump-hauler",
+  "leaderDecidedBy": "meanMargin",
+  "ranking": [
+   {
+    "rank": 1,
+    "id": "bump-hauler",
+    "concept": {
+     "file": "../../kickoff/concepts/bump-hauler.json",
+     "sha256": "667b98c710653c6f6693db32fd2fe5903607b6868834295ea8e4df29006844a9"
+    },
+    "meanMargin": 71.3333333333,
+    "worstMargin": 40,
+    "maximumRegret": 58,
+    "margins": {
+     "bumps-015/s1": 74,
+     "bumps-015/s2": 40,
+     "bumps-015/s3": 85,
+     "bumps-030/s1": 84,
+     "bumps-030/s2": 41,
+     "bumps-030/s3": 83,
+     "bumps-045/s1": 102,
+     "bumps-045/s2": 77,
+     "bumps-045/s3": 46,
+     "bumps-060/s1": 104,
+     "bumps-060/s2": 74,
+     "bumps-060/s3": 46
+    },
+    "costSignals": null,
+    "featureCount": null,
+    "pareto": null
+   },
+   {
+    "rank": 2,
+    "id": "trench-drum",
+    "concept": {
+     "file": "../../kickoff/concepts/trench-drum.json",
+     "sha256": "c58a8174ff7f7ee9bfa10b263bdfd0f507b6b3d36913453e42c07d0cb6d78e16"
+    },
+    "meanMargin": 52.75,
+    "worstMargin": -7,
+    "maximumRegret": 62,
+    "margins": {
+     "bumps-015/s1": 12,
+     "bumps-015/s2": -7,
+     "bumps-015/s3": 48,
+     "bumps-030/s1": 69,
+     "bumps-030/s2": 99,
+     "bumps-030/s3": 40,
+     "bumps-045/s1": 87,
+     "bumps-045/s2": 31,
+     "bumps-045/s3": 68,
+     "bumps-060/s1": 87,
+     "bumps-060/s2": 28,
+     "bumps-060/s3": 71
+    },
+    "costSignals": null,
+    "featureCount": null,
+    "pareto": null
+   },
+   {
+    "rank": 3,
+    "id": "turret-trench",
+    "concept": {
+     "file": "../../kickoff/concepts/turret-trench.json",
+     "sha256": "e1aa9209bc53ca29f1e1db9cd46aa0613e1842cd03a31d69fc0039c434267bc5"
+    },
+    "meanMargin": 40,
+    "worstMargin": 11,
+    "maximumRegret": 93,
+    "margins": {
+     "bumps-015/s1": 14,
+     "bumps-015/s2": 23,
+     "bumps-015/s3": 20,
+     "bumps-030/s1": 72,
+     "bumps-030/s2": 99,
+     "bumps-030/s3": 49,
+     "bumps-045/s1": 17,
+     "bumps-045/s2": 37,
+     "bumps-045/s3": 46,
+     "bumps-060/s1": 11,
+     "bumps-060/s2": 49,
+     "bumps-060/s3": 43
+    },
+    "costSignals": null,
+    "featureCount": null,
+    "pareto": null
+   }
+  ],
+  "fragility": {
+   "fragile": false,
+   "flips": []
+  },
+  "competitiveRanges": [],
+  "invalidVariants": []
+ },
+ "bootstrap": {
+  "resamples": 400,
+  "intervals": []
+ },
+ "byContext": {
+  "trench-drum": {
+   "means": {
+    "bumps-015": 17.7,
+    "bumps-030": 69.3,
+    "bumps-045": 62,
+    "bumps-060": 62
+   },
+   "meanAcross": 52.8,
+   "sdAcross": 23.6,
+   "min": 17.7,
+   "max": 69.3,
+   "range": 51.6
+  },
+  "turret-trench": {
+   "means": {
+    "bumps-015": 19,
+    "bumps-030": 73.3,
+    "bumps-045": 33.3,
+    "bumps-060": 34.3
+   },
+   "meanAcross": 40,
+   "sdAcross": 23.3,
+   "min": 19,
+   "max": 73.3,
+   "range": 54.3
+  },
+  "bump-hauler": {
+   "means": {
+    "bumps-015": 66.3,
+    "bumps-030": 69.3,
+    "bumps-045": 75,
+    "bumps-060": 74.7
+   },
+   "meanAcross": 71.3,
+   "sdAcross": 4.3,
+   "min": 66.3,
+   "max": 75,
+   "range": 8.7
+  }
+ },
+ "cells": [
+  {
+   "role": "trench-drum",
+   "context": "bumps-015/s1",
+   "margin": 12
+  },
+  {
+   "role": "turret-trench",
+   "context": "bumps-015/s1",
+   "margin": 14
+  },
+  {
+   "role": "bump-hauler",
+   "context": "bumps-015/s1",
+   "margin": 74
+  },
+  {
+   "role": "trench-drum",
+   "context": "bumps-015/s2",
+   "margin": -7
+  },
+  {
+   "role": "turret-trench",
+   "context": "bumps-015/s2",
+   "margin": 23
+  },
+  {
+   "role": "bump-hauler",
+   "context": "bumps-015/s2",
+   "margin": 40
+  },
+  {
+   "role": "trench-drum",
+   "context": "bumps-015/s3",
+   "margin": 48
+  },
+  {
+   "role": "turret-trench",
+   "context": "bumps-015/s3",
+   "margin": 20
+  },
+  {
+   "role": "bump-hauler",
+   "context": "bumps-015/s3",
+   "margin": 85
+  },
+  {
+   "role": "trench-drum",
+   "context": "bumps-030/s1",
+   "margin": 69
+  },
+  {
+   "role": "turret-trench",
+   "context": "bumps-030/s1",
+   "margin": 72
+  },
+  {
+   "role": "bump-hauler",
+   "context": "bumps-030/s1",
+   "margin": 84
+  },
+  {
+   "role": "trench-drum",
+   "context": "bumps-030/s2",
+   "margin": 99
+  },
+  {
+   "role": "turret-trench",
+   "context": "bumps-030/s2",
+   "margin": 99
+  },
+  {
+   "role": "bump-hauler",
+   "context": "bumps-030/s2",
+   "margin": 41
+  },
+  {
+   "role": "trench-drum",
+   "context": "bumps-030/s3",
+   "margin": 40
+  },
+  {
+   "role": "turret-trench",
+   "context": "bumps-030/s3",
+   "margin": 49
+  },
+  {
+   "role": "bump-hauler",
+   "context": "bumps-030/s3",
+   "margin": 83
+  },
+  {
+   "role": "trench-drum",
+   "context": "bumps-045/s1",
+   "margin": 87
+  },
+  {
+   "role": "turret-trench",
+   "context": "bumps-045/s1",
+   "margin": 17
+  },
+  {
+   "role": "bump-hauler",
+   "context": "bumps-045/s1",
+   "margin": 102
+  },
+  {
+   "role": "trench-drum",
+   "context": "bumps-045/s2",
+   "margin": 31
+  },
+  {
+   "role": "turret-trench",
+   "context": "bumps-045/s2",
+   "margin": 37
+  },
+  {
+   "role": "bump-hauler",
+   "context": "bumps-045/s2",
+   "margin": 77
+  },
+  {
+   "role": "trench-drum",
+   "context": "bumps-045/s3",
+   "margin": 68
+  },
+  {
+   "role": "turret-trench",
+   "context": "bumps-045/s3",
+   "margin": 46
+  },
+  {
+   "role": "bump-hauler",
+   "context": "bumps-045/s3",
+   "margin": 46
+  },
+  {
+   "role": "trench-drum",
+   "context": "bumps-060/s1",
+   "margin": 87
+  },
+  {
+   "role": "turret-trench",
+   "context": "bumps-060/s1",
+   "margin": 11
+  },
+  {
+   "role": "bump-hauler",
+   "context": "bumps-060/s1",
+   "margin": 104
+  },
+  {
+   "role": "trench-drum",
+   "context": "bumps-060/s2",
+   "margin": 28
+  },
+  {
+   "role": "turret-trench",
+   "context": "bumps-060/s2",
+   "margin": 49
+  },
+  {
+   "role": "bump-hauler",
+   "context": "bumps-060/s2",
+   "margin": 74
+  },
+  {
+   "role": "trench-drum",
+   "context": "bumps-060/s3",
+   "margin": 71
+  },
+  {
+   "role": "turret-trench",
+   "context": "bumps-060/s3",
+   "margin": 43
+  },
+  {
+   "role": "bump-hauler",
+   "context": "bumps-060/s3",
+   "margin": 46
+  }
+ ]
+}

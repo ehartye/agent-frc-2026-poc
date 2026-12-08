@@ -1,0 +1,18 @@
+{
+  "schema": "agent-frc/concept-ecosystem@1",
+  "id": "partners-mixed",
+  "name": "One strong and one weak partner",
+  "basis": "Mixed partners: one championship-class, one kit-level.",
+  "slots": {
+    "B2": {
+      "bot": "../cast/bots/champ-cycler.json",
+      "behavior": "../cast/behaviors/hub-cycler.json",
+      "driver": "elite"
+    },
+    "B3": {
+      "bot": "../cast/bots/kit-bot.json",
+      "behavior": "../cast/behaviors/hub-cycler.json",
+      "driver": "rookie"
+    }
+  }
+}

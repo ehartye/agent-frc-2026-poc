@@ -1,0 +1,42 @@
+{
+ "context": "slow-bumps",
+ "seed": 3,
+ "roles": [
+  "bump-hauler@/outputs/0/secondsPerPiece/value=0.166",
+  "bump-hauler@/outputs/0/secondsPerPiece/value=0.25",
+  "bump-hauler@/outputs/0/successFraction/value=0.8"
+ ],
+ "elapsedS": 327.396,
+ "cells": [
+  {
+   "role": "bump-hauler@/outputs/0/secondsPerPiece/value=0.166",
+   "context": "slow-bumps",
+   "seed": 3,
+   "blue": 239,
+   "red": 183,
+   "margin": 56,
+   "trialStatus": "open",
+   "violations": 0
+  },
+  {
+   "role": "bump-hauler@/outputs/0/secondsPerPiece/value=0.25",
+   "context": "slow-bumps",
+   "seed": 3,
+   "blue": 206,
+   "red": 205,
+   "margin": 1,
+   "trialStatus": "open",
+   "violations": 0
+  },
+  {
+   "role": "bump-hauler@/outputs/0/successFraction/value=0.8",
+   "context": "slow-bumps",
+   "seed": 3,
+   "blue": 236,
+   "red": 183,
+   "margin": 53,
+   "trialStatus": "open",
+   "violations": 0
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "agent-frc/concept-ecosystem@1",
+  "id": "partners-mid",
+  "name": "Two mid-pack partners",
+  "basis": "Mid partners: the reference regional cycler, veteran drivers (same as the base scenario).",
+  "slots": {
+    "B2": {
+      "bot": "../cast/bots/regional-cycler.json",
+      "behavior": "../cast/behaviors/hub-cycler.json",
+      "driver": "veteran"
+    },
+    "B3": {
+      "bot": "../cast/bots/regional-cycler.json",
+      "behavior": "../cast/behaviors/hub-cycler.json",
+      "driver": "veteran"
+    }
+  }
+}

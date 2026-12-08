@@ -1,0 +1,18 @@
+{
+  "schema": "agent-frc/concept-ecosystem@1",
+  "id": "partners-weak",
+  "name": "Two kit-level partners",
+  "basis": "Weak partners: kit-level robots with rookie drivers.",
+  "slots": {
+    "B2": {
+      "bot": "../cast/bots/kit-bot.json",
+      "behavior": "../cast/behaviors/hub-cycler.json",
+      "driver": "rookie"
+    },
+    "B3": {
+      "bot": "../cast/bots/kit-bot.json",
+      "behavior": "../cast/behaviors/hub-cycler.json",
+      "driver": "rookie"
+    }
+  }
+}

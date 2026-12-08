@@ -246,6 +246,17 @@ def main() -> None:
     slow["title"] = "REBUILT 2026 regional match with slow BUMP crossings (kernel dbf91e7)"
     slow["corridorGraph"] = "field/corridor-graph-slow-bumps.json"
     write_lf(KICKOFF / "scenario-slow-bumps.json", json.dumps(slow, indent=1) + "\n")
+    # BUMP-cost sweep points for the break-even study (0.6 = scenario.json, 0.3 = scenario-slow-bumps.json).
+    for factor in (0.15, 0.45):
+        tag = f"{factor:.2f}".replace(".", "")
+        graph = corridor_graph(bump_speed=factor)
+        graph["basis"] += f" Variant: loaded BUMP crossing at {factor:.0%} speed."
+        write_lf(KICKOFF / "field" / f"corridor-graph-bumps-{tag}.json", json.dumps(graph, indent=1) + "\n")
+        var = scenario([dict(r) for r in robots])
+        var["id"] = f"rebuilt-2026-regional-bumps-{tag}"
+        var["title"] = f"REBUILT 2026 regional match, BUMP crossing at {factor:.0%} speed (kernel dbf91e7)"
+        var["corridorGraph"] = f"field/corridor-graph-bumps-{tag}.json"
+        write_lf(KICKOFF / f"scenario-bumps-{tag}.json", json.dumps(var, indent=1) + "\n")
     print(json.dumps({"wrote": ["kickoff/game/2026", "kickoff/field/corridor-graph.json", "kickoff/scenario.json",
                                 "kickoff/scenario-strong-defended.json", "kickoff/scenario-slow-bumps.json"],
                       "kernelRevision": prov["kernelRevision"], "stock": len(stock())}, indent=1))

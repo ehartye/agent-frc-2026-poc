@@ -1,0 +1,4242 @@
+{
+ "id": "rebuilt-2026-regional-bumps-015",
+ "title": "REBUILT 2026 regional match, BUMP crossing at 15% speed (kernel dbf91e7)",
+ "scope": "match",
+ "basis": "Six-robot QUALIFICATION match on the full native field. Omitted, equal for every candidate: robot PRELOADS (up to 8 FUEL each), CHUTE and CORRAL FUEL (24 per alliance) released by HUMAN PLAYERS, and the extra 0-48 NEUTRAL ZONE FUEL teams may choose. Absolute scores are therefore low; compare margins.",
+ "kernelRevision": "dbf91e7e05d74f64ea184ec51bedd8c72eb46eae",
+ "seasonSnapshot": "game/2026/snapshot.json",
+ "fieldGeometryDir": "game/2026/field",
+ "corridorGraph": "field/corridor-graph-bumps-015.json",
+ "nativeAreas": [
+  "zone.neutral-zone",
+  "zone.alliance-zone blue 1",
+  "zone.alliance-zone red 1"
+ ],
+ "matchLevel": "QUALIFICATION",
+ "physicalEvents": [
+  "event.regional-district"
+ ],
+ "pieceRadiusM": 0.075057,
+ "pieceMassKg": 0.215,
+ "fieldSeed": 1,
+ "robots": [
+  {
+   "id": "B1",
+   "alliance": "BLUE",
+   "slot": 1,
+   "bot": "cast/bots/regional-cycler.json",
+   "behavior": "cast/behaviors/hub-cycler.json",
+   "driver": "veteran",
+   "startXY": [
+    4.75,
+    -2.0
+   ]
+  },
+  {
+   "id": "B2",
+   "alliance": "BLUE",
+   "slot": 2,
+   "bot": "cast/bots/regional-cycler.json",
+   "behavior": "cast/behaviors/hub-cycler.json",
+   "driver": "veteran",
+   "startXY": [
+    4.75,
+    0.0
+   ]
+  },
+  {
+   "id": "B3",
+   "alliance": "BLUE",
+   "slot": 3,
+   "bot": "cast/bots/regional-cycler.json",
+   "behavior": "cast/behaviors/hub-cycler.json",
+   "driver": "veteran",
+   "startXY": [
+    4.75,
+    2.0
+   ]
+  },
+  {
+   "id": "R1",
+   "alliance": "RED",
+   "slot": 1,
+   "bot": "cast/bots/regional-cycler.json",
+   "behavior": "cast/behaviors/hub-cycler.json",
+   "driver": "veteran",
+   "startXY": [
+    -4.75,
+    2.0
+   ]
+  },
+  {
+   "id": "R2",
+   "alliance": "RED",
+   "slot": 2,
+   "bot": "cast/bots/regional-cycler.json",
+   "behavior": "cast/behaviors/hub-cycler.json",
+   "driver": "veteran",
+   "startXY": [
+    -4.75,
+    0.0
+   ]
+  },
+  {
+   "id": "R3",
+   "alliance": "RED",
+   "slot": 3,
+   "bot": "cast/bots/regional-cycler.json",
+   "behavior": "cast/behaviors/hub-cycler.json",
+   "driver": "veteran",
+   "startXY": [
+    -4.75,
+    -2.0
+   ]
+  }
+ ],
+ "stock": [
+  {
+   "id": "nz1",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    -2.233,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz2",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    -2.079,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz3",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    -1.925,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz4",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    -1.771,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz5",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    -1.617,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz6",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    -1.463,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz7",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    -1.309,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz8",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    -1.155,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz9",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    -1.001,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz10",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    -0.847,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz11",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    -0.693,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz12",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    -0.539,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz13",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    -0.385,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz14",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    -0.231,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz15",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    -0.077,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz16",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    0.077,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz17",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    0.231,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz18",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    0.385,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz19",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    0.539,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz20",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    0.693,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz21",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    0.847,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz22",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    1.001,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz23",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    1.155,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz24",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    1.309,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz25",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    1.463,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz26",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    1.617,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz27",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    1.771,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz28",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    1.925,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz29",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    2.079,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz30",
+   "kind": "piece.fuel",
+   "at": [
+    -0.8369,
+    2.233,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz31",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    -2.233,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz32",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    -2.079,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz33",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    -1.925,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz34",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    -1.771,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz35",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    -1.617,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz36",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    -1.463,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz37",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    -1.309,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz38",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    -1.155,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz39",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    -1.001,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz40",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    -0.847,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz41",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    -0.693,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz42",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    -0.539,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz43",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    -0.385,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz44",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    -0.231,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz45",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    -0.077,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz46",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    0.077,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz47",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    0.231,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz48",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    0.385,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz49",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    0.539,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz50",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    0.693,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz51",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    0.847,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz52",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    1.001,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz53",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    1.155,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz54",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    1.309,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz55",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    1.463,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz56",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    1.617,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz57",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    1.771,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz58",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    1.925,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz59",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    2.079,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz60",
+   "kind": "piece.fuel",
+   "at": [
+    -0.6847,
+    2.233,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz61",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    -2.233,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz62",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    -2.079,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz63",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    -1.925,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz64",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    -1.771,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz65",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    -1.617,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz66",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    -1.463,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz67",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    -1.309,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz68",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    -1.155,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz69",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    -1.001,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz70",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    -0.847,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz71",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    -0.693,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz72",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    -0.539,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz73",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    -0.385,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz74",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    -0.231,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz75",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    -0.077,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz76",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    0.077,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz77",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    0.231,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz78",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    0.385,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz79",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    0.539,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz80",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    0.693,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz81",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    0.847,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz82",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    1.001,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz83",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    1.155,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz84",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    1.309,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz85",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    1.463,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz86",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    1.617,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz87",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    1.771,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz88",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    1.925,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz89",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    2.079,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz90",
+   "kind": "piece.fuel",
+   "at": [
+    -0.5325,
+    2.233,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz91",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    -2.233,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz92",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    -2.079,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz93",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    -1.925,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz94",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    -1.771,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz95",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    -1.617,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz96",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    -1.463,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz97",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    -1.309,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz98",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    -1.155,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz99",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    -1.001,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz100",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    -0.847,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz101",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    -0.693,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz102",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    -0.539,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz103",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    -0.385,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz104",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    -0.231,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz105",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    -0.077,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz106",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    0.077,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz107",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    0.231,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz108",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    0.385,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz109",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    0.539,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz110",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    0.693,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz111",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    0.847,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz112",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    1.001,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz113",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    1.155,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz114",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    1.309,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz115",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    1.463,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz116",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    1.617,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz117",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    1.771,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz118",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    1.925,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz119",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    2.079,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz120",
+   "kind": "piece.fuel",
+   "at": [
+    -0.3803,
+    2.233,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz121",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    -2.233,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz122",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    -2.079,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz123",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    -1.925,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz124",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    -1.771,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz125",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    -1.617,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz126",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    -1.463,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz127",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    -1.309,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz128",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    -1.155,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz129",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    -1.001,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz130",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    -0.847,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz131",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    -0.693,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz132",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    -0.539,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz133",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    -0.385,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz134",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    -0.231,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz135",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    -0.077,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz136",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    0.077,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz137",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    0.231,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz138",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    0.385,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz139",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    0.539,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz140",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    0.693,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz141",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    0.847,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz142",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    1.001,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz143",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    1.155,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz144",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    1.309,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz145",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    1.463,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz146",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    1.617,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz147",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    1.771,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz148",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    1.925,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz149",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    2.079,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz150",
+   "kind": "piece.fuel",
+   "at": [
+    -0.2281,
+    2.233,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz151",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    -2.233,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz152",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    -2.079,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz153",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    -1.925,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz154",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    -1.771,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz155",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    -1.617,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz156",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    -1.463,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz157",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    -1.309,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz158",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    -1.155,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz159",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    -1.001,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz160",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    -0.847,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz161",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    -0.693,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz162",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    -0.539,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz163",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    -0.385,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz164",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    -0.231,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz165",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    -0.077,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz166",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    0.077,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz167",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    0.231,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz168",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    0.385,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz169",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    0.539,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz170",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    0.693,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz171",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    0.847,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz172",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    1.001,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz173",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    1.155,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz174",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    1.309,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz175",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    1.463,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz176",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    1.617,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz177",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    1.771,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz178",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    1.925,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz179",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    2.079,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz180",
+   "kind": "piece.fuel",
+   "at": [
+    -0.0759,
+    2.233,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz181",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    -2.233,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz182",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    -2.079,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz183",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    -1.925,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz184",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    -1.771,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz185",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    -1.617,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz186",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    -1.463,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz187",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    -1.309,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz188",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    -1.155,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz189",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    -1.001,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz190",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    -0.847,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz191",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    -0.693,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz192",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    -0.539,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz193",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    -0.385,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz194",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    -0.231,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz195",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    -0.077,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz196",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    0.077,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz197",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    0.231,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz198",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    0.385,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz199",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    0.539,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz200",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    0.693,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz201",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    0.847,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz202",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    1.001,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz203",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    1.155,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz204",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    1.309,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz205",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    1.463,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz206",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    1.617,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz207",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    1.771,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz208",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    1.925,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz209",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    2.079,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz210",
+   "kind": "piece.fuel",
+   "at": [
+    0.0763,
+    2.233,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz211",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    -2.233,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz212",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    -2.079,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz213",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    -1.925,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz214",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    -1.771,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz215",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    -1.617,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz216",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    -1.463,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz217",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    -1.309,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz218",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    -1.155,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz219",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    -1.001,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz220",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    -0.847,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz221",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    -0.693,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz222",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    -0.539,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz223",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    -0.385,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz224",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    -0.231,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz225",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    -0.077,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz226",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    0.077,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz227",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    0.231,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz228",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    0.385,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz229",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    0.539,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz230",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    0.693,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz231",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    0.847,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz232",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    1.001,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz233",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    1.155,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz234",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    1.309,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz235",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    1.463,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz236",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    1.617,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz237",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    1.771,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz238",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    1.925,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz239",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    2.079,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz240",
+   "kind": "piece.fuel",
+   "at": [
+    0.2285,
+    2.233,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz241",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    -2.233,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz242",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    -2.079,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz243",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    -1.925,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz244",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    -1.771,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz245",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    -1.617,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz246",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    -1.463,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz247",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    -1.309,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz248",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    -1.155,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz249",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    -1.001,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz250",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    -0.847,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz251",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    -0.693,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz252",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    -0.539,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz253",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    -0.385,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz254",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    -0.231,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz255",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    -0.077,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz256",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    0.077,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz257",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    0.231,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz258",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    0.385,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz259",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    0.539,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz260",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    0.693,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz261",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    0.847,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz262",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    1.001,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz263",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    1.155,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz264",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    1.309,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz265",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    1.463,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz266",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    1.617,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz267",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    1.771,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz268",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    1.925,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz269",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    2.079,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz270",
+   "kind": "piece.fuel",
+   "at": [
+    0.3807,
+    2.233,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz271",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    -2.233,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz272",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    -2.079,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz273",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    -1.925,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz274",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    -1.771,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz275",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    -1.617,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz276",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    -1.463,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz277",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    -1.309,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz278",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    -1.155,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz279",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    -1.001,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz280",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    -0.847,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz281",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    -0.693,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz282",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    -0.539,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz283",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    -0.385,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz284",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    -0.231,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz285",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    -0.077,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz286",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    0.077,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz287",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    0.231,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz288",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    0.385,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz289",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    0.539,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz290",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    0.693,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz291",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    0.847,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz292",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    1.001,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz293",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    1.155,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz294",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    1.309,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz295",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    1.463,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz296",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    1.617,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz297",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    1.771,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz298",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    1.925,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz299",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    2.079,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz300",
+   "kind": "piece.fuel",
+   "at": [
+    0.5329,
+    2.233,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz301",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    -2.233,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz302",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    -2.079,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz303",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    -1.925,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz304",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    -1.771,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz305",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    -1.617,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz306",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    -1.463,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz307",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    -1.309,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz308",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    -1.155,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz309",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    -1.001,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz310",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    -0.847,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz311",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    -0.693,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz312",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    -0.539,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz313",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    -0.385,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz314",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    -0.231,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz315",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    -0.077,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz316",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    0.077,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz317",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    0.231,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz318",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    0.385,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz319",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    0.539,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz320",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    0.693,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz321",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    0.847,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz322",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    1.001,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz323",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    1.155,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz324",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    1.309,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz325",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    1.463,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz326",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    1.617,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz327",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    1.771,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz328",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    1.925,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz329",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    2.079,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz330",
+   "kind": "piece.fuel",
+   "at": [
+    0.6851,
+    2.233,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz331",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    -2.233,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz332",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    -2.079,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz333",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    -1.925,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz334",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    -1.771,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz335",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    -1.617,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz336",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    -1.463,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz337",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    -1.309,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz338",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    -1.155,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz339",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    -1.001,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz340",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    -0.847,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz341",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    -0.693,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz342",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    -0.539,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz343",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    -0.385,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz344",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    -0.231,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz345",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    -0.077,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz346",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    0.077,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz347",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    0.231,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz348",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    0.385,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz349",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    0.539,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz350",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    0.693,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz351",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    0.847,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz352",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    1.001,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz353",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    1.155,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz354",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    1.309,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz355",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    1.463,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz356",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    1.617,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz357",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    1.771,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz358",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    1.925,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz359",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    2.079,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "nz360",
+   "kind": "piece.fuel",
+   "at": [
+    0.8373,
+    2.233,
+    0.075057
+   ],
+   "area": "zone.neutral-zone"
+  },
+  {
+   "id": "dep-blue-1",
+   "kind": "piece.fuel",
+   "at": [
+    7.6708,
+    -2.3751,
+    0.075057
+   ],
+   "area": "zone.alliance-zone blue 1"
+  },
+  {
+   "id": "dep-blue-2",
+   "kind": "piece.fuel",
+   "at": [
+    7.6708,
+    -2.1973,
+    0.075057
+   ],
+   "area": "zone.alliance-zone blue 1"
+  },
+  {
+   "id": "dep-blue-3",
+   "kind": "piece.fuel",
+   "at": [
+    7.6708,
+    -2.0195,
+    0.075057
+   ],
+   "area": "zone.alliance-zone blue 1"
+  },
+  {
+   "id": "dep-blue-4",
+   "kind": "piece.fuel",
+   "at": [
+    7.6708,
+    -1.8417,
+    0.075057
+   ],
+   "area": "zone.alliance-zone blue 1"
+  },
+  {
+   "id": "dep-blue-5",
+   "kind": "piece.fuel",
+   "at": [
+    7.6708,
+    -1.6639,
+    0.075057
+   ],
+   "area": "zone.alliance-zone blue 1"
+  },
+  {
+   "id": "dep-blue-6",
+   "kind": "piece.fuel",
+   "at": [
+    7.6708,
+    -1.4861,
+    0.075057
+   ],
+   "area": "zone.alliance-zone blue 1"
+  },
+  {
+   "id": "dep-blue-7",
+   "kind": "piece.fuel",
+   "at": [
+    7.8423,
+    -2.3751,
+    0.075057
+   ],
+   "area": "zone.alliance-zone blue 1"
+  },
+  {
+   "id": "dep-blue-8",
+   "kind": "piece.fuel",
+   "at": [
+    7.8423,
+    -2.1973,
+    0.075057
+   ],
+   "area": "zone.alliance-zone blue 1"
+  },
+  {
+   "id": "dep-blue-9",
+   "kind": "piece.fuel",
+   "at": [
+    7.8423,
+    -2.0195,
+    0.075057
+   ],
+   "area": "zone.alliance-zone blue 1"
+  },
+  {
+   "id": "dep-blue-10",
+   "kind": "piece.fuel",
+   "at": [
+    7.8423,
+    -1.8417,
+    0.075057
+   ],
+   "area": "zone.alliance-zone blue 1"
+  },
+  {
+   "id": "dep-blue-11",
+   "kind": "piece.fuel",
+   "at": [
+    7.8423,
+    -1.6639,
+    0.075057
+   ],
+   "area": "zone.alliance-zone blue 1"
+  },
+  {
+   "id": "dep-blue-12",
+   "kind": "piece.fuel",
+   "at": [
+    7.8423,
+    -1.4861,
+    0.075057
+   ],
+   "area": "zone.alliance-zone blue 1"
+  },
+  {
+   "id": "dep-blue-13",
+   "kind": "piece.fuel",
+   "at": [
+    8.0138,
+    -2.3751,
+    0.075057
+   ],
+   "area": "zone.alliance-zone blue 1"
+  },
+  {
+   "id": "dep-blue-14",
+   "kind": "piece.fuel",
+   "at": [
+    8.0138,
+    -2.1973,
+    0.075057
+   ],
+   "area": "zone.alliance-zone blue 1"
+  },
+  {
+   "id": "dep-blue-15",
+   "kind": "piece.fuel",
+   "at": [
+    8.0138,
+    -2.0195,
+    0.075057
+   ],
+   "area": "zone.alliance-zone blue 1"
+  },
+  {
+   "id": "dep-blue-16",
+   "kind": "piece.fuel",
+   "at": [
+    8.0138,
+    -1.8417,
+    0.075057
+   ],
+   "area": "zone.alliance-zone blue 1"
+  },
+  {
+   "id": "dep-blue-17",
+   "kind": "piece.fuel",
+   "at": [
+    8.0138,
+    -1.6639,
+    0.075057
+   ],
+   "area": "zone.alliance-zone blue 1"
+  },
+  {
+   "id": "dep-blue-18",
+   "kind": "piece.fuel",
+   "at": [
+    8.0138,
+    -1.4861,
+    0.075057
+   ],
+   "area": "zone.alliance-zone blue 1"
+  },
+  {
+   "id": "dep-blue-19",
+   "kind": "piece.fuel",
+   "at": [
+    8.1853,
+    -2.3751,
+    0.075057
+   ],
+   "area": "zone.alliance-zone blue 1"
+  },
+  {
+   "id": "dep-blue-20",
+   "kind": "piece.fuel",
+   "at": [
+    8.1853,
+    -2.1973,
+    0.075057
+   ],
+   "area": "zone.alliance-zone blue 1"
+  },
+  {
+   "id": "dep-blue-21",
+   "kind": "piece.fuel",
+   "at": [
+    8.1853,
+    -2.0195,
+    0.075057
+   ],
+   "area": "zone.alliance-zone blue 1"
+  },
+  {
+   "id": "dep-blue-22",
+   "kind": "piece.fuel",
+   "at": [
+    8.1853,
+    -1.8417,
+    0.075057
+   ],
+   "area": "zone.alliance-zone blue 1"
+  },
+  {
+   "id": "dep-blue-23",
+   "kind": "piece.fuel",
+   "at": [
+    8.1853,
+    -1.6639,
+    0.075057
+   ],
+   "area": "zone.alliance-zone blue 1"
+  },
+  {
+   "id": "dep-blue-24",
+   "kind": "piece.fuel",
+   "at": [
+    8.1853,
+    -1.4861,
+    0.075057
+   ],
+   "area": "zone.alliance-zone blue 1"
+  },
+  {
+   "id": "dep-red-1",
+   "kind": "piece.fuel",
+   "at": [
+    -7.6708,
+    2.3751,
+    0.075057
+   ],
+   "area": "zone.alliance-zone red 1"
+  },
+  {
+   "id": "dep-red-2",
+   "kind": "piece.fuel",
+   "at": [
+    -7.6708,
+    2.1973,
+    0.075057
+   ],
+   "area": "zone.alliance-zone red 1"
+  },
+  {
+   "id": "dep-red-3",
+   "kind": "piece.fuel",
+   "at": [
+    -7.6708,
+    2.0195,
+    0.075057
+   ],
+   "area": "zone.alliance-zone red 1"
+  },
+  {
+   "id": "dep-red-4",
+   "kind": "piece.fuel",
+   "at": [
+    -7.6708,
+    1.8417,
+    0.075057
+   ],
+   "area": "zone.alliance-zone red 1"
+  },
+  {
+   "id": "dep-red-5",
+   "kind": "piece.fuel",
+   "at": [
+    -7.6708,
+    1.6639,
+    0.075057
+   ],
+   "area": "zone.alliance-zone red 1"
+  },
+  {
+   "id": "dep-red-6",
+   "kind": "piece.fuel",
+   "at": [
+    -7.6708,
+    1.4861,
+    0.075057
+   ],
+   "area": "zone.alliance-zone red 1"
+  },
+  {
+   "id": "dep-red-7",
+   "kind": "piece.fuel",
+   "at": [
+    -7.8423,
+    2.3751,
+    0.075057
+   ],
+   "area": "zone.alliance-zone red 1"
+  },
+  {
+   "id": "dep-red-8",
+   "kind": "piece.fuel",
+   "at": [
+    -7.8423,
+    2.1973,
+    0.075057
+   ],
+   "area": "zone.alliance-zone red 1"
+  },
+  {
+   "id": "dep-red-9",
+   "kind": "piece.fuel",
+   "at": [
+    -7.8423,
+    2.0195,
+    0.075057
+   ],
+   "area": "zone.alliance-zone red 1"
+  },
+  {
+   "id": "dep-red-10",
+   "kind": "piece.fuel",
+   "at": [
+    -7.8423,
+    1.8417,
+    0.075057
+   ],
+   "area": "zone.alliance-zone red 1"
+  },
+  {
+   "id": "dep-red-11",
+   "kind": "piece.fuel",
+   "at": [
+    -7.8423,
+    1.6639,
+    0.075057
+   ],
+   "area": "zone.alliance-zone red 1"
+  },
+  {
+   "id": "dep-red-12",
+   "kind": "piece.fuel",
+   "at": [
+    -7.8423,
+    1.4861,
+    0.075057
+   ],
+   "area": "zone.alliance-zone red 1"
+  },
+  {
+   "id": "dep-red-13",
+   "kind": "piece.fuel",
+   "at": [
+    -8.0138,
+    2.3751,
+    0.075057
+   ],
+   "area": "zone.alliance-zone red 1"
+  },
+  {
+   "id": "dep-red-14",
+   "kind": "piece.fuel",
+   "at": [
+    -8.0138,
+    2.1973,
+    0.075057
+   ],
+   "area": "zone.alliance-zone red 1"
+  },
+  {
+   "id": "dep-red-15",
+   "kind": "piece.fuel",
+   "at": [
+    -8.0138,
+    2.0195,
+    0.075057
+   ],
+   "area": "zone.alliance-zone red 1"
+  },
+  {
+   "id": "dep-red-16",
+   "kind": "piece.fuel",
+   "at": [
+    -8.0138,
+    1.8417,
+    0.075057
+   ],
+   "area": "zone.alliance-zone red 1"
+  },
+  {
+   "id": "dep-red-17",
+   "kind": "piece.fuel",
+   "at": [
+    -8.0138,
+    1.6639,
+    0.075057
+   ],
+   "area": "zone.alliance-zone red 1"
+  },
+  {
+   "id": "dep-red-18",
+   "kind": "piece.fuel",
+   "at": [
+    -8.0138,
+    1.4861,
+    0.075057
+   ],
+   "area": "zone.alliance-zone red 1"
+  },
+  {
+   "id": "dep-red-19",
+   "kind": "piece.fuel",
+   "at": [
+    -8.1853,
+    2.3751,
+    0.075057
+   ],
+   "area": "zone.alliance-zone red 1"
+  },
+  {
+   "id": "dep-red-20",
+   "kind": "piece.fuel",
+   "at": [
+    -8.1853,
+    2.1973,
+    0.075057
+   ],
+   "area": "zone.alliance-zone red 1"
+  },
+  {
+   "id": "dep-red-21",
+   "kind": "piece.fuel",
+   "at": [
+    -8.1853,
+    2.0195,
+    0.075057
+   ],
+   "area": "zone.alliance-zone red 1"
+  },
+  {
+   "id": "dep-red-22",
+   "kind": "piece.fuel",
+   "at": [
+    -8.1853,
+    1.8417,
+    0.075057
+   ],
+   "area": "zone.alliance-zone red 1"
+  },
+  {
+   "id": "dep-red-23",
+   "kind": "piece.fuel",
+   "at": [
+    -8.1853,
+    1.6639,
+    0.075057
+   ],
+   "area": "zone.alliance-zone red 1"
+  },
+  {
+   "id": "dep-red-24",
+   "kind": "piece.fuel",
+   "at": [
+    -8.1853,
+    1.4861,
+    0.075057
+   ],
+   "area": "zone.alliance-zone red 1"
+  }
+ ],
+ "scoringTargets": {
+  "BLUE": {
+   "openingKey": "thing.hub-opening blue 1",
+   "sensorKey": "thing.hub-sensor-array blue 1",
+   "centerXYZ": [
+    3.645,
+    0.0,
+    1.829
+   ],
+   "shootXY": [
+    5.4,
+    0.0
+   ],
+   "ferryXY": [
+    5.2,
+    2.0
+   ],
+   "returnXM": 2.2
+  },
+  "RED": {
+   "openingKey": "thing.hub-opening red 1",
+   "sensorKey": "thing.hub-sensor-array red 1",
+   "centerXYZ": [
+    -3.645,
+    0.0,
+    1.829
+   ],
+   "shootXY": [
+    -5.4,
+    0.0
+   ],
+   "ferryXY": [
+    -5.2,
+    -2.0
+   ],
+   "returnXM": -2.2
+  }
+ },
+ "endgameTargets": {
+  "BLUE": {
+   "key": "thing.rung-low blue 1",
+   "approachXY": [
+    6.55,
+    0.29
+   ],
+   "targetXYZ": [
+    7.208,
+    0.289,
+    0.686
+   ]
+  },
+  "RED": {
+   "key": "thing.rung-low red 1",
+   "approachXY": [
+    -6.55,
+    -0.29
+   ],
+   "targetXYZ": [
+    -7.208,
+    -0.289,
+    0.686
+   ]
+  }
+ }
+}

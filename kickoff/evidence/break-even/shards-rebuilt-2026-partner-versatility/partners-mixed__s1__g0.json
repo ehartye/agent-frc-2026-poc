@@ -1,0 +1,42 @@
+{
+ "context": "partners-mixed",
+ "seed": 1,
+ "roles": [
+  "trench-drum",
+  "turret-trench",
+  "bump-hauler"
+ ],
+ "elapsedS": 250.701,
+ "cells": [
+  {
+   "role": "trench-drum",
+   "context": "partners-mixed",
+   "seed": 1,
+   "blue": 226,
+   "red": 190,
+   "margin": 36,
+   "trialStatus": "open",
+   "violations": 0
+  },
+  {
+   "role": "turret-trench",
+   "context": "partners-mixed",
+   "seed": 1,
+   "blue": 251,
+   "red": 197,
+   "margin": 54,
+   "trialStatus": "open",
+   "violations": 0
+  },
+  {
+   "role": "bump-hauler",
+   "context": "partners-mixed",
+   "seed": 1,
+   "blue": 261,
+   "red": 187,
+   "margin": 74,
+   "trialStatus": "open",
+   "violations": 0
+  }
+ ]
+}

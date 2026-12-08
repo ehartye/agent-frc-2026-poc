@@ -1,0 +1,18 @@
+{
+  "schema": "agent-frc/concept-ecosystem@1",
+  "id": "partners-ferry",
+  "name": "A ferry feeder and a mid-pack scorer",
+  "basis": "Role mix: one partner ferries FUEL toward the ALLIANCE ZONE, one scores.",
+  "slots": {
+    "B2": {
+      "bot": "../cast/bots/regional-cycler.json",
+      "behavior": "../cast/behaviors/ferry-feeder.json",
+      "driver": "veteran"
+    },
+    "B3": {
+      "bot": "../cast/bots/regional-cycler.json",
+      "behavior": "../cast/behaviors/hub-cycler.json",
+      "driver": "veteran"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+ "context": "slow-bumps",
+ "seed": 2,
+ "roles": [
+  "turret-trench@/outputs/0/secondsPerPiece/value=0.25",
+  "turret-trench@/outputs/0/successFraction/value=0.88",
+  "turret-trench@/outputs/0/successFraction/value=0.91"
+ ],
+ "elapsedS": 373.619,
+ "cells": [
+  {
+   "role": "turret-trench@/outputs/0/secondsPerPiece/value=0.25",
+   "context": "slow-bumps",
+   "seed": 2,
+   "blue": 222,
+   "red": 195,
+   "margin": 27,
+   "trialStatus": "open",
+   "violations": 0
+  },
+  {
+   "role": "turret-trench@/outputs/0/successFraction/value=0.88",
+   "context": "slow-bumps",
+   "seed": 2,
+   "blue": 254,
+   "red": 172,
+   "margin": 82,
+   "trialStatus": "open",
+   "violations": 0
+  },
+  {
+   "role": "turret-trench@/outputs/0/successFraction/value=0.91",
+   "context": "slow-bumps",
+   "seed": 2,
+   "blue": 311,
+   "red": 185,
+   "margin": 126,
+   "trialStatus": "open",
+   "violations": 0
+  }
+ ]
+}

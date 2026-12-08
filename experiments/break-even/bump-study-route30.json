@@ -1,0 +1,81 @@
+{
+  "schema": "agent-frc/concept-study@2",
+  "id": "rebuilt-2026-bump-cost-route30",
+  "side": "blue",
+  "mode": "kinematic",
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "kernelRevision": "dbf91e7e05d74f64ea184ec51bedd8c72eb46eae",
+  "basis": "BUMP-crossing cost sweep: base candidates only, regional peers, BUMP speed factor 0.15/0.30/0.45/0.60. Rerun with the candidates' stock route limit at 30 m: at 14 m a slow BUMP made NEUTRAL ZONE FUEL ineligible for the TRENCH robots (max_route_m is judged on the distance of the fastest route).",
+  "roles": [
+    {
+      "id": "trench-drum",
+      "basis": "Fixed multi-stream drum, trench-fit 21 in, no climber (v3)",
+      "concept": {
+        "file": "../../kickoff/concepts/trench-drum.json",
+        "sha256": "c58a8174ff7f7ee9bfa10b263bdfd0f507b6b3d36913453e42c07d0cb6d78e16"
+      },
+      "behavior": {
+        "file": "../../kickoff/concepts/behaviors/cycler-no-climb-route30.json",
+        "sha256": "6d1fa0cb7f1b5f09c5f317ebfc6500ae3fe985b42d03fa9a6bb2cd4c9f287e2a"
+      }
+    },
+    {
+      "id": "turret-trench",
+      "basis": "Turret, trench-fit 21 in, LEVEL 1 climb, moving fire off (v3)",
+      "concept": {
+        "file": "../../kickoff/concepts/turret-trench.json",
+        "sha256": "e1aa9209bc53ca29f1e1db9cd46aa0613e1842cd03a31d69fc0039c434267bc5"
+      },
+      "behavior": {
+        "file": "../../kickoff/concepts/behaviors/cycler-climb-route30.json",
+        "sha256": "2b03a4ea928f5f5f5140a3e3ba0f61d8a33c3e55a1ad6f769908318927f8f197"
+      }
+    },
+    {
+      "id": "bump-hauler",
+      "basis": "50 FUEL hopper, BUMPS only, no climber (v2)",
+      "concept": {
+        "file": "../../kickoff/concepts/bump-hauler.json",
+        "sha256": "667b98c710653c6f6693db32fd2fe5903607b6868834295ea8e4df29006844a9"
+      },
+      "behavior": {
+        "file": "../../kickoff/concepts/behaviors/cycler-no-climb-route30.json",
+        "sha256": "6d1fa0cb7f1b5f09c5f317ebfc6500ae3fe985b42d03fa9a6bb2cd4c9f287e2a"
+      }
+    }
+  ],
+  "contexts": [
+    {
+      "id": "bumps-015",
+      "scenario": "../../kickoff/scenario-bumps-015.json",
+      "slot": 1,
+      "basis": "Regional peers; loaded BUMP crossing at 15% speed."
+    },
+    {
+      "id": "bumps-030",
+      "scenario": "../../kickoff/scenario-slow-bumps.json",
+      "slot": 1,
+      "basis": "Regional peers; loaded BUMP crossing at 30% speed."
+    },
+    {
+      "id": "bumps-045",
+      "scenario": "../../kickoff/scenario-bumps-045.json",
+      "slot": 1,
+      "basis": "Regional peers; loaded BUMP crossing at 45% speed."
+    },
+    {
+      "id": "bumps-060",
+      "scenario": "../../kickoff/scenario.json",
+      "slot": 1,
+      "basis": "Regional peers; loaded BUMP crossing at 60% speed."
+    }
+  ],
+  "conceptSweeps": {
+    "defaults": false,
+    "axes": {}
+  }
+}
