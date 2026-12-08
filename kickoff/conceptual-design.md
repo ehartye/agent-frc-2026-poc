@@ -38,7 +38,7 @@ running the same behavior.
 
 [`results/ranking-final.json`](results/ranking-final.json) ([page](results/ranking-final.html)): native
 `concept:study`, the final candidates, two contexts, seeds 1–3 (24 matches, 23 min on 8 workers). The
-study is complete and not fragile.
+study is complete. It has no sweeps, so it says nothing about fragility; the [break-even points](#break-even-points) do.
 
 | Candidate | Mean margin | 95 % interval | Regional | Strong opponents | Worst | Seed spread (max) | Pareto |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -57,35 +57,54 @@ study is complete and not fragile.
 
 ## Break-even points
 
-From [`results/break-even.json`](results/break-even.json) (regional context, seeds 1–2, 30 matches). Each
-sweep moves one premise and holds the others at base. It plays drum v2, bump-hopper and turret **v1**,
-because the sweep ran before the turret iteration. Intervals are paired-bootstrap 95 %. With two
-seeds, a difference smaller than the seed spread (32–45 points) is unresolved.
+[`results/break-even.json`](results/break-even.json) ([page](results/break-even.html)): native `concept:study`,
+the final candidates, regional context, seeds 1–2 (30 matches). Each sweep moves one premise and holds the
+others at base. Intervals are paired-bootstrap 95 %. With two seeds, a difference smaller than the seed spread
+(8–45 points) is unresolved. The drum and hopper rows repeat the turret-v1 run exactly
+([`break-even-turret-v1.json`](results/break-even-turret-v1.json)), because the rehearsal is deterministic
+for a given seed.
 
-| Candidate | Premise (base) | Mean margin at each value | Break-even against the runner-up |
+Base margins: trench-turret v2 160 (CI 152–168), trench-drum 158.5 (114–203), bump-hopper 136 (105–167).
+The turret and drum are tied. **The ranking is fragile:** each of four turret variants hands the lead to the
+drum.
+
+| Candidate | Premise (base) | Mean margin at each value | Where it stops leading |
 | --- | --- | --- | --- |
-| trench-drum | Time per FUEL (0.1 s) | 158.5 at 0.1, 63.5 at 0.2, 43.5 at 0.35 | Loses the lead to bump-hopper by 0.2 s per FUEL (5 FUEL/s). Interval 0.2–0.2 |
-| trench-drum | Accuracy (0.9) | 72.5 at 0.6, 119 at 0.75, 158.5 at 0.9 | Loses the lead between 0.6 and 0.75 (interval 0.6–0.75) |
-| bump-hopper | Capacity (60) | 93 at 30, 103.5 at 45, 136 at 60 | Never overtakes the drum in this range; each 15 FUEL of hopper is worth about 10–30 points (+10.5, then +32.5) |
-| bump-hopper | Accuracy (0.9) | 34.5 at 0.6, 84.5 at 0.75, 136 at 0.9 | Never overtakes the drum; the steepest premise in the study |
-| trench-turret v1 | Still accuracy (0.88) | 83 at 0.6, 59 at 0.75, 81 at 0.88 | Flat within noise: it rarely shoots standing still |
-| trench-turret v1 | Moving accuracy (0.8) | 0.5 at 0.4, 46 at 0.6, 81 at 0.8 | Its whole case rests on this premise |
+| trench-turret v2 | Still accuracy (0.88) | 111.5 at 0.6, 121 at 0.75, 160 at 0.88 | Below 0.75 the drum leads (break-even 0.75, interval 0.75–0.75; no break-even in 24.5 % of resamples) |
+| trench-turret v2 | Moving accuracy (0.8) | 111 at 0.4, 125 at 0.6, 160 at 0.8 | Below 0.6 the drum leads (break-even 0.6, interval 0.6–0.6; no break-even in 24.5 % of resamples) |
+| trench-drum v2 | Time per FUEL (0.1 s) | 158.5 at 0.1, 63.5 at 0.2, 43.5 at 0.35 | Second at base by 1.5 points (a tie). Halving the cadence costs about 95 points |
+| trench-drum v2 | Accuracy (0.9) | 72.5 at 0.6, 119 at 0.75, 158.5 at 0.9 | Each 0.15 of accuracy is worth about 40–47 points |
+| bump-hopper | Capacity (60) | 93 at 30, 103.5 at 45, 136 at 60 | Never catches the turret in range; each 15 FUEL of hopper is worth about 10–30 points (+10.5, then +32.5) |
+| bump-hopper | Accuracy (0.9) | 34.5 at 0.6, 84.5 at 0.75, 136 at 0.9 | Never catches it; the steepest premise in the study (about 50 points per 0.15) |
 
-**Fragile ranking.** Four drum variants hand the lead to bump-hopper: 0.2 or 0.35 s per FUEL, and 0.6 or
-0.75 accuracy. **Measure the drum's real cadence and accuracy first.**
+**Measure first:** the turret's accuracy standing and moving, and the drum's sustained cadence. Those
+three premises decide which of the two leads.
 
-**BUMP crossing** ([`results/bump-speed.json`](results/bump-speed.json), base candidates, speed factor on
-every BUMP edge):
+**BUMP crossing** ([`results/bump-speed.json`](results/bump-speed.json), base candidates, speed factor on every BUMP edge):
 
-| Speed factor | trench-drum | bump-hopper | trench-turret v1 |
+| Speed factor | trench-drum v2 | bump-hopper | trench-turret v2 |
 | --- | --- | --- | --- |
-| 0.3 (slow loaded crossing) | 148 | 134.5 | 36 |
-| 0.6 (scenario premise) | 158.5 | 136 | 81 |
-| 1.0 (no penalty) | 209 | 154.5 | 73 |
+| 0.3 (slow loaded crossing) | 148 | 134.5 | 127 |
+| 0.6 (scenario premise) | 158.5 | 136 | 160 |
+| 1.0 (no penalty) | 209 | 154.5 | 99 |
 
-- **The drum stays in the lead at every BUMP speed.** It has no break-even in 0.3–1.0, because it can take the TRENCH when the BUMPS are slow.
-- **The hopper barely notices the BUMP**, losing only 1.5 points from 0.6 to 0.3. Its 60-FUEL loads mean few crossings.
+- **The drum leads at 0.3 and 1.0, and ties the turret at 0.6.** Why it loses only 10 points at 0.3 was not traced. It mostly crosses the BUMPS (in one v1 match, 144 frames over a BUMP against 12 under the TRENCH), and the project graph reaches the TRENCH only through the `zone_n` and `zone_s` nodes, which lengthens that route.
+- **The hopper barely notices the BUMP:** it loses 1.5 points from 0.6 to 0.3. Its 60-FUEL loads mean few crossings.
+- **The turret's curve is not monotonic and is unexplained:** 160 at 0.6 but 99 at 1.0. Treat its BUMP sensitivity as unknown.
 - **What the BUMP sweep does not measure.** The real time and risk of crossing a 0.165 m BUMP loaded is untested, because the kinematic tier cannot drive over a BUMP (see the README).
+
+**Climb value** ([`results/climb-value.json`](results/climb-value.json), runner `scripts/run_matches.py`,
+bump-hopper only, seeds 1–3, 167 s). The hopper is the only candidate with a climber.
+
+| Seed | With LEVEL 1 climb | Without | Difference |
+| --- | --- | --- | --- |
+| 1 | +152 (latched 152.9 s, 10 points) | +173 | −21 |
+| 2 | +120 (did not latch) | +166 | −46 |
+| 3 | +121 (latched 152.9 s, 10 points) | +163 | −42 |
+
+- **The climb costs the hopper about 36 points.** It pays 10, but the robot gives up 22–30 FUEL of scoring to reach the TOWER from 14 s out.
+- **This makes the hopper's place in the ranking and partner study conservative.** Both had it attempt the climb. Without the climb its regional margin is 167 (mean of 173, 166 and 163) against 131 with it. That is above the drum (148) and turret (148.7) in the same regional context, but the hopper was **not re-ranked** without the climb.
+- **Recommendation.** If the hopper is chosen, its climber is optional mass. Climb only when an RP or a close match needs it.
 
 ## Performance across alliance partners
 
@@ -106,9 +125,9 @@ Only BLUE's two partners change; RED stays three median cyclers, so the margin i
 The seed noise within each cell is about ±27 points (`withinSetSeedSE` 26.8–27.8).
 
 - **All three are versatile across working partners.** Weak, mid, strong and mixed partners all leave each candidate's lift between about 135 and 170 points. The only exception is the turret with mixed partners (+93, paired SE 36). Weaker partners do not make any candidate less valuable: the lift is as large beside weak shooters as beside strong ones.
-- **Same role.** An alliance of three copies does best with the drum (+414). The hopper gains least (+364.5): three 60-FUEL robots compete for the same NEUTRAL ZONE FUEL.
+- **Same role.** An alliance of three copies does best with the drum (+414). The hopper gains least (+364.5). Unverified: three 60-FUEL robots may compete for the same NEUTRAL ZONE FUEL; the matches were not traced.
 - **Broken-down partners separate the candidates.**
-  - The drum and hopper scored *below* the reference. With a stopped partner standing near the centre shooting spot, both spent most of the match trying to reach that pose and never switched to one of the other two (logged as a kernel limit).
+  - The drum and hopper scored *below* the reference. A replay of the drum (seed 1) showed why: with a stopped partner standing near the centre shooting spot, it spent 150 s trying to reach that pose with 40 FUEL aboard and never switched to one of the other two (logged as a kernel limit). The hopper's case was not replayed; its similar result suggests the same cause.
   - The turret shoots on the move, so it kept scoring and beat the reference by 28.
   - This is partly a model limit: a real drive team would move to another spot. It is also a real hint: a fixed-pose shooter depends on a clear shooting lane.
 - **The native `signalToNoiseRatio` (4.0–5.2) is driven by the same-role and broken-down sets.** Leave those two out and the between-set spread is within about two seed standard errors for the drum and hopper.
@@ -117,11 +136,11 @@ Superseded: [`results/partners-seeded-kit.json`](results/partners-seeded-kit.jso
 
 ## What to measure first
 
-1. **Drum cadence and accuracy.** The ranking turns on whether a fixed drum sustains about 10 FUEL/s at 0.75–0.9 accuracy from 1–2 m.
-2. **Hopper accuracy and real capacity.** Every 0.15 of accuracy is worth about 50 points, and capacity is the hopper's margin.
-3. **Turret accuracy while moving.** Below about 0.6 the turret is not a contender.
-4. **Loaded BUMP crossing.** Time and stability on a real BUMP, especially for the 28.5 in hopper.
-5. **Climb value.** A LEVEL 1 climb pays 10; TRAVERSAL needs 50 TOWER points, which three LEVEL 1 climbs cannot reach.
+1. **Turret accuracy, standing and moving.** The turret leads only above about 0.75 still and 0.6 moving accuracy.
+2. **Drum sustained cadence and accuracy.** It ties the turret at about 10 FUEL/s and 0.9; at 5 FUEL/s it falls about 95 points.
+3. **Hopper accuracy and real capacity.** Every 0.15 of accuracy is worth about 50 points, and capacity is its margin. Re-rank it without the climb before deciding against it.
+4. **Loaded BUMP crossing.** Time and stability on a real BUMP, above all for the 28.5 in hopper.
+5. **Climb value.** A LEVEL 1 climb cost the hopper about 36 points in qualification play. TRAVERSAL needs 50 TOWER points, which three LEVEL 1 climbs cannot reach.
 
 ## Open findings carried forward
 

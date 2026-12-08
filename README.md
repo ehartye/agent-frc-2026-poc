@@ -28,7 +28,10 @@ export PYTHONPATH="$PWD/scripts/kernel_shim"
 <runtime python> scripts/build_kickoff_2026.py      # kickoff/field/scenario.json and corridor-graph.json
 python scripts/write_concepts_2026.py               # kickoff/concepts/*.json
 python scripts/write_studies_2026.py                # kickoff/studies/*.json with fresh pins
-node <plugin>/scripts/concept-tournament.mjs kickoff/studies/ranking.json --out kickoff/results/ranking.json --html kickoff/results/ranking.html --workers 8 --allow-long
+export AGENT_FRC_PLUGIN=<plugin>
+node scripts/run_study.mjs kickoff/studies/ranking.json --out kickoff/results/ranking-final.json --html kickoff/results/ranking-final.html --workers 8
 ```
+
+`scripts/run_study.mjs` calls the plugin's own `runTournament` with a 2-hour budget. On 0.169.0, `concept-tournament.mjs` kills any study after 900 s; a 2026 match takes about 200 s, and the final ranking took 23 minutes. The studies are `ranking`, `break-even`, `bump-speed` and `partners` in `kickoff/studies/`.
 
 `<runtime python>` is the `python` reported by `check-environment.mjs --task game-model`.
