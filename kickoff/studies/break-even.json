@@ -1,0 +1,130 @@
+{
+  "schema": "agent-frc/concept-study@2",
+  "side": "blue",
+  "mode": "kinematic",
+  "kernelRevision": "bb374cc43f2bc6d25daae05d3ebeaee505c95b23",
+  "seconds": 166,
+  "id": "break-even",
+  "basis": "Break-even points: each sweep moves one premise of one candidate, others at base. Every robot fills to capacity before scoring, so a capacity sweep changes how much it carries. Regional context, seeds 1-2.",
+  "seeds": [
+    1,
+    2
+  ],
+  "roles": [
+    {
+      "id": "trench-turret",
+      "basis": "Low turret, 35 FUEL, TRENCH and BUMP, fires while moving, no climb.",
+      "concept": {
+        "file": "../concepts/trench-turret.json",
+        "sha256": "c9e4469381d45e06160897eed2df4c63f47ba3cab41b8addd6e495d1cd396b92"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-full.json",
+        "sha256": "ea973cb71482080e1884b38a42541cad81230d0a866d471abd9534f373259c03"
+      }
+    },
+    {
+      "id": "bump-hopper",
+      "basis": "Tall 70-FUEL hopper, BUMPS only, adjustable hood; carries a LEVEL 1 climber but does not climb by default.",
+      "concept": {
+        "file": "../concepts/bump-hopper.json",
+        "sha256": "620f759c33d55032fd31a47212e9693825fb34c1591cc7a51010f92c2eb9c199"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-full.json",
+        "sha256": "ea973cb71482080e1884b38a42541cad81230d0a866d471abd9534f373259c03"
+      }
+    },
+    {
+      "id": "trench-drum",
+      "basis": "Low drum v2, 50 FUEL at about 12 FUEL/s, fixed hood, no turret, no climb.",
+      "concept": {
+        "file": "../concepts/trench-drum.json",
+        "sha256": "a814cc82d21417ace47fd8d42acbd1b4ff0c64f3b8afa580ba9190788bf8a89a"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-full.json",
+        "sha256": "ea973cb71482080e1884b38a42541cad81230d0a866d471abd9534f373259c03"
+      }
+    },
+    {
+      "id": "median-reference",
+      "basis": "Reference: seeded median cycler (17 FUEL, turret) with the seeded independent-cycler behavior.",
+      "concept": {
+        "file": "../seeded-cast/bots/median-cycler.json",
+        "sha256": "c19cd3e0ce7381465a5576afa33b58c5b4ec73d5f7d94137d9367472272272e2"
+      },
+      "behavior": {
+        "file": "../seeded-cast/behaviors/independent-cycler.json",
+        "sha256": "0e389585b8f4db40846ca4a46bcddf93dce7887669e0819d32247d7b36687921"
+      }
+    }
+  ],
+  "contexts": [
+    {
+      "id": "regional",
+      "scenario": "../field/scenario.json",
+      "slot": "B1",
+      "basis": "Full 2026 field: B2-B3 and RED are seeded median cyclers with the seeded independent-cycler behavior."
+    }
+  ],
+  "conceptSweeps": {
+    "defaults": false,
+    "axes": {
+      "trench-turret": [
+        {
+          "pointer": "/outputs/0/successFraction/value",
+          "values": [
+            0.7,
+            0.8,
+            0.88
+          ]
+        },
+        {
+          "pointer": "/storage/capacity/fuel/value",
+          "values": [
+            25,
+            35,
+            50
+          ]
+        }
+      ],
+      "bump-hopper": [
+        {
+          "pointer": "/storage/capacity/fuel/value",
+          "values": [
+            40,
+            55,
+            70
+          ]
+        },
+        {
+          "pointer": "/outputs/0/successFraction/value",
+          "values": [
+            0.75,
+            0.9
+          ]
+        }
+      ],
+      "trench-drum": [
+        {
+          "pointer": "/outputs/0/secondsPerPiece/value",
+          "values": [
+            0.08,
+            0.15,
+            0.25
+          ]
+        },
+        {
+          "pointer": "/storage/capacity/fuel/value",
+          "values": [
+            35,
+            50,
+            65
+          ]
+        }
+      ]
+    }
+  },
+  "referenceCandidate": "median-reference"
+}

@@ -1,0 +1,202 @@
+{
+  "schema": "frc-design-kernel/concept@1",
+  "id": "trench-drum",
+  "name": "Trench Drum",
+  "basis": "Low, light robot with a fixed-hood drum shooter: modest capacity but the fastest dump, so it empties in a few seconds whenever its HUB is active. TRENCH and BUMP access, no turret, no climb.",
+  "body": {
+    "frameLength": {
+      "value": 0.671,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Seeded square swerve frame within 2.794 m perimeter limit"
+    },
+    "frameWidth": {
+      "value": 0.671,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Seeded square swerve frame within 2.794 m perimeter limit"
+    },
+    "bumper": {
+      "value": 0.08,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Seeded standard bumper depth"
+    },
+    "stowedHeight": {
+      "value": 0.5,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Under the 0.5652 m TRENCH arm with margin"
+    },
+    "maxHeight": {
+      "value": 0.5,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Nothing extends upward"
+    },
+    "maxReach": {
+      "value": 0.25,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Seeded intake/mechanism horizontal reach"
+    },
+    "groundClearance": {
+      "value": 0.05,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Seeded standard carpet clearance"
+    }
+  },
+  "mass": {
+    "min": 40.0,
+    "max": 45.0,
+    "unit": "kg",
+    "label": "assumed",
+    "basis": "No turret, no climber; 77-86 % of the 52.16 kg limit"
+  },
+  "drive": {
+    "type": "swerve",
+    "topSpeed": {
+      "value": 4.8,
+      "unit": "m/s",
+      "label": "assumed",
+      "basis": "Lighter robot geared for speed"
+    },
+    "accel": {
+      "value": 4.5,
+      "unit": "m/s2",
+      "label": "assumed",
+      "basis": "Seeded swerve acceleration"
+    },
+    "rotation": {
+      "value": 280.0,
+      "unit": "deg/s",
+      "label": "assumed",
+      "basis": "Seeded yaw rate"
+    }
+  },
+  "inputs": [
+    {
+      "id": "in",
+      "face": "front",
+      "pieces": [
+        "fuel"
+      ],
+      "width": {
+        "value": 0.62,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Full-width intake"
+      },
+      "extension": {
+        "value": 0.16,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Seeded intake deployment reach"
+      },
+      "headingTolerance": {
+        "value": 40.0,
+        "unit": "deg",
+        "label": "assumed",
+        "basis": "Seeded acquisition heading tolerance"
+      },
+      "secondsPerPiece": {
+        "value": 0.2,
+        "unit": "s",
+        "label": "assumed",
+        "basis": "Full-width intake about 5 FUEL/s"
+      },
+      "requiresStop": false,
+      "acquireHeight": {
+        "min": 0.0,
+        "max": 0.25,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Floor pickup height band"
+      }
+    }
+  ],
+  "storage": {
+    "capacity": {
+      "fuel": {
+        "value": 25.0,
+        "unit": "pieces",
+        "label": "assumed",
+        "basis": "Low hopper ahead of the drum"
+      }
+    },
+    "transferTime": {
+      "value": 0.15,
+      "unit": "s",
+      "label": "assumed",
+      "basis": "Seeded internal transfer latency"
+    }
+  },
+  "outputs": [
+    {
+      "id": "out",
+      "face": "front",
+      "kind": "ranged",
+      "pieces": [
+        "fuel"
+      ],
+      "secondsPerPiece": {
+        "value": 0.08,
+        "unit": "s",
+        "label": "assumed",
+        "basis": "Multi-wheel drum about 12 FUEL/s"
+      },
+      "requiresStop": true,
+      "successFraction": {
+        "value": 0.88,
+        "unit": "1",
+        "label": "assumed",
+        "basis": "Assumed stationary accuracy with a fixed hood; a premise to measure"
+      },
+      "ranged": {
+        "releaseHeight": {
+          "value": 0.45,
+          "unit": "m",
+          "label": "assumed",
+          "basis": "Drum exit below the stowed height"
+        },
+        "launchSpeed": {
+          "min": 5.0,
+          "max": 10.5,
+          "unit": "m/s",
+          "label": "assumed",
+          "basis": "Seeded mid-range launch envelope"
+        },
+        "elevation": {
+          "min": 65.0,
+          "max": 65.0,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "Fixed hood"
+        },
+        "aimTolerance": {
+          "value": 6.0,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "Seeded aiming tolerance"
+        },
+        "turret": {
+          "min": -5.0,
+          "max": 5.0,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "No turret: the drivetrain aims"
+        },
+        "turretSlew": {
+          "value": 360.0,
+          "unit": "deg/s",
+          "label": "assumed",
+          "basis": "Seeded turret slew rate"
+        }
+      }
+    }
+  ],
+  "concurrency": {
+    "intakeWhileScoring": false
+  }
+}

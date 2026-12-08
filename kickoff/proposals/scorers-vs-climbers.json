@@ -1,0 +1,143 @@
+{
+  "schema": "agent-frc/kickoff-proposal@1",
+  "authors": [
+    "2026 rerun 2"
+  ],
+  "feasibilityAssumptions": {
+    "freeSpeedMps": 4.4,
+    "efficiencyFactor": 0.72,
+    "defaultRoundTripM": 8.0,
+    "defaultHandlingS": 2.0,
+    "piecesPerTrip": 17,
+    "recycledStock": true
+  },
+  "id": "scorers-vs-climbers",
+  "title": "Whiteboard: three scorers vs two scorers and three climbs",
+  "basis": "Box score scaled from the project's measured six-cycler match (about 300 FUEL per alliance, 166 s). BLUE: three independent HUB scorers, 360 FUEL (SUPERCHARGED). RED: 300 FUEL and three LEVEL 1 climbs. FUEL logged per shift; the leader split is derived by the checker. SHIFT FUEL is logged by hand as the leader-split achievements (ach.fuel-scored-auto-leader / -not-auto-leader, with ach.auto-fuel-leader for BLUE), because the checker's automatic split does not run at kernel bb374cc. The referee pays each split only in the shifts where that alliance's HUB is active.",
+  "matchLog": {
+    "level": "QUALIFICATION",
+    "events": [
+      "event.regional-district"
+    ],
+    "alliances": [
+      {
+        "alliance": "BLUE",
+        "happened": [
+          {
+            "achievement": "ach.fuel-scored",
+            "period": "period.auto",
+            "robot": null,
+            "count": 30
+          },
+          {
+            "achievement": "ach.fuel-scored",
+            "period": "period.transition-shift",
+            "robot": null,
+            "count": 30
+          },
+          {
+            "achievement": "ach.fuel-scored",
+            "period": "period.end-game",
+            "robot": null,
+            "count": 60
+          },
+          {
+            "achievement": "ach.auto-fuel-leader",
+            "period": "period.auto",
+            "robot": null,
+            "count": 1
+          },
+          {
+            "achievement": "ach.fuel-scored-auto-leader",
+            "period": "period.shift-1",
+            "robot": null,
+            "count": 60
+          },
+          {
+            "achievement": "ach.fuel-scored-auto-leader",
+            "period": "period.shift-2",
+            "robot": null,
+            "count": 60
+          },
+          {
+            "achievement": "ach.fuel-scored-auto-leader",
+            "period": "period.shift-3",
+            "robot": null,
+            "count": 60
+          },
+          {
+            "achievement": "ach.fuel-scored-auto-leader",
+            "period": "period.shift-4",
+            "robot": null,
+            "count": 60
+          }
+        ]
+      },
+      {
+        "alliance": "RED",
+        "happened": [
+          {
+            "achievement": "ach.fuel-scored",
+            "period": "period.auto",
+            "robot": null,
+            "count": 24
+          },
+          {
+            "achievement": "ach.fuel-scored",
+            "period": "period.transition-shift",
+            "robot": null,
+            "count": 25
+          },
+          {
+            "achievement": "ach.fuel-scored",
+            "period": "period.end-game",
+            "robot": null,
+            "count": 51
+          },
+          {
+            "achievement": "ach.fuel-scored-not-auto-leader",
+            "period": "period.shift-1",
+            "robot": null,
+            "count": 50
+          },
+          {
+            "achievement": "ach.fuel-scored-not-auto-leader",
+            "period": "period.shift-2",
+            "robot": null,
+            "count": 50
+          },
+          {
+            "achievement": "ach.fuel-scored-not-auto-leader",
+            "period": "period.shift-3",
+            "robot": null,
+            "count": 50
+          },
+          {
+            "achievement": "ach.fuel-scored-not-auto-leader",
+            "period": "period.shift-4",
+            "robot": null,
+            "count": 50
+          },
+          {
+            "achievement": "ach.tower-level-1",
+            "period": "period.teleop",
+            "robot": 1,
+            "count": 1
+          },
+          {
+            "achievement": "ach.tower-level-1",
+            "period": "period.teleop",
+            "robot": 2,
+            "count": 1
+          },
+          {
+            "achievement": "ach.tower-level-1",
+            "period": "period.teleop",
+            "robot": 3,
+            "count": 1
+          }
+        ]
+      }
+    ]
+  }
+}

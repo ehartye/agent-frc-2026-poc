@@ -1,0 +1,100 @@
+{
+  "schema": "agent-frc/concept-study@2",
+  "side": "blue",
+  "mode": "kinematic",
+  "kernelRevision": "bb374cc43f2bc6d25daae05d3ebeaee505c95b23",
+  "seconds": 166,
+  "id": "roles",
+  "basis": "Matched role comparison: B1 is the seeded median cycler; only its behavior changes.",
+  "seeds": [
+    1,
+    2
+  ],
+  "roles": [
+    {
+      "id": "independent-cycler",
+      "basis": "median cycler running independent-cycler",
+      "concept": {
+        "file": "../seeded-cast/bots/median-cycler.json",
+        "sha256": "c19cd3e0ce7381465a5576afa33b58c5b4ec73d5f7d94137d9367472272272e2"
+      },
+      "behavior": {
+        "file": "../seeded-cast/behaviors/independent-cycler.json",
+        "sha256": "0e389585b8f4db40846ca4a46bcddf93dce7887669e0819d32247d7b36687921"
+      }
+    },
+    {
+      "id": "cycler-climb",
+      "basis": "median cycler running cycler-climb",
+      "concept": {
+        "file": "../seeded-cast/bots/median-cycler.json",
+        "sha256": "c19cd3e0ce7381465a5576afa33b58c5b4ec73d5f7d94137d9367472272272e2"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-climb.json",
+        "sha256": "e9ae303c9ca5f1c68dbb466ef6512fba368204cbdfcd82ce5a93d6c87b5d2e8a"
+      }
+    },
+    {
+      "id": "ferry-feeder",
+      "basis": "median cycler running ferry-feeder",
+      "concept": {
+        "file": "../seeded-cast/bots/median-cycler.json",
+        "sha256": "c19cd3e0ce7381465a5576afa33b58c5b4ec73d5f7d94137d9367472272272e2"
+      },
+      "behavior": {
+        "file": "../seeded-cast/behaviors/ferry-feeder.json",
+        "sha256": "27b4787c828ba50726a031fc52dcd4dfa73b12a560d76968f96450907dbd6ceb"
+      }
+    },
+    {
+      "id": "corridor-warden",
+      "basis": "median cycler running corridor-warden",
+      "concept": {
+        "file": "../seeded-cast/bots/median-cycler.json",
+        "sha256": "c19cd3e0ce7381465a5576afa33b58c5b4ec73d5f7d94137d9367472272272e2"
+      },
+      "behavior": {
+        "file": "../seeded-cast/behaviors/corridor-warden.json",
+        "sha256": "5577f4c86bffe84d973e209a60739e6c70545c7a776f5ee2d794bc92c8b816ca"
+      }
+    },
+    {
+      "id": "pin-defender",
+      "basis": "median cycler running pin-defender",
+      "concept": {
+        "file": "../seeded-cast/bots/median-cycler.json",
+        "sha256": "c19cd3e0ce7381465a5576afa33b58c5b4ec73d5f7d94137d9367472272272e2"
+      },
+      "behavior": {
+        "file": "../seeded-cast/behaviors/pin-defender.json",
+        "sha256": "6bc4c164c58f0f9f30868a67dd5c0a8591c4ed8fcb5c6fa85ee62c7a6ced53b8"
+      }
+    },
+    {
+      "id": "source-denier",
+      "basis": "median cycler running source-denier",
+      "concept": {
+        "file": "../seeded-cast/bots/median-cycler.json",
+        "sha256": "c19cd3e0ce7381465a5576afa33b58c5b4ec73d5f7d94137d9367472272272e2"
+      },
+      "behavior": {
+        "file": "../seeded-cast/behaviors/source-denier.json",
+        "sha256": "04636405144e5413c193d96d3e634a0fb8e48f60563f1dc56146f19c8591add1"
+      }
+    }
+  ],
+  "contexts": [
+    {
+      "id": "regional",
+      "scenario": "../field/scenario.json",
+      "slot": "B1",
+      "basis": "Full 2026 field: B2-B3 and RED are seeded median cyclers with the seeded independent-cycler behavior."
+    }
+  ],
+  "conceptSweeps": {
+    "defaults": false,
+    "axes": {}
+  },
+  "referenceCandidate": "independent-cycler"
+}

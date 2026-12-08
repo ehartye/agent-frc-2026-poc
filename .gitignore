@@ -3,3 +3,4 @@
 /.wiki-master.json
 __pycache__/
 .playwright-mcp/
+*.partial.jsonl
