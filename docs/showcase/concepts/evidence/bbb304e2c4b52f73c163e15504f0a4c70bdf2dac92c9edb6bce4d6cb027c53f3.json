@@ -1,0 +1,1793 @@
+{
+ "jobs": "experiments/role-comparison/jobs.json",
+ "rows": [
+  {
+   "id": "scorer-s1",
+   "tags": {
+    "role": "scorer",
+    "seed": 1
+   },
+   "args": [
+    "--swap-behavior",
+    "B1=kickoff/behaviors/hopper-cycler.json",
+    "--seed",
+    "1"
+   ],
+   "blue": 271.0,
+   "red": 279.0,
+   "margin": -8.0,
+   "rankingPoints": {
+    "RED": 4.0,
+    "BLUE": 1.0
+   },
+   "lines": {
+    "RED": {
+     "award.fuel-auto": 40.0,
+     "award.fuel-teleop-both-active": 68.0,
+     "award.fuel-teleop-not-auto-leader": 171.0,
+     "award.energized-rp": 1.0,
+     "award.win": 3.0
+    },
+    "BLUE": {
+     "award.fuel-auto": 46.0,
+     "award.fuel-teleop-both-active": 55.0,
+     "award.fuel-teleop-auto-leader": 170.0,
+     "award.energized-rp": 1.0
+    }
+   },
+   "complete": true,
+   "creditCounts": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 209,
+    "ach.fuel-scored-auto-leader": 170,
+    "ach.fuel-scored-not-auto-leader": 171
+   },
+   "captured": {
+    "B1": 116,
+    "B2": 125,
+    "B3": 99,
+    "R1": 118,
+    "R2": 118,
+    "R3": 116
+   },
+   "shots": {
+    "B1": 108,
+    "B2": 126,
+    "B3": 100,
+    "R1": 118,
+    "R2": 110,
+    "R3": 113
+   },
+   "latchedAtS": {
+    "B1": null,
+    "B2": null,
+    "B3": 153.7,
+    "R1": null,
+    "R2": null,
+    "R3": 153.1
+   },
+   "violations": [],
+   "timeDiagnostics": {
+    "B1": {
+     "travelEmptyPct": 16.5,
+     "acquirePct": 20.7,
+     "travelLoadedPct": 5.5,
+     "windowWaitPct": 27.4,
+     "deliverPct": 22.6,
+     "endgamePct": 7.4,
+     "trafficEscapes": 11,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "B2": {
+     "travelEmptyPct": 14.5,
+     "acquirePct": 22.2,
+     "travelLoadedPct": 13.2,
+     "windowWaitPct": 16.2,
+     "deliverPct": 26.1,
+     "endgamePct": 7.7,
+     "trafficEscapes": 13,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "B3": {
+     "travelEmptyPct": 19.9,
+     "acquirePct": 16.8,
+     "travelLoadedPct": 16.2,
+     "windowWaitPct": 18.7,
+     "deliverPct": 20.6,
+     "endgamePct": 7.9,
+     "trafficEscapes": 10,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R1": {
+     "travelEmptyPct": 13.8,
+     "acquirePct": 21.2,
+     "travelLoadedPct": 11.7,
+     "windowWaitPct": 21.1,
+     "deliverPct": 24.7,
+     "endgamePct": 7.4,
+     "trafficEscapes": 11,
+     "corridorBlocks": 0,
+     "noSolutions": 1,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R2": {
+     "travelEmptyPct": 15.9,
+     "acquirePct": 21.1,
+     "travelLoadedPct": 12.2,
+     "windowWaitPct": 20.7,
+     "deliverPct": 22.9,
+     "endgamePct": 7.2,
+     "trafficEscapes": 8,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R3": {
+     "travelEmptyPct": 17.9,
+     "acquirePct": 20.6,
+     "travelLoadedPct": 23.2,
+     "windowWaitPct": 7.0,
+     "deliverPct": 23.5,
+     "endgamePct": 7.9,
+     "trafficEscapes": 8,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    }
+   },
+   "kernelRevisionNote": "kernel 8bd82df + credit-lead shim",
+   "wallS": 215.6
+  },
+  {
+   "id": "scorer-s2",
+   "tags": {
+    "role": "scorer",
+    "seed": 2
+   },
+   "args": [
+    "--swap-behavior",
+    "B1=kickoff/behaviors/hopper-cycler.json",
+    "--seed",
+    "2"
+   ],
+   "blue": 263.0,
+   "red": 242.0,
+   "margin": 21.0,
+   "rankingPoints": {
+    "RED": 1.0,
+    "BLUE": 4.0
+   },
+   "lines": {
+    "RED": {
+     "award.fuel-auto": 42.0,
+     "award.fuel-teleop-both-active": 66.0,
+     "award.fuel-teleop-not-auto-leader": 134.0,
+     "award.energized-rp": 1.0
+    },
+    "BLUE": {
+     "award.fuel-auto": 48.0,
+     "award.fuel-teleop-both-active": 60.0,
+     "award.fuel-teleop-auto-leader": 155.0,
+     "award.energized-rp": 1.0,
+     "award.win": 3.0
+    }
+   },
+   "complete": true,
+   "creditCounts": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 216,
+    "ach.fuel-scored-auto-leader": 155,
+    "ach.fuel-scored-not-auto-leader": 134
+   },
+   "captured": {
+    "B1": 113,
+    "B2": 118,
+    "B3": 116,
+    "R1": 118,
+    "R2": 100,
+    "R3": 95
+   },
+   "shots": {
+    "B1": 108,
+    "B2": 126,
+    "B3": 108,
+    "R1": 115,
+    "R2": 101,
+    "R3": 85
+   },
+   "latchedAtS": {
+    "B1": 154.7,
+    "B2": null,
+    "B3": null,
+    "R1": null,
+    "R2": 154.1,
+    "R3": 158.8
+   },
+   "violations": [],
+   "timeDiagnostics": {
+    "B1": {
+     "travelEmptyPct": 18.8,
+     "acquirePct": 20.3,
+     "travelLoadedPct": 12.9,
+     "windowWaitPct": 17.8,
+     "deliverPct": 22.4,
+     "endgamePct": 7.8,
+     "trafficEscapes": 10,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "B2": {
+     "travelEmptyPct": 17.1,
+     "acquirePct": 20.7,
+     "travelLoadedPct": 11.9,
+     "windowWaitPct": 16.9,
+     "deliverPct": 26.0,
+     "endgamePct": 7.3,
+     "trafficEscapes": 13,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "B3": {
+     "travelEmptyPct": 14.2,
+     "acquirePct": 20.4,
+     "travelLoadedPct": 9.4,
+     "windowWaitPct": 26.4,
+     "deliverPct": 22.5,
+     "endgamePct": 7.1,
+     "trafficEscapes": 11,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R1": {
+     "travelEmptyPct": 13.1,
+     "acquirePct": 21.5,
+     "travelLoadedPct": 10.7,
+     "windowWaitPct": 23.3,
+     "deliverPct": 23.9,
+     "endgamePct": 7.6,
+     "trafficEscapes": 11,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R2": {
+     "travelEmptyPct": 17.6,
+     "acquirePct": 17.6,
+     "travelLoadedPct": 8.7,
+     "windowWaitPct": 27.3,
+     "deliverPct": 21.2,
+     "endgamePct": 7.8,
+     "trafficEscapes": 10,
+     "corridorBlocks": 0,
+     "noSolutions": 1,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R3": {
+     "travelEmptyPct": 35.9,
+     "acquirePct": 16.8,
+     "travelLoadedPct": 12.1,
+     "windowWaitPct": 10.0,
+     "deliverPct": 17.8,
+     "endgamePct": 7.5,
+     "trafficEscapes": 8,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    }
+   },
+   "kernelRevisionNote": "kernel 8bd82df + credit-lead shim",
+   "wallS": 216.5
+  },
+  {
+   "id": "scorer-s3",
+   "tags": {
+    "role": "scorer",
+    "seed": 3
+   },
+   "args": [
+    "--swap-behavior",
+    "B1=kickoff/behaviors/hopper-cycler.json",
+    "--seed",
+    "3"
+   ],
+   "blue": 249.0,
+   "red": 300.0,
+   "margin": -51.0,
+   "rankingPoints": {
+    "RED": 4.0,
+    "BLUE": 1.0
+   },
+   "lines": {
+    "RED": {
+     "award.fuel-auto": 48.0,
+     "award.fuel-teleop-both-active": 73.0,
+     "award.fuel-teleop-auto-leader": 179.0,
+     "award.energized-rp": 1.0,
+     "award.win": 3.0
+    },
+    "BLUE": {
+     "award.fuel-auto": 45.0,
+     "award.fuel-teleop-both-active": 62.0,
+     "award.fuel-teleop-not-auto-leader": 142.0,
+     "award.energized-rp": 1.0
+    }
+   },
+   "complete": true,
+   "creditCounts": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 228,
+    "ach.fuel-scored-auto-leader": 179,
+    "ach.fuel-scored-not-auto-leader": 142
+   },
+   "captured": {
+    "B1": 100,
+    "B2": 118,
+    "B3": 98,
+    "R1": 137,
+    "R2": 136,
+    "R3": 100
+   },
+   "shots": {
+    "B1": 90,
+    "B2": 120,
+    "B3": 106,
+    "R1": 127,
+    "R2": 126,
+    "R3": 108
+   },
+   "latchedAtS": {
+    "B1": null,
+    "B2": 157.7,
+    "B3": null,
+    "R1": null,
+    "R2": 154.3,
+    "R3": null
+   },
+   "violations": [],
+   "timeDiagnostics": {
+    "B1": {
+     "travelEmptyPct": 13.2,
+     "acquirePct": 18.6,
+     "travelLoadedPct": 17.1,
+     "windowWaitPct": 25.2,
+     "deliverPct": 18.6,
+     "endgamePct": 7.3,
+     "trafficEscapes": 9,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "B2": {
+     "travelEmptyPct": 15.7,
+     "acquirePct": 21.7,
+     "travelLoadedPct": 7.2,
+     "windowWaitPct": 23.6,
+     "deliverPct": 24.8,
+     "endgamePct": 7.0,
+     "trafficEscapes": 9,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "B3": {
+     "travelEmptyPct": 17.3,
+     "acquirePct": 17.1,
+     "travelLoadedPct": 15.0,
+     "windowWaitPct": 21.2,
+     "deliverPct": 21.9,
+     "endgamePct": 7.5,
+     "trafficEscapes": 10,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R1": {
+     "travelEmptyPct": 16.8,
+     "acquirePct": 24.1,
+     "travelLoadedPct": 17.0,
+     "windowWaitPct": 7.9,
+     "deliverPct": 26.6,
+     "endgamePct": 7.5,
+     "trafficEscapes": 13,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R2": {
+     "travelEmptyPct": 11.9,
+     "acquirePct": 24.6,
+     "travelLoadedPct": 9.6,
+     "windowWaitPct": 20.0,
+     "deliverPct": 26.1,
+     "endgamePct": 7.9,
+     "trafficEscapes": 15,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R3": {
+     "travelEmptyPct": 16.7,
+     "acquirePct": 17.6,
+     "travelLoadedPct": 12.4,
+     "windowWaitPct": 23.4,
+     "deliverPct": 22.0,
+     "endgamePct": 7.9,
+     "trafficEscapes": 11,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    }
+   },
+   "kernelRevisionNote": "kernel 8bd82df + credit-lead shim",
+   "wallS": 221.2
+  },
+  {
+   "id": "feeder-s1",
+   "tags": {
+    "role": "feeder",
+    "seed": 1
+   },
+   "args": [
+    "--swap-behavior",
+    "B1=kickoff/behaviors/ferry-feeder.json",
+    "--seed",
+    "1"
+   ],
+   "blue": 179.0,
+   "red": 237.0,
+   "margin": -58.0,
+   "rankingPoints": {
+    "RED": 4.0,
+    "BLUE": 1.0
+   },
+   "lines": {
+    "RED": {
+     "award.fuel-auto": 43.0,
+     "award.fuel-teleop-both-active": 60.0,
+     "award.fuel-teleop-auto-leader": 134.0,
+     "award.energized-rp": 1.0,
+     "award.win": 3.0
+    },
+    "BLUE": {
+     "award.fuel-auto": 26.0,
+     "award.fuel-teleop-both-active": 66.0,
+     "award.fuel-teleop-not-auto-leader": 87.0,
+     "award.energized-rp": 1.0
+    }
+   },
+   "complete": true,
+   "creditCounts": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 195,
+    "ach.fuel-scored-auto-leader": 134,
+    "ach.fuel-scored-not-auto-leader": 87
+   },
+   "captured": {
+    "B1": 82,
+    "B2": 100,
+    "B3": 118,
+    "R1": 115,
+    "R2": 100,
+    "R3": 109
+   },
+   "shots": {
+    "B1": 0,
+    "B2": 108,
+    "B3": 117,
+    "R1": 108,
+    "R2": 90,
+    "R3": 106
+   },
+   "latchedAtS": {
+    "B1": null,
+    "B2": null,
+    "B3": 153.6,
+    "R1": 160.4,
+    "R2": 154.6,
+    "R3": null
+   },
+   "violations": [],
+   "timeDiagnostics": {
+    "B1": {
+     "travelEmptyPct": 22.0,
+     "acquirePct": 9.9,
+     "travelLoadedPct": 37.9,
+     "windowWaitPct": 0.0,
+     "deliverPct": 30.2,
+     "endgamePct": 0.0,
+     "trafficEscapes": 0,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "B2": {
+     "travelEmptyPct": 20.9,
+     "acquirePct": 16.4,
+     "travelLoadedPct": 8.7,
+     "windowWaitPct": 24.6,
+     "deliverPct": 22.1,
+     "endgamePct": 7.3,
+     "trafficEscapes": 12,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "B3": {
+     "travelEmptyPct": 16.6,
+     "acquirePct": 21.1,
+     "travelLoadedPct": 8.3,
+     "windowWaitPct": 22.4,
+     "deliverPct": 23.9,
+     "endgamePct": 7.7,
+     "trafficEscapes": 10,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R1": {
+     "travelEmptyPct": 14.2,
+     "acquirePct": 20.7,
+     "travelLoadedPct": 10.4,
+     "windowWaitPct": 24.4,
+     "deliverPct": 22.4,
+     "endgamePct": 7.8,
+     "trafficEscapes": 12,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R2": {
+     "travelEmptyPct": 13.4,
+     "acquirePct": 17.6,
+     "travelLoadedPct": 15.4,
+     "windowWaitPct": 27.3,
+     "deliverPct": 18.6,
+     "endgamePct": 7.8,
+     "trafficEscapes": 7,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R3": {
+     "travelEmptyPct": 15.6,
+     "acquirePct": 19.6,
+     "travelLoadedPct": 13.9,
+     "windowWaitPct": 21.3,
+     "deliverPct": 21.9,
+     "endgamePct": 7.7,
+     "trafficEscapes": 7,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    }
+   },
+   "kernelRevisionNote": "kernel 8bd82df + credit-lead shim",
+   "wallS": 210.4
+  },
+  {
+   "id": "feeder-s2",
+   "tags": {
+    "role": "feeder",
+    "seed": 2
+   },
+   "args": [
+    "--swap-behavior",
+    "B1=kickoff/behaviors/ferry-feeder.json",
+    "--seed",
+    "2"
+   ],
+   "blue": 171.0,
+   "red": 260.0,
+   "margin": -89.0,
+   "rankingPoints": {
+    "RED": 4.0,
+    "BLUE": 1.0
+   },
+   "lines": {
+    "RED": {
+     "award.fuel-auto": 43.0,
+     "award.fuel-teleop-both-active": 71.0,
+     "award.fuel-teleop-auto-leader": 146.0,
+     "award.energized-rp": 1.0,
+     "award.win": 3.0
+    },
+    "BLUE": {
+     "award.fuel-auto": 30.0,
+     "award.fuel-teleop-both-active": 37.0,
+     "award.fuel-teleop-not-auto-leader": 104.0,
+     "award.energized-rp": 1.0
+    }
+   },
+   "complete": true,
+   "creditCounts": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 181,
+    "ach.fuel-scored-auto-leader": 146,
+    "ach.fuel-scored-not-auto-leader": 104
+   },
+   "captured": {
+    "B1": 104,
+    "B2": 110,
+    "B3": 118,
+    "R1": 100,
+    "R2": 136,
+    "R3": 114
+   },
+   "shots": {
+    "B1": 0,
+    "B2": 108,
+    "B3": 117,
+    "R1": 108,
+    "R2": 126,
+    "R3": 107
+   },
+   "latchedAtS": {
+    "B1": null,
+    "B2": null,
+    "B3": 155.5,
+    "R1": null,
+    "R2": 154.1,
+    "R3": null
+   },
+   "violations": [],
+   "timeDiagnostics": {
+    "B1": {
+     "travelEmptyPct": 21.8,
+     "acquirePct": 12.7,
+     "travelLoadedPct": 27.8,
+     "windowWaitPct": 0.0,
+     "deliverPct": 37.8,
+     "endgamePct": 0.0,
+     "trafficEscapes": 0,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "B2": {
+     "travelEmptyPct": 22.8,
+     "acquirePct": 19.1,
+     "travelLoadedPct": 7.2,
+     "windowWaitPct": 21.0,
+     "deliverPct": 22.2,
+     "endgamePct": 7.7,
+     "trafficEscapes": 11,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "B3": {
+     "travelEmptyPct": 20.3,
+     "acquirePct": 21.0,
+     "travelLoadedPct": 9.1,
+     "windowWaitPct": 18.2,
+     "deliverPct": 24.3,
+     "endgamePct": 7.1,
+     "trafficEscapes": 10,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R1": {
+     "travelEmptyPct": 14.9,
+     "acquirePct": 18.3,
+     "travelLoadedPct": 9.7,
+     "windowWaitPct": 26.9,
+     "deliverPct": 22.5,
+     "endgamePct": 7.8,
+     "trafficEscapes": 15,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R2": {
+     "travelEmptyPct": 14.9,
+     "acquirePct": 24.6,
+     "travelLoadedPct": 10.1,
+     "windowWaitPct": 17.0,
+     "deliverPct": 25.8,
+     "endgamePct": 7.8,
+     "trafficEscapes": 11,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R3": {
+     "travelEmptyPct": 16.8,
+     "acquirePct": 20.8,
+     "travelLoadedPct": 8.7,
+     "windowWaitPct": 24.2,
+     "deliverPct": 22.0,
+     "endgamePct": 7.6,
+     "trafficEscapes": 8,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    }
+   },
+   "kernelRevisionNote": "kernel 8bd82df + credit-lead shim",
+   "wallS": 215.2
+  },
+  {
+   "id": "feeder-s3",
+   "tags": {
+    "role": "feeder",
+    "seed": 3
+   },
+   "args": [
+    "--swap-behavior",
+    "B1=kickoff/behaviors/ferry-feeder.json",
+    "--seed",
+    "3"
+   ],
+   "blue": 177.0,
+   "red": 245.0,
+   "margin": -68.0,
+   "rankingPoints": {
+    "RED": 4.0,
+    "BLUE": 1.0
+   },
+   "lines": {
+    "RED": {
+     "award.fuel-auto": 30.0,
+     "award.fuel-teleop-both-active": 73.0,
+     "award.fuel-teleop-not-auto-leader": 142.0,
+     "award.energized-rp": 1.0,
+     "award.win": 3.0
+    },
+    "BLUE": {
+     "award.fuel-auto": 33.0,
+     "award.fuel-teleop-both-active": 57.0,
+     "award.fuel-teleop-auto-leader": 87.0,
+     "award.energized-rp": 1.0
+    }
+   },
+   "complete": true,
+   "creditCounts": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 193,
+    "ach.fuel-scored-auto-leader": 87,
+    "ach.fuel-scored-not-auto-leader": 142
+   },
+   "captured": {
+    "B1": 98,
+    "B2": 100,
+    "B3": 107,
+    "R1": 118,
+    "R2": 118,
+    "R3": 92
+   },
+   "shots": {
+    "B1": 0,
+    "B2": 108,
+    "B3": 108,
+    "R1": 118,
+    "R2": 108,
+    "R3": 91
+   },
+   "latchedAtS": {
+    "B1": null,
+    "B2": null,
+    "B3": 155.1,
+    "R1": 153.7,
+    "R2": null,
+    "R3": null
+   },
+   "violations": [],
+   "timeDiagnostics": {
+    "B1": {
+     "travelEmptyPct": 26.7,
+     "acquirePct": 10.8,
+     "travelLoadedPct": 27.8,
+     "windowWaitPct": 0.0,
+     "deliverPct": 34.6,
+     "endgamePct": 0.0,
+     "trafficEscapes": 0,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "B2": {
+     "travelEmptyPct": 18.5,
+     "acquirePct": 17.8,
+     "travelLoadedPct": 7.9,
+     "windowWaitPct": 25.9,
+     "deliverPct": 22.5,
+     "endgamePct": 7.4,
+     "trafficEscapes": 8,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "B3": {
+     "travelEmptyPct": 17.5,
+     "acquirePct": 18.3,
+     "travelLoadedPct": 8.7,
+     "windowWaitPct": 25.4,
+     "deliverPct": 22.3,
+     "endgamePct": 7.7,
+     "trafficEscapes": 11,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R1": {
+     "travelEmptyPct": 11.5,
+     "acquirePct": 21.5,
+     "travelLoadedPct": 6.8,
+     "windowWaitPct": 27.6,
+     "deliverPct": 24.7,
+     "endgamePct": 7.9,
+     "trafficEscapes": 13,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R2": {
+     "travelEmptyPct": 14.2,
+     "acquirePct": 21.0,
+     "travelLoadedPct": 13.3,
+     "windowWaitPct": 21.6,
+     "deliverPct": 22.2,
+     "endgamePct": 7.7,
+     "trafficEscapes": 9,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R3": {
+     "travelEmptyPct": 19.9,
+     "acquirePct": 16.0,
+     "travelLoadedPct": 15.8,
+     "windowWaitPct": 21.8,
+     "deliverPct": 19.1,
+     "endgamePct": 7.3,
+     "trafficEscapes": 8,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    }
+   },
+   "kernelRevisionNote": "kernel 8bd82df + credit-lead shim",
+   "wallS": 214.2
+  },
+  {
+   "id": "banker-s1",
+   "tags": {
+    "role": "banker",
+    "seed": 1
+   },
+   "args": [
+    "--swap-behavior",
+    "B1=kickoff/behaviors/shift-banker.json",
+    "--seed",
+    "1"
+   ],
+   "blue": 262.0,
+   "red": 254.0,
+   "margin": 8.0,
+   "rankingPoints": {
+    "RED": 1.0,
+    "BLUE": 4.0
+   },
+   "lines": {
+    "RED": {
+     "award.fuel-auto": 40.0,
+     "award.fuel-teleop-both-active": 62.0,
+     "award.fuel-teleop-not-auto-leader": 152.0,
+     "award.energized-rp": 1.0
+    },
+    "BLUE": {
+     "award.fuel-auto": 46.0,
+     "award.fuel-teleop-both-active": 64.0,
+     "award.fuel-teleop-auto-leader": 152.0,
+     "award.energized-rp": 1.0,
+     "award.win": 3.0
+    }
+   },
+   "complete": true,
+   "creditCounts": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 212,
+    "ach.fuel-scored-auto-leader": 152,
+    "ach.fuel-scored-not-auto-leader": 152
+   },
+   "captured": {
+    "B1": 144,
+    "B2": 100,
+    "B3": 117,
+    "R1": 118,
+    "R2": 118,
+    "R3": 98
+   },
+   "shots": {
+    "B1": 109,
+    "B2": 108,
+    "B3": 107,
+    "R1": 108,
+    "R2": 108,
+    "R3": 101
+   },
+   "latchedAtS": {
+    "B1": null,
+    "B2": 153.8,
+    "B3": null,
+    "R1": 154.2,
+    "R2": null,
+    "R3": 153.5
+   },
+   "violations": [],
+   "timeDiagnostics": {
+    "B1": {
+     "travelEmptyPct": 21.9,
+     "acquirePct": 25.3,
+     "travelLoadedPct": 10.3,
+     "windowWaitPct": 0.0,
+     "deliverPct": 34.7,
+     "endgamePct": 7.8,
+     "trafficEscapes": 10,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "B2": {
+     "travelEmptyPct": 20.2,
+     "acquirePct": 18.0,
+     "travelLoadedPct": 10.3,
+     "windowWaitPct": 21.3,
+     "deliverPct": 22.4,
+     "endgamePct": 7.8,
+     "trafficEscapes": 9,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "B3": {
+     "travelEmptyPct": 16.0,
+     "acquirePct": 21.2,
+     "travelLoadedPct": 12.6,
+     "windowWaitPct": 19.8,
+     "deliverPct": 22.5,
+     "endgamePct": 7.9,
+     "trafficEscapes": 10,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R1": {
+     "travelEmptyPct": 19.8,
+     "acquirePct": 21.7,
+     "travelLoadedPct": 18.0,
+     "windowWaitPct": 10.7,
+     "deliverPct": 22.0,
+     "endgamePct": 7.7,
+     "trafficEscapes": 15,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R2": {
+     "travelEmptyPct": 17.7,
+     "acquirePct": 21.5,
+     "travelLoadedPct": 23.0,
+     "windowWaitPct": 7.9,
+     "deliverPct": 22.1,
+     "endgamePct": 7.8,
+     "trafficEscapes": 11,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R3": {
+     "travelEmptyPct": 14.5,
+     "acquirePct": 17.3,
+     "travelLoadedPct": 12.8,
+     "windowWaitPct": 26.8,
+     "deliverPct": 20.8,
+     "endgamePct": 7.8,
+     "trafficEscapes": 7,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    }
+   },
+   "kernelRevisionNote": "kernel 8bd82df + credit-lead shim",
+   "wallS": 239.9
+  },
+  {
+   "id": "banker-s2",
+   "tags": {
+    "role": "banker",
+    "seed": 2
+   },
+   "args": [
+    "--swap-behavior",
+    "B1=kickoff/behaviors/shift-banker.json",
+    "--seed",
+    "2"
+   ],
+   "blue": 256.0,
+   "red": 261.0,
+   "margin": -5.0,
+   "rankingPoints": {
+    "RED": 4.0,
+    "BLUE": 1.0
+   },
+   "lines": {
+    "RED": {
+     "award.fuel-auto": 42.0,
+     "award.fuel-teleop-both-active": 76.0,
+     "award.fuel-teleop-not-auto-leader": 143.0,
+     "award.energized-rp": 1.0,
+     "award.win": 3.0
+    },
+    "BLUE": {
+     "award.fuel-auto": 48.0,
+     "award.fuel-teleop-both-active": 63.0,
+     "award.fuel-teleop-auto-leader": 145.0,
+     "award.energized-rp": 1.0
+    }
+   },
+   "complete": true,
+   "creditCounts": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 229,
+    "ach.fuel-scored-auto-leader": 145,
+    "ach.fuel-scored-not-auto-leader": 143
+   },
+   "captured": {
+    "B1": 136,
+    "B2": 118,
+    "B3": 99,
+    "R1": 118,
+    "R2": 118,
+    "R3": 95
+   },
+   "shots": {
+    "B1": 108,
+    "B2": 111,
+    "B3": 95,
+    "R1": 121,
+    "R2": 111,
+    "R3": 95
+   },
+   "latchedAtS": {
+    "B1": null,
+    "B2": null,
+    "B3": 153.4,
+    "R1": 153.4,
+    "R2": null,
+    "R3": null
+   },
+   "violations": [],
+   "timeDiagnostics": {
+    "B1": {
+     "travelEmptyPct": 22.9,
+     "acquirePct": 23.7,
+     "travelLoadedPct": 11.7,
+     "windowWaitPct": 0.0,
+     "deliverPct": 34.0,
+     "endgamePct": 7.7,
+     "trafficEscapes": 9,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "B2": {
+     "travelEmptyPct": 16.2,
+     "acquirePct": 21.0,
+     "travelLoadedPct": 11.0,
+     "windowWaitPct": 21.9,
+     "deliverPct": 23.0,
+     "endgamePct": 6.9,
+     "trafficEscapes": 13,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "B3": {
+     "travelEmptyPct": 16.5,
+     "acquirePct": 17.9,
+     "travelLoadedPct": 16.2,
+     "windowWaitPct": 21.6,
+     "deliverPct": 19.9,
+     "endgamePct": 7.8,
+     "trafficEscapes": 10,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R1": {
+     "travelEmptyPct": 14.5,
+     "acquirePct": 21.8,
+     "travelLoadedPct": 9.5,
+     "windowWaitPct": 21.6,
+     "deliverPct": 24.8,
+     "endgamePct": 7.9,
+     "trafficEscapes": 14,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R2": {
+     "travelEmptyPct": 22.8,
+     "acquirePct": 20.0,
+     "travelLoadedPct": 10.9,
+     "windowWaitPct": 15.6,
+     "deliverPct": 23.1,
+     "endgamePct": 7.7,
+     "trafficEscapes": 11,
+     "corridorBlocks": 0,
+     "noSolutions": 1,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R3": {
+     "travelEmptyPct": 13.2,
+     "acquirePct": 17.4,
+     "travelLoadedPct": 18.6,
+     "windowWaitPct": 23.1,
+     "deliverPct": 20.0,
+     "endgamePct": 7.7,
+     "trafficEscapes": 11,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    }
+   },
+   "kernelRevisionNote": "kernel 8bd82df + credit-lead shim",
+   "wallS": 237.3
+  },
+  {
+   "id": "banker-s3",
+   "tags": {
+    "role": "banker",
+    "seed": 3
+   },
+   "args": [
+    "--swap-behavior",
+    "B1=kickoff/behaviors/shift-banker.json",
+    "--seed",
+    "3"
+   ],
+   "blue": 255.0,
+   "red": 279.0,
+   "margin": -24.0,
+   "rankingPoints": {
+    "RED": 4.0,
+    "BLUE": 1.0
+   },
+   "lines": {
+    "RED": {
+     "award.fuel-auto": 48.0,
+     "award.fuel-teleop-both-active": 80.0,
+     "award.fuel-teleop-auto-leader": 151.0,
+     "award.energized-rp": 1.0,
+     "award.win": 3.0
+    },
+    "BLUE": {
+     "award.fuel-auto": 45.0,
+     "award.fuel-teleop-both-active": 55.0,
+     "award.fuel-teleop-not-auto-leader": 155.0,
+     "award.energized-rp": 1.0
+    }
+   },
+   "complete": true,
+   "creditCounts": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 228,
+    "ach.fuel-scored-auto-leader": 151,
+    "ach.fuel-scored-not-auto-leader": 155
+   },
+   "captured": {
+    "B1": 123,
+    "B2": 118,
+    "B3": 116,
+    "R1": 119,
+    "R2": 136,
+    "R3": 100
+   },
+   "shots": {
+    "B1": 96,
+    "B2": 122,
+    "B3": 106,
+    "R1": 122,
+    "R2": 126,
+    "R3": 90
+   },
+   "latchedAtS": {
+    "B1": null,
+    "B2": 153.6,
+    "B3": null,
+    "R1": 153.5,
+    "R2": null,
+    "R3": null
+   },
+   "violations": [],
+   "timeDiagnostics": {
+    "B1": {
+     "travelEmptyPct": 18.8,
+     "acquirePct": 20.9,
+     "travelLoadedPct": 25.6,
+     "windowWaitPct": 0.0,
+     "deliverPct": 27.1,
+     "endgamePct": 7.6,
+     "trafficEscapes": 8,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "B2": {
+     "travelEmptyPct": 17.0,
+     "acquirePct": 21.3,
+     "travelLoadedPct": 8.7,
+     "windowWaitPct": 20.0,
+     "deliverPct": 25.4,
+     "endgamePct": 7.7,
+     "trafficEscapes": 11,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "B3": {
+     "travelEmptyPct": 17.9,
+     "acquirePct": 20.8,
+     "travelLoadedPct": 17.7,
+     "windowWaitPct": 14.9,
+     "deliverPct": 22.0,
+     "endgamePct": 6.6,
+     "trafficEscapes": 12,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R1": {
+     "travelEmptyPct": 16.9,
+     "acquirePct": 21.6,
+     "travelLoadedPct": 28.1,
+     "windowWaitPct": 0.0,
+     "deliverPct": 25.6,
+     "endgamePct": 7.8,
+     "trafficEscapes": 11,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R2": {
+     "travelEmptyPct": 11.3,
+     "acquirePct": 25.4,
+     "travelLoadedPct": 8.7,
+     "windowWaitPct": 20.7,
+     "deliverPct": 26.2,
+     "endgamePct": 7.7,
+     "trafficEscapes": 12,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R3": {
+     "travelEmptyPct": 17.3,
+     "acquirePct": 17.4,
+     "travelLoadedPct": 15.9,
+     "windowWaitPct": 23.6,
+     "deliverPct": 18.4,
+     "endgamePct": 7.4,
+     "trafficEscapes": 9,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    }
+   },
+   "kernelRevisionNote": "kernel 8bd82df + credit-lead shim",
+   "wallS": 242.9
+  },
+  {
+   "id": "defender-s1",
+   "tags": {
+    "role": "defender",
+    "seed": 1
+   },
+   "args": [
+    "--swap-behavior",
+    "B1=kickoff/seeded-cast/behaviors/corridor-warden.json",
+    "--seed",
+    "1"
+   ],
+   "blue": 188.0,
+   "red": 229.0,
+   "margin": -41.0,
+   "rankingPoints": {
+    "RED": 4.0,
+    "BLUE": 1.0
+   },
+   "lines": {
+    "RED": {
+     "award.fuel-auto": 42.0,
+     "award.fuel-teleop-both-active": 57.0,
+     "award.fuel-teleop-auto-leader": 130.0,
+     "award.energized-rp": 1.0,
+     "award.win": 3.0
+    },
+    "BLUE": {
+     "award.fuel-auto": 30.0,
+     "award.fuel-teleop-both-active": 50.0,
+     "award.fuel-teleop-not-auto-leader": 108.0,
+     "award.energized-rp": 1.0
+    }
+   },
+   "complete": true,
+   "creditCounts": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 179,
+    "ach.fuel-scored-auto-leader": 130,
+    "ach.fuel-scored-not-auto-leader": 108
+   },
+   "captured": {
+    "B1": 0,
+    "B2": 118,
+    "B3": 118,
+    "R1": 82,
+    "R2": 118,
+    "R3": 99
+   },
+   "shots": {
+    "B1": 0,
+    "B2": 121,
+    "B3": 118,
+    "R1": 90,
+    "R2": 109,
+    "R3": 107
+   },
+   "latchedAtS": {
+    "B1": null,
+    "B2": 153.4,
+    "B3": null,
+    "R1": 155.1,
+    "R2": 158.2,
+    "R3": null
+   },
+   "violations": [],
+   "timeDiagnostics": {
+    "B1": {
+     "travelEmptyPct": 2.4,
+     "acquirePct": 0.0,
+     "travelLoadedPct": 0.0,
+     "windowWaitPct": 0.0,
+     "deliverPct": 0.0,
+     "endgamePct": 0.0,
+     "trafficEscapes": 15,
+     "corridorBlocks": 1365,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "B2": {
+     "travelEmptyPct": 14.6,
+     "acquirePct": 21.6,
+     "travelLoadedPct": 8.5,
+     "windowWaitPct": 22.4,
+     "deliverPct": 25.0,
+     "endgamePct": 7.9,
+     "trafficEscapes": 13,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "B3": {
+     "travelEmptyPct": 14.4,
+     "acquirePct": 21.2,
+     "travelLoadedPct": 7.3,
+     "windowWaitPct": 25.1,
+     "deliverPct": 24.3,
+     "endgamePct": 7.7,
+     "trafficEscapes": 14,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R1": {
+     "travelEmptyPct": 22.6,
+     "acquirePct": 14.5,
+     "travelLoadedPct": 10.2,
+     "windowWaitPct": 26.5,
+     "deliverPct": 18.6,
+     "endgamePct": 7.7,
+     "trafficEscapes": 9,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R2": {
+     "travelEmptyPct": 19.1,
+     "acquirePct": 21.8,
+     "travelLoadedPct": 11.1,
+     "windowWaitPct": 17.8,
+     "deliverPct": 22.7,
+     "endgamePct": 7.4,
+     "trafficEscapes": 8,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R3": {
+     "travelEmptyPct": 13.6,
+     "acquirePct": 18.0,
+     "travelLoadedPct": 14.1,
+     "windowWaitPct": 25.1,
+     "deliverPct": 22.6,
+     "endgamePct": 6.6,
+     "trafficEscapes": 10,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    }
+   },
+   "kernelRevisionNote": "kernel 8bd82df + credit-lead shim",
+   "wallS": 231.5
+  },
+  {
+   "id": "defender-s2",
+   "tags": {
+    "role": "defender",
+    "seed": 2
+   },
+   "args": [
+    "--swap-behavior",
+    "B1=kickoff/seeded-cast/behaviors/corridor-warden.json",
+    "--seed",
+    "2"
+   ],
+   "blue": 168.0,
+   "red": 271.0,
+   "margin": -103.0,
+   "rankingPoints": {
+    "RED": 4.0,
+    "BLUE": 1.0
+   },
+   "lines": {
+    "RED": {
+     "award.fuel-auto": 43.0,
+     "award.fuel-teleop-both-active": 67.0,
+     "award.fuel-teleop-auto-leader": 161.0,
+     "award.energized-rp": 1.0,
+     "award.win": 3.0
+    },
+    "BLUE": {
+     "award.fuel-auto": 29.0,
+     "award.fuel-teleop-both-active": 48.0,
+     "award.fuel-teleop-not-auto-leader": 91.0,
+     "award.energized-rp": 1.0
+    }
+   },
+   "complete": true,
+   "creditCounts": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 187,
+    "ach.fuel-scored-auto-leader": 161,
+    "ach.fuel-scored-not-auto-leader": 91
+   },
+   "captured": {
+    "B1": 0,
+    "B2": 100,
+    "B3": 118,
+    "R1": 100,
+    "R2": 123,
+    "R3": 117
+   },
+   "shots": {
+    "B1": 0,
+    "B2": 90,
+    "B3": 122,
+    "R1": 108,
+    "R2": 126,
+    "R3": 109
+   },
+   "latchedAtS": {
+    "B1": null,
+    "B2": null,
+    "B3": 153.5,
+    "R1": null,
+    "R2": null,
+    "R3": 153.5
+   },
+   "violations": [],
+   "timeDiagnostics": {
+    "B1": {
+     "travelEmptyPct": 3.0,
+     "acquirePct": 0.0,
+     "travelLoadedPct": 0.0,
+     "windowWaitPct": 0.0,
+     "deliverPct": 0.0,
+     "endgamePct": 0.0,
+     "trafficEscapes": 14,
+     "corridorBlocks": 1356,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "B2": {
+     "travelEmptyPct": 21.5,
+     "acquirePct": 17.6,
+     "travelLoadedPct": 8.3,
+     "windowWaitPct": 26.5,
+     "deliverPct": 18.5,
+     "endgamePct": 7.7,
+     "trafficEscapes": 12,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "B3": {
+     "travelEmptyPct": 14.0,
+     "acquirePct": 21.7,
+     "travelLoadedPct": 9.6,
+     "windowWaitPct": 22.2,
+     "deliverPct": 24.9,
+     "endgamePct": 7.8,
+     "trafficEscapes": 13,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R1": {
+     "travelEmptyPct": 20.3,
+     "acquirePct": 17.2,
+     "travelLoadedPct": 10.2,
+     "windowWaitPct": 22.3,
+     "deliverPct": 22.3,
+     "endgamePct": 7.7,
+     "trafficEscapes": 10,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R2": {
+     "travelEmptyPct": 21.0,
+     "acquirePct": 22.0,
+     "travelLoadedPct": 8.1,
+     "windowWaitPct": 16.0,
+     "deliverPct": 25.8,
+     "endgamePct": 7.2,
+     "trafficEscapes": 12,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R3": {
+     "travelEmptyPct": 13.4,
+     "acquirePct": 21.0,
+     "travelLoadedPct": 8.9,
+     "windowWaitPct": 26.0,
+     "deliverPct": 23.0,
+     "endgamePct": 7.8,
+     "trafficEscapes": 14,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    }
+   },
+   "kernelRevisionNote": "kernel 8bd82df + credit-lead shim",
+   "wallS": 234.7
+  },
+  {
+   "id": "defender-s3",
+   "tags": {
+    "role": "defender",
+    "seed": 3
+   },
+   "args": [
+    "--swap-behavior",
+    "B1=kickoff/seeded-cast/behaviors/corridor-warden.json",
+    "--seed",
+    "3"
+   ],
+   "blue": 198.0,
+   "red": 246.0,
+   "margin": -48.0,
+   "rankingPoints": {
+    "RED": 4.0,
+    "BLUE": 1.0
+   },
+   "lines": {
+    "RED": {
+     "award.fuel-auto": 42.0,
+     "award.fuel-teleop-both-active": 58.0,
+     "award.fuel-teleop-auto-leader": 146.0,
+     "award.energized-rp": 1.0,
+     "award.win": 3.0
+    },
+    "BLUE": {
+     "award.fuel-auto": 33.0,
+     "award.fuel-teleop-both-active": 42.0,
+     "award.fuel-teleop-not-auto-leader": 123.0,
+     "award.energized-rp": 1.0
+    }
+   },
+   "complete": true,
+   "creditCounts": {
+    "ach.auto-fuel-leader": 1,
+    "ach.fuel-scored": 175,
+    "ach.fuel-scored-auto-leader": 146,
+    "ach.fuel-scored-not-auto-leader": 123
+   },
+   "captured": {
+    "B1": 0,
+    "B2": 118,
+    "B3": 118,
+    "R1": 100,
+    "R2": 118,
+    "R3": 98
+   },
+   "shots": {
+    "B1": 0,
+    "B2": 123,
+    "B3": 108,
+    "R1": 103,
+    "R2": 108,
+    "R3": 106
+   },
+   "latchedAtS": {
+    "B1": null,
+    "B2": 154.1,
+    "B3": null,
+    "R1": 155.4,
+    "R2": null,
+    "R3": 156.5
+   },
+   "violations": [],
+   "timeDiagnostics": {
+    "B1": {
+     "travelEmptyPct": 6.2,
+     "acquirePct": 0.0,
+     "travelLoadedPct": 0.0,
+     "windowWaitPct": 0.0,
+     "deliverPct": 0.0,
+     "endgamePct": 0.0,
+     "trafficEscapes": 16,
+     "corridorBlocks": 1311,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "B2": {
+     "travelEmptyPct": 14.6,
+     "acquirePct": 21.1,
+     "travelLoadedPct": 6.6,
+     "windowWaitPct": 25.3,
+     "deliverPct": 25.1,
+     "endgamePct": 7.4,
+     "trafficEscapes": 12,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "B3": {
+     "travelEmptyPct": 15.2,
+     "acquirePct": 21.5,
+     "travelLoadedPct": 10.7,
+     "windowWaitPct": 22.8,
+     "deliverPct": 22.1,
+     "endgamePct": 7.7,
+     "trafficEscapes": 13,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R1": {
+     "travelEmptyPct": 13.5,
+     "acquirePct": 17.7,
+     "travelLoadedPct": 14.7,
+     "windowWaitPct": 25.1,
+     "deliverPct": 21.6,
+     "endgamePct": 7.4,
+     "trafficEscapes": 10,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R2": {
+     "travelEmptyPct": 15.7,
+     "acquirePct": 21.1,
+     "travelLoadedPct": 6.3,
+     "windowWaitPct": 27.1,
+     "deliverPct": 22.4,
+     "endgamePct": 7.5,
+     "trafficEscapes": 11,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    "R3": {
+     "travelEmptyPct": 20.6,
+     "acquirePct": 16.9,
+     "travelLoadedPct": 12.7,
+     "windowWaitPct": 20.2,
+     "deliverPct": 21.8,
+     "endgamePct": 7.8,
+     "trafficEscapes": 9,
+     "corridorBlocks": 0,
+     "noSolutions": 0,
+     "launchZoneRefusals": 0,
+     "bottleneckHint": "Corridor refused (trench_n_blue: height_blocked, 0.549 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    }
+   },
+   "kernelRevisionNote": "kernel 8bd82df + credit-lead shim",
+   "wallS": 235.8
+  }
+ ]
+}

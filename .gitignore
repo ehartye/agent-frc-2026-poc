@@ -3,3 +3,6 @@
 /.wiki-master.json
 .venv/
 __pycache__/
+.playwright-mcp/
+# Packed match replays (about 23 MB each); rebuild with scripts/build_showcase_2026.sh
+/docs/showcase/replays/

@@ -7,6 +7,7 @@ A design-first FRC project for the 2026 game REBUILT, built with Agent FRC 0.169
 - [Strategy brief (provisional role)](kickoff/strategy.md)
 - [Conceptual design: three candidates, their evidence, break-even points and partner versatility](kickoff/conceptual-design.md)
 - [Workflow index](docs/workflow.md)
+- [Conceptual design showcase](docs/showcase/index.html): three candidates, their best match replays and the evidence page. Rebuild the git-ignored replays with `scripts/build_showcase_2026.sh`.
 
 ## How the evidence was produced
 
