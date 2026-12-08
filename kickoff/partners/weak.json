@@ -2,16 +2,16 @@
   "schema": "agent-frc/concept-ecosystem@1",
   "id": "partners-weak",
   "name": "Partners: weak",
-  "basis": "Two kit workhorses (6 FUEL, 3.6 m/s) with rookie drivers. Only BLUE partner slots change; RED stays the scenario's three median hopper cyclers, so the margin isolates the partner effect.",
+  "basis": "Two weak shooters (6 FUEL, 3.6 m/s, 0.7 accuracy, 0.5 s per FUEL) with rookie drivers. Only BLUE partner slots change; RED stays the scenario's three median hopper cyclers.",
   "slots": {
     "B2": {
-      "bot": "../seeded-cast/bots/kit-workhorse.json",
-      "behavior": "../behaviors/hopper-cycler.json",
+      "bot": "bots/weak-shooter.json",
+      "behavior": "../behaviors/hopper-cycler-no-climb.json",
       "driver": "rookie"
     },
     "B3": {
-      "bot": "../seeded-cast/bots/kit-workhorse.json",
-      "behavior": "../behaviors/hopper-cycler.json",
+      "bot": "bots/weak-shooter.json",
+      "behavior": "../behaviors/hopper-cycler-no-climb.json",
       "driver": "rookie"
     }
   }

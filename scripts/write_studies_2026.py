@@ -88,7 +88,7 @@ def main() -> None:
 
     partner_sets = [{"id": sid, "basis": f"BLUE partners: {sid} (kickoff/partners/{sid}.json); RED fixed.",
                      **({"sameAsFocal": True} if sid == "same-role" else {"ecosystem": pin(f"../partners/{sid}.json")})}
-                    for sid in ("weak", "mid", "strong", "mixed", "same-role")]
+                    for sid in ("weak", "mid", "strong", "mixed", "same-role", "dead")]
     write("partners.json", {**common, "id": "rebuilt-2026-partners",
         "basis": "How each candidate's margin depends on its partners, relative to the median reference, with opponents held fixed.",
         "seeds": [1, 2], "roles": roles(list(ROLES)), "contexts": [REGIONAL],

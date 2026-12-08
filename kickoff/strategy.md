@@ -45,9 +45,9 @@ Runner: [`scripts/run_matches.py`](../scripts/run_matches.py) with
 | Ferry feeder | Never shoots; carries NEUTRAL ZONE FUEL to a drop point in its ALLIANCE ZONE | −58, −89, −68 | −50, −110, −17 (mean −59) | Loses on every seed: partners already have enough FUEL nearby |
 | Corridor warden (seeded defender) | Holds a corridor | −41, −103, −48 | −33, −124, +3 (mean −51) | Lowered RED by about 25 points (229, 271 and 246 against 279, 242 and 300), but BLUE lost a scorer worth more. **Weak evidence:** one seeded defense behavior, untuned |
 
-Seed noise is about ±35 points on one match, so only the feeder and defender results are clearly outside it.
+Seed noise is about ±35 points on one match, so only the feeder and defender results are clearly outside it. These matches ran to 163 s, before the TOWER assessment, so climbs paid nothing. The scorer and banker behaviors spend time climbing and the feeder and defender do not, so this bias runs against the scorer. The scorer's lead is therefore conservative.
 
-- **Documented tournament.** `meta:discover` over the four alliances in [`alliances/`](alliances/) ran in the background as the documented path. See [`strategy/meta-matrix.md`](strategy/meta-matrix.md) if present.
+- **Documented tournament not completed.** `meta:discover` over the four alliances in [`alliances/`](alliances/) is the documented path. It plays its matrix serially at about 3 minutes a 2026 match, with no progress output, and was stopped after 50 minutes without a result. The matched comparison above answers the same one-change question in about 8 minutes.
 
 ## Provisional role
 

@@ -78,7 +78,7 @@
       "basis": "BLUE partners: weak (kickoff/partners/weak.json); RED fixed.",
       "ecosystem": {
         "file": "../partners/weak.json",
-        "sha256": "5f83426f3f7ce51c5b6265939966099e5f0373a3adc7d1c0bdca2dc8e12aaafb"
+        "sha256": "9c29da47bf3ea6dde26fbbf3a145104eb3940b4dc19514ec50c64b7ceb0e5ebe"
       }
     },
     {
@@ -102,13 +102,21 @@
       "basis": "BLUE partners: mixed (kickoff/partners/mixed.json); RED fixed.",
       "ecosystem": {
         "file": "../partners/mixed.json",
-        "sha256": "44270832a7ee139c129c5380f64162e8ac9234ab74e9bce0494fe21bd615f4c3"
+        "sha256": "f304432cabd3ee87006b393a76192254ec2c476553ef6d32f7a57d51178419aa"
       }
     },
     {
       "id": "same-role",
       "basis": "BLUE partners: same-role (kickoff/partners/same-role.json); RED fixed.",
       "sameAsFocal": true
+    },
+    {
+      "id": "dead",
+      "basis": "BLUE partners: dead (kickoff/partners/dead.json); RED fixed.",
+      "ecosystem": {
+        "file": "../partners/dead.json",
+        "sha256": "0564ab4eaeab9244de130c5723e1ccf452fbd147de5cb7ac35068e137aef1b74"
+      }
     }
   ],
   "referenceCandidate": "median-reference"

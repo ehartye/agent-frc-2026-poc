@@ -2,7 +2,7 @@
   "schema": "agent-frc/concept-ecosystem@1",
   "id": "partners-mixed",
   "name": "Partners: mixed",
-  "basis": "One strong elite cycler and one rookie kit workhorse. Only BLUE partner slots change; RED stays the scenario's three median hopper cyclers, so the margin isolates the partner effect.",
+  "basis": "One strong elite cycler and one rookie weak shooter. Only BLUE partner slots change; RED stays the scenario's three median hopper cyclers.",
   "slots": {
     "B2": {
       "bot": "../seeded-cast/bots/strong-cycler.json",
@@ -10,8 +10,8 @@
       "driver": "elite"
     },
     "B3": {
-      "bot": "../seeded-cast/bots/kit-workhorse.json",
-      "behavior": "../behaviors/hopper-cycler.json",
+      "bot": "bots/weak-shooter.json",
+      "behavior": "../behaviors/hopper-cycler-no-climb.json",
       "driver": "rookie"
     }
   }
