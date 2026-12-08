@@ -1,0 +1,162 @@
+{
+ "purpose": "Matched role comparison: only B1's behavior changes; B2-B3 and RED are hopper-cycler median cyclers. Seeds 1-3 vary shot hits and FUEL returns.",
+ "scenario": "kickoff/field/scenario.json",
+ "jobs": [
+  {
+   "id": "scorer-s1",
+   "tags": {
+    "role": "scorer",
+    "seed": 1
+   },
+   "args": [
+    "--swap-behavior",
+    "B1=kickoff/behaviors/hopper-cycler.json",
+    "--seed",
+    "1"
+   ]
+  },
+  {
+   "id": "scorer-s2",
+   "tags": {
+    "role": "scorer",
+    "seed": 2
+   },
+   "args": [
+    "--swap-behavior",
+    "B1=kickoff/behaviors/hopper-cycler.json",
+    "--seed",
+    "2"
+   ]
+  },
+  {
+   "id": "scorer-s3",
+   "tags": {
+    "role": "scorer",
+    "seed": 3
+   },
+   "args": [
+    "--swap-behavior",
+    "B1=kickoff/behaviors/hopper-cycler.json",
+    "--seed",
+    "3"
+   ]
+  },
+  {
+   "id": "feeder-s1",
+   "tags": {
+    "role": "feeder",
+    "seed": 1
+   },
+   "args": [
+    "--swap-behavior",
+    "B1=kickoff/behaviors/ferry-feeder.json",
+    "--seed",
+    "1"
+   ]
+  },
+  {
+   "id": "feeder-s2",
+   "tags": {
+    "role": "feeder",
+    "seed": 2
+   },
+   "args": [
+    "--swap-behavior",
+    "B1=kickoff/behaviors/ferry-feeder.json",
+    "--seed",
+    "2"
+   ]
+  },
+  {
+   "id": "feeder-s3",
+   "tags": {
+    "role": "feeder",
+    "seed": 3
+   },
+   "args": [
+    "--swap-behavior",
+    "B1=kickoff/behaviors/ferry-feeder.json",
+    "--seed",
+    "3"
+   ]
+  },
+  {
+   "id": "banker-s1",
+   "tags": {
+    "role": "banker",
+    "seed": 1
+   },
+   "args": [
+    "--swap-behavior",
+    "B1=kickoff/behaviors/shift-banker.json",
+    "--seed",
+    "1"
+   ]
+  },
+  {
+   "id": "banker-s2",
+   "tags": {
+    "role": "banker",
+    "seed": 2
+   },
+   "args": [
+    "--swap-behavior",
+    "B1=kickoff/behaviors/shift-banker.json",
+    "--seed",
+    "2"
+   ]
+  },
+  {
+   "id": "banker-s3",
+   "tags": {
+    "role": "banker",
+    "seed": 3
+   },
+   "args": [
+    "--swap-behavior",
+    "B1=kickoff/behaviors/shift-banker.json",
+    "--seed",
+    "3"
+   ]
+  },
+  {
+   "id": "defender-s1",
+   "tags": {
+    "role": "defender",
+    "seed": 1
+   },
+   "args": [
+    "--swap-behavior",
+    "B1=kickoff/seeded-cast/behaviors/corridor-warden.json",
+    "--seed",
+    "1"
+   ]
+  },
+  {
+   "id": "defender-s2",
+   "tags": {
+    "role": "defender",
+    "seed": 2
+   },
+   "args": [
+    "--swap-behavior",
+    "B1=kickoff/seeded-cast/behaviors/corridor-warden.json",
+    "--seed",
+    "2"
+   ]
+  },
+  {
+   "id": "defender-s3",
+   "tags": {
+    "role": "defender",
+    "seed": 3
+   },
+   "args": [
+    "--swap-behavior",
+    "B1=kickoff/seeded-cast/behaviors/corridor-warden.json",
+    "--seed",
+    "3"
+   ]
+  }
+ ]
+}

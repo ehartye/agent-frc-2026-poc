@@ -4213,6 +4213,10 @@
       ],
       "shootZoneMinXM": 4.2418,
       "returnXM": 2.432,
+      "ferryXY": [
+        5.6,
+        2.4
+      ],
       "pieceKinds": [
         "piece.fuel"
       ]
@@ -4247,6 +4251,10 @@
       ],
       "shootZoneMinXM": 4.2418,
       "returnXM": -2.432,
+      "ferryXY": [
+        -5.6,
+        -2.4
+      ],
       "pieceKinds": [
         "piece.fuel"
       ]

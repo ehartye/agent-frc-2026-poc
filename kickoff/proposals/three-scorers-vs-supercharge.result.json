@@ -1,0 +1,120 @@
+{
+  "schema": "agent-frc/proposal-check-result@1",
+  "proposalId": "three-scorers-vs-supercharge",
+  "title": "Whiteboard: three 18-FUEL scorers with LEVEL 1 climbs vs an alliance chasing SUPERCHARGED",
+  "season": "2026",
+  "level": "QUALIFICATION",
+  "verdict": "PASS",
+  "officialScore": {
+    "RED": {
+      "matchPoints": 360.0,
+      "rankingPoints": 5.0,
+      "result": "WIN",
+      "reached": [
+        "ach.energized-rp",
+        "ach.supercharged-rp",
+        "ach.win"
+      ],
+      "lines": [
+        {
+          "id": "award.fuel-auto",
+          "label": "FUEL scored in an active HUB (AUTO)",
+          "amount": "20 match points"
+        },
+        {
+          "id": "award.fuel-teleop-both-active",
+          "label": "FUEL scored in an active HUB (TRANSITION SHIFT, END GAME)",
+          "amount": "160 match points"
+        },
+        {
+          "id": "award.fuel-teleop-not-auto-leader",
+          "label": "FUEL scored in an active HUB (SHIFTS 1 and 3)",
+          "amount": "180 match points"
+        },
+        {
+          "id": "award.energized-rp",
+          "label": "ENERGIZED RP",
+          "amount": "1 ranking points"
+        },
+        {
+          "id": "award.supercharged-rp",
+          "label": "SUPERCHARGED RP",
+          "amount": "1 ranking points"
+        },
+        {
+          "id": "award.win",
+          "label": "Win",
+          "amount": "3 ranking points"
+        }
+      ],
+      "notes": []
+    },
+    "BLUE": {
+      "matchPoints": 226.0,
+      "rankingPoints": 1.0,
+      "result": "LOSS",
+      "reached": [
+        "ach.energized-rp"
+      ],
+      "lines": [
+        {
+          "id": "award.fuel-auto",
+          "label": "FUEL scored in an active HUB (AUTO)",
+          "amount": "24 match points"
+        },
+        {
+          "id": "award.fuel-teleop-both-active",
+          "label": "FUEL scored in an active HUB (TRANSITION SHIFT, END GAME)",
+          "amount": "62 match points"
+        },
+        {
+          "id": "award.fuel-teleop-auto-leader",
+          "label": "FUEL scored in an active HUB (SHIFTS 2 and 4)",
+          "amount": "110 match points"
+        },
+        {
+          "id": "award.tower-level-1-teleop",
+          "label": "ROBOT at LEVEL 1 (TELEOP)",
+          "amount": "30 match points"
+        },
+        {
+          "id": "award.energized-rp",
+          "label": "ENERGIZED RP",
+          "amount": "1 ranking points"
+        }
+      ],
+      "notes": []
+    }
+  },
+  "incompleteRules": [],
+  "untoldTotals": [],
+  "conservation": {
+    "verdict": "PASS",
+    "robotsPerAlliance": 3,
+    "activeClockS": 160.0,
+    "defaultTripS": 4.53,
+    "defaultPiecesPerTrip": 18.0,
+    "defaultMinCycleS": 0.25,
+    "alliances": {
+      "BLUE": {
+        "proposedPieces": 196,
+        "finiteSupplyBound": 1104,
+        "recycledStock": true,
+        "inventoryTurnovers": 0.18,
+        "requiredRobotS": 59.27,
+        "availableRobotS": 480.0,
+        "clockUtilization": 0.123
+      },
+      "RED": {
+        "proposedPieces": 360,
+        "finiteSupplyBound": 1104,
+        "recycledStock": true,
+        "inventoryTurnovers": 0.33,
+        "requiredRobotS": 90.51,
+        "availableRobotS": 480.0,
+        "clockUtilization": 0.189
+      }
+    },
+    "findings": []
+  }
+}

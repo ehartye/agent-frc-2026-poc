@@ -204,6 +204,7 @@ def build():
             "shootPosesXY": [[r(sgn * x), r(sgn * y)] for x, y in shoot],
             "shootZoneMinXM": r(x_zone),
             "returnXM": r(sgn * (hub[0] - 0.6)),
+            "ferryXY": [r(sgn * 5.6), r(sgn * 2.4)],   # project premise: partner pickup spot in the ALLIANCE ZONE
             "pieceKinds": ["piece.fuel"],
         }
 

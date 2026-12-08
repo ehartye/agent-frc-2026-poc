@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "label": "Shift Banker (score while the HUB is active, ferry while it is inactive)",
+  "basis": "Project role card. REBUILT alternates which HUB is active by shift. This robot scores a full load while its HUB is active and, while it is inactive, ferries NEUTRAL ZONE FUEL into its ALLIANCE ZONE instead of waiting. Climbs LEVEL 1 when worth it.",
+  "arbiter": {"decision_interval_s": 0.25, "commitment_s": 0.45, "confirm_s": 1.2, "recovery_s": 1.0, "cooldown_s": 1.5},
+  "behaviors": [
+    {"module": "endgame_climb", "priority": 4.5, "params": {"start_remaining_s": 14.0, "expected_points": 10.0, "cycle_points": 8.0}},
+    {"module": "score_target", "priority": 4.0, "params": {"min_batch": 200, "when_closed": "defer"}},
+    {"module": "ferry_stock", "priority": 4.2, "params": {"min_batch": 200, "only_when_window_closed": true}},
+    {"module": "collect_stock", "priority": 2.0, "params": {"fill_target": 200}}
+  ],
+  "stock_selector": {
+    "module": "nearest",
+    "areas": {
+      "zone.alliance-zone": {"priority": 2.0, "max_route_m": 16.0},
+      "zone.neutral-zone": {"priority": 2.0, "max_route_m": 16.0}
+    }
+  }
+}
