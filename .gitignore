@@ -1,0 +1,5 @@
+/artifacts/*
+!/artifacts/.gitkeep
+/.wiki-master.json
+.venv/
+__pycache__/
