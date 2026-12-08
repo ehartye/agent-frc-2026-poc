@@ -48,7 +48,7 @@ def intake(width_in, spp, basis):
 def ranged(release_in, spp, acc, turret=None, moving=None, elevation=(55.0, 55.0), basis=""):
     r = {"releaseHeight": q(release_in, "in", "Shooter exit height on this body"),
          "launchSpeed": rng(5.0, 11.0, "m/s", "Flywheel exit-speed band to reach the 72 in HUB opening from the ALLIANCE ZONE"),
-         "elevation": rng(elevation[0], elevation[1], "deg", "Fixed hood" if elevation[0] == elevation[1] else "Adjustable hood"),
+         "elevation": rng(elevation[0], elevation[1], "deg", f"Fixed hood at {elevation[0]:g} deg" if elevation[0] == elevation[1] else "Adjustable hood"),
          "aimTolerance": q(5.0, "deg", "Assumed aiming tolerance with vision alignment")}
     if elevation[0] != elevation[1]:
         r["elevationSlew"] = q(120.0, "deg/s", "Hood servo slew")
@@ -91,7 +91,9 @@ CONCEPTS = [
         body(TRENCH_STOWED, q(21.25, "in", "Nothing deploys upward"), ""),
         drive(4.6, 6.5, 400.0),
         intake(24.0, 0.08, "Full-width front roller, 24 in"),
-        40, ranged(18.0, 0.1, 0.9, basis="Multi-wheel drum feeding about 10 FUEL/s")),
+        40, ranged(18.0, 0.1, 0.9, elevation=(68.0, 68.0),
+                   basis="Multi-wheel drum feeding about 10 FUEL/s. v2: fixed hood steepened from 55 to 68 deg; at 55 deg it had no
+                   ballistic solution closer than about 1.2 m from the HUB centre and deadlocked when pushed there")),
     bot("bump-hopper", "Bump Hopper",
         "Tall wide robot with a 60-FUEL net hopper. Too tall for the TRENCH, so it crosses the BUMPS. Adjustable hood, LEVEL 1 climb.",
         body(q(28.5, "in", "Net hopper to 28.5 in, under the 30 in R107 starting height"),
