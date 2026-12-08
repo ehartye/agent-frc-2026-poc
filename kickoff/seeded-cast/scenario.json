@@ -1,0 +1,380 @@
+{
+  "id": "starter-2026",
+  "title": "Starter Scenario (2026)",
+  "scope": "starter-seeded-cast",
+  "season": "2026",
+  "corridorGraph": "corridor-graph.json",
+  "nativeAreas": [
+    "zone.alliance-area",
+    "zone.outpost-area",
+    "zone.alliance-zone",
+    "zone.robot-starting-line",
+    "zone.bumper-zone",
+    "zone.field",
+    "zone.neutral-zone"
+  ],
+  "robots": [
+    {
+      "id": "B1",
+      "alliance": "BLUE",
+      "slot": 1,
+      "bot": "bots/median-cycler.json",
+      "behavior": "behaviors/independent-cycler.json",
+      "driver": "veteran",
+      "startXY": [
+        4.148,
+        -1.742
+      ],
+      "startYawRad": 0.0
+    },
+    {
+      "id": "B2",
+      "alliance": "BLUE",
+      "slot": 2,
+      "bot": "bots/median-cycler.json",
+      "behavior": "behaviors/independent-cycler.json",
+      "driver": "veteran",
+      "startXY": [
+        4.774,
+        -0.0
+      ],
+      "startYawRad": 0.0
+    },
+    {
+      "id": "B3",
+      "alliance": "BLUE",
+      "slot": 3,
+      "bot": "bots/median-cycler.json",
+      "behavior": "behaviors/independent-cycler.json",
+      "driver": "veteran",
+      "startXY": [
+        4.148,
+        1.742
+      ],
+      "startYawRad": 0.0
+    },
+    {
+      "id": "R1",
+      "alliance": "RED",
+      "slot": 1,
+      "bot": "bots/median-cycler.json",
+      "behavior": "behaviors/independent-cycler.json",
+      "driver": "veteran",
+      "startXY": [
+        -4.148,
+        -1.742
+      ],
+      "startYawRad": 3.1416
+    },
+    {
+      "id": "R2",
+      "alliance": "RED",
+      "slot": 2,
+      "bot": "bots/median-cycler.json",
+      "behavior": "behaviors/independent-cycler.json",
+      "driver": "veteran",
+      "startXY": [
+        -4.774,
+        0.0
+      ],
+      "startYawRad": 3.1416
+    },
+    {
+      "id": "R3",
+      "alliance": "RED",
+      "slot": 3,
+      "bot": "bots/median-cycler.json",
+      "behavior": "behaviors/independent-cycler.json",
+      "driver": "veteran",
+      "startXY": [
+        -4.148,
+        1.742
+      ],
+      "startYawRad": 3.1416
+    }
+  ],
+  "stock": "season",
+  "staffedSupplies": "season",
+  "preload": "season",
+  "scoringTargets": {
+    "BLUE": [
+      {
+        "openingKey": "thing.chute-opening blue 1",
+        "centerXYZ": [
+          8.27,
+          3.369,
+          0.803
+        ],
+        "shootXY": [
+          6.47,
+          3.369
+        ]
+      },
+      {
+        "openingKey": "thing.hub-opening blue 1",
+        "centerXYZ": [
+          3.645,
+          0.0,
+          1.829
+        ],
+        "shootXY": [
+          1.845,
+          0.0
+        ],
+        "sensorKey": "thing.hub-sensor-array blue 1"
+      },
+      {
+        "openingKey": "thing.outpost-bottom-opening blue 1",
+        "centerXYZ": [
+          8.27,
+          3.369,
+          0.3
+        ],
+        "shootXY": [
+          6.47,
+          3.369
+        ]
+      },
+      {
+        "openingKey": "zone.chute-tape-plane blue 1",
+        "centerXYZ": [
+          8.596,
+          3.369,
+          Infinity
+        ],
+        "shootXY": [
+          6.796,
+          3.369
+        ]
+      },
+      {
+        "openingKey": "zone.corral-tape-plane blue 1",
+        "centerXYZ": [
+          8.593,
+          3.369,
+          Infinity
+        ],
+        "shootXY": [
+          6.793,
+          3.369
+        ]
+      }
+    ],
+    "RED": [
+      {
+        "openingKey": "thing.chute-opening red 1",
+        "centerXYZ": [
+          -8.27,
+          -3.369,
+          0.803
+        ],
+        "shootXY": [
+          -6.47,
+          -3.369
+        ]
+      },
+      {
+        "openingKey": "thing.hub-opening red 1",
+        "centerXYZ": [
+          -3.645,
+          0.0,
+          1.829
+        ],
+        "shootXY": [
+          -1.845,
+          0.0
+        ],
+        "sensorKey": "thing.hub-sensor-array red 1"
+      },
+      {
+        "openingKey": "thing.outpost-bottom-opening red 1",
+        "centerXYZ": [
+          -8.27,
+          -3.369,
+          0.3
+        ],
+        "shootXY": [
+          -6.47,
+          -3.369
+        ]
+      },
+      {
+        "openingKey": "zone.chute-tape-plane red 1",
+        "centerXYZ": [
+          -8.596,
+          -3.369,
+          Infinity
+        ],
+        "shootXY": [
+          -6.796,
+          -3.369
+        ]
+      },
+      {
+        "openingKey": "zone.corral-tape-plane red 1",
+        "centerXYZ": [
+          -8.593,
+          -3.369,
+          Infinity
+        ],
+        "shootXY": [
+          -6.793,
+          -3.369
+        ]
+      }
+    ]
+  },
+  "endgameTargets": {
+    "BLUE": [
+      {
+        "key": "thing.rung-high blue 1",
+        "approachXY": [
+          6.662,
+          0.289
+        ],
+        "targetXYZ": [
+          7.208,
+          0.289,
+          1.621
+        ],
+        "endsXYZ": [
+          [
+            7.208,
+            -0.061,
+            1.621
+          ],
+          [
+            7.208,
+            0.639,
+            1.621
+          ]
+        ]
+      },
+      {
+        "key": "thing.rung-low blue 1",
+        "approachXY": [
+          6.662,
+          0.289
+        ],
+        "targetXYZ": [
+          7.208,
+          0.289,
+          0.707
+        ],
+        "endsXYZ": [
+          [
+            7.208,
+            -0.061,
+            0.707
+          ],
+          [
+            7.208,
+            0.639,
+            0.707
+          ]
+        ]
+      },
+      {
+        "key": "thing.rung-mid blue 1",
+        "approachXY": [
+          6.662,
+          0.289
+        ],
+        "targetXYZ": [
+          7.208,
+          0.289,
+          1.164
+        ],
+        "endsXYZ": [
+          [
+            7.208,
+            -0.061,
+            1.164
+          ],
+          [
+            7.208,
+            0.639,
+            1.164
+          ]
+        ]
+      }
+    ],
+    "RED": [
+      {
+        "key": "thing.rung-high red 1",
+        "approachXY": [
+          -6.662,
+          -0.289
+        ],
+        "targetXYZ": [
+          -7.208,
+          -0.289,
+          1.621
+        ],
+        "endsXYZ": [
+          [
+            -7.208,
+            -0.639,
+            1.621
+          ],
+          [
+            -7.208,
+            0.061,
+            1.621
+          ]
+        ]
+      },
+      {
+        "key": "thing.rung-low red 1",
+        "approachXY": [
+          -6.662,
+          -0.289
+        ],
+        "targetXYZ": [
+          -7.208,
+          -0.289,
+          0.707
+        ],
+        "endsXYZ": [
+          [
+            -7.208,
+            -0.639,
+            0.707
+          ],
+          [
+            -7.208,
+            0.061,
+            0.707
+          ]
+        ]
+      },
+      {
+        "key": "thing.rung-mid red 1",
+        "approachXY": [
+          -6.662,
+          -0.289
+        ],
+        "targetXYZ": [
+          -7.208,
+          -0.289,
+          1.164
+        ],
+        "endsXYZ": [
+          [
+            -7.208,
+            -0.639,
+            1.164
+          ],
+          [
+            -7.208,
+            0.061,
+            1.164
+          ]
+        ]
+      }
+    ]
+  },
+  "physicalEvents": [
+    "event.regional-district"
+  ]
+}

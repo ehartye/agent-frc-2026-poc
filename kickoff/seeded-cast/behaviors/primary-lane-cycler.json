@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "label": "Primary-Lane Cycler",
+  "arbiter": {
+    "decision_interval_s": 0.25,
+    "commitment_s": 0.45,
+    "confirm_s": 1.2,
+    "recovery_s": 1.0,
+    "cooldown_s": 1.5
+  },
+  "behaviors": [
+    {
+      "module": "score_target",
+      "priority": 3.0,
+      "params": {
+        "min_batch": 11,
+        "when_closed": "stage"
+      }
+    },
+    {
+      "module": "collect_stock",
+      "priority": 2.0,
+      "params": {
+        "fill_target": 17
+      }
+    }
+  ],
+  "stock_selector": {
+    "module": "area-weighted",
+    "areas": {
+      "zone.alliance-area": {
+        "priority": 3.0,
+        "max_route_m": 28.0
+      },
+      "zone.outpost-area": {
+        "priority": 1.0,
+        "max_route_m": 28.0
+      },
+      "zone.alliance-zone": {
+        "priority": 1.0,
+        "max_route_m": 28.0
+      },
+      "zone.robot-starting-line": {
+        "priority": 1.0,
+        "max_route_m": 28.0
+      },
+      "zone.bumper-zone": {
+        "priority": 1.0,
+        "max_route_m": 28.0
+      },
+      "zone.field": {
+        "priority": 1.0,
+        "max_route_m": 28.0
+      },
+      "zone.neutral-zone": {
+        "priority": 1.0,
+        "max_route_m": 28.0
+      }
+    }
+  }
+}
