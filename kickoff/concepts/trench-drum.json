@@ -144,7 +144,7 @@
         "value": 0.1,
         "unit": "s",
         "label": "assumed",
-        "basis": "Multi-wheel drum feeding about 10 FUEL/s"
+        "basis": "Multi-wheel drum feeding about 10 FUEL/s. v2: fixed hood steepened from 55 to 68 deg; at 55 deg it had no ballistic solution closer than about 1.2 m from the HUB centre and deadlocked when pushed there"
       },
       "requiresStop": true,
       "successFraction": {
@@ -168,11 +168,11 @@
           "basis": "Flywheel exit-speed band to reach the 72 in HUB opening from the ALLIANCE ZONE"
         },
         "elevation": {
-          "min": 55.0,
-          "max": 55.0,
+          "min": 68.0,
+          "max": 68.0,
           "unit": "deg",
           "label": "assumed",
-          "basis": "Fixed hood"
+          "basis": "Fixed hood at 68 deg"
         },
         "aimTolerance": {
           "value": 5.0,

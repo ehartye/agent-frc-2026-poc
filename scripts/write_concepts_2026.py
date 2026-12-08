@@ -92,8 +92,8 @@ CONCEPTS = [
         drive(4.6, 6.5, 400.0),
         intake(24.0, 0.08, "Full-width front roller, 24 in"),
         40, ranged(18.0, 0.1, 0.9, elevation=(68.0, 68.0),
-                   basis="Multi-wheel drum feeding about 10 FUEL/s. v2: fixed hood steepened from 55 to 68 deg; at 55 deg it had no
-                   ballistic solution closer than about 1.2 m from the HUB centre and deadlocked when pushed there")),
+                   basis=("Multi-wheel drum feeding about 10 FUEL/s. v2: fixed hood steepened from 55 to 68 deg; at 55 deg it had no "
+                          "ballistic solution closer than about 1.2 m from the HUB centre and deadlocked when pushed there"))),
     bot("bump-hopper", "Bump Hopper",
         "Tall wide robot with a 60-FUEL net hopper. Too tall for the TRENCH, so it crosses the BUMPS. Adjustable hood, LEVEL 1 climb.",
         body(q(28.5, "in", "Net hopper to 28.5 in, under the 30 in R107 starting height"),

@@ -43,7 +43,7 @@ Runner: [`scripts/run_matches.py`](../scripts/run_matches.py) with
 | Independent HUB scorer | Fills to capacity, scores in the active HUB, stages while inactive, LEVEL 1 climb if worth it | −8, +21, −51 | 0 | Baseline |
 | Shift banker | Scores while its HUB is active; while inactive, carries NEUTRAL ZONE FUEL home instead of waiting | +8, −5, −24 | +16, −26, +27 (mean +5.7) | Ties the scorer within seed noise; captures more FUEL (123–144 vs 100–116) |
 | Ferry feeder | Never shoots; carries NEUTRAL ZONE FUEL to a drop point in its ALLIANCE ZONE | −58, −89, −68 | −50, −110, −17 (mean −59) | Loses on every seed: partners already have enough FUEL nearby |
-| Corridor warden (seeded defender) | Holds a corridor | −41, −103, −48 | −33, −124, +3 (mean −51) | Did not lower RED's score. **Inconclusive:** the seeded defender is not a credible defense model |
+| Corridor warden (seeded defender) | Holds a corridor | −41, −103, −48 | −33, −124, +3 (mean −51) | Lowered RED by about 25 points (229, 271 and 246 against 279, 242 and 300), but BLUE lost a scorer worth more. **Weak evidence:** one seeded defense behavior, untuned |
 
 Seed noise is about ±35 points on one match, so only the feeder and defender results are clearly outside it.
 
@@ -53,9 +53,9 @@ Seed noise is about ±35 points on one match, so only the feeder and defender re
 
 **Independent high-volume HUB scorer.** It should bank NEUTRAL ZONE FUEL during its inactive shifts when that is cheaper than waiting, and add a LEVEL 1 climb only if it costs no scoring.
 
-- **Why.** FUEL volume pays most, it recycles, and the RP thresholds are FUEL counts. Moving FUEL for partners or defending lost to scoring in every matched comparison.
+- **Why.** FUEL volume pays most, it recycles, and the RP thresholds are FUEL counts. Feeding partners and defending both lost to scoring in the matched comparison.
 - **Fallback.** A climb-capable scorer that banks FUEL during inactive shifts.
-- **What would reopen it.** A credible defense model that lowers an opponent's FUEL rate by more than about 50 points; a field where NEUTRAL ZONE FUEL runs short, which would make ferrying valuable; or events where TRAVERSAL becomes reachable.
+- **What would reopen it.** A defense that denies an opponent more than the roughly 50–60 points one scorer adds; a field where NEUTRAL ZONE FUEL runs short, which would make ferrying valuable; or events where TRAVERSAL becomes reachable.
 - **Who decides.** The team chooses the role. Nothing here is a selection.
 
 ## Open rule and model questions

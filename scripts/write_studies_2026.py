@@ -74,6 +74,12 @@ def main() -> None:
                             {"pointer": "/storage/capacity/fuel/value", "values": [30, 45, 60]}],
             "trench-turret": [{"pointer": "/outputs/0/successFraction/value", "values": [0.6, 0.75, 0.88]},
                               {"pointer": "/outputs/0/ranged/firesWhileMoving/successFraction/value", "values": [0.4, 0.6, 0.8]}]}},
+    })
+
+    write("bump-speed.json", {**common, "id": "rebuilt-2026-bump-speed",
+        "basis": "How much a slow loaded BUMP crossing costs each candidate. Base candidates only, so the sweep does not multiply concept variants.",
+        "seeds": [1, 2], "roles": roles(["trench-drum", "bump-hopper", "trench-turret"]), "contexts": [REGIONAL],
+        "conceptSweeps": {"defaults": False, "axes": {}},
         "scenarioSweeps": [{"id": "bump-speed", "kind": "corridorSpeedFactor", "target": "bump", "base": 0.6,
                             "values": [0.3, 0.6, 1.0],
                             "basis": "Speed factor on every BUMP edge: 0.6 is the scenario premise, 0.3 a slow loaded crossing, 1.0 no penalty."}]})

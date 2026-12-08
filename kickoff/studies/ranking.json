@@ -16,7 +16,7 @@
       "basis": "Low fixed-drum scorer: TRENCH access, 40 FUEL, about 10 FUEL/s, no climb.",
       "concept": {
         "file": "../concepts/trench-drum.json",
-        "sha256": "9e4a5a9c49fcf537278e479b147b8d6cfe2c2905b03c9eef090fb1a4296c54ef"
+        "sha256": "0923e469bed5a904c747621ce797964f4322f57a2f0de37a11d93c46e6c86859"
       },
       "behavior": {
         "file": "../behaviors/hopper-cycler-no-climb.json",
