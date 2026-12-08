@@ -71,8 +71,9 @@ with elite drivers), each over seeds 1–3. The intervals are Student-t 95 % ove
   - **The cause is the behavior.** Still filling in AUTO (40 of 70 held), `collect_stock` chose the nearest
     FUEL, which was on RED's side (`st-neutral-zone-shared-76` at x = −0.36 m). B1 was fully across at
     x = −0.58 m 10.5 s into the match.
-  - **Only robots that fill past about 40 FUEL in AUTO foul.** The 40-FUEL hopper variant never did, and
-    neither did the turret or the drum.
+  - **Only the hopper fouls, and only above 40 FUEL.** Its 40-FUEL variant never did. The turret (25–50
+    FUEL) and the drum (35–65 FUEL) never did either. Why the hopper alone goes across was not traced. It
+    is the only BUMP-only concept and has the slowest intake.
   - **The cost is in the margins.** A real AUTO routine would stop at the CENTER LINE and recover about
     15 points, which does not change the order.
 
