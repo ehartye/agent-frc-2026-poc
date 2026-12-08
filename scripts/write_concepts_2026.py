@@ -1,4 +1,4 @@
-"""Write the three 2026 candidate concept bots and their capacity-scaled cycler behaviors.
+"""Write the 2026 candidate concept bots (and drum v1) and the fill-to-capacity cycler behaviors.
 
 Each concept starts from the seeded median cycler (kickoff/seeded-cast/bots/median-cycler.json) and
 changes only the premises named below; every changed value is labelled "assumed" with its basis.

@@ -44,6 +44,8 @@ seeded `independent-cycler`.
   base capacity. That hid every capacity sweep, because each robot still filled to its base load. Those
   results are kept as `results/ranking-v1.json` and `results/break-even-v1.json`, with their exact inputs:
   `studies/*-v1.json`, `behaviors/cycler-{25,35,70}*.json` and `concepts/v1/`.
+  - The v1 study files pin `../concepts/trench-drum.json`, which now holds v2. To replay a v1 study, copy
+    `concepts/v1/trench-drum.json` over it first.
 
 ## Ranking
 
@@ -64,9 +66,15 @@ with elite drivers), each over seeds 1–3. The intervals are Student-t 95 % ove
   a match, against 211–257 for the hopper and 214–251 for the turret.
 - **The hopper and the turret are tied.** Their intervals overlap almost entirely.
 - **Each candidate beats the reference by 75–155 points.**
-- **The hopper drew a G403 MAJOR FOUL in every match** (15 points to RED; `req.g403`, 10.5 s into AUTO).
-  It crosses its BUMP into the NEUTRAL ZONE in AUTO along a path the kinematic tier judges illegal. Its
-  margins include that cost. A real AUTO path might avoid it.
+- **The hopper drew a G403 MAJOR FOUL in every match** (15 points to RED; `req.g403`). G403 forbids
+  completely crossing the CENTER LINE in AUTO.
+  - **The cause is the behavior.** Still filling in AUTO (40 of 70 held), `collect_stock` chose the nearest
+    FUEL, which was on RED's side (`st-neutral-zone-shared-76` at x = −0.36 m). B1 was fully across at
+    x = −0.58 m 10.5 s into the match.
+  - **Only robots that fill past about 40 FUEL in AUTO foul.** The 40-FUEL hopper variant never did, and
+    neither did the turret or the drum.
+  - **The cost is in the margins.** A real AUTO routine would stop at the CENTER LINE and recover about
+    15 points, which does not change the order.
 
 ## Break-even points
 
@@ -80,7 +88,7 @@ base. With two seeds, a difference smaller than the seed spread (8–36 points) 
 | trench-drum v2 | Capacity (50) | 119 at 35, 137 at 50, 181.5 at 65 | Competitive across 35–65. Each 15 FUEL of hopper is worth about 20–45 points. |
 | trench-turret | Capacity (35) | 49 at 25, 70 at 35, 83.5 at 50 | Never catches the drum. It gains about 14–21 points per 10–15 FUEL. |
 | trench-turret | Standing accuracy (0.88) | 45.5 at 0.7, 52.5 at 0.8, 70 at 0.88 | Never catches the drum. About 25 points from 0.7 to 0.88. |
-| bump-hopper | Capacity (70) | 106 at 40, 83 at 55, 94.5 at 70 | Flat within noise. **Hopper volume above 40 FUEL bought nothing measurable.** |
+| bump-hopper | Capacity (70) | 106 at 40, 83 at 55, 94.5 at 70 | Flat within noise. The 55 and 70 variants include a 15-point G403 foul that the 40 variant avoids; with it removed, 40 and 70 are about equal. **Hopper volume above 40 FUEL bought nothing measurable.** |
 | bump-hopper | Accuracy (0.9) | 57 at 0.75, 94.5 at 0.9 | The steepest premise: about 37 points per 0.15. |
 
 - **Fragility.** Only one variant hands the lead to another candidate: the drum at 0.25 s per FUEL, where
@@ -95,7 +103,7 @@ edge, for every robot on the field, with base candidates only and seeds 1–2 (2
 | --- | --- | --- | --- | --- |
 | 0.3 (slow crossing) | 145.5 | 131 | 76.5 | −10 |
 | 0.6 (scenario premise) | 137 | 94.5 | 70 | −1.5 |
-| 1.0 (no penalty) | 108.5 | 111.5 | 90.5 | 0.5 |
+| 1.0 (native ramp only) | 108.5 | 111.5 | 90.5 | 0.5 |
 
 - **The drum leads at 0.3 and 0.6.** At 1.0 the hopper edges ahead by 3 points, which is inside the
   seed spread. The drum's high break-even is 1.0, with no break-even in 26 % of resamples, so it is
@@ -103,6 +111,9 @@ edge, for every robot on the field, with base candidates only and seeds 1–2 (2
 - **The sweep slows every robot, the opponents included.** A slow BUMP therefore also slows RED's median
   cyclers. That is why the TRENCH robot and the BUMP-only hopper both score better at 0.3 than at 0.6.
   The study does not isolate this robot's own loaded crossing.
+- **The kernel slows every robot on a BUMP anyway.** It applies a built-in ramp factor of 0.58 at 15°,
+  which takes the lower of it and the edge factor. So 1.0 means "native ramp only", 0.6 is close to the
+  native value, and only 0.3 is slower.
 - **The real time and risk of crossing a 0.165 m BUMP loaded is still an assumption.**
 
 ## Partner versatility
@@ -120,7 +131,7 @@ ranking above. Lift is each candidate's margin minus the reference's with the sa
 | **Mean lift over the reference** | **115.5** (spread 22) | 86 (spread 69.5) | 63.75 (spread 60.5) | 0 |
 
 - **The drum is the most versatile.** It lifts the alliance by 101–123 points with every partner pair,
-  the narrowest spread of the three. It wins its match with every pair.
+  the narrowest spread of the three. It wins with every pair except weak partners on seed 2 (−1).
 - **With weak partners every candidate is near even.** The drum and hopper are about +10, and the turret
   loses. The reference loses by 110.
 - **The turret depends most on its partners.** It loses with weak and with ferry partners, and adds only

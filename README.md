@@ -29,9 +29,10 @@ Four project workarounds apply, and each is logged in the team wiki backlog:
 3. **A `proposal:check` shim.** The same `sitecustomize.py` aliases the missing `game_model.terms` module, so
    `proposal:check` runs at all. Its automatic SHIFT split still does nothing at this kernel, so the
    whiteboard logs the leader-split achievements by hand.
-4. **Project behaviors.** [`scripts/write_concepts_2026.py`](scripts/write_concepts_2026.py) scales the seeded
-   `independent-cycler` to each candidate's capacity, and adds `endgame_climb` for the climber, because no
-   seeded behavior climbs.
+4. **One project behavior.** [`scripts/write_concepts_2026.py`](scripts/write_concepts_2026.py) sets the
+   seeded `independent-cycler` to fill to capacity before scoring (`kickoff/behaviors/cycler-full.json`), for
+   every candidate. A behavior scaled to each base capacity hid every capacity sweep. A climbing copy
+   (`cycler-full-climb.json`) adds `endgame_climb`, because no seeded behavior climbs.
 
 ## Rebuild and rerun
 

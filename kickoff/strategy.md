@@ -62,5 +62,16 @@ the seeded median cycler, and only its behavior changes. The context is regional
 - **Caveat:** with two seeds each, the 95 % intervals are very wide (about ±140). Only the 55-point and
   larger gaps are meaningful.
 
+The seeded alliances' round robin ([`results/meta-discover.md`](results/meta-discover.md),
+`meta:discover`, 25 matches, one seed) agrees.
+
+| Alliance | Record | Mean margin | Nash weight |
+| --- | --- | --- | --- |
+| Three independent cyclers | 4–0 | +53.1 | 0.997 |
+| Split-lane offense | 3–1 | +51.2 | 0.003 |
+| Scorer + corridor warden | 2–2 | −25.6 | 0 |
+| Pin pressure | 1–3 | −26.1 | 0 |
+| Scorer + ferry feeder | 0–4 | −52.6 | 0 |
+
 Not yet settled is whether a feeder or defender pays off with a different partner mix. The partner study
-tests the candidates against five partner pairs, not other roles.
+tests the candidates against four partner pairs, not other roles.
