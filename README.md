@@ -9,6 +9,7 @@ selected.
 - [Strategy brief (provisional role)](kickoff/strategy.md)
 - [Conceptual design: three candidates, ranking, break-even points, partner versatility, climb value](kickoff/conceptual-design.md)
 - [Workflow index](docs/workflow.md)
+- **Showcase:** the candidates, two best regional replays each and the study pages. It is git-ignored (about 150 MB); rebuild it with `scripts/build_showcase_2026.sh`, which also says how to serve it.
 
 ## How the evidence was produced
 
