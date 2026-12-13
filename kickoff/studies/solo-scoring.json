@@ -1,0 +1,102 @@
+{
+  "schema": "agent-frc/concept-study@2",
+  "side": "blue",
+  "mode": "physics3d",
+  "kernelRevision": "eed23396f1d93265c2d84e1319250f79601b695d",
+  "seconds": 166,
+  "id": "solo-scoring",
+  "basis": "3D MuJoCo solo-robot scoring capability study (B1 only, no partners or opponents, seeds 1-3). Isolates transit, acquisition, closed-window fallback, ballistic aiming, delivery, and climb.",
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "roles": [
+    {
+      "id": "trench-turret",
+      "basis": "Low turret, 35 FUEL, TRENCH and BUMP, fires while moving, no climb.",
+      "concept": {
+        "file": "../concepts/trench-turret.json",
+        "sha256": "3c635722fcbd38e63de14ec2d8173b26f4bdac6ce1d043f78f422353869632f2"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-full.json",
+        "sha256": "921e5be2f5f8ba5a695d22e8861754e3d792e07f3788bd78cfe6434bb45ffe72"
+      }
+    },
+    {
+      "id": "bump-hopper",
+      "basis": "Tall 70-FUEL hopper, BUMPS only, adjustable hood; carries a LEVEL 1 climber but does not climb by default.",
+      "concept": {
+        "file": "../concepts/bump-hopper.json",
+        "sha256": "35709085ca8e7439d23921201eca0c35c7e3bb11320d3af5e0e955e13b673f68"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-full.json",
+        "sha256": "921e5be2f5f8ba5a695d22e8861754e3d792e07f3788bd78cfe6434bb45ffe72"
+      }
+    },
+    {
+      "id": "trench-drum",
+      "basis": "Low drum v2, 50 FUEL at about 12 FUEL/s, fixed hood, no turret, no climb.",
+      "concept": {
+        "file": "../concepts/trench-drum.json",
+        "sha256": "9e29f5d8e0c11db1835a2a7e964f713f04f3167fb3e5875aa3516923fd800253"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-full.json",
+        "sha256": "921e5be2f5f8ba5a695d22e8861754e3d792e07f3788bd78cfe6434bb45ffe72"
+      }
+    },
+    {
+      "id": "bump-hopper-climb",
+      "basis": "The bump-hopper attempting its LEVEL 1 climb from 14 s out: measures solo climb vs cycle trade-off.",
+      "concept": {
+        "file": "../concepts/bump-hopper.json",
+        "sha256": "35709085ca8e7439d23921201eca0c35c7e3bb11320d3af5e0e955e13b673f68"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-full-climb.json",
+        "sha256": "4f8a9ec011f4cb446d3c4e70cd01da1f63b42c28f4cc0055e67067f9621fdada"
+      }
+    },
+    {
+      "id": "trench-drum-v1",
+      "basis": "The first drum (25 FUEL), kept as a solo comparison against v2's 50-FUEL hopper.",
+      "concept": {
+        "file": "../concepts/trench-drum-v1.json",
+        "sha256": "554cdfc1abda24064ef560461d54fc00f0d4714cc5b5475e94c0d3c6e9ea9326"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-full.json",
+        "sha256": "921e5be2f5f8ba5a695d22e8861754e3d792e07f3788bd78cfe6434bb45ffe72"
+      }
+    },
+    {
+      "id": "median-reference",
+      "basis": "Reference: seeded median cycler (17 FUEL, turret) with the seeded independent-cycler behavior.",
+      "concept": {
+        "file": "../seeded-cast/bots/median-cycler.json",
+        "sha256": "b8e3f4c482d98868f430218b91452780bf3f2364498ec27dab89172815c3e3ee"
+      },
+      "behavior": {
+        "file": "../seeded-cast/behaviors/independent-cycler.json",
+        "sha256": "5785298894baee2fb5dffced91a6ec94c26e3438e8c7301148fed13818de8267"
+      }
+    }
+  ],
+  "contexts": [
+    {
+      "id": "solo",
+      "scenario": "../field/solo-scenario.json",
+      "slot": "B1",
+      "basis": "Solo B1 capability evaluation on the full 2026 field with no partners or opponents."
+    }
+  ],
+  "conceptSweeps": {
+    "defaults": false,
+    "axes": {}
+  },
+  "referenceCandidate": "median-reference",
+  "solo": true
+}

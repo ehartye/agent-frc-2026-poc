@@ -14,7 +14,8 @@
       "priority": 3.0,
       "params": {
         "min_batch": 11,
-        "when_closed": "stage"
+        "when_closed": "defer",
+        "stage_lead_s": 2.5
       }
     },
     {
@@ -23,10 +24,32 @@
       "params": {
         "fill_target": 17
       }
+    },
+    {
+      "module": "ferry_stock",
+      "priority": 1.8,
+      "params": {
+        "min_batch": 1,
+        "only_when_window_closed": true,
+        "min_next_window_s": 7.5
+      }
+    },
+    {
+      "module": "defend_zone",
+      "priority": 1.2,
+      "when": {
+        "phases": [
+          "DRIVER_OPERATED"
+        ],
+        "window_open": false
+      },
+      "params": {
+        "pin_margin_frac": 0.78
+      }
     }
   ],
   "stock_selector": {
-    "module": "nearest",
+    "module": "area-weighted",
     "areas": {
       "zone.alliance-area blue 1": {
         "priority": 2.0,
@@ -61,7 +84,7 @@
         "max_route_m": 28.0
       },
       "zone.neutral-zone none 1": {
-        "priority": 2.0,
+        "priority": 2.5,
         "max_route_m": 28.0
       },
       "zone.outpost-area blue 1": {
@@ -73,7 +96,7 @@
         "max_route_m": 28.0
       },
       "zone.field-space none 1": {
-        "priority": 2.0,
+        "priority": 1.5,
         "max_route_m": 28.0
       }
     }

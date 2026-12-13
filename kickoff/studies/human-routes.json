@@ -1,0 +1,72 @@
+{
+  "schema": "agent-frc/concept-study@2",
+  "side": "blue",
+  "mode": "physics3d",
+  "kernelRevision": "eed23396f1d93265c2d84e1319250f79601b695d",
+  "seconds": 166,
+  "id": "human-routes",
+  "basis": "3D MuJoCo study of all 2026 OUTPOST/CORRAL human delivery routes (G425-A, G425-B, G425-C field & HUB, robot-to-corral).",
+  "seeds": [
+    1,
+    2
+  ],
+  "roles": [
+    {
+      "id": "outpost-banker-corral",
+      "basis": "Fast TRENCH collector/banker pushing FUEL into thing.corral during closed HUB windows (route.robot-to-corral) and scoring when open.",
+      "concept": {
+        "file": "../concepts/outpost-banker.json",
+        "sha256": "5c258c9fe46349f5efcf99fe9645d7ec4a279c35b5aa6f36801cc1776fcfe95b"
+      },
+      "behavior": {
+        "file": "../behaviors/banker-corral.json",
+        "sha256": "d359e1513782909717a0a59e0d39b6988c4723a293c1c83dae17b7c2791aebdf"
+      }
+    },
+    {
+      "id": "trench-drum-cycler",
+      "basis": "Fast 50-FUEL TRENCH cycler receiving human-fed FUEL across CHUTE and over-wall routes.",
+      "concept": {
+        "file": "../concepts/trench-drum.json",
+        "sha256": "9e29f5d8e0c11db1835a2a7e964f713f04f3167fb3e5875aa3516923fd800253"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-full.json",
+        "sha256": "921e5be2f5f8ba5a695d22e8861754e3d792e07f3788bd78cfe6434bb45ffe72"
+      }
+    }
+  ],
+  "contexts": [
+    {
+      "id": "chute-feed",
+      "scenario": "../field/scenario-route-chute-feed.json",
+      "slot": "B1",
+      "basis": "G425-A elevated CHUTE feed (route.g425-a-chute -> thing.chute-opening)."
+    },
+    {
+      "id": "corral-floor-feed",
+      "scenario": "../field/scenario-route-corral-floor-feed.json",
+      "slot": "B1",
+      "basis": "Two-way CORRAL banking (route.robot-to-corral) feeding G425-B bottom-opening drops (route.g425-b-bottom-opening)."
+    },
+    {
+      "id": "wall-throw-field",
+      "scenario": "../field/scenario-route-wall-throw-field.json",
+      "slot": "B1",
+      "basis": "G425-C over-alliance-wall human throws to the field (route.g425-c-over-alliance-wall)."
+    },
+    {
+      "id": "wall-throw-hub",
+      "scenario": "../field/scenario-route-wall-throw-hub.json",
+      "slot": "B1",
+      "basis": "G425-C direct human throws over the alliance wall into thing.hub-opening."
+    }
+  ],
+  "conceptSweeps": {
+    "defaults": false,
+    "axes": {}
+  },
+  "referenceCandidate": "outpost-banker-corral",
+  "strictQc": true,
+  "packAllContexts": true
+}

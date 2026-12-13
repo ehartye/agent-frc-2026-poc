@@ -1,0 +1,257 @@
+{
+  "schema": "frc-design-kernel/concept@1",
+  "id": "outpost-banker",
+  "name": "Outpost Banker",
+  "basis": "Fast TRENCH-capable 45-FUEL collector/feeder with a front low-release corral banking mode and ranged HUB shooter. Banks FUEL into thing.corral via route.robot-to-corral when HUB is closed and scores when HUB opens.",
+  "body": {
+    "frameLength": {
+      "value": 0.671,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Seeded square swerve frame within 2.794 m perimeter limit"
+    },
+    "frameWidth": {
+      "value": 0.671,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Seeded square swerve frame within 2.794 m perimeter limit"
+    },
+    "bumper": {
+      "value": 0.08,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Seeded standard bumper depth"
+    },
+    "stowedHeight": {
+      "value": 0.5,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Under the 0.5652 m TRENCH arm with margin"
+    },
+    "maxHeight": {
+      "value": 0.5,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Nothing extends upward; TRENCH-legal all match"
+    },
+    "maxReach": {
+      "value": 0.25,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Seeded intake/mechanism horizontal reach"
+    },
+    "groundClearance": {
+      "value": 0.063,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Seeded bumper-zone high clearance for traversable interior ramps"
+    }
+  },
+  "mass": {
+    "min": 43.0,
+    "max": 48.0,
+    "unit": "kg",
+    "label": "assumed",
+    "basis": "Low 45-FUEL hopper, fast intake, low corral release, and shooter; 82-92 % of 52.16 kg limit"
+  },
+  "drive": {
+    "type": "swerve",
+    "topSpeed": {
+      "value": 4.9,
+      "unit": "m/s",
+      "label": "assumed",
+      "basis": "Fast TRENCH-capable swerve for OUTPOST cycling"
+    },
+    "accel": {
+      "value": 5.0,
+      "unit": "m/s2",
+      "label": "assumed",
+      "basis": "Crisp acceleration for short-turn banking runs"
+    },
+    "rotation": {
+      "value": 280.0,
+      "unit": "deg/s",
+      "label": "assumed",
+      "basis": "Seeded yaw rate"
+    }
+  },
+  "inputs": [
+    {
+      "id": "in",
+      "face": "front",
+      "pieces": [
+        "fuel"
+      ],
+      "width": {
+        "value": 0.62,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Full-width intake"
+      },
+      "extension": {
+        "value": 0.16,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Seeded intake deployment reach"
+      },
+      "headingTolerance": {
+        "value": 40.0,
+        "unit": "deg",
+        "label": "assumed",
+        "basis": "Seeded acquisition heading tolerance"
+      },
+      "secondsPerPiece": {
+        "value": 0.16,
+        "unit": "s",
+        "label": "assumed",
+        "basis": "Fast full-width roller intake (~6.25 FUEL/s)"
+      },
+      "requiresStop": false,
+      "acquireHeight": {
+        "min": 0.0,
+        "max": 0.25,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Floor pickup height band"
+      }
+    }
+  ],
+  "storage": {
+    "capacity": {
+      "fuel": {
+        "value": 45.0,
+        "unit": "pieces",
+        "label": "assumed",
+        "basis": "Full-length low hopper below 0.50 m stowed height"
+      }
+    },
+    "transferTime": {
+      "value": 0.15,
+      "unit": "s",
+      "label": "assumed",
+      "basis": "Seeded internal transfer latency"
+    }
+  },
+  "outputs": [
+    {
+      "id": "out",
+      "face": "front",
+      "kind": "ranged",
+      "pieces": [
+        "fuel"
+      ],
+      "secondsPerPiece": {
+        "value": 0.1,
+        "unit": "s",
+        "label": "assumed",
+        "basis": "Fast fixed/hooded HUB shooter (~10 FUEL/s)"
+      },
+      "requiresStop": true,
+      "successFraction": {
+        "value": 0.88,
+        "unit": "1",
+        "label": "assumed",
+        "basis": "Assumed stationary HUB shooting accuracy"
+      },
+      "ranged": {
+        "releaseHeight": {
+          "value": 0.46,
+          "unit": "m",
+          "label": "assumed",
+          "basis": "Shooter exit below the 0.50 m stowed height"
+        },
+        "launchSpeed": {
+          "min": 5.0,
+          "max": 10.5,
+          "unit": "m/s",
+          "label": "assumed",
+          "basis": "Seeded mid-range launch envelope"
+        },
+        "elevation": {
+          "min": 55.0,
+          "max": 72.0,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "Adjustable hood"
+        },
+        "elevationSlew": {
+          "value": 90.0,
+          "unit": "deg/s",
+          "label": "assumed",
+          "basis": "Seeded hood elevation slew rate"
+        },
+        "aimTolerance": {
+          "value": 6.0,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "Seeded aiming tolerance"
+        },
+        "turret": {
+          "min": -35.0,
+          "max": 35.0,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "Compact limited-sweep aim trim so stationary shots finish cleanly"
+        },
+        "turretSlew": {
+          "value": 360.0,
+          "unit": "deg/s",
+          "label": "assumed",
+          "basis": "Seeded turret slew rate"
+        }
+      }
+    },
+    {
+      "id": "bank",
+      "face": "front",
+      "kind": "place",
+      "pieces": [
+        "fuel"
+      ],
+      "secondsPerPiece": {
+        "value": 0.12,
+        "unit": "s",
+        "label": "assumed",
+        "basis": "Low-release corral banking ejection cadence (~8 FUEL/s)"
+      },
+      "requiresStop": false,
+      "successFraction": {
+        "value": 0.98,
+        "unit": "1",
+        "label": "assumed",
+        "basis": "Short-range roll through the 0.178 m-tall bottom opening into thing.corral"
+      },
+      "place": {
+        "standOff": {
+          "min": 0.25,
+          "max": 0.55,
+          "unit": "m",
+          "label": "assumed",
+          "basis": "Approach standoff outside the OUTPOST bottom opening"
+        },
+        "headingTolerance": {
+          "value": 25.0,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "Angular tolerance facing the bottom opening lanes"
+        },
+        "releaseHeight": {
+          "min": 0.08,
+          "max": 0.22,
+          "unit": "m",
+          "label": "assumed",
+          "basis": "Low floor release inside the [0.048, 0.226] m bottom opening band"
+        },
+        "liftRate": {
+          "value": 1.0,
+          "unit": "m/s",
+          "label": "assumed",
+          "basis": "No vertical lift required for low corral ejection"
+        }
+      }
+    }
+  ],
+  "concurrency": {
+    "intakeWhileScoring": false
+  }
+}

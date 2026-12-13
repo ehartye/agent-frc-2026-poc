@@ -1,0 +1,60 @@
+{
+  "schema": "agent-frc/concept-study@2",
+  "side": "blue",
+  "mode": "physics3d",
+  "kernelRevision": "eed23396f1d93265c2d84e1319250f79601b695d",
+  "seconds": 166,
+  "id": "scoring-windows-rp",
+  "basis": "3D MuJoCo study of all 2026 FUEL shift awards (Auto, both-active, auto-leader, not-auto-leader) and ENERGIZED/SUPERCHARGED RP thresholds.",
+  "seeds": [
+    1,
+    2
+  ],
+  "roles": [
+    {
+      "id": "trench-turret",
+      "basis": "Low turret scorer (35 FUEL, fires while moving) cycling across all active HUB shift windows.",
+      "concept": {
+        "file": "../concepts/trench-turret.json",
+        "sha256": "3c635722fcbd38e63de14ec2d8173b26f4bdac6ce1d043f78f422353869632f2"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-full.json",
+        "sha256": "921e5be2f5f8ba5a695d22e8861754e3d792e07f3788bd78cfe6434bb45ffe72"
+      }
+    },
+    {
+      "id": "outpost-banker",
+      "basis": "Fast TRENCH-capable 45-FUEL cycler with trimmed turret cycling across active HUB shift windows.",
+      "concept": {
+        "file": "../concepts/outpost-banker.json",
+        "sha256": "5c258c9fe46349f5efcf99fe9645d7ec4a279c35b5aa6f36801cc1776fcfe95b"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-full.json",
+        "sha256": "921e5be2f5f8ba5a695d22e8861754e3d792e07f3788bd78cfe6434bb45ffe72"
+      }
+    }
+  ],
+  "contexts": [
+    {
+      "id": "auto-leader",
+      "scenario": "../field/scenario-auto-leader.json",
+      "slot": "B1",
+      "basis": "BLUE wins Auto -> active in SHIFTs 2 & 4 (award.fuel-teleop-auto-leader) and reaches >= 360 FUEL (award.supercharged-rp)."
+    },
+    {
+      "id": "not-auto-leader",
+      "scenario": "../field/scenario-not-auto-leader.json",
+      "slot": "B1",
+      "basis": "RED wins Auto -> BLUE active in SHIFTs 1 & 3 (award.fuel-teleop-not-auto-leader) and earns award.energized-rp."
+    }
+  ],
+  "conceptSweeps": {
+    "defaults": false,
+    "axes": {}
+  },
+  "referenceCandidate": "trench-turret",
+  "strictQc": true,
+  "packAllContexts": true
+}

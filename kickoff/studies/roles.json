@@ -2,7 +2,7 @@
   "schema": "agent-frc/concept-study@2",
   "side": "blue",
   "mode": "kinematic",
-  "kernelRevision": "bd608d1046a208a0a5c50d6d10b6d6a8c8f57f1e",
+  "kernelRevision": "eed23396f1d93265c2d84e1319250f79601b695d",
   "seconds": 166,
   "id": "roles",
   "basis": "Matched role comparison: B1 is the seeded median cycler; only its behavior changes.",
@@ -16,11 +16,11 @@
       "basis": "median cycler running independent-cycler",
       "concept": {
         "file": "../seeded-cast/bots/median-cycler.json",
-        "sha256": "c19cd3e0ce7381465a5576afa33b58c5b4ec73d5f7d94137d9367472272272e2"
+        "sha256": "b8e3f4c482d98868f430218b91452780bf3f2364498ec27dab89172815c3e3ee"
       },
       "behavior": {
         "file": "../seeded-cast/behaviors/independent-cycler.json",
-        "sha256": "818a675f1fc6edaa153e5931a98e499677d8c21d58cd51b06b618ef556dcaf6a"
+        "sha256": "5785298894baee2fb5dffced91a6ec94c26e3438e8c7301148fed13818de8267"
       }
     },
     {
@@ -28,11 +28,11 @@
       "basis": "median cycler running cycler-no-climb",
       "concept": {
         "file": "../seeded-cast/bots/median-cycler.json",
-        "sha256": "c19cd3e0ce7381465a5576afa33b58c5b4ec73d5f7d94137d9367472272272e2"
+        "sha256": "b8e3f4c482d98868f430218b91452780bf3f2364498ec27dab89172815c3e3ee"
       },
       "behavior": {
         "file": "../behaviors/cycler-no-climb.json",
-        "sha256": "2d139cacf88070bc06894220f669147078ecedc227b236d846ba24910a8eea18"
+        "sha256": "1740415c93cf0eb415cc115b9e5a2bd65d5dd39867696f9ebaa94c368bc8609b"
       }
     },
     {
@@ -40,11 +40,11 @@
       "basis": "median cycler running ferry-feeder",
       "concept": {
         "file": "../seeded-cast/bots/median-cycler.json",
-        "sha256": "c19cd3e0ce7381465a5576afa33b58c5b4ec73d5f7d94137d9367472272272e2"
+        "sha256": "b8e3f4c482d98868f430218b91452780bf3f2364498ec27dab89172815c3e3ee"
       },
       "behavior": {
         "file": "../seeded-cast/behaviors/ferry-feeder.json",
-        "sha256": "cab813a2d5f4098f16ae4d81faa8708e6bf1a21f93cf9ccee2039c26128ffb0b"
+        "sha256": "7781e3af351dd04426bb7127ae5b90b2a77aefc175b7d6f5e5d6b8e0647b99b8"
       }
     },
     {
@@ -52,7 +52,7 @@
       "basis": "median cycler running corridor-warden",
       "concept": {
         "file": "../seeded-cast/bots/median-cycler.json",
-        "sha256": "c19cd3e0ce7381465a5576afa33b58c5b4ec73d5f7d94137d9367472272272e2"
+        "sha256": "b8e3f4c482d98868f430218b91452780bf3f2364498ec27dab89172815c3e3ee"
       },
       "behavior": {
         "file": "../seeded-cast/behaviors/corridor-warden.json",
@@ -64,7 +64,7 @@
       "basis": "median cycler running pin-defender",
       "concept": {
         "file": "../seeded-cast/bots/median-cycler.json",
-        "sha256": "c19cd3e0ce7381465a5576afa33b58c5b4ec73d5f7d94137d9367472272272e2"
+        "sha256": "b8e3f4c482d98868f430218b91452780bf3f2364498ec27dab89172815c3e3ee"
       },
       "behavior": {
         "file": "../seeded-cast/behaviors/pin-defender.json",
@@ -76,7 +76,7 @@
       "basis": "median cycler running source-denier",
       "concept": {
         "file": "../seeded-cast/bots/median-cycler.json",
-        "sha256": "c19cd3e0ce7381465a5576afa33b58c5b4ec73d5f7d94137d9367472272272e2"
+        "sha256": "b8e3f4c482d98868f430218b91452780bf3f2364498ec27dab89172815c3e3ee"
       },
       "behavior": {
         "file": "../seeded-cast/behaviors/source-denier.json",

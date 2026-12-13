@@ -102,136 +102,84 @@
   "staffedSupplies": "season",
   "preload": "season",
   "scoringTargets": {
-    "BLUE": [
-      {
-        "mode": "place",
-        "supportKey": "thing.upright blue 1",
-        "centerXYZ": [
-          7.208,
-          0.717,
-          1.832
+    "BLUE": {
+      "centerXYZ": [
+        3.645,
+        0.0,
+        1.829
+      ],
+      "shootXY": [
+        6.546,
+        1.675
+      ],
+      "priority": 1.0,
+      "openingKey": "thing.hub-opening blue 1",
+      "sensorKey": "thing.hub-sensor-array blue 1",
+      "pieceKinds": [
+        "piece.fuel"
+      ],
+      "shootPosesXY": [
+        [
+          6.546,
+          1.675
         ],
-        "shootXY": [
-          6.538,
-          0.455
+        [
+          6.546,
+          -1.675
         ],
-        "afterScore": "rest",
-        "priority": 30.0,
-        "ferryXY": [
-          4.549,
-          1.412
-        ]
-      },
-      {
-        "mode": "place",
-        "supportKey": "thing.upright blue 2",
-        "centerXYZ": [
-          7.209,
-          -0.14,
-          1.832
-        ],
-        "shootXY": [
-          6.491,
-          -0.085
-        ],
-        "afterScore": "rest",
-        "priority": 30.0
-      },
-      {
-        "mode": "place",
-        "supportKey": "thing.tower-base blue 1",
-        "centerXYZ": [
-          7.899,
-          0.289,
-          0.25
-        ],
-        "shootXY": [
-          6.735,
-          0.207
-        ],
-        "afterScore": "rest",
-        "priority": 15.0
-      },
-      {
-        "openingKey": "thing.hub-opening blue 1",
-        "centerXYZ": [
-          3.645,
-          0.0,
-          1.829
-        ],
-        "shootXY": [
-          5.445,
+        [
+          6.395,
           0.0
         ],
-        "priority": 1.0,
-        "sensorKey": "thing.hub-sensor-array blue 1"
-      }
-    ],
-    "RED": [
-      {
-        "mode": "place",
-        "supportKey": "thing.upright red 1",
-        "centerXYZ": [
-          -7.209,
-          0.14,
-          1.832
-        ],
-        "shootXY": [
-          -6.491,
-          0.085
-        ],
-        "afterScore": "rest",
-        "priority": 30.0,
-        "ferryXY": [
-          -4.549,
-          1.412
+        [
+          5.02,
+          -2.382
         ]
-      },
-      {
-        "mode": "place",
-        "supportKey": "thing.upright red 2",
-        "centerXYZ": [
-          -7.208,
-          -0.717,
-          1.832
+      ],
+      "ferryXY": [
+        4.549,
+        1.412
+      ]
+    },
+    "RED": {
+      "centerXYZ": [
+        -3.645,
+        0.0,
+        1.829
+      ],
+      "shootXY": [
+        -6.546,
+        -1.675
+      ],
+      "priority": 1.0,
+      "openingKey": "thing.hub-opening red 1",
+      "sensorKey": "thing.hub-sensor-array red 1",
+      "pieceKinds": [
+        "piece.fuel"
+      ],
+      "shootPosesXY": [
+        [
+          -6.546,
+          -1.675
         ],
-        "shootXY": [
-          -6.538,
-          -0.455
+        [
+          -6.546,
+          1.675
         ],
-        "afterScore": "rest",
-        "priority": 30.0
-      },
-      {
-        "mode": "place",
-        "supportKey": "thing.tower-base red 1",
-        "centerXYZ": [
-          -7.899,
-          -0.289,
-          0.25
-        ],
-        "shootXY": [
-          -6.735,
-          -0.207
-        ],
-        "afterScore": "rest",
-        "priority": 15.0
-      },
-      {
-        "openingKey": "thing.hub-opening red 1",
-        "centerXYZ": [
-          -3.645,
-          0.0,
-          1.829
-        ],
-        "shootXY": [
-          -5.445,
+        [
+          -6.395,
           0.0
         ],
-        "priority": 1.0,
-        "sensorKey": "thing.hub-sensor-array red 1"
-      }
-    ]
+        [
+          -5.02,
+          -2.382
+        ]
+      ],
+      "ferryXY": [
+        -4.549,
+        1.412
+      ]
+    }
   },
   "endgameTargets": {
     "BLUE": [

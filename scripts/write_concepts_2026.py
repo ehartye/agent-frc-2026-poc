@@ -55,8 +55,8 @@ def bump_hopper():
     b.update(id="bump-hopper", name="Bump Hopper",
              basis="Tall robot with a very large hopper that crosses the BUMPS only. It banks FUEL through the inactive "
                    "SHIFTS and empties it when its HUB opens. Adjustable hood, no turret, LEVEL 1 climb.")
-    b["body"]["stowedHeight"] = q(0.75, "m", "Tall hopper up to the 0.762 m starting-height limit; cannot pass the TRENCH")
-    b["body"]["maxHeight"] = q(0.75, "m", "No extension above the hopper")
+    b["body"]["stowedHeight"] = q(0.70, "m", "Tall BUMPS-only hopper with R107 margin below 0.762 m; cannot pass the 0.5652 m TRENCH")
+    b["body"]["maxHeight"] = q(0.75, "m", "R107-compliant headroom below the 0.762 m vertical limit")
     b["mass"] = rng(48.0, 52.0, "kg", "Large hopper, hood shooter and a LEVEL 1 hook; 92-100 % of the 52.16 kg limit")
     b["storage"]["capacity"]["fuel"] = q(70.0, "pieces", "Full-height hopper over the 0.671 m frame")
     b["inputs"][0]["secondsPerPiece"] = q(0.25, "s", "Front roller intake about 4 FUEL/s")
@@ -64,12 +64,12 @@ def bump_hopper():
     o["secondsPerPiece"] = q(0.12, "s", "Three-wheel hood shooter about 8 FUEL/s")
     o["requiresStop"] = True
     o["successFraction"] = q(0.9, "1", "Assumed stationary accuracy from a stop; a premise to measure")
-    o["ranged"]["releaseHeight"] = q(0.70, "m", "Shooter exit at the top of the hopper")
+    o["ranged"]["releaseHeight"] = q(0.68, "m", "Shooter exit at the top of the 0.70 m hopper")
     o["ranged"]["elevation"] = rng(50.0, 75.0, "deg", "Adjustable hood")
     o["ranged"]["turret"] = rng(-5.0, 5.0, "deg", "No turret: the drivetrain aims; small tolerance band only")
     o["ranged"].pop("firesWhileMoving", None)
     b["endgame"] = {"climbTime": q(3.0, "s", "Assumed LEVEL 1 hook-and-lift time"),
-                    "reachHeight": q(0.75, "m", "Hook at the top of the hopper, above the 0.6858 m LOW RUNG")}
+                    "reachHeight": q(0.74, "m", "Hook up to 0.74 m above carpet, above the 0.6858 m LOW RUNG with R107 headroom")}
     return b, 70
 
 
@@ -124,6 +124,105 @@ def trench_drum():
     return b, 50
 
 
+def bump_hopper_l2():
+    b, _ = bump_hopper()
+    b.update(
+        id="bump-hopper-l2",
+        name="Bump Hopper L2",
+        basis="Tall 70-FUEL bumper-crosser with an R107-compliant staged two-rung climber (<= 0.75 m per stage) "
+              "that climbs RUNG LOW -> RUNG MID for LEVEL 2 (20 pts) in TELEOP.",
+    )
+    b["mass"] = rng(49.0, 52.0, "kg", "Large hopper, hood shooter, and 2-stage L2 climber; 94-100 % of the 52.16 kg limit")
+    b["endgame"] = {
+        "climbTime": q(4.0, "s", "Assumed staged two-rung L1->L2 climb time"),
+        "reachHeight": q(0.74, "m", "R107-compliant 0.74 m vertical reach per rung stage with headroom below 0.762 m"),
+        "targetKey": "thing.rung-mid blue 1",
+        "periods": ["TELEOP"],
+        "multiStage": True,
+        "maxStages": 2,
+    }
+    return b, 70
+
+
+def trench_climber_l3():
+    b = base()
+    b.update(
+        id="trench-climber-l3",
+        name="Trench Climber L3",
+        basis="Low 35-FUEL TRENCH-capable scorer (stowed <= 0.50 m) with a compact R107-compliant 3-stage telescoping "
+              "climber (<= 0.75 m per stage) capable of LEVEL 1 Auto (15 pts), unlatching at TELEOP, and LEVEL 3 Teleop (30 pts).",
+    )
+    b["body"]["frameWidth"] = q(0.60, "m", "Slightly narrower 0.60 m frame for side-by-side Tower climbing clearance")
+    b["body"]["stowedHeight"] = q(0.50, "m", "Under the 0.5652 m TRENCH arm when stowed")
+    b["body"]["maxHeight"] = q(0.75, "m", "R107-compliant telescoping climb reach <= 0.762 m vertical limit")
+    b["mass"] = rng(47.0, 51.0, "kg", "Low 35-FUEL hopper, shooter, and 3-stage telescoping climber; 90-98 % of 52.16 kg limit")
+    b["drive"]["topSpeed"] = q(4.6, "m/s", "Light low-CG swerve geared for TRENCH cycles")
+    b["storage"]["capacity"]["fuel"] = q(35.0, "pieces", "Low wide hopper below the 0.50 m stowed height")
+    b["inputs"][0]["width"] = q(0.62, "m", "Full-width over-bumper roller intake")
+    b["inputs"][0]["secondsPerPiece"] = q(0.2, "s", "Full-width intake indexing about 5 FUEL/s")
+    o = b["outputs"][0]
+    o["secondsPerPiece"] = q(0.10, "s", "Compact dual-roller shooter about 10 FUEL/s")
+    o["requiresStop"] = True
+    o["successFraction"] = q(0.90, "1", "Assumed stationary accuracy; a premise to measure")
+    o["ranged"]["releaseHeight"] = q(0.46, "m", "Shooter exit below the 0.50 m stowed height")
+    o["ranged"]["elevation"] = rng(55.0, 72.0, "deg", "Adjustable hood")
+    o["ranged"]["turret"] = rng(-35.0, 35.0, "deg", "Compact limited-sweep aim trim so stationary shots finish cleanly")
+    o["ranged"].pop("firesWhileMoving", None)
+    b["endgame"] = {
+        "climbTime": q(4.5, "s", "Assumed R107-compliant 3-stage rung-by-rung L1->L2->L3 climb time (~1.5 s per rung)"),
+        "reachHeight": q(0.74, "m", "R107-compliant 0.74 m vertical reach per stage with headroom below 0.762 m"),
+        "targetKey": "thing.rung-high blue 1",
+        "periods": ["AUTO", "TELEOP"],
+        "unlatchAfterAuto": True,
+        "multiStage": True,
+        "maxStages": 3,
+    }
+    return b, 35
+
+
+def outpost_banker():
+    b = base()
+    b.update(
+        id="outpost-banker",
+        name="Outpost Banker",
+        basis="Fast TRENCH-capable 45-FUEL collector/feeder with a front low-release corral banking mode and ranged HUB "
+              "shooter. Banks FUEL into thing.corral via route.robot-to-corral when HUB is closed and scores when HUB opens.",
+    )
+    b["body"]["stowedHeight"] = q(0.50, "m", "Under the 0.5652 m TRENCH arm with margin")
+    b["body"]["maxHeight"] = q(0.50, "m", "Nothing extends upward; TRENCH-legal all match")
+    b["mass"] = rng(43.0, 48.0, "kg", "Low 45-FUEL hopper, fast intake, low corral release, and shooter; 82-92 % of 52.16 kg limit")
+    b["drive"]["topSpeed"] = q(4.9, "m/s", "Fast TRENCH-capable swerve for OUTPOST cycling")
+    b["drive"]["accel"] = q(5.0, "m/s2", "Crisp acceleration for short-turn banking runs")
+    b["storage"]["capacity"]["fuel"] = q(45.0, "pieces", "Full-length low hopper below 0.50 m stowed height")
+    b["inputs"][0]["width"] = q(0.62, "m", "Full-width intake")
+    b["inputs"][0]["secondsPerPiece"] = q(0.16, "s", "Fast full-width roller intake (~6.25 FUEL/s)")
+    o = b["outputs"][0]
+    o["secondsPerPiece"] = q(0.10, "s", "Fast fixed/hooded HUB shooter (~10 FUEL/s)")
+    o["requiresStop"] = True
+    o["successFraction"] = q(0.88, "1", "Assumed stationary HUB shooting accuracy")
+    o["ranged"]["releaseHeight"] = q(0.46, "m", "Shooter exit below the 0.50 m stowed height")
+    o["ranged"]["elevation"] = rng(55.0, 72.0, "deg", "Adjustable hood")
+    o["ranged"]["turret"] = rng(-35.0, 35.0, "deg", "Compact limited-sweep aim trim so stationary shots finish cleanly")
+    o["ranged"].pop("firesWhileMoving", None)
+    b["outputs"].append({
+        "id": "bank",
+        "face": "front",
+        "kind": "place",
+        "pieces": ["fuel"],
+        "secondsPerPiece": q(0.12, "s", "Low-release corral banking ejection cadence (~8 FUEL/s)"),
+        "requiresStop": False,
+        "successFraction": q(0.98, "1", "Short-range roll through the 0.178 m-tall bottom opening into thing.corral"),
+        "place": {
+            "standOff": rng(0.25, 0.55, "m", "Approach standoff outside the OUTPOST bottom opening"),
+            "headingTolerance": q(25.0, "deg", "Angular tolerance facing the bottom opening lanes"),
+            "releaseHeight": rng(0.08, 0.22, "m", "Low floor release inside the [0.048, 0.226] m bottom opening band"),
+            "liftRate": q(1.0, "m/s", "No vertical lift required for low corral ejection"),
+        },
+    })
+    b.pop("endgame", None)
+    return b, 45
+
+
 def behavior(climb):
     """The seeded independent-cycler, set to fill to capacity before scoring.
 
@@ -146,18 +245,126 @@ def behavior(climb):
     return beh
 
 
+def behavior_l1_climb():
+    beh = behavior(False)
+    beh["label"] = "Cycler, fill to capacity + LEVEL 1 climb (13.0 s)"
+    beh["behaviors"].insert(0, {
+        "module": "endgame_climb",
+        "priority": 4.0,
+        "params": {
+            "period": "TELEOP",
+            "start_remaining_s": 13.0,
+            "expected_points": 10.0,
+            "cycle_points": 2.0,
+        },
+    })
+    return beh
+
+
+def behavior_l2_climb():
+    beh = behavior(False)
+    beh["label"] = "Cycler, fill to capacity + LEVEL 2 staged climb"
+    beh["behaviors"].insert(0, {
+        "module": "endgame_climb",
+        "priority": 4.0,
+        "params": {
+            "period": "TELEOP",
+            "start_remaining_s": 17.5,
+            "expected_points": 20.0,
+            "cycle_points": 2.0,
+        },
+    })
+    return beh
+
+
+def behavior_l3_climb():
+    beh = behavior(False)
+    beh["label"] = "Cycler, fill to capacity + LEVEL 3 staged climb"
+    beh["behaviors"].insert(0, {
+        "module": "endgame_climb",
+        "priority": 4.0,
+        "params": {
+            "period": "TELEOP",
+            "start_remaining_s": 17.5,
+            "expected_points": 30.0,
+            "cycle_points": 2.0,
+        },
+    })
+    return beh
+
+
+def behavior_auto_l1_teleop_l3(teleop_start_s=15.0):
+    beh = behavior(False)
+    beh["label"] = "Cycler + AUTO LEVEL 1 climb (unlatch at TELEOP) + TELEOP LEVEL 3 staged climb"
+    beh["behaviors"].insert(0, {
+        "module": "endgame_climb",
+        "priority": 4.0,
+        "params": {
+            "period": "TELEOP",
+            "start_remaining_s": teleop_start_s,
+            "expected_points": 30.0,
+            "cycle_points": 2.0,
+        },
+    })
+    beh["behaviors"].insert(0, {
+        "module": "endgame_climb",
+        "priority": 4.5,
+        "params": {
+            "period": "AUTO",
+            "start_remaining_s": 10.0,
+            "expected_points": 15.0,
+            "cycle_points": 2.0,
+            "unlatch_after_auto": True,
+        },
+    })
+    return beh
+
+
+def behavior_banker_corral():
+    beh = json.loads((SEED / "behaviors" / "independent-cycler.json").read_text(encoding="utf-8"))
+    beh["label"] = "Outpost Banker: bank FUEL into CORRAL when HUB closed, cycle/score when HUB open"
+    beh["behaviors"] = [m for m in beh["behaviors"] if m["module"] not in ("endgame_climb", "defend_zone")]
+    for m in beh["behaviors"]:
+        if m["module"] == "score_target":
+            m["priority"] = 3.0
+            m["params"]["min_batch"] = 12
+            m["params"]["when_closed"] = "defer"
+            m["params"]["stage_lead_s"] = 2.5
+        elif m["module"] == "collect_stock":
+            m["priority"] = 2.0
+            m["params"]["fill_target"] = 200
+        elif m["module"] == "ferry_stock":
+            m["priority"] = 1.5
+    beh["behaviors"].insert(1, {
+        "module": "bank_stock",
+        "priority": 2.5,
+        "params": {
+            "only_when_window_closed": True,
+            "min_next_window_s": 5.0,
+            "min_batch": 6,
+        },
+    })
+    return beh
+
+
 def write(path, doc):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(doc, indent=2) + "\n", encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":
-    for make in (trench_turret, bump_hopper, trench_drum, trench_drum_v1):
+    for make in (trench_turret, bump_hopper, trench_drum, trench_drum_v1, bump_hopper_l2, trench_climber_l3, outpost_banker):
         bot, cap = make()
         write(CONCEPTS / f"{bot['id']}.json", bot)
         print("wrote", bot["id"], cap)
     write(BEHAVIORS / "cycler-full.json", behavior(False))
     write(BEHAVIORS / "cycler-full-climb.json", behavior(True))
+    write(BEHAVIORS / "cycler-l1-climb.json", behavior_l1_climb())
+    write(BEHAVIORS / "cycler-l2-climb.json", behavior_l2_climb())
+    write(BEHAVIORS / "cycler-l3-climb.json", behavior_l3_climb())
+    write(BEHAVIORS / "cycler-auto-l1-teleop-l3.json", behavior_auto_l1_teleop_l3(15.0))
+    write(BEHAVIORS / "partner-auto-l1-early-l3.json", behavior_auto_l1_teleop_l3(30.0))
+    write(BEHAVIORS / "banker-corral.json", behavior_banker_corral())
     plain = json.loads((SEED / "behaviors" / "independent-cycler.json").read_text(encoding="utf-8"))
     plain["label"] = "Independent Cycler without its seeded climb"
     plain["behaviors"] = [m for m in plain["behaviors"] if m["module"] != "endgame_climb"]

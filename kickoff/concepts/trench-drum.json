@@ -41,10 +41,10 @@
       "basis": "Seeded intake/mechanism horizontal reach"
     },
     "groundClearance": {
-      "value": 0.05,
+      "value": 0.063,
       "unit": "m",
       "label": "assumed",
-      "basis": "Seeded standard carpet clearance"
+      "basis": "Seeded bumper-zone high clearance for traversable interior ramps"
     }
   },
   "mass": {

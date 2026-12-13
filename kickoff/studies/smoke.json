@@ -1,0 +1,51 @@
+{
+  "schema": "agent-frc/concept-study@2",
+  "side": "blue",
+  "mode": "kinematic",
+  "kernelRevision": "eed23396f1d93265c2d84e1319250f79601b695d",
+  "seconds": 166,
+  "id": "smoke",
+  "basis": "Timing check: seeded median vs strong cycler, one context, one seed.",
+  "seeds": [
+    1
+  ],
+  "roles": [
+    {
+      "id": "median-cycler",
+      "basis": "seeded reference",
+      "concept": {
+        "file": "../seeded-cast/bots/median-cycler.json",
+        "sha256": "b8e3f4c482d98868f430218b91452780bf3f2364498ec27dab89172815c3e3ee"
+      },
+      "behavior": {
+        "file": "../seeded-cast/behaviors/independent-cycler.json",
+        "sha256": "5785298894baee2fb5dffced91a6ec94c26e3438e8c7301148fed13818de8267"
+      }
+    },
+    {
+      "id": "strong-cycler",
+      "basis": "seeded strong cycler",
+      "concept": {
+        "file": "../seeded-cast/bots/strong-cycler.json",
+        "sha256": "75b8b3ac64caa9db03b7bdab0a99516d42feb0f2b3953813302bd10afe56f4c2"
+      },
+      "behavior": {
+        "file": "../seeded-cast/behaviors/independent-cycler.json",
+        "sha256": "5785298894baee2fb5dffced91a6ec94c26e3438e8c7301148fed13818de8267"
+      }
+    }
+  ],
+  "contexts": [
+    {
+      "id": "regional",
+      "scenario": "../field/scenario.json",
+      "slot": "B1",
+      "basis": "Full 2026 field: B2-B3 and RED are seeded median cyclers with the seeded independent-cycler behavior."
+    }
+  ],
+  "conceptSweeps": {
+    "defaults": false,
+    "axes": {}
+  },
+  "referenceCandidate": "median-cycler"
+}

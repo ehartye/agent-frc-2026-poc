@@ -23,16 +23,16 @@
       "basis": "Seeded standard bumper depth"
     },
     "stowedHeight": {
-      "value": 0.75,
+      "value": 0.7,
       "unit": "m",
       "label": "assumed",
-      "basis": "Tall hopper up to the 0.762 m starting-height limit; cannot pass the TRENCH"
+      "basis": "Tall BUMPS-only hopper with R107 margin below 0.762 m; cannot pass the 0.5652 m TRENCH"
     },
     "maxHeight": {
       "value": 0.75,
       "unit": "m",
       "label": "assumed",
-      "basis": "No extension above the hopper"
+      "basis": "R107-compliant headroom below the 0.762 m vertical limit"
     },
     "maxReach": {
       "value": 0.25,
@@ -41,10 +41,10 @@
       "basis": "Seeded intake/mechanism horizontal reach"
     },
     "groundClearance": {
-      "value": 0.05,
+      "value": 0.063,
       "unit": "m",
       "label": "assumed",
-      "basis": "Seeded standard carpet clearance"
+      "basis": "Seeded bumper-zone high clearance for traversable interior ramps"
     }
   },
   "mass": {
@@ -155,10 +155,10 @@
       },
       "ranged": {
         "releaseHeight": {
-          "value": 0.7,
+          "value": 0.68,
           "unit": "m",
           "label": "assumed",
-          "basis": "Shooter exit at the top of the hopper"
+          "basis": "Shooter exit at the top of the 0.70 m hopper"
         },
         "launchSpeed": {
           "min": 5.0,
@@ -213,10 +213,10 @@
       "basis": "Assumed LEVEL 1 hook-and-lift time"
     },
     "reachHeight": {
-      "value": 0.75,
+      "value": 0.74,
       "unit": "m",
       "label": "assumed",
-      "basis": "Hook at the top of the hopper, above the 0.6858 m LOW RUNG"
+      "basis": "Hook up to 0.74 m above carpet, above the 0.6858 m LOW RUNG with R107 headroom"
     }
   }
 }

@@ -1,18 +1,23 @@
 # 2026 REBUILT strategy (provisional)
 
-Agent FRC 0.176.0 (`9e695060`), frc-design-kernel `bd608d1`, season pack 2026. Every match is a 166 s kinematic
-rehearsal on the project field ([`field/scenario.json`](field/scenario.json)), built by
-`scripts/build_kickoff_2026.py` from the installed field geometry:
-- **Stock:** the native season stock, 408 FUEL.
-- **Field obstacles on:** robots cross the BUMPS, and the HUB and TOWER block them.
+Agent FRC 0.186.2 (`c480c5d`), frc-design-kernel `435d515`, season pack 2026. Every study match is a 166 s
+kinematic rehearsal on the project field ([`field/scenario.json`](field/scenario.json)), built by
+`scripts/build_kickoff_2026.py` from the installed field geometry (with 3D MuJoCo `--strict-qc` verification
+on the baseline and all ranked consequential replays):
+- **Stock:** the native season stock, 408 FUEL (360 packed in `zone.neutral-zone-fuel-staging` + 24 per DEPOT),
+  plus 8-FUEL preloads and staffed CHUTE feeds.
+- **Field obstacles on:** robots cross the BUMPS with R405-compliant `0.063 m` bumper clearance (`<= 0.0635 m`
+  BUMPER ZONE lower bound), `depot`/`outpost` nodes use `"region": "supply"` transit, and HUB/TOWER keep-out
+  zones are active.
 - **Cast:** six seeded median cyclers running the seeded `independent-cycler`.
 
-Baseline match: 269–269, with every robot shooting 89–119 FUEL and four LEVEL 1 climbs.
+Baseline match (seed 1): `241–245` kinematic (`0` QC failures) and `273–289` in 3D MuJoCo physics (`--strict-qc`
+pass, `0` failures, `4` robots latched side-by-side on the 1.2 m rungs, `windowWaitS <= 2.4 s`).
 
 ## What the game pays
 
 [`proposals/scorers-vs-climbers.json`](proposals/scorers-vs-climbers.json), checked with `proposal:check`
-(result beside it):
+(result beside it in [`proposals/scorers-vs-climbers.result.json`](proposals/scorers-vs-climbers.result.json)):
 
 | | FUEL scored | Match points | RP |
 | --- | --- | --- | --- |
@@ -31,16 +36,13 @@ the seeded median cycler and only its behavior changes. The context is regional,
 
 | B1 behavior | Mean margin |
 | --- | --- |
-| Cycler without its seeded climb | +7.5 |
-| Independent cycler (seeded, climbs) | +1 |
-| Source denier | −53.5 |
-| Ferry feeder | −69.5 |
-| Corridor warden | −72 |
-| Pin defender | −72.5 |
+| Cycler without its seeded climb | +10.5 |
+| Independent cycler (seeded, climbs) | +7.5 |
+| Source denier | −64.0 |
+| Corridor warden | −76.5 |
+| Pin defender | −79.5 |
+| Ferry feeder | −88.5 |
 
-The seeded alliances' round robin ([`results/meta-discover.md`](results/meta-discover.md), 25 matches)
-agrees: the two all-scorer alliances lead (split-lane offense 4–0, baseline cyclers 3–1), and the ferry
-alliance loses every match.
-
-**Role: an independent high-volume HUB scorer.** A climb is a tie. Defence and ferrying lose 54–73 points.
-With two seeds, only gaps of about 50 points or more are meaningful.
+**Role: an independent high-volume HUB scorer.** Dropping the climb is worth `+3.0` points (within 2-seed
+noise); dedicated defense and ferrying lose `75–99` points relative to the top cycler (note that all cyclers
+now actively collect, ferry, and shadow-defend during closed HUB windows instead of idling).

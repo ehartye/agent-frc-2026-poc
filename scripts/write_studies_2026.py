@@ -4,7 +4,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 STUDIES = ROOT / "kickoff" / "studies"
-KERNEL = "bd608d1046a208a0a5c50d6d10b6d6a8c8f57f1e"
+KERNEL = "eed23396f1d93265c2d84e1319250f79601b695d"
 SECONDS = 166
 
 
@@ -28,6 +28,8 @@ def study(sid, basis, roles, contexts, seeds, **extra):
 
 REGIONAL = {"id": "regional", "scenario": "../field/scenario.json", "slot": "B1",
             "basis": "Full 2026 field: B2-B3 and RED are seeded median cyclers with the seeded independent-cycler behavior."}
+SOLO = {"id": "solo", "scenario": "../field/solo-scenario.json", "slot": "B1",
+        "basis": "Solo B1 capability evaluation on the full 2026 field with no partners or opponents."}
 
 
 def smoke():
@@ -76,9 +78,10 @@ def ranking():
               "The bump-hopper attempting its LEVEL 1 climb from 14 s out: measures what the climb is worth."),
              ("trench-drum-v1", "../concepts/trench-drum-v1.json", "../behaviors/cycler-full.json",
               "The first drum (25 FUEL), kept to show what v2's larger hopper bought.")]
-    study("ranking", "Rank the three candidates against the reference in two matched contexts over three seeds. "
+    study("ranking", "Rank the three candidates against the reference in two matched contexts over six seeds. "
           "Every robot fills to capacity before scoring. The climbing hopper and drum v1 are iteration evidence.",
-          _roles(extra), [REGIONAL, STRONG], [1, 2, 3], referenceCandidate="median-reference")
+          _roles(extra), [REGIONAL, STRONG], [1, 2, 3, 4, 5, 6], referenceCandidate="median-reference",
+          soloFoundation=["../results/solo-scoring.json"], requireSoloFoundation=True)
 
 
 def break_even():
@@ -114,6 +117,81 @@ def partners():
                      "ecosystem": pin(f"../seeded-cast/partners/{pid}.json")})
     study("partners", "Partner versatility: each candidate and the reference with four seeded partner pairs plus the base (median) pair, "
           "seeds 1-2.", _roles(), [REGIONAL], [1, 2], referenceCandidate="median-reference", partnerSets=sets)
+
+
+def solo_scoring():
+    extra = [("bump-hopper-climb", "../concepts/bump-hopper.json", "../behaviors/cycler-full-climb.json",
+              "The bump-hopper attempting its LEVEL 1 climb from 14 s out: measures solo climb vs cycle trade-off."),
+             ("trench-drum-v1", "../concepts/trench-drum-v1.json", "../behaviors/cycler-full.json",
+              "The first drum (25 FUEL), kept as a solo comparison against v2's 50-FUEL hopper.")]
+    study("solo-scoring", "3D MuJoCo solo-robot scoring capability study (B1 only, no partners or opponents, seeds 1-3). "
+          "Isolates transit, acquisition, closed-window fallback, ballistic aiming, delivery, and climb.",
+          _roles(extra), [SOLO], [1, 2, 3], referenceCandidate="median-reference", mode="physics3d", solo=True)
+
+
+def tower_climb_levels():
+    climb_roles = [
+        role("bump-hopper-climb", "../concepts/bump-hopper.json", "../behaviors/cycler-l1-climb.json",
+             "Bump Hopper executing TELEOP LEVEL 1 climb (award.tower-level-1-teleop, 10 pts)."),
+        role("bump-hopper-l2", "../concepts/bump-hopper-l2.json", "../behaviors/cycler-l2-climb.json",
+             "Bump Hopper L2 executing R107-compliant staged 2-rung TELEOP LEVEL 2 climb (award.tower-level-2, 20 pts)."),
+        role("trench-climber-l3-teleop", "../concepts/trench-climber-l3.json", "../behaviors/cycler-l3-climb.json",
+             "Trench Climber L3 executing R107-compliant staged 3-rung TELEOP LEVEL 3 climb (award.tower-level-3, 30 pts)."),
+        role("trench-climber-l3-auto-and-l3", "../concepts/trench-climber-l3.json", "../behaviors/cycler-auto-l1-teleop-l3.json",
+             "Trench Climber L3 executing AUTO LEVEL 1 (15 pts), unlatching at TELEOP, and staged LEVEL 3 climb (30 pts) = 45 solo TOWER pts."),
+    ]
+    ctxs = [
+        {"id": "solo", "scenario": "../field/scenario-tower-solo.json", "slot": "B1",
+         "basis": "Solo B1 climb capability evaluation isolating AUTO L1, TELEOP L1/L2/L3 staged climbs."},
+        {"id": "alliance-traversal", "scenario": "../field/scenario-traversal.json", "slot": "B1",
+         "basis": "Full 6-bot alliance match with B2 (Auto L1 + Teleop L3) reaching >= 50 TOWER pts for award.traversal-rp."},
+    ]
+    study("tower-climb-levels",
+          "3D MuJoCo study of all 2026 TOWER climb levels (L1 Auto, L1 Teleop, L2, L3) and TRAVERSAL RP (>= 50 TOWER pts).",
+          climb_roles, ctxs, [1, 2], referenceCandidate="bump-hopper-climb",
+          mode="physics3d", strictQc=True, packAllContexts=True)
+
+
+def human_routes():
+    route_roles = [
+        role("outpost-banker-corral", "../concepts/outpost-banker.json", "../behaviors/banker-corral.json",
+             "Fast TRENCH collector/banker pushing FUEL into thing.corral during closed HUB windows (route.robot-to-corral) and scoring when open."),
+        role("trench-drum-cycler", "../concepts/trench-drum.json", "../behaviors/cycler-full.json",
+             "Fast 50-FUEL TRENCH cycler receiving human-fed FUEL across CHUTE and over-wall routes."),
+    ]
+    ctxs = [
+        {"id": "chute-feed", "scenario": "../field/scenario-route-chute-feed.json", "slot": "B1",
+         "basis": "G425-A elevated CHUTE feed (route.g425-a-chute -> thing.chute-opening)."},
+        {"id": "corral-floor-feed", "scenario": "../field/scenario-route-corral-floor-feed.json", "slot": "B1",
+         "basis": "Two-way CORRAL banking (route.robot-to-corral) feeding G425-B bottom-opening drops (route.g425-b-bottom-opening)."},
+        {"id": "wall-throw-field", "scenario": "../field/scenario-route-wall-throw-field.json", "slot": "B1",
+         "basis": "G425-C over-alliance-wall human throws to the field (route.g425-c-over-alliance-wall)."},
+        {"id": "wall-throw-hub", "scenario": "../field/scenario-route-wall-throw-hub.json", "slot": "B1",
+         "basis": "G425-C direct human throws over the alliance wall into thing.hub-opening."},
+    ]
+    study("human-routes",
+          "3D MuJoCo study of all 2026 OUTPOST/CORRAL human delivery routes (G425-A, G425-B, G425-C field & HUB, robot-to-corral).",
+          route_roles, ctxs, [1, 2], referenceCandidate="outpost-banker-corral",
+          mode="physics3d", strictQc=True, packAllContexts=True)
+
+
+def scoring_windows_rp():
+    win_roles = [
+        role("trench-turret", "../concepts/trench-turret.json", "../behaviors/cycler-full.json",
+             "Low turret scorer (35 FUEL, fires while moving) cycling across all active HUB shift windows."),
+        role("outpost-banker", "../concepts/outpost-banker.json", "../behaviors/cycler-full.json",
+             "Fast TRENCH-capable 45-FUEL cycler with trimmed turret cycling across active HUB shift windows."),
+    ]
+    ctxs = [
+        {"id": "auto-leader", "scenario": "../field/scenario-auto-leader.json", "slot": "B1",
+         "basis": "BLUE wins Auto -> active in SHIFTs 2 & 4 (award.fuel-teleop-auto-leader) and reaches >= 360 FUEL (award.supercharged-rp)."},
+        {"id": "not-auto-leader", "scenario": "../field/scenario-not-auto-leader.json", "slot": "B1",
+         "basis": "RED wins Auto -> BLUE active in SHIFTs 1 & 3 (award.fuel-teleop-not-auto-leader) and earns award.energized-rp."},
+    ]
+    study("scoring-windows-rp",
+          "3D MuJoCo study of all 2026 FUEL shift awards (Auto, both-active, auto-leader, not-auto-leader) and ENERGIZED/SUPERCHARGED RP thresholds.",
+          win_roles, ctxs, [1, 2], referenceCandidate="trench-turret",
+          mode="physics3d", strictQc=True, packAllContexts=True)
 
 
 if __name__ == "__main__":

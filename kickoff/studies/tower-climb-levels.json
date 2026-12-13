@@ -1,0 +1,84 @@
+{
+  "schema": "agent-frc/concept-study@2",
+  "side": "blue",
+  "mode": "physics3d",
+  "kernelRevision": "eed23396f1d93265c2d84e1319250f79601b695d",
+  "seconds": 166,
+  "id": "tower-climb-levels",
+  "basis": "3D MuJoCo study of all 2026 TOWER climb levels (L1 Auto, L1 Teleop, L2, L3) and TRAVERSAL RP (>= 50 TOWER pts).",
+  "seeds": [
+    1,
+    2
+  ],
+  "roles": [
+    {
+      "id": "bump-hopper-climb",
+      "basis": "Bump Hopper executing TELEOP LEVEL 1 climb (award.tower-level-1-teleop, 10 pts).",
+      "concept": {
+        "file": "../concepts/bump-hopper.json",
+        "sha256": "35709085ca8e7439d23921201eca0c35c7e3bb11320d3af5e0e955e13b673f68"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-l1-climb.json",
+        "sha256": "276b94eebe6762e0ec3fec47a8d6ef0257750c4c8f13bfcc8db9ae5ef80a033c"
+      }
+    },
+    {
+      "id": "bump-hopper-l2",
+      "basis": "Bump Hopper L2 executing R107-compliant staged 2-rung TELEOP LEVEL 2 climb (award.tower-level-2, 20 pts).",
+      "concept": {
+        "file": "../concepts/bump-hopper-l2.json",
+        "sha256": "1680b640397f4d88ceac6cf887c912aefba95a2a0bc3bd192479968a9c99cc5c"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-l2-climb.json",
+        "sha256": "d5c63e7ab9b5dc90ed01309e2c4c5536061165f77fa840c8488752bc0669579f"
+      }
+    },
+    {
+      "id": "trench-climber-l3-teleop",
+      "basis": "Trench Climber L3 executing R107-compliant staged 3-rung TELEOP LEVEL 3 climb (award.tower-level-3, 30 pts).",
+      "concept": {
+        "file": "../concepts/trench-climber-l3.json",
+        "sha256": "8019e2a495ba2cdc782359702d58bef8b6601b340788bc365d4512ef7f5f2737"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-l3-climb.json",
+        "sha256": "a1117bb05b7674cc5ddcf59cce459ceff4b048b1dedd37f092d1fa18e9a24b59"
+      }
+    },
+    {
+      "id": "trench-climber-l3-auto-and-l3",
+      "basis": "Trench Climber L3 executing AUTO LEVEL 1 (15 pts), unlatching at TELEOP, and staged LEVEL 3 climb (30 pts) = 45 solo TOWER pts.",
+      "concept": {
+        "file": "../concepts/trench-climber-l3.json",
+        "sha256": "8019e2a495ba2cdc782359702d58bef8b6601b340788bc365d4512ef7f5f2737"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-auto-l1-teleop-l3.json",
+        "sha256": "9a721cae582d684e0805e685d10efb21ac173bab7bdbcb6dcad6825eac4c6c23"
+      }
+    }
+  ],
+  "contexts": [
+    {
+      "id": "solo",
+      "scenario": "../field/scenario-tower-solo.json",
+      "slot": "B1",
+      "basis": "Solo B1 climb capability evaluation isolating AUTO L1, TELEOP L1/L2/L3 staged climbs."
+    },
+    {
+      "id": "alliance-traversal",
+      "scenario": "../field/scenario-traversal.json",
+      "slot": "B1",
+      "basis": "Full 6-bot alliance match with B2 (Auto L1 + Teleop L3) reaching >= 50 TOWER pts for award.traversal-rp."
+    }
+  ],
+  "conceptSweeps": {
+    "defaults": false,
+    "axes": {}
+  },
+  "referenceCandidate": "bump-hopper-climb",
+  "strictQc": true,
+  "packAllContexts": true
+}
