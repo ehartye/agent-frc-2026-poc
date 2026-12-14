@@ -1,6 +1,6 @@
 # 2026 REBUILT Conceptual Design: Candidate Pool & Evaluation
 
-Season `2026` REBUILT conceptual design review for team and student inspection. **No concept is selected.** Review the candidates, study trade-offs, and 3D replays in the [showcase](../artifacts/showcase/index.html), then record the team's decision with `concept:select`.
+Season `2026` REBUILT conceptual design review for team and student inspection. **Team selection recorded: `#1 outpost-banker`** ([`concept-selection.json`](concept-selection.json)), promoted to effective Preliminary Design **`Outpost Banker 1.0`** ([review](../docs/preliminary-design/index.html), [handoff](../cad/preliminary-design/releases/1.0/HANDOFF.md)).
 
 ---
 
@@ -66,7 +66,7 @@ All six concept files pass `concept:check` ([`concepts/checks/`](concepts/checks
 
 Every capability and opportunity study ran in 166 s 3D MuJoCo with `--strict-qc`, passing with **`0` QC failures and `0` rule violations** across all `58` planned 3D matches (`18` solo-scoring + `16` tower-climb-levels + `16` human-routes + `8` scoring-windows-rp):
 
-- **Telemetry summary ([`artifacts/qc-telemetry-report.json`](../artifacts/qc-telemetry-report.json)):** `38` packed `physics3d` replays (`18` solo + `20` multi-bot), **`allQcPassed: true`**, **`allSoloIsoPassed: true`**, **`totalViolations: 0`**, **`totalRimOrWallCollisions: 0`**, **`maxPeakPitchDeg: 28.38°`**.
+- **Telemetry summary:** `38` packed `physics3d` replays (`18` solo + `20` multi-bot) across the showcase bundle, **`allQcPassed: true`**, **`allSoloIsoPassed: true`**, **`totalViolations: 0`**, **`totalRimOrWallCollisions: 0`**, **`maxPeakPitchDeg: 28.38°`**.
 
 ### 3.1 Solo 3D Foundation ([`results/solo-scoring.json`](results/solo-scoring.json), [page](results/solo-scoring.html))
 
@@ -172,24 +172,19 @@ Every capability and opportunity study ran in 166 s 3D MuJoCo with `--strict-qc`
 
 ---
 
-## 5. Consequential 3D Replays & Team Decision Next Step
+## 5. Consequential 3D Replays & Recorded Team Selection
 
-All `12` consequential `ranking` matches (`2` contexts × `6` base roles) are packed as `physics3d --strict-qc` replays (`0` violations, `0` rim/wall collisions) in [`artifacts/showcase/index.html`](../artifacts/showcase/index.html) and [`artifacts/showcase/replays/manifest.json`](../artifacts/showcase/replays/manifest.json):
+All `12` consequential `ranking` matches (`2` contexts × `6` base roles) passed `physics3d --strict-qc` (`0` violations, `0` rim/wall collisions):
 
-| Rank | Candidate | `regional` 3D replay (B1 focal) | `regional` 3D score | `strong-opponents` 3D replay (B1 focal) | `strong-opponents` 3D score |
+| Rank | Candidate | `regional` 3D run (B1 focal) | `regional` 3D score | `strong-opponents` 3D run (B1 focal) | `strong-opponents` 3D score |
 | ---: | --- | --- | ---: | --- | ---: |
-| 1 | `outpost-banker` | [`outpost-banker-regional-s4`](../artifacts/showcase/replays/index.html?run=outpost-banker-regional-s4&bot=B1) | `328–228` (4–1 RP) | [`outpost-banker-strong-opponents-s6`](../artifacts/showcase/replays/index.html?run=outpost-banker-strong-opponents-s6&bot=B1) | `269–235` (4–1 RP) |
-| 2 | `trench-drum` | [`trench-drum-regional-s6`](../artifacts/showcase/replays/index.html?run=trench-drum-regional-s6&bot=B1) | `289–226` (4–1 RP) | [`trench-drum-strong-opponents-s6`](../artifacts/showcase/replays/index.html?run=trench-drum-strong-opponents-s6&bot=B1) | `301–252` (4–1 RP) |
-| 3 | `trench-climber-l3` | [`trench-climber-l3-regional-s1`](../artifacts/showcase/replays/index.html?run=trench-climber-l3-regional-s1&bot=B1) | `313–176` (4–1 RP) | [`trench-climber-l3-strong-opponents-s1`](../artifacts/showcase/replays/index.html?run=trench-climber-l3-strong-opponents-s1&bot=B1) | `252–239` (4–1 RP) |
-| 4 | `bump-hopper-l2` | [`bump-hopper-l2-regional-s4`](../artifacts/showcase/replays/index.html?run=bump-hopper-l2-regional-s4&bot=B1) | `291–230` (4–1 RP) | [`bump-hopper-l2-strong-opponents-s1`](../artifacts/showcase/replays/index.html?run=bump-hopper-l2-strong-opponents-s1&bot=B1) | `272–229` (4–1 RP) |
-| 5 | `trench-turret` | [`trench-turret-regional-s5`](../artifacts/showcase/replays/index.html?run=trench-turret-regional-s5&bot=B1) | `310–195` (4–1 RP) | [`trench-turret-strong-opponents-s1`](../artifacts/showcase/replays/index.html?run=trench-turret-strong-opponents-s1&bot=B1) | `269–261` (4–1 RP) |
-| 6 | `median-reference` | [`median-reference-regional-s6`](../artifacts/showcase/replays/index.html?run=median-reference-regional-s6&bot=B1) | `233–218` (4–1 RP) | [`median-reference-strong-opponents-s2`](../artifacts/showcase/replays/index.html?run=median-reference-strong-opponents-s2&bot=B1) | `253–240` (4–1 RP) |
+| 1 | **`outpost-banker`** *(selected)* | `outpost-banker-regional-s4` | `328–228` (4–1 RP) | `outpost-banker-strong-opponents-s6` | `269–235` (4–1 RP) |
+| 2 | `trench-drum` | `trench-drum-regional-s6` | `289–226` (4–1 RP) | `trench-drum-strong-opponents-s6` | `301–252` (4–1 RP) |
+| 3 | `trench-climber-l3` | `trench-climber-l3-regional-s1` | `313–176` (4–1 RP) | `trench-climber-l3-strong-opponents-s1` | `252–239` (4–1 RP) |
+| 4 | `bump-hopper-l2` | `bump-hopper-l2-regional-s4` | `291–230` (4–1 RP) | `bump-hopper-l2-strong-opponents-s1` | `272–229` (4–1 RP) |
+| 5 | `trench-turret` | `trench-turret-regional-s5` | `310–195` (4–1 RP) | `trench-turret-strong-opponents-s1` | `269–261` (4–1 RP) |
+| 6 | `median-reference` | `median-reference-regional-s6` | `233–218` (4–1 RP) | `median-reference-strong-opponents-s2` | `253–240` (4–1 RP) |
 
-**Decision next step (no candidate pre-selected):**
-1. Inspect the [Conceptual Design Showcase](../artifacts/showcase/index.html) and watch the consequential 3D replays for the top candidates (`outpost-banker`, `trench-drum`, `trench-climber-l3`, `bump-hopper-l2`, `trench-turret`).
-2. Compare the mechanical trade-offs for our build capacity:
-   - **`outpost-banker`**: `#1` in multi-seed ranking (`+103.92`, `4.167` RP) and `strong-opponents` (`+83.83`) with `0.16 s/FUEL` intake, `4.9 m/s` TRENCH chassis, and `CORRAL` banking option.
-   - **`trench-drum`**: `#1` in solo 3D (`+163.33`) and partner versatility (`+69.88`), `#2` overall (`+99.25`), and mechanically simplest (fixed `65°` hood, no turret, no climber).
-   - **`trench-climber-l3`**: `#3` overall (`+80.50`, `+65.50` vs `strong-opponents`), adding `AUTO L1` + `TELEOP L3` (`45` solo TOWER pts) inside a `0.60 m` TRENCH-stowed frame.
-   - **`bump-hopper-l2`**: `#1` in `break-even` / `bump-speed` base regional (`+118.0`), but vulnerable to slow BUMP speeds (`+52.5` at `0.4`) and `strong-opponents` (`+17.67`).
-3. Once the team agrees on the architecture and prototype verification targets, record the selection with `concept:select`.
+**Selection & Preliminary Design Status:**
+- **Selected concept (`concept:select` -> [`concept-selection.json`](concept-selection.json)):** **`outpost-banker`** (`#1` overall in `ranking` at `+103.92` mean margin and `4.167` RP, `#1` against strong opponents at `+83.83`, `#1` with a ferry partner at `+36.0`, `#2` solo 3D at `+141.00`, and `13.25` CORRAL banks in `human-routes`), with North Star premises written in [`premises/`](premises/).
+- **Effective Preliminary Design ([`docs/preliminary-design/index.html`](../docs/preliminary-design/index.html), [`cad/preliminary-design/releases/1.0/HANDOFF.md`](../cad/preliminary-design/releases/1.0/HANDOFF.md)):** `Outpost Banker 1.0` (`48` solids, `45.115 kg`, `486.6 mm` max height, `249.5 mm` reach) passed `layout-checked`, all `3/3` readiness criteria, planar `floor_acquire`, and planar + 3D MuJoCo `corral_bank`, and cleared the stage gate to **effective** status.

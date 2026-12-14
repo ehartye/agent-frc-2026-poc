@@ -2,13 +2,14 @@
 
 A design-first FRC project for the `2026` game **REBUILT**.
 
-**Where it stands:** **conceptual design — candidate pool ready for team review, awaiting selection.** Five robot concepts (`outpost-banker`, `trench-drum`, `trench-climber-l3`, `bump-hopper-l2`, `trench-turret`) plus `median-reference` are checked, solo-verified in 3D MuJoCo, and ranked across regional, strong-opponent, climb, human-route, shift-window, BUMP-speed, and partner studies. **None is selected** (`concept:select` pending).
+**Where it stands:** **preliminary design `Outpost Banker 1.0` effective — ready for detailed design in Fusion.** Five robot concepts (`outpost-banker`, `trench-drum`, `trench-climber-l3`, `bump-hopper-l2`, `trench-turret`) plus `median-reference` were checked, solo-verified in 3D MuJoCo, and ranked; the team selected `#1 outpost-banker` ([`kickoff/concept-selection.json`](kickoff/concept-selection.json)), promoted it to whole-robot blockout `Outpost Banker 1.0` (`48` solids, `45.115 kg`, `486.6 mm` max height, `249.5 mm` max reach), verified `floor_acquire` (planar) and `corral_bank` (planar + 3D MuJoCo) `17/17` bracket checks, passed the stage gate (`3/3` readiness criteria met), and marked release `1.0` **effective**.
 
 - [Strategy brief (provisional role)](kickoff/strategy.md)
-- [Conceptual design: candidate pool, ConOps, 3D studies, ranking & sensitivity](kickoff/conceptual-design.md)
+- [Conceptual design: candidate pool, ConOps, 3D studies, ranking & selection](kickoff/conceptual-design.md)
 - [Solo 3D expected-vs-actual audit (18/18 PASS)](kickoff/solo-evaluation.md)
+- [Preliminary design interactive review (`Outpost Banker 1.0`, effective)](docs/preliminary-design/index.html)
+- [Detailed design handoff (`Outpost Banker 1.0`)](cad/preliminary-design/releases/1.0/HANDOFF.md)
 - [Workflow index](docs/workflow.md)
-- **Showcase (gitignored):** open [`artifacts/showcase/index.html`](artifacts/showcase/index.html) to inspect all candidates, scoring-opportunity studies, and 38 packed 3D MuJoCo replays (`0` violations, `0` QC failures).
 
 ## How the evidence was produced
 
