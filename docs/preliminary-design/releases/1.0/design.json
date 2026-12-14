@@ -1,0 +1,3205 @@
+{
+  "schema": "frc-design-kernel/design@1",
+  "name": "Outpost Banker 1.0",
+  "units": {
+    "length": "mm",
+    "mass": "kg"
+  },
+  "frame": "Origin on floor (Z = 0) at robot center; +X forward, +Y left, +Z up, millimetres.",
+  "parameters": {
+    "intake_deploy_deg": 105.0,
+    "intake_slot_mm": 0.0,
+    "banker_tilt_deg": 9.5,
+    "turret_trim_deg": 25.0,
+    "hood_tilt_deg": -14.0
+  },
+  "groups": {
+    "structure": {
+      "role": "structure",
+      "massKg": {
+        "value": 13.5,
+        "assumed": [
+          13.0,
+          14.0
+        ]
+      },
+      "note": "Rear-chamfered 6061-T6 frame, belly pan, hopper plates, brackets, electronics."
+    },
+    "bumper": {
+      "role": "bumper",
+      "massKg": {
+        "value": 2.9,
+        "assumed": [
+          2.75,
+          3.1
+        ]
+      },
+      "note": "Full-perimeter rear-chamfered bumper assembly (127 mm tall, 80 mm deep)."
+    },
+    "drive": {
+      "role": "drive",
+      "massKg": {
+        "value": 10.5,
+        "assumed": [
+          10.0,
+          11.0
+        ]
+      },
+      "note": "Four swerve corner modules and eight brushless drive/steer motors."
+    },
+    "battery": {
+      "role": "battery",
+      "massKg": {
+        "value": 5.8,
+        "assumed": [
+          5.6,
+          6.0
+        ]
+      },
+      "note": "12 V 18 Ah SLA battery pack and Anderson lead assembly."
+    },
+    "intake": {
+      "role": "mechanism",
+      "carriedBy": "structure",
+      "massKg": {
+        "value": 3.7,
+        "assumed": [
+          3.5,
+          3.9
+        ]
+      },
+      "note": "Over-bumper pivoting roller intake (600 mm active width)."
+    },
+    "corral_banker": {
+      "role": "mechanism",
+      "carriedBy": "structure",
+      "massKg": {
+        "value": 2.4,
+        "assumed": [
+          2.2,
+          2.6
+        ]
+      },
+      "note": "Front low-release Corral banking kicker and hood."
+    },
+    "turret": {
+      "role": "mechanism",
+      "carriedBy": "structure",
+      "massKg": {
+        "value": 4.2,
+        "assumed": [
+          4.0,
+          4.5
+        ]
+      },
+      "note": "Limited-sweep +/-35 deg turret ring and shooter flywheel."
+    },
+    "hood": {
+      "role": "mechanism",
+      "carriedBy": "turret",
+      "massKg": {
+        "value": 1.1,
+        "assumed": [
+          1.0,
+          1.2
+        ]
+      },
+      "note": "Adjustable launch hood (55-72 deg elevation, <= 500 mm stowed)."
+    },
+    "fuel_payload": {
+      "role": "payload",
+      "carriedBy": "turret",
+      "massKg": {
+        "value": 0.215,
+        "assumed": [
+          0.203,
+          0.227
+        ]
+      },
+      "note": "Representative 2026 REBUILT FUEL ball (150.114 mm diameter)."
+    },
+    "fixtures": {
+      "role": "fixture",
+      "note": "2026 REBUILT field fixtures (Outpost wall/opening, Corral, Trench arm)."
+    }
+  },
+  "solids": [
+    {
+      "name": "frame_belly_pan",
+      "group": "structure",
+      "shape": {
+        "kind": "prism",
+        "plane": "xy",
+        "outlineMm": [
+          [
+            335.5,
+            -335.5
+          ],
+          [
+            335.5,
+            335.5
+          ],
+          [
+            -268.4,
+            335.5
+          ],
+          [
+            -335.5,
+            268.4
+          ],
+          [
+            -335.5,
+            -268.4
+          ],
+          [
+            -268.4,
+            -335.5
+          ]
+        ],
+        "fromMm": 63.0,
+        "toMm": 69.0
+      }
+    },
+    {
+      "name": "frame_perimeter_ring",
+      "group": "structure",
+      "shape": {
+        "kind": "difference",
+        "from": {
+          "kind": "prism",
+          "plane": "xy",
+          "outlineMm": [
+            [
+              335.5,
+              -335.5
+            ],
+            [
+              335.5,
+              335.5
+            ],
+            [
+              -268.4,
+              335.5
+            ],
+            [
+              -335.5,
+              268.4
+            ],
+            [
+              -335.5,
+              -268.4
+            ],
+            [
+              -268.4,
+              -335.5
+            ]
+          ],
+          "fromMm": 69.0,
+          "toMm": 115.0
+        },
+        "cut": [
+          {
+            "kind": "prism",
+            "plane": "xy",
+            "outlineMm": [
+              [
+                285.5,
+                -285.5
+              ],
+              [
+                285.5,
+                285.5
+              ],
+              [
+                -247.7,
+                285.5
+              ],
+              [
+                -285.5,
+                247.7
+              ],
+              [
+                -285.5,
+                -247.7
+              ],
+              [
+                -247.7,
+                -285.5
+              ]
+            ],
+            "fromMm": 68.0,
+            "toMm": 116.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "frame_cross_mid",
+      "group": "structure",
+      "shape": {
+        "kind": "box",
+        "fromMm": [
+          -25.0,
+          -285.5,
+          69.0
+        ],
+        "toMm": [
+          25.0,
+          285.5,
+          115.0
+        ]
+      }
+    },
+    {
+      "name": "electronics_deck",
+      "group": "structure",
+      "shape": {
+        "kind": "box",
+        "fromMm": [
+          -250.0,
+          -190.0,
+          69.0
+        ],
+        "toMm": [
+          -195.0,
+          190.0,
+          112.0
+        ]
+      }
+    },
+    {
+      "name": "hopper_floor",
+      "group": "structure",
+      "shape": {
+        "kind": "box",
+        "fromMm": [
+          -265.0,
+          -265.0,
+          150.0
+        ],
+        "toMm": [
+          210.0,
+          265.0,
+          160.0
+        ]
+      }
+    },
+    {
+      "name": "hopper_wall_l",
+      "group": "structure",
+      "shape": {
+        "kind": "box",
+        "fromMm": [
+          -265.0,
+          265.0,
+          115.0
+        ],
+        "toMm": [
+          315.0,
+          280.0,
+          330.0
+        ]
+      }
+    },
+    {
+      "name": "hopper_wall_r",
+      "group": "structure",
+      "shape": {
+        "kind": "box",
+        "fromMm": [
+          -265.0,
+          -280.0,
+          115.0
+        ],
+        "toMm": [
+          315.0,
+          -265.0,
+          330.0
+        ]
+      }
+    },
+    {
+      "name": "hopper_wall_rear",
+      "group": "structure",
+      "shape": {
+        "kind": "box",
+        "fromMm": [
+          -280.0,
+          -265.0,
+          115.0
+        ],
+        "toMm": [
+          -265.0,
+          265.0,
+          330.0
+        ]
+      }
+    },
+    {
+      "name": "intake_ramp",
+      "group": "structure",
+      "shape": {
+        "kind": "prism",
+        "plane": "xz",
+        "outlineMm": [
+          [
+            210.0,
+            150.0
+          ],
+          [
+            330.0,
+            196.0
+          ],
+          [
+            330.0,
+            206.0
+          ],
+          [
+            210.0,
+            160.0
+          ]
+        ],
+        "fromMm": -265.0,
+        "toMm": 265.0
+      }
+    },
+    {
+      "name": "turret_bridge",
+      "group": "structure",
+      "shape": {
+        "kind": "box",
+        "fromMm": [
+          -195.0,
+          -265.0,
+          275.0
+        ],
+        "toMm": [
+          25.0,
+          265.0,
+          295.0
+        ]
+      }
+    },
+    {
+      "name": "intake_pivot_bracket_l",
+      "group": "structure",
+      "shape": {
+        "kind": "box",
+        "fromMm": [
+          298.0,
+          280.0,
+          115.0
+        ],
+        "toMm": [
+          333.5,
+          300.0,
+          234.0
+        ]
+      }
+    },
+    {
+      "name": "intake_pivot_bracket_r",
+      "group": "structure",
+      "shape": {
+        "kind": "box",
+        "fromMm": [
+          298.0,
+          -300.0,
+          115.0
+        ],
+        "toMm": [
+          333.5,
+          -280.0,
+          234.0
+        ]
+      }
+    },
+    {
+      "name": "intake_deploy_motor",
+      "group": "structure",
+      "shape": {
+        "kind": "cylinder",
+        "fromMm": [
+          288.0,
+          240.0,
+          232.0
+        ],
+        "toMm": [
+          288.0,
+          265.0,
+          232.0
+        ],
+        "radiusMm": 24.0
+      }
+    },
+    {
+      "name": "bumper_front",
+      "group": "bumper",
+      "shape": {
+        "kind": "box",
+        "fromMm": [
+          335.5,
+          -335.5,
+          63.0
+        ],
+        "toMm": [
+          415.5,
+          335.5,
+          190.0
+        ]
+      }
+    },
+    {
+      "name": "bumper_left",
+      "group": "bumper",
+      "shape": {
+        "kind": "prism",
+        "plane": "xy",
+        "outlineMm": [
+          [
+            -268.4,
+            335.5
+          ],
+          [
+            415.5,
+            335.5
+          ],
+          [
+            415.5,
+            415.5
+          ],
+          [
+            -301.537,
+            415.5
+          ]
+        ],
+        "fromMm": 63.0,
+        "toMm": 190.0
+      }
+    },
+    {
+      "name": "bumper_right",
+      "group": "bumper",
+      "shape": {
+        "kind": "prism",
+        "plane": "xy",
+        "outlineMm": [
+          [
+            -268.4,
+            -335.5
+          ],
+          [
+            -301.537,
+            -415.5
+          ],
+          [
+            415.5,
+            -415.5
+          ],
+          [
+            415.5,
+            -335.5
+          ]
+        ],
+        "fromMm": 63.0,
+        "toMm": 190.0
+      }
+    },
+    {
+      "name": "bumper_rear",
+      "group": "bumper",
+      "shape": {
+        "kind": "prism",
+        "plane": "xy",
+        "outlineMm": [
+          [
+            -335.5,
+            -268.4
+          ],
+          [
+            -335.5,
+            268.4
+          ],
+          [
+            -415.5,
+            301.537
+          ],
+          [
+            -415.5,
+            -301.537
+          ]
+        ],
+        "fromMm": 63.0,
+        "toMm": 190.0
+      }
+    },
+    {
+      "name": "bumper_chamfer_rl",
+      "group": "bumper",
+      "shape": {
+        "kind": "prism",
+        "plane": "xy",
+        "outlineMm": [
+          [
+            -268.4,
+            335.5
+          ],
+          [
+            -301.537,
+            415.5
+          ],
+          [
+            -415.5,
+            301.537
+          ],
+          [
+            -335.5,
+            268.4
+          ]
+        ],
+        "fromMm": 63.0,
+        "toMm": 190.0
+      }
+    },
+    {
+      "name": "bumper_chamfer_rr",
+      "group": "bumper",
+      "shape": {
+        "kind": "prism",
+        "plane": "xy",
+        "outlineMm": [
+          [
+            -268.4,
+            -335.5
+          ],
+          [
+            -335.5,
+            -268.4
+          ],
+          [
+            -415.5,
+            -301.537
+          ],
+          [
+            -301.537,
+            -415.5
+          ]
+        ],
+        "fromMm": 63.0,
+        "toMm": 190.0
+      }
+    },
+    {
+      "name": "module_fl",
+      "group": "drive",
+      "shape": {
+        "kind": "box",
+        "fromMm": [
+          195.0,
+          195.0,
+          0.0
+        ],
+        "toMm": [
+          285.0,
+          285.0,
+          69.0
+        ]
+      }
+    },
+    {
+      "name": "module_fr",
+      "group": "drive",
+      "shape": {
+        "kind": "box",
+        "fromMm": [
+          195.0,
+          -285.0,
+          0.0
+        ],
+        "toMm": [
+          285.0,
+          -195.0,
+          69.0
+        ]
+      }
+    },
+    {
+      "name": "module_bl",
+      "group": "drive",
+      "shape": {
+        "kind": "box",
+        "fromMm": [
+          -255.0,
+          195.0,
+          0.0
+        ],
+        "toMm": [
+          -165.0,
+          285.0,
+          69.0
+        ]
+      }
+    },
+    {
+      "name": "module_br",
+      "group": "drive",
+      "shape": {
+        "kind": "box",
+        "fromMm": [
+          -255.0,
+          -285.0,
+          0.0
+        ],
+        "toMm": [
+          -165.0,
+          -195.0,
+          69.0
+        ]
+      }
+    },
+    {
+      "name": "swerve_motor_fl",
+      "group": "drive",
+      "shape": {
+        "kind": "cylinder",
+        "fromMm": [
+          240.0,
+          232.0,
+          69.0
+        ],
+        "toMm": [
+          240.0,
+          232.0,
+          145.0
+        ],
+        "radiusMm": 26.0
+      }
+    },
+    {
+      "name": "swerve_motor_fr",
+      "group": "drive",
+      "shape": {
+        "kind": "cylinder",
+        "fromMm": [
+          240.0,
+          -232.0,
+          69.0
+        ],
+        "toMm": [
+          240.0,
+          -232.0,
+          145.0
+        ],
+        "radiusMm": 26.0
+      }
+    },
+    {
+      "name": "swerve_motor_bl",
+      "group": "drive",
+      "shape": {
+        "kind": "cylinder",
+        "fromMm": [
+          -210.0,
+          232.0,
+          69.0
+        ],
+        "toMm": [
+          -210.0,
+          232.0,
+          145.0
+        ],
+        "radiusMm": 26.0
+      }
+    },
+    {
+      "name": "swerve_motor_br",
+      "group": "drive",
+      "shape": {
+        "kind": "cylinder",
+        "fromMm": [
+          -210.0,
+          -232.0,
+          69.0
+        ],
+        "toMm": [
+          -210.0,
+          -232.0,
+          145.0
+        ],
+        "radiusMm": 26.0
+      }
+    },
+    {
+      "name": "battery_pack",
+      "group": "battery",
+      "shape": {
+        "kind": "box",
+        "fromMm": [
+          -190.0,
+          -90.0,
+          69.0
+        ],
+        "toMm": [
+          -30.0,
+          90.0,
+          146.0
+        ]
+      }
+    },
+    {
+      "name": "intake_arm_l",
+      "group": "intake",
+      "shape": {
+        "kind": "prism",
+        "plane": "xz",
+        "outlineMm": [
+          [
+            314.0,
+            206.0
+          ],
+          [
+            336.0,
+            210.0
+          ],
+          [
+            341.6,
+            233.5
+          ],
+          [
+            324.2,
+            317.9
+          ],
+          [
+            434.9,
+            368.2
+          ],
+          [
+            487.3,
+            427.8
+          ],
+          [
+            478.0,
+            444.0
+          ],
+          [
+            301.0,
+            474.0
+          ],
+          [
+            142.0,
+            374.0
+          ],
+          [
+            148.0,
+            352.0
+          ],
+          [
+            312.0,
+            308.0
+          ]
+        ],
+        "fromMm": 300.0,
+        "toMm": 315.0
+      }
+    },
+    {
+      "name": "intake_arm_r",
+      "group": "intake",
+      "shape": {
+        "kind": "prism",
+        "plane": "xz",
+        "outlineMm": [
+          [
+            314.0,
+            206.0
+          ],
+          [
+            336.0,
+            210.0
+          ],
+          [
+            341.6,
+            233.5
+          ],
+          [
+            324.2,
+            317.9
+          ],
+          [
+            434.9,
+            368.2
+          ],
+          [
+            487.3,
+            427.8
+          ],
+          [
+            478.0,
+            444.0
+          ],
+          [
+            301.0,
+            474.0
+          ],
+          [
+            142.0,
+            374.0
+          ],
+          [
+            148.0,
+            352.0
+          ],
+          [
+            312.0,
+            308.0
+          ]
+        ],
+        "fromMm": -315.0,
+        "toMm": -300.0
+      }
+    },
+    {
+      "name": "intake_scoop",
+      "group": "intake",
+      "shape": {
+        "kind": "prism",
+        "plane": "xz",
+        "outlineMm": [
+          [
+            336.6,
+            232.5
+          ],
+          [
+            319.2,
+            316.9
+          ],
+          [
+            429.9,
+            367.2
+          ],
+          [
+            482.3,
+            426.8
+          ],
+          [
+            487.3,
+            427.8
+          ],
+          [
+            434.9,
+            368.2
+          ],
+          [
+            324.2,
+            317.9
+          ],
+          [
+            341.6,
+            233.5
+          ]
+        ],
+        "fromMm": -300.0,
+        "toMm": 300.0
+      }
+    },
+    {
+      "name": "intake_roller",
+      "group": "intake",
+      "shape": {
+        "kind": "cylinder",
+        "fromMm": [
+          "=312.0 + intake_slot_mm",
+          -300.0,
+          459.9
+        ],
+        "toMm": [
+          "=312.0 + intake_slot_mm",
+          264.0,
+          459.9
+        ],
+        "radiusMm": 23.0
+      }
+    },
+    {
+      "name": "intake_upper_roller",
+      "group": "intake",
+      "shape": {
+        "kind": "cylinder",
+        "fromMm": [
+          148.3,
+          -300.0,
+          367.4
+        ],
+        "toMm": [
+          148.3,
+          300.0,
+          367.4
+        ],
+        "radiusMm": 20.0
+      }
+    },
+    {
+      "name": "intake_roller_motor",
+      "group": "intake",
+      "shape": {
+        "kind": "cylinder",
+        "fromMm": [
+          312.0,
+          267.0,
+          459.9
+        ],
+        "toMm": [
+          312.0,
+          300.0,
+          459.9
+        ],
+        "radiusMm": 18.0
+      }
+    },
+    {
+      "name": "banker_hood",
+      "group": "corral_banker",
+      "shape": {
+        "kind": "prism",
+        "plane": "xz",
+        "outlineMm": [
+          [
+            228.0,
+            388.0
+          ],
+          [
+            330.0,
+            380.0
+          ],
+          [
+            330.0,
+            396.0
+          ],
+          [
+            228.0,
+            402.0
+          ]
+        ],
+        "fromMm": -135.0,
+        "toMm": 135.0
+      }
+    },
+    {
+      "name": "banker_roller",
+      "group": "corral_banker",
+      "shape": {
+        "kind": "cylinder",
+        "fromMm": [
+          295.0,
+          -130.0,
+          378.0
+        ],
+        "toMm": [
+          295.0,
+          130.0,
+          378.0
+        ],
+        "radiusMm": 22.0
+      }
+    },
+    {
+      "name": "banker_motor",
+      "group": "corral_banker",
+      "shape": {
+        "kind": "cylinder",
+        "fromMm": [
+          248.0,
+          85.0,
+          380.0
+        ],
+        "toMm": [
+          248.0,
+          130.0,
+          380.0
+        ],
+        "radiusMm": 18.0
+      }
+    },
+    {
+      "name": "turret_ring",
+      "group": "turret",
+      "shape": {
+        "kind": "cylinder",
+        "fromMm": [
+          -85.0,
+          0.0,
+          295.0
+        ],
+        "toMm": [
+          -85.0,
+          0.0,
+          315.0
+        ],
+        "radiusMm": 145.0
+      }
+    },
+    {
+      "name": "turret_cheek_l",
+      "group": "turret",
+      "shape": {
+        "kind": "box",
+        "fromMm": [
+          -170.0,
+          95.0,
+          315.0
+        ],
+        "toMm": [
+          5.0,
+          115.0,
+          442.0
+        ]
+      }
+    },
+    {
+      "name": "turret_cheek_r",
+      "group": "turret",
+      "shape": {
+        "kind": "box",
+        "fromMm": [
+          -170.0,
+          -115.0,
+          315.0
+        ],
+        "toMm": [
+          5.0,
+          -95.0,
+          442.0
+        ]
+      }
+    },
+    {
+      "name": "shooter_flywheel",
+      "group": "turret",
+      "shape": {
+        "kind": "cylinder",
+        "fromMm": [
+          -60.0,
+          -95.0,
+          385.0
+        ],
+        "toMm": [
+          -60.0,
+          95.0,
+          385.0
+        ],
+        "radiusMm": 45.0
+      }
+    },
+    {
+      "name": "turret_drive_motor",
+      "group": "turret",
+      "shape": {
+        "kind": "cylinder",
+        "fromMm": [
+          -85.0,
+          138.0,
+          315.0
+        ],
+        "toMm": [
+          -85.0,
+          138.0,
+          365.0
+        ],
+        "radiusMm": 20.0
+      }
+    },
+    {
+      "name": "shooter_flywheel_motor",
+      "group": "turret",
+      "shape": {
+        "kind": "cylinder",
+        "fromMm": [
+          -60.0,
+          -145.0,
+          385.0
+        ],
+        "toMm": [
+          -60.0,
+          -115.0,
+          385.0
+        ],
+        "radiusMm": 28.0
+      }
+    },
+    {
+      "name": "shooter_hood",
+      "group": "hood",
+      "shape": {
+        "kind": "prism",
+        "plane": "xz",
+        "outlineMm": [
+          [
+            -165.0,
+            422.0
+          ],
+          [
+            -145.0,
+            460.0
+          ],
+          [
+            -30.0,
+            476.0
+          ],
+          [
+            -30.0,
+            458.0
+          ],
+          [
+            -130.0,
+            444.0
+          ],
+          [
+            -148.0,
+            415.0
+          ]
+        ],
+        "fromMm": -95.0,
+        "toMm": 95.0
+      }
+    },
+    {
+      "name": "hood_actuator",
+      "group": "hood",
+      "shape": {
+        "kind": "box",
+        "fromMm": [
+          -150.0,
+          95.0,
+          408.0
+        ],
+        "toMm": [
+          -115.0,
+          125.0,
+          436.0
+        ]
+      }
+    },
+    {
+      "name": "fuel_piece",
+      "group": "fuel_payload",
+      "shape": {
+        "kind": "sphere",
+        "centerMm": [
+          130.0,
+          0.0,
+          235.06
+        ],
+        "radiusMm": 75.06
+      }
+    },
+    {
+      "name": "banker_mount_l",
+      "group": "structure",
+      "shape": {
+        "kind": "box",
+        "fromMm": [
+          228.0,
+          135.0,
+          320.0
+        ],
+        "toMm": [
+          254.0,
+          265.0,
+          400.0
+        ]
+      }
+    },
+    {
+      "name": "banker_mount_r",
+      "group": "structure",
+      "shape": {
+        "kind": "box",
+        "fromMm": [
+          228.0,
+          -265.0,
+          320.0
+        ],
+        "toMm": [
+          254.0,
+          -135.0,
+          400.0
+        ]
+      }
+    }
+  ],
+  "extraMass": [
+    {
+      "name": "wiring_fasteners",
+      "group": "structure",
+      "massKg": {
+        "value": 0.8,
+        "assumed": [
+          0.6,
+          1.0
+        ]
+      },
+      "note": "CAN/power harness, rivets, gussets and fasteners."
+    }
+  ],
+  "fixtures": [
+    {
+      "name": "outpost_wall",
+      "group": "fixtures",
+      "shape": {
+        "kind": "difference",
+        "from": {
+          "kind": "box",
+          "fromMm": [
+            755.0,
+            -480.0,
+            0.0
+          ],
+          "toMm": [
+            812.0,
+            480.0,
+            820.0
+          ]
+        },
+        "cut": [
+          {
+            "kind": "box",
+            "fromMm": [
+              745.0,
+              -406.4,
+              47.75
+            ],
+            "toMm": [
+              822.0,
+              406.4,
+              225.55
+            ]
+          }
+        ]
+      },
+      "note": "2026 REBUILT OUTPOST wall at 339.5 mm bumper standoff with exact 812.8 x 177.8 mm bottom opening (47.75 to 225.55 mm above floor)."
+    },
+    {
+      "name": "corral_box",
+      "group": "fixtures",
+      "shape": {
+        "kind": "difference",
+        "from": {
+          "kind": "box",
+          "fromMm": [
+            812.0,
+            -454.66,
+            0.0
+          ],
+          "toMm": [
+            1767.0,
+            454.66,
+            206.5
+          ]
+        },
+        "cut": [
+          {
+            "kind": "box",
+            "fromMm": [
+              812.0,
+              -424.0,
+              12.0
+            ],
+            "toMm": [
+              1737.0,
+              424.0,
+              220.0
+            ]
+          }
+        ]
+      },
+      "note": "2026 REBUILT CORRAL containment curb (955 x 909.3 x 206.5 mm) behind OUTPOST bottom opening."
+    },
+    {
+      "name": "trench_portal",
+      "group": "fixtures",
+      "shape": {
+        "kind": "union",
+        "of": [
+          {
+            "kind": "box",
+            "fromMm": [
+              -1050.0,
+              -680.0,
+              0.0
+            ],
+            "toMm": [
+              -900.0,
+              -560.0,
+              565.15
+            ]
+          },
+          {
+            "kind": "box",
+            "fromMm": [
+              -1050.0,
+              560.0,
+              0.0
+            ],
+            "toMm": [
+              -900.0,
+              680.0,
+              565.15
+            ]
+          },
+          {
+            "kind": "box",
+            "fromMm": [
+              -1050.0,
+              -680.0,
+              565.15
+            ],
+            "toMm": [
+              -900.0,
+              680.0,
+              675.0
+            ]
+          }
+        ]
+      },
+      "note": "2026 REBUILT TRENCH clearance arm (565.15 mm underside above carpet)."
+    },
+    {
+      "name": "field_carpet",
+      "group": "fixtures",
+      "shape": {
+        "kind": "box",
+        "fromMm": [
+          450.0,
+          -600.0,
+          -10.0
+        ],
+        "toMm": [
+          1800.0,
+          600.0,
+          0.0
+        ]
+      },
+      "note": "Field carpet floor slab in front of robot for 3D MuJoCo Corral banking."
+    }
+  ],
+  "mounts": [
+    {
+      "group": "intake",
+      "member": "intake_arm_l",
+      "on": "intake_pivot_bracket_l",
+      "atMm": [
+        325.0,
+        300.0,
+        218.0
+      ],
+      "note": "Over-bumper intake pivot bearing block."
+    },
+    {
+      "group": "corral_banker",
+      "member": "banker_hood",
+      "on": "banker_mount_l",
+      "atMm": [
+        230.0,
+        135.0,
+        392.0
+      ],
+      "note": "Corral banker hood pivot pin on hopper cheek."
+    },
+    {
+      "group": "turret",
+      "member": "turret_ring",
+      "on": "turret_bridge",
+      "atMm": [
+        -85.0,
+        0.0,
+        295.0
+      ],
+      "note": "Turret slewing bearing ring mounted on hopper bridge."
+    },
+    {
+      "group": "hood",
+      "member": "shooter_hood",
+      "on": "turret_cheek_l",
+      "atMm": [
+        -85.0,
+        95.0,
+        385.0
+      ],
+      "note": "Hood elevation pivot axle on turret cheek."
+    }
+  ],
+  "contacts": [
+    {
+      "pair": [
+        "module_fl",
+        "frame_belly_pan"
+      ],
+      "note": "FL swerve module bolted to belly pan."
+    },
+    {
+      "pair": [
+        "module_fr",
+        "frame_belly_pan"
+      ],
+      "note": "FR swerve module bolted to belly pan."
+    },
+    {
+      "pair": [
+        "module_bl",
+        "frame_belly_pan"
+      ],
+      "note": "BL swerve module bolted to belly pan."
+    },
+    {
+      "pair": [
+        "module_br",
+        "frame_belly_pan"
+      ],
+      "note": "BR swerve module bolted to belly pan."
+    },
+    {
+      "pair": [
+        "bumper_front",
+        "frame_perimeter_ring"
+      ],
+      "note": "Front bumper backed against front frame rail."
+    },
+    {
+      "pair": [
+        "bumper_left",
+        "frame_perimeter_ring"
+      ],
+      "note": "Left bumper backed against left frame rail."
+    },
+    {
+      "pair": [
+        "bumper_right",
+        "frame_perimeter_ring"
+      ],
+      "note": "Right bumper backed against right frame rail."
+    },
+    {
+      "pair": [
+        "bumper_rear",
+        "frame_perimeter_ring"
+      ],
+      "note": "Rear bumper backed against rear frame rail."
+    },
+    {
+      "pair": [
+        "bumper_chamfer_rl",
+        "frame_perimeter_ring"
+      ],
+      "note": "Rear-left chamfer bumper backed against chamfer rail."
+    },
+    {
+      "pair": [
+        "bumper_chamfer_rr",
+        "frame_perimeter_ring"
+      ],
+      "note": "Rear-right chamfer bumper backed against chamfer rail."
+    },
+    {
+      "pair": [
+        "bumper_front",
+        "bumper_left"
+      ],
+      "note": "Mitered bumper corner."
+    },
+    {
+      "pair": [
+        "bumper_front",
+        "bumper_right"
+      ],
+      "note": "Mitered bumper corner."
+    },
+    {
+      "pair": [
+        "bumper_left",
+        "bumper_chamfer_rl"
+      ],
+      "note": "Mitered rear chamfer corner."
+    },
+    {
+      "pair": [
+        "bumper_right",
+        "bumper_chamfer_rr"
+      ],
+      "note": "Mitered rear chamfer corner."
+    },
+    {
+      "pair": [
+        "bumper_rear",
+        "bumper_chamfer_rl"
+      ],
+      "note": "Mitered rear chamfer corner."
+    },
+    {
+      "pair": [
+        "bumper_rear",
+        "bumper_chamfer_rr"
+      ],
+      "note": "Mitered rear chamfer corner."
+    },
+    {
+      "pair": [
+        "battery_pack",
+        "frame_belly_pan"
+      ],
+      "note": "Battery seated in belly pan tray."
+    },
+    {
+      "pair": [
+        "intake_arm_l",
+        "intake_pivot_bracket_l"
+      ],
+      "note": "Intake pivot shaft and bearing."
+    },
+    {
+      "pair": [
+        "intake_arm_r",
+        "intake_pivot_bracket_r"
+      ],
+      "note": "Intake pivot shaft and bearing."
+    },
+    {
+      "pair": [
+        "banker_hood",
+        "banker_mount_l"
+      ],
+      "note": "Banker hood pivot pin."
+    },
+    {
+      "pair": [
+        "banker_hood",
+        "banker_mount_r"
+      ],
+      "note": "Banker hood pivot pin."
+    },
+    {
+      "pair": [
+        "turret_ring",
+        "turret_bridge"
+      ],
+      "note": "Turret bearing race seated on bridge."
+    },
+    {
+      "pair": [
+        "hopper_floor",
+        "intake_ramp"
+      ],
+      "note": "Intake throat ramp meets hopper floor."
+    },
+    {
+      "pair": [
+        "shooter_hood",
+        "turret_cheek_l"
+      ],
+      "note": "Hood pivot pin in left turret cheek."
+    },
+    {
+      "pair": [
+        "shooter_hood",
+        "turret_cheek_r"
+      ],
+      "note": "Hood pivot pin in right turret cheek."
+    },
+    {
+      "pair": [
+        "hood_actuator",
+        "turret_cheek_l"
+      ],
+      "note": "Hood actuator link."
+    },
+    {
+      "pair": [
+        "hood_actuator",
+        "shooter_hood"
+      ],
+      "note": "Hood actuator clevis."
+    },
+    {
+      "pair": [
+        "intake_roller_motor",
+        "intake_arm_l"
+      ],
+      "note": "Intake roller motor bolted to left arm."
+    },
+    {
+      "pair": [
+        "turret_drive_motor",
+        "turret_ring"
+      ],
+      "note": "Turret pinion motor."
+    },
+    {
+      "pair": [
+        "shooter_flywheel_motor",
+        "turret_cheek_r"
+      ],
+      "note": "Flywheel motor mounted to right cheek."
+    },
+    {
+      "pair": [
+        "banker_motor",
+        "banker_hood"
+      ],
+      "note": "Banker roller motor mounted under hood."
+    },
+    {
+      "pair": [
+        "banker_hood",
+        "banker_roller"
+      ],
+      "note": "Banker roller shaft bearings seated in hood plates."
+    },
+    {
+      "pair": [
+        "hopper_floor",
+        "fuel_piece"
+      ],
+      "note": "Representative FUEL sphere resting in hopper."
+    },
+    {
+      "pair": [
+        "intake_arm_r",
+        "intake_roller"
+      ],
+      "note": "Roller shaft bearings in intake arms."
+    },
+    {
+      "pair": [
+        "intake_arm_l",
+        "intake_upper_roller"
+      ],
+      "note": "Upper roller shaft bearings in left intake arm."
+    },
+    {
+      "pair": [
+        "intake_arm_r",
+        "intake_upper_roller"
+      ],
+      "note": "Upper roller shaft bearings in right intake arm."
+    },
+    {
+      "pair": [
+        "intake_arm_l",
+        "intake_scoop"
+      ],
+      "note": "UHMW intake scoop bolted between intake arms."
+    },
+    {
+      "pair": [
+        "intake_arm_r",
+        "intake_scoop"
+      ],
+      "note": "UHMW intake scoop bolted between intake arms."
+    },
+    {
+      "pair": [
+        "intake_deploy_motor",
+        "hopper_wall_l"
+      ],
+      "note": "Intake deploy motor mounted to left hopper wall."
+    },
+    {
+      "pair": [
+        "frame_belly_pan",
+        "frame_perimeter_ring"
+      ],
+      "note": "Belly pan riveted to frame perimeter."
+    },
+    {
+      "pair": [
+        "frame_belly_pan",
+        "frame_cross_mid"
+      ],
+      "note": "Belly pan riveted to center crossmember."
+    },
+    {
+      "pair": [
+        "frame_belly_pan",
+        "electronics_deck"
+      ],
+      "note": "Electronics deck mounted on belly pan."
+    },
+    {
+      "pair": [
+        "frame_cross_mid",
+        "frame_perimeter_ring"
+      ],
+      "note": "Center crossmember gusseted to frame perimeter."
+    },
+    {
+      "pair": [
+        "frame_cross_mid",
+        "hopper_wall_l"
+      ],
+      "note": "Left hopper wall bolted to center crossmember."
+    },
+    {
+      "pair": [
+        "frame_cross_mid",
+        "hopper_wall_r"
+      ],
+      "note": "Right hopper wall bolted to center crossmember."
+    },
+    {
+      "pair": [
+        "hopper_floor",
+        "hopper_wall_l"
+      ],
+      "note": "Hopper floor joined to left wall."
+    },
+    {
+      "pair": [
+        "hopper_floor",
+        "hopper_wall_r"
+      ],
+      "note": "Hopper floor joined to right wall."
+    },
+    {
+      "pair": [
+        "hopper_floor",
+        "hopper_wall_rear"
+      ],
+      "note": "Hopper floor joined to rear wall."
+    },
+    {
+      "pair": [
+        "hopper_wall_l",
+        "hopper_wall_rear"
+      ],
+      "note": "Hopper corner joint."
+    },
+    {
+      "pair": [
+        "hopper_wall_r",
+        "hopper_wall_rear"
+      ],
+      "note": "Hopper corner joint."
+    },
+    {
+      "pair": [
+        "hopper_wall_l",
+        "intake_ramp"
+      ],
+      "note": "Intake ramp joined to left hopper wall."
+    },
+    {
+      "pair": [
+        "hopper_wall_r",
+        "intake_ramp"
+      ],
+      "note": "Intake ramp joined to right hopper wall."
+    },
+    {
+      "pair": [
+        "hopper_wall_l",
+        "turret_bridge"
+      ],
+      "note": "Turret bridge mounted on left hopper wall."
+    },
+    {
+      "pair": [
+        "hopper_wall_r",
+        "turret_bridge"
+      ],
+      "note": "Turret bridge mounted on right hopper wall."
+    },
+    {
+      "pair": [
+        "hopper_wall_l",
+        "intake_pivot_bracket_l"
+      ],
+      "note": "Left intake pivot bracket gusseted to hopper wall."
+    },
+    {
+      "pair": [
+        "hopper_wall_r",
+        "intake_pivot_bracket_r"
+      ],
+      "note": "Right intake pivot bracket gusseted to hopper wall."
+    },
+    {
+      "pair": [
+        "hopper_wall_l",
+        "banker_mount_l"
+      ],
+      "note": "Left banker mount bolted to hopper wall."
+    },
+    {
+      "pair": [
+        "hopper_wall_r",
+        "banker_mount_r"
+      ],
+      "note": "Right banker mount bolted to hopper wall."
+    },
+    {
+      "pair": [
+        "intake_pivot_bracket_l",
+        "frame_perimeter_ring"
+      ],
+      "note": "Left intake pivot bracket seated on front frame rail."
+    },
+    {
+      "pair": [
+        "intake_pivot_bracket_r",
+        "frame_perimeter_ring"
+      ],
+      "note": "Right intake pivot bracket seated on front frame rail."
+    },
+    {
+      "pair": [
+        "turret_ring",
+        "turret_cheek_l"
+      ],
+      "note": "Left turret cheek bolted to turret ring."
+    },
+    {
+      "pair": [
+        "turret_ring",
+        "turret_cheek_r"
+      ],
+      "note": "Right turret cheek bolted to turret ring."
+    },
+    {
+      "pair": [
+        "turret_cheek_l",
+        "shooter_flywheel"
+      ],
+      "note": "Flywheel axle bearing in left turret cheek."
+    },
+    {
+      "pair": [
+        "turret_cheek_r",
+        "shooter_flywheel"
+      ],
+      "note": "Flywheel axle bearing in right turret cheek."
+    },
+    {
+      "pair": [
+        "bumper_front",
+        "frame_belly_pan"
+      ],
+      "note": "Front bumper flush with belly pan."
+    },
+    {
+      "pair": [
+        "bumper_left",
+        "frame_belly_pan"
+      ],
+      "note": "Left bumper flush with belly pan."
+    },
+    {
+      "pair": [
+        "bumper_right",
+        "frame_belly_pan"
+      ],
+      "note": "Right bumper flush with belly pan."
+    },
+    {
+      "pair": [
+        "bumper_rear",
+        "frame_belly_pan"
+      ],
+      "note": "Rear bumper flush with belly pan."
+    },
+    {
+      "pair": [
+        "bumper_chamfer_rl",
+        "frame_belly_pan"
+      ],
+      "note": "Rear-left chamfer bumper flush with belly pan."
+    },
+    {
+      "pair": [
+        "bumper_chamfer_rr",
+        "frame_belly_pan"
+      ],
+      "note": "Rear-right chamfer bumper flush with belly pan."
+    },
+    {
+      "pair": [
+        "frame_belly_pan",
+        "swerve_motor_fl"
+      ],
+      "note": "FL swerve motor seats on belly pan."
+    },
+    {
+      "pair": [
+        "frame_belly_pan",
+        "swerve_motor_fr"
+      ],
+      "note": "FR swerve motor seats on belly pan."
+    },
+    {
+      "pair": [
+        "frame_belly_pan",
+        "swerve_motor_bl"
+      ],
+      "note": "BL swerve motor seats on belly pan."
+    },
+    {
+      "pair": [
+        "frame_belly_pan",
+        "swerve_motor_br"
+      ],
+      "note": "BR swerve motor seats on belly pan."
+    },
+    {
+      "pair": [
+        "module_fl",
+        "swerve_motor_fl"
+      ],
+      "note": "FL swerve motors bolted to module housing."
+    },
+    {
+      "pair": [
+        "module_fr",
+        "swerve_motor_fr"
+      ],
+      "note": "FR swerve motors bolted to module housing."
+    },
+    {
+      "pair": [
+        "module_bl",
+        "swerve_motor_bl"
+      ],
+      "note": "BL swerve motors bolted to module housing."
+    },
+    {
+      "pair": [
+        "module_br",
+        "swerve_motor_br"
+      ],
+      "note": "BR swerve motors bolted to module housing."
+    },
+    {
+      "pair": [
+        "frame_perimeter_ring",
+        "module_fl"
+      ],
+      "note": "FL swerve module bolted inside frame corner."
+    },
+    {
+      "pair": [
+        "frame_perimeter_ring",
+        "module_fr"
+      ],
+      "note": "FR swerve module bolted inside frame corner."
+    },
+    {
+      "pair": [
+        "frame_perimeter_ring",
+        "module_bl"
+      ],
+      "note": "BL swerve module bolted inside frame corner."
+    },
+    {
+      "pair": [
+        "frame_perimeter_ring",
+        "module_br"
+      ],
+      "note": "BR swerve module bolted inside frame corner."
+    },
+    {
+      "pair": [
+        "frame_perimeter_ring",
+        "hopper_wall_l"
+      ],
+      "note": "Left hopper wall gusseted to frame perimeter."
+    },
+    {
+      "pair": [
+        "frame_perimeter_ring",
+        "hopper_wall_r"
+      ],
+      "note": "Right hopper wall gusseted to frame perimeter."
+    },
+    {
+      "pair": [
+        "frame_perimeter_ring",
+        "hopper_wall_rear"
+      ],
+      "note": "Rear hopper wall gusseted to frame perimeter."
+    },
+    {
+      "pair": [
+        "corral_box",
+        "outpost_wall"
+      ],
+      "note": "Corral curb abuts Outpost wall on field."
+    },
+    {
+      "pair": [
+        "field_carpet",
+        "outpost_wall"
+      ],
+      "note": "Outpost wall sits on field carpet."
+    },
+    {
+      "pair": [
+        "field_carpet",
+        "corral_box"
+      ],
+      "note": "Corral curb sits on field carpet."
+    }
+  ],
+  "pieces": {
+    "fuel": {
+      "shape": {
+        "kind": "sphere",
+        "centerMm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "radiusMm": 75.06
+      },
+      "massKg": {
+        "value": 0.215,
+        "assumed": [
+          0.203,
+          0.227
+        ]
+      }
+    }
+  },
+  "materials": {
+    "urethane_roller": {
+      "stiffnessNPerM": {
+        "value": 24000.0,
+        "assumed": [
+          18000.0,
+          30000.0
+        ]
+      },
+      "restitution": {
+        "value": 0.3,
+        "assumed": [
+          0.2,
+          0.4
+        ]
+      },
+      "friction": {
+        "value": 0.95,
+        "assumed": [
+          0.75,
+          1.15
+        ]
+      }
+    },
+    "polycarb_ramp": {
+      "stiffnessNPerM": {
+        "value": 65000.0,
+        "assumed": [
+          40000.0,
+          95000.0
+        ]
+      },
+      "restitution": {
+        "value": 0.26,
+        "assumed": [
+          0.18,
+          0.35
+        ]
+      },
+      "friction": {
+        "value": 0.3,
+        "assumed": [
+          0.26,
+          0.36
+        ]
+      }
+    },
+    "carpet_floor": {
+      "stiffnessNPerM": {
+        "value": 80000.0,
+        "assumed": [
+          50000.0,
+          120000.0
+        ]
+      },
+      "restitution": {
+        "value": 0.4,
+        "assumed": [
+          0.34,
+          0.46
+        ]
+      },
+      "friction": {
+        "value": 0.7,
+        "assumed": [
+          0.55,
+          0.85
+        ]
+      }
+    }
+  },
+  "motors": {
+    "kraken_x60": {
+      "note": "FOC brushless traction/shooter motor class (12 V nominal).",
+      "ktNmPerA": {
+        "value": 0.0194,
+        "assumed": [
+          0.018,
+          0.0208
+        ]
+      },
+      "ohm": {
+        "value": 0.0249,
+        "assumed": [
+          0.022,
+          0.03
+        ]
+      },
+      "keVsPerRad": {
+        "value": 0.0191,
+        "assumed": [
+          0.018,
+          0.0205
+        ]
+      }
+    },
+    "neo_550": {
+      "note": "Compact brushless mechanism motor class (12 V nominal).",
+      "ktNmPerA": {
+        "value": 0.0088,
+        "assumed": [
+          0.008,
+          0.0096
+        ]
+      },
+      "ohm": {
+        "value": 0.114,
+        "assumed": [
+          0.1,
+          0.135
+        ]
+      },
+      "keVsPerRad": {
+        "value": 0.0096,
+        "assumed": [
+          0.009,
+          0.0105
+        ]
+      }
+    }
+  },
+  "drives": {
+    "swerve_drive": {
+      "motor": "kraken_x60",
+      "motorSolid": "swerve_motor_fl",
+      "count": 4,
+      "gear": 6.12,
+      "efficiency": {
+        "value": 0.9,
+        "assumed": [
+          0.85,
+          0.94
+        ]
+      },
+      "supplyLimitA": 40,
+      "statorLimitA": 60,
+      "radiusMm": 50.8,
+      "movingKg": {
+        "value": 44.5,
+        "assumed": [
+          42.0,
+          47.0
+        ]
+      },
+      "turns": [
+        {
+          "solid": "module_fl",
+          "axis": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "solid": "module_fr",
+          "axis": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "solid": "module_bl",
+          "axis": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "solid": "module_br",
+          "axis": [
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "note": "Four L2-geared swerve drive modules (4.9 m/s target top speed)."
+    },
+    "intake_deploy": {
+      "motor": "kraken_x60",
+      "motorSolid": "intake_deploy_motor",
+      "gear": 36.0,
+      "efficiency": {
+        "value": 0.85,
+        "assumed": [
+          0.78,
+          0.9
+        ]
+      },
+      "supplyLimitA": 40,
+      "statorLimitA": 60,
+      "joint": {
+        "group": "intake",
+        "kind": "rotation",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "originMm": [
+          325.0,
+          0.0,
+          218.0
+        ],
+        "travel": [
+          0.0,
+          115.0
+        ]
+      },
+      "note": "Over-bumper intake pivot deploy drive (36:1 planetary on Kraken X60)."
+    },
+    "intake_roller_drive": {
+      "motor": "kraken_x60",
+      "motorSolid": "intake_roller_motor",
+      "gear": 5.0,
+      "efficiency": {
+        "value": 0.88,
+        "assumed": [
+          0.82,
+          0.93
+        ]
+      },
+      "supplyLimitA": 35,
+      "statorLimitA": 55,
+      "radiusMm": 23.0,
+      "inertiaKgM2": {
+        "value": 0.0004,
+        "assumed": [
+          0.0003,
+          0.0007
+        ]
+      },
+      "turns": [
+        {
+          "solid": "intake_roller",
+          "axis": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "solid": "intake_upper_roller",
+          "axis": [
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "note": "Over-bumper 564 mm FUEL acquisition rollers (+speed pulls floor FUEL up scoop over bumper)."
+    },
+    "banker_pivot": {
+      "motor": "neo_550",
+      "motorSolid": "banker_motor",
+      "gear": 25.0,
+      "efficiency": {
+        "value": 0.82,
+        "assumed": [
+          0.75,
+          0.88
+        ]
+      },
+      "supplyLimitA": 20,
+      "statorLimitA": 30,
+      "joint": {
+        "group": "corral_banker",
+        "kind": "rotation",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "originMm": [
+          230.0,
+          0.0,
+          392.0
+        ],
+        "travel": [
+          -5.0,
+          20.0
+        ]
+      },
+      "note": "Front low-release Corral banker hood tilt."
+    },
+    "banker_wheel_drive": {
+      "motor": "kraken_x60",
+      "motorSolid": "banker_motor",
+      "gear": 2.0,
+      "efficiency": {
+        "value": 0.88,
+        "assumed": [
+          0.82,
+          0.93
+        ]
+      },
+      "supplyLimitA": 30,
+      "statorLimitA": 45,
+      "radiusMm": 22.0,
+      "inertiaKgM2": {
+        "value": 0.0004,
+        "assumed": [
+          0.00025,
+          0.0007
+        ]
+      },
+      "turns": [
+        {
+          "solid": "banker_roller",
+          "axis": [
+            0,
+            -1,
+            0
+          ]
+        }
+      ],
+      "note": "Corral banker kicker roller (+speed ejects FUEL outward over bumper)."
+    },
+    "turret_slew": {
+      "motor": "neo_550",
+      "motorSolid": "turret_drive_motor",
+      "gear": 50.0,
+      "efficiency": {
+        "value": 0.85,
+        "assumed": [
+          0.78,
+          0.9
+        ]
+      },
+      "supplyLimitA": 25,
+      "statorLimitA": 35,
+      "joint": {
+        "group": "turret",
+        "kind": "rotation",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "originMm": [
+          -85.0,
+          0.0,
+          295.0
+        ],
+        "travel": [
+          -35.0,
+          35.0
+        ]
+      },
+      "note": "Compact +/-35 deg limited-sweep turret ring."
+    },
+    "hood_drive": {
+      "motor": "neo_550",
+      "motorSolid": "hood_actuator",
+      "gear": 60.0,
+      "efficiency": {
+        "value": 0.8,
+        "assumed": [
+          0.72,
+          0.88
+        ]
+      },
+      "supplyLimitA": 15,
+      "statorLimitA": 25,
+      "joint": {
+        "group": "hood",
+        "kind": "rotation",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "originMm": [
+          -85.0,
+          0.0,
+          385.0
+        ],
+        "travel": [
+          -18.0,
+          5.0
+        ]
+      },
+      "note": "Adjustable 55-72 deg shooter hood."
+    },
+    "shooter_wheel_drive": {
+      "motor": "kraken_x60",
+      "motorSolid": "shooter_flywheel_motor",
+      "gear": 1.0,
+      "efficiency": {
+        "value": 0.92,
+        "assumed": [
+          0.88,
+          0.95
+        ]
+      },
+      "supplyLimitA": 40,
+      "statorLimitA": 60,
+      "radiusMm": 48.0,
+      "inertiaKgM2": {
+        "value": 0.0022,
+        "assumed": [
+          0.0015,
+          0.0032
+        ]
+      },
+      "turns": [
+        {
+          "solid": "shooter_flywheel",
+          "axis": [
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "note": "Direct-drive shooter flywheel."
+    }
+  },
+  "battery": {
+    "openCircuitV": {
+      "value": 12.6,
+      "assumed": [
+        12.1,
+        12.9
+      ]
+    },
+    "resistanceOhm": {
+      "value": 0.02,
+      "assumed": [
+        0.016,
+        0.028
+      ]
+    },
+    "note": "Competition 18 Ah pack, leads and 120 A breaker impedance."
+  },
+  "adjustments": {
+    "intake_roller_slot": {
+      "input": "parameters.intake_slot_mm",
+      "kind": "mechanical",
+      "range": [
+        -4.0,
+        4.0
+      ],
+      "step": 2.0,
+      "note": "Slotted bearing blocks on over-bumper intake arms tune roller compression against 150 mm FUEL."
+    }
+  },
+  "interactions": {
+    "floor_acquire": {
+      "piece": "fuel",
+      "plane": {
+        "normal": "y",
+        "atMm": 0.0
+      },
+      "solids": [
+        "intake_roller",
+        "intake_ramp",
+        "bumper_front"
+      ],
+      "guides": [
+        "hopper_wall_l",
+        "hopper_wall_r"
+      ],
+      "pieceAtMm": [
+        [
+          475.0,
+          0.0,
+          75.06
+        ]
+      ],
+      "motions": [
+        "acquire"
+      ],
+      "piecesAtOnce": 1,
+      "approach": {
+        "angleDeg": [
+          -8.0,
+          8.0
+        ],
+        "offsetMm": [
+          -15.0,
+          15.0
+        ]
+      },
+      "targetOffPlane": false
+    },
+    "corral_bank": {
+      "piece": "fuel",
+      "plane": {
+        "normal": "y",
+        "atMm": 0.0
+      },
+      "solids": [
+        "banker_roller",
+        "banker_hood",
+        "bumper_front",
+        "outpost_wall",
+        "corral_box"
+      ],
+      "guides": [
+        "hopper_wall_l",
+        "hopper_wall_r"
+      ],
+      "pieceAtMm": [
+        [
+          300.0,
+          0.0,
+          272.0
+        ]
+      ],
+      "motions": [
+        "bank_corral"
+      ],
+      "piecesAtOnce": 1,
+      "approach": {
+        "angleDeg": [
+          -15.0,
+          15.0
+        ],
+        "offsetMm": [
+          -20.0,
+          20.0
+        ]
+      },
+      "targetOffPlane": true
+    }
+  },
+  "trials": {
+    "floor_acquire": {
+      "engine": "planar",
+      "assumes": [
+        {
+          "id": "square-approach",
+          "text": "Robot drives forward at 1.2 m/s square to a stationary 150.1 mm FUEL ball on carpet."
+        }
+      ],
+      "plane": {
+        "normal": "y",
+        "atMm": 0.0
+      },
+      "pose": "intake_deployed",
+      "stepS": 0.0005,
+      "durationS": 1.1,
+      "traceS": 0.01,
+      "fitToleranceMm": 4.0,
+      "piece": {
+        "use": "fuel",
+        "start": {
+          "atMm": [
+            660.0,
+            75.06
+          ],
+          "velocityMps": [
+            -1.2,
+            0.0
+          ]
+        }
+      },
+      "surfaces": [
+        {
+          "name": "carpet_floor",
+          "material": "carpet_floor",
+          "segmentsMm": [
+            [
+              150.0,
+              0.0
+            ],
+            [
+              720.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "solid": "intake_roller",
+          "material": "urethane_roller"
+        },
+        {
+          "solid": "intake_upper_roller",
+          "material": "urethane_roller"
+        },
+        {
+          "solid": "intake_scoop",
+          "material": "polycarb_ramp"
+        },
+        {
+          "solid": "bumper_front",
+          "material": "polycarb_ramp"
+        },
+        {
+          "solid": "intake_ramp",
+          "material": "polycarb_ramp"
+        },
+        {
+          "solid": "hopper_floor",
+          "material": "polycarb_ramp"
+        },
+        {
+          "solid": "hopper_wall_rear",
+          "material": "polycarb_ramp"
+        },
+        {
+          "solid": "banker_hood",
+          "material": "polycarb_ramp"
+        },
+        {
+          "solid": "banker_roller",
+          "material": "polycarb_ramp"
+        }
+      ],
+      "commands": {
+        "intake_roller_drive": {
+          "mode": "speed",
+          "setpointMps": 6.0,
+          "busV": 12.0
+        },
+        "banker_wheel_drive": {
+          "mode": "imposed",
+          "speedMps": 0.0
+        }
+      },
+      "events": [
+        {
+          "name": "acquired",
+          "when": {
+            "all": [
+              {
+                "signal": "xMm",
+                "below": 225.0
+              },
+              {
+                "signal": "zMm",
+                "below": 290.0
+              }
+            ]
+          },
+          "outcome": "acquired"
+        }
+      ],
+      "pass": {
+        "outcomes": [
+          "acquired"
+        ]
+      },
+      "adjustments": [
+        "intake_roller_slot"
+      ],
+      "control": {
+        "change": {
+          "commands.intake_roller_drive.busV": null
+        },
+        "note": "Unpowering the intake roller leaves floor FUEL on the carpet instead of pulling it over the front bumper."
+      }
+    },
+    "corral_bank_planar": {
+      "engine": "planar",
+      "assumes": [
+        {
+          "id": "planar-bank",
+          "text": "FUEL feeds up the intake ramp at 2.0 m/s into the banker roller throat; Outpost wall sits at 339.5 mm bumper standoff."
+        }
+      ],
+      "plane": {
+        "normal": "y",
+        "atMm": 0.0
+      },
+      "pose": "bank_corral",
+      "stepS": 0.0005,
+      "durationS": 1.0,
+      "traceS": 0.01,
+      "fitToleranceMm": 4.0,
+      "piece": {
+        "use": "fuel",
+        "start": {
+          "atMm": [
+            140.0,
+            235.5
+          ],
+          "velocityMps": [
+            2.0,
+            0.0
+          ]
+        }
+      },
+      "surfaces": [
+        {
+          "name": "carpet_floor",
+          "material": "carpet_floor",
+          "segmentsMm": [
+            [
+              150.0,
+              0.0
+            ],
+            [
+              1800.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "solid": "hopper_floor",
+          "material": "polycarb_ramp"
+        },
+        {
+          "solid": "intake_ramp",
+          "material": "polycarb_ramp"
+        },
+        {
+          "solid": "intake_scoop",
+          "material": "polycarb_ramp"
+        },
+        {
+          "solid": "intake_upper_roller",
+          "material": "polycarb_ramp"
+        },
+        {
+          "solid": "banker_roller",
+          "material": "urethane_roller"
+        },
+        {
+          "solid": "banker_hood",
+          "material": "polycarb_ramp"
+        },
+        {
+          "solid": "bumper_front",
+          "material": "polycarb_ramp"
+        },
+        {
+          "solid": "outpost_wall",
+          "material": "polycarb_ramp"
+        },
+        {
+          "solid": "corral_box",
+          "material": "polycarb_ramp"
+        }
+      ],
+      "commands": {
+        "banker_wheel_drive": {
+          "mode": "speed",
+          "setpointMps": 4.9,
+          "busV": 12.0
+        },
+        "intake_roller_drive": {
+          "mode": "imposed",
+          "speedMps": 0.0
+        }
+      },
+      "events": [
+        {
+          "name": "banked",
+          "when": {
+            "all": [
+              {
+                "signal": "xMm",
+                "above": 855.0
+              },
+              {
+                "signal": "zMm",
+                "below": 220.0
+              }
+            ]
+          },
+          "outcome": "banked"
+        }
+      ],
+      "pass": {
+        "outcomes": [
+          "banked"
+        ]
+      },
+      "control": {
+        "change": {
+          "commands.banker_wheel_drive.setpointMps": 0.3
+        },
+        "note": "Low banker roller speed drops FUEL short of the Outpost opening onto the field floor."
+      }
+    },
+    "corral_bank": {
+      "engine": "mujoco",
+      "assumes": [
+        {
+          "id": "mujoco-bank",
+          "text": "3D FUEL ball feeds up the intake ramp at 2.0 m/s between hopper side walls and flies through the 812.8 x 177.8 mm Outpost bottom opening into the Corral."
+        }
+      ],
+      "plane": {
+        "normal": "y",
+        "atMm": 0.0
+      },
+      "pose": "bank_corral",
+      "stepS": 0.001,
+      "durationS": 1.0,
+      "traceS": 0.01,
+      "fitToleranceMm": 4.0,
+      "piece": {
+        "use": "fuel",
+        "start": {
+          "atMm": [
+            140.0,
+            235.5
+          ],
+          "velocityMps": [
+            2.0,
+            0.0
+          ]
+        }
+      },
+      "surfaces": [
+        {
+          "solid": "field_carpet",
+          "material": "carpet_floor"
+        },
+        {
+          "solid": "hopper_floor",
+          "material": "polycarb_ramp"
+        },
+        {
+          "solid": "hopper_wall_l",
+          "material": "polycarb_ramp"
+        },
+        {
+          "solid": "hopper_wall_r",
+          "material": "polycarb_ramp"
+        },
+        {
+          "solid": "intake_ramp",
+          "material": "polycarb_ramp"
+        },
+        {
+          "solid": "intake_scoop",
+          "material": "polycarb_ramp"
+        },
+        {
+          "solid": "intake_upper_roller",
+          "material": "polycarb_ramp"
+        },
+        {
+          "solid": "banker_roller",
+          "material": "urethane_roller"
+        },
+        {
+          "solid": "banker_hood",
+          "material": "polycarb_ramp"
+        },
+        {
+          "solid": "bumper_front",
+          "material": "polycarb_ramp"
+        },
+        {
+          "solid": "outpost_wall",
+          "material": "polycarb_ramp"
+        },
+        {
+          "solid": "corral_box",
+          "material": "polycarb_ramp"
+        }
+      ],
+      "commands": {
+        "banker_wheel_drive": {
+          "mode": "speed",
+          "setpointMps": 4.9,
+          "busV": 12.0
+        },
+        "intake_roller_drive": {
+          "mode": "imposed",
+          "speedMps": 0.0
+        }
+      },
+      "events": [
+        {
+          "name": "banked",
+          "when": {
+            "all": [
+              {
+                "signal": "xMm",
+                "above": 855.0
+              },
+              {
+                "signal": "zMm",
+                "below": 220.0
+              }
+            ]
+          },
+          "outcome": "banked"
+        }
+      ],
+      "pass": {
+        "outcomes": [
+          "banked"
+        ]
+      },
+      "control": {
+        "change": {
+          "commands.banker_wheel_drive.setpointMps": 0.3
+        },
+        "note": "Low banker roller speed drops FUEL short of the 3D Outpost opening onto the field floor."
+      }
+    }
+  },
+  "poses": {
+    "stowed": {},
+    "intake_deployed": {
+      "intake": [
+        {
+          "kind": "rotation",
+          "originMm": [
+            325.0,
+            0.0,
+            218.0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "travelDeg": "=intake_deploy_deg"
+        }
+      ]
+    },
+    "aimed_hub": {
+      "turret": [
+        {
+          "kind": "rotation",
+          "originMm": [
+            -85.0,
+            0.0,
+            295.0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "travelDeg": "=turret_trim_deg"
+        }
+      ],
+      "hood": [
+        {
+          "kind": "rotation",
+          "originMm": [
+            -85.0,
+            0.0,
+            385.0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "travelDeg": "=hood_tilt_deg"
+        }
+      ]
+    },
+    "bank_corral": {
+      "intake": [
+        {
+          "kind": "rotation",
+          "originMm": [
+            325.0,
+            0.0,
+            218.0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "travelDeg": "=intake_deploy_deg"
+        }
+      ],
+      "corral_banker": [
+        {
+          "kind": "rotation",
+          "originMm": [
+            230.0,
+            0.0,
+            392.0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "travelDeg": "=banker_tilt_deg"
+        }
+      ]
+    }
+  },
+  "motions": {
+    "acquire": {
+      "from": "stowed",
+      "drive": {
+        "intake_deploy": {
+          "to": "=intake_deploy_deg"
+        }
+      },
+      "alsoRunning": [
+        {
+          "drive": "intake_roller_drive",
+          "currentA": {
+            "value": 14.0,
+            "assumed": [
+              9.0,
+              20.0
+            ]
+          }
+        }
+      ],
+      "durationS": {
+        "value": 0.45,
+        "assumed": [
+          0.38,
+          0.55
+        ]
+      },
+      "note": "Deploy over-bumper intake over front bumper toward floor FUEL."
+    },
+    "transfer": {
+      "from": {
+        "after": "acquire"
+      },
+      "drive": {
+        "intake_deploy": {
+          "to": 0.0
+        },
+        "turret_slew": {
+          "to": "=turret_trim_deg"
+        },
+        "hood_drive": {
+          "to": "=hood_tilt_deg"
+        }
+      },
+      "durationS": {
+        "value": 0.45,
+        "assumed": [
+          0.38,
+          0.55
+        ]
+      },
+      "note": "Retract intake under 500 mm TRENCH envelope and slew trimmed turret & hood with staged FUEL."
+    },
+    "deliver_hub": {
+      "from": {
+        "after": "transfer"
+      },
+      "drive": {
+        "turret_slew": {
+          "to": 0.0
+        },
+        "hood_drive": {
+          "to": 0.0
+        }
+      },
+      "alsoRunning": [
+        {
+          "drive": "shooter_wheel_drive",
+          "currentA": {
+            "value": 24.0,
+            "assumed": [
+              16.0,
+              32.0
+            ]
+          }
+        }
+      ],
+      "durationS": {
+        "value": 0.22,
+        "assumed": [
+          0.16,
+          0.3
+        ]
+      },
+      "note": "Fire FUEL from turret flywheel and reset turret/hood to center for TRENCH transit."
+    },
+    "bank_corral": {
+      "from": {
+        "after": "deliver_hub"
+      },
+      "drive": {
+        "intake_deploy": {
+          "to": "=intake_deploy_deg"
+        },
+        "banker_pivot": {
+          "to": "=banker_tilt_deg"
+        }
+      },
+      "durationS": {
+        "value": 0.45,
+        "assumed": [
+          0.38,
+          0.55
+        ]
+      },
+      "note": "Deploy intake throat and tilt front Corral banker hood for low-release Outpost banking."
+    },
+    "park": {
+      "from": {
+        "after": "bank_corral"
+      },
+      "drive": {
+        "intake_deploy": {
+          "to": 0.0
+        },
+        "banker_pivot": {
+          "to": 0.0
+        }
+      },
+      "durationS": {
+        "value": 0.42,
+        "assumed": [
+          0.35,
+          0.5
+        ]
+      },
+      "note": "Retract intake and Corral banker to stowed 500 mm TRENCH envelope."
+    },
+    "service_intake": {
+      "from": "stowed",
+      "by": "hand",
+      "moves": {
+        "intake": [
+          {
+            "kind": "translation",
+            "travelMm": [
+              65.0,
+              0.0,
+              300.0
+            ]
+          }
+        ]
+      },
+      "note": "Unpin and lift over-bumper intake subassembly forward-and-up for pit roller service."
+    }
+  }
+}

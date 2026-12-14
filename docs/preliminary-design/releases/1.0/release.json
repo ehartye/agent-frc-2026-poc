@@ -1,0 +1,23 @@
+{
+  "schema": "agent-frc/preliminary-release@1",
+  "release": "1.0",
+  "issue": "outpost-banker-1.0",
+  "phase": "preliminary-design",
+  "check": {
+    "project": "cad/preliminary-design/releases/1.0"
+  },
+  "missionCases": [
+    {
+      "name": "floor-acquire-over-bumper",
+      "trial": "floor_acquire",
+      "accomplishes": "acquired",
+      "objective": "Acquire 150.1 mm floor FUEL over continuous front bumper"
+    },
+    {
+      "name": "corral-bank-3d-outpost",
+      "trial": "corral_bank",
+      "accomplishes": "delivered",
+      "objective": "Bank FUEL through Outpost bottom opening into Corral when HUB is closed"
+    }
+  ]
+}

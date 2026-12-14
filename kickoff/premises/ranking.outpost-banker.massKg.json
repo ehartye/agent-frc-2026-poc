@@ -1,0 +1,29 @@
+{
+  "id": "ranking.outpost-banker.massKg",
+  "scenario": "outpost-banker as the focal blue robot in concept study ranking, contexts regional, strong-opponents.",
+  "scenarioId": "ranking",
+  "phase": "conceptual-design",
+  "source": {
+    "file": "kickoff/concept-selection.json"
+  },
+  "category": "mass",
+  "basis": "Mass range 43–48 kg (43–48 kg), labelled assumed, from the concept document: Low 45-FUEL hopper, fast intake, low corral release, and shooter; 82-92 % of 52.16 kg limit. The drive and rate assumptions of outpost-banker were made for a robot at most 48 kg.",
+  "unit": "kg",
+  "interfaces": [
+    "robot"
+  ],
+  "criterion": {
+    "range": [
+      0,
+      48
+    ]
+  },
+  "observes": "mass.rangeKg",
+  "betterDirection": "lower",
+  "base": 48,
+  "authored": {
+    "min": 43,
+    "max": 48,
+    "unit": "kg"
+  }
+}

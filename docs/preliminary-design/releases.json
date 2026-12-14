@@ -1,0 +1,21 @@
+{
+  "releases": [
+    "1.0"
+  ],
+  "designs": {
+    "1": {
+      "name": "Outpost Banker"
+    }
+  },
+  "revision": {
+    "1.0": {
+      "number": 1,
+      "date": "2026-12-14",
+      "commit": "55ff04db137b75934188dd365b8dc26270c18c1e"
+    }
+  },
+  "designStatus": {
+    "1.0": "in-progress"
+  },
+  "current": "1.0"
+}
