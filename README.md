@@ -1,44 +1,33 @@
 # REBUILT 2026 robot project
 
-A design-first FRC project for the 2026 game REBUILT. It is built with Agent FRC 0.176.0 (`9e695060`) on the
-rules kernel `frc-design-kernel` `bd608d1` (model 33, answers 3).
+A design-first FRC project for the `2026` game **REBUILT**.
 
-**Where it stands:** conceptual design. Three robot concepts are ready for the team to choose from. None is
-selected.
+**Where it stands:** **conceptual design — candidate pool ready for team review, awaiting selection.** Five robot concepts (`outpost-banker`, `trench-drum`, `trench-climber-l3`, `bump-hopper-l2`, `trench-turret`) plus `median-reference` are checked, solo-verified in 3D MuJoCo, and ranked across regional, strong-opponent, climb, human-route, shift-window, BUMP-speed, and partner studies. **None is selected** (`concept:select` pending).
 
 - [Strategy brief (provisional role)](kickoff/strategy.md)
-- [Conceptual design: three candidates, ranking, break-even points, partner versatility, climb value](kickoff/conceptual-design.md)
+- [Conceptual design: candidate pool, ConOps, 3D studies, ranking & sensitivity](kickoff/conceptual-design.md)
+- [Solo 3D expected-vs-actual audit (18/18 PASS)](kickoff/solo-evaluation.md)
 - [Workflow index](docs/workflow.md)
-- **Showcase:** the candidates, two best regional replays each and the study pages. It is git-ignored (about 150 MB); rebuild it with `scripts/build_showcase_2026.sh`, which also says how to serve it.
+- **Showcase (gitignored):** open [`artifacts/showcase/index.html`](artifacts/showcase/index.html) to inspect all candidates, scoring-opportunity studies, and 38 packed 3D MuJoCo replays (`0` violations, `0` QC failures).
 
 ## How the evidence was produced
 
-Every rehearsal ran in the kinematic tier against the native 2026 referee, for 166 s. Two project choices
-apply, each logged in the team wiki backlog:
+Every match rehearsal runs `166 s` against the `2026` field rules and geometry:
 
-1. **A project field.** The seeded starter scenario plays, but scores only about 120 a side, and four robots
-   overlap field solids. [`scripts/build_kickoff_2026.py`](scripts/build_kickoff_2026.py) builds
-   `kickoff/field/` from the installed geometry, with the native stock, field obstacles on and an assumed 0.6
-   BUMP edge factor.
-2. **One project behavior.** [`scripts/write_concepts_2026.py`](scripts/write_concepts_2026.py) sets the
-   seeded cycler to fill to capacity (`cycler-full.json`) and removes its seeded climb, so capacity sweeps
-   mean something. `cycler-full-climb.json` keeps the climb.
+1. **Project field ([`scripts/build_kickoff_2026.py`](scripts/build_kickoff_2026.py)):** builds `kickoff/field/` from the 2026 field geometry with the native `408`-FUEL stock (`360` neutral zone + `24` per DEPOT + preloads + staffed CHUTE feeds), field obstacles active, R405-compliant `0.063 m` bumper ground clearance, and an assumed `0.6` BUMP edge speed factor.
+2. **Concepts and behaviors ([`scripts/write_concepts_2026.py`](scripts/write_concepts_2026.py)):** writes the candidate pool in `kickoff/concepts/` and behaviors in `kickoff/behaviors/` (`cycler-full.json` fills to capacity with `when_closed: "defer"` and `stage_lead_s: 2.5 s`, plus climb, `banker-corral.json`, `cycler-human-route.json`, and `ferry-feeder.json` variants).
+3. **Study definitions ([`scripts/write_studies_2026.py`](scripts/write_studies_2026.py)):** generates all nine study specs in `kickoff/studies/` with SHA-256 input pins (`roles`, `solo-scoring`, `tower-climb-levels`, `human-routes`, `scoring-windows-rp`, `ranking`, `break-even`, `bump-speed`, `partners`), pairing `physics3d --strict-qc` capability verification with multi-seed comparative sweeps.
 
-No kernel or plugin shim is needed on 0.175.0.
+## Regenerating project inputs and tables
 
-## Rerun
+Run with Python `>= 3.14` (and the 2026 game kernel installed in your Python environment):
 
 ```sh
-export FRC_GAME_RUNTIME=~/.agent-frc/game-runtime-2026poc   # private: other projects share the default
-node <plugin>/scripts/check-environment.mjs --task game-model --prepare-game-runtime
-node <plugin>/scripts/seed-cast.mjs --season 2026 --out-dir kickoff/seeded-cast
-<runtime python> scripts/build_kickoff_2026.py
+python scripts/build_kickoff_2026.py
 python scripts/write_concepts_2026.py
-python scripts/write_studies_2026.py roles ranking break_even bump_speed partners
-node <plugin>/scripts/concept-tournament.mjs kickoff/studies/ranking.json \
-  --out kickoff/results/ranking.json --html kickoff/results/ranking.html --workers 4 --allow-long
+python scripts/write_studies_2026.py roles solo_scoring tower_climb_levels human_routes scoring_windows_rp ranking break_even bump_speed partners
+bash scripts/build_showcase_2026.sh
+python scripts/study_table.py kickoff/results/ranking.json kickoff/results/solo-scoring.json
 ```
 
-A full-field match takes about 18–22 s of solver time. Studies on 3–4 workers took 2–11 minutes each; under a saturated CPU three of them
-stopped in a pre-match step (`spawnSync ... ETIMEDOUT`) and passed on retry. `python scripts/study_table.py kickoff/results/<study>.json` prints a
-ranking.
+`scripts/build_showcase_2026.sh` regenerates the field, concept, and study inputs and runs the corridor-graph clearance checks for both `0.50 m` TRENCH-stowed and `0.75 m` tall envelopes.

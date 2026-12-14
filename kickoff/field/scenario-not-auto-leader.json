@@ -75,8 +75,8 @@
       "id": "R2",
       "alliance": "RED",
       "slot": 2,
-      "bot": "../concepts/trench-turret.json",
-      "behavior": "../behaviors/cycler-full.json",
+      "bot": "../seeded-cast/bots/strong-cycler.json",
+      "behavior": "../seeded-cast/behaviors/independent-cycler.json",
       "driver": "elite",
       "startXY": [
         -4.6898,
@@ -88,8 +88,8 @@
       "id": "R3",
       "alliance": "RED",
       "slot": 3,
-      "bot": "../concepts/trench-turret.json",
-      "behavior": "../behaviors/cycler-full.json",
+      "bot": "../seeded-cast/bots/strong-cycler.json",
+      "behavior": "../seeded-cast/behaviors/independent-cycler.json",
       "driver": "elite",
       "startXY": [
         -4.6898,

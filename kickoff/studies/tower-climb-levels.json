@@ -16,11 +16,11 @@
       "basis": "Bump Hopper executing TELEOP LEVEL 1 climb (award.tower-level-1-teleop, 10 pts).",
       "concept": {
         "file": "../concepts/bump-hopper.json",
-        "sha256": "35709085ca8e7439d23921201eca0c35c7e3bb11320d3af5e0e955e13b673f68"
+        "sha256": "e6e1ce77abb456a6694424c3b8895f6bcab1dd424b105d29488ea513e3c986c7"
       },
       "behavior": {
         "file": "../behaviors/cycler-l1-climb.json",
-        "sha256": "276b94eebe6762e0ec3fec47a8d6ef0257750c4c8f13bfcc8db9ae5ef80a033c"
+        "sha256": "88bcc44bb3471a5ef1e51d5ec60c81c8275bf347d491819eae77cd2fd004ba29"
       }
     },
     {
@@ -28,11 +28,11 @@
       "basis": "Bump Hopper L2 executing R107-compliant staged 2-rung TELEOP LEVEL 2 climb (award.tower-level-2, 20 pts).",
       "concept": {
         "file": "../concepts/bump-hopper-l2.json",
-        "sha256": "1680b640397f4d88ceac6cf887c912aefba95a2a0bc3bd192479968a9c99cc5c"
+        "sha256": "6911f0b4a5a93135d290fcc9f5f3c96a9d015623798cf248707eb9d4aa5702dd"
       },
       "behavior": {
         "file": "../behaviors/cycler-l2-climb.json",
-        "sha256": "d5c63e7ab9b5dc90ed01309e2c4c5536061165f77fa840c8488752bc0669579f"
+        "sha256": "b1d1b735d3f8cf66a218fa4fbce15a5b2ba8d399e6dcfcf9942e6674dce4cbc5"
       }
     },
     {
@@ -44,7 +44,7 @@
       },
       "behavior": {
         "file": "../behaviors/cycler-l3-climb.json",
-        "sha256": "a1117bb05b7674cc5ddcf59cce459ceff4b048b1dedd37f092d1fa18e9a24b59"
+        "sha256": "654f5c1939f0efe5dbbbffa8083657658fe5d94c9535e15fa70d9934ea1c3c6f"
       }
     },
     {
@@ -56,7 +56,7 @@
       },
       "behavior": {
         "file": "../behaviors/cycler-auto-l1-teleop-l3.json",
-        "sha256": "9a721cae582d684e0805e685d10efb21ac173bab7bdbcb6dcad6825eac4c6c23"
+        "sha256": "a0e3b947f000bb779b39f832bc65118f408e437d7df96ef6675009e6394da430"
       }
     }
   ],

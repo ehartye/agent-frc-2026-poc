@@ -56,27 +56,27 @@
         "max_route_m": 28.0
       },
       "zone.alliance-zone blue 1": {
-        "priority": 2.0,
+        "priority": 2.6,
         "max_route_m": 28.0
       },
       "zone.alliance-zone red 1": {
-        "priority": 2.0,
+        "priority": 2.6,
         "max_route_m": 28.0
       },
       "zone.chute blue 1": {
-        "priority": 2.0,
+        "priority": 2.6,
         "max_route_m": 28.0
       },
       "zone.chute red 1": {
-        "priority": 2.0,
+        "priority": 2.6,
         "max_route_m": 28.0
       },
       "zone.corral blue 1": {
-        "priority": 2.0,
+        "priority": 2.6,
         "max_route_m": 28.0
       },
       "zone.corral red 1": {
-        "priority": 2.0,
+        "priority": 2.6,
         "max_route_m": 28.0
       },
       "zone.neutral-zone none 1": {
@@ -84,11 +84,11 @@
         "max_route_m": 28.0
       },
       "zone.outpost-area blue 1": {
-        "priority": 2.0,
+        "priority": 2.6,
         "max_route_m": 28.0
       },
       "zone.outpost-area red 1": {
-        "priority": 2.0,
+        "priority": 2.6,
         "max_route_m": 28.0
       },
       "zone.field-space none 1": {

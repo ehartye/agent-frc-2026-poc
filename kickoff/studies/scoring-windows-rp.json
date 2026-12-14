@@ -20,19 +20,19 @@
       },
       "behavior": {
         "file": "../behaviors/cycler-full.json",
-        "sha256": "921e5be2f5f8ba5a695d22e8861754e3d792e07f3788bd78cfe6434bb45ffe72"
+        "sha256": "342f794518fdade30fffcacd59d0cf7c9c1ac42f355a75e5ede53cb585ec1a0d"
       }
     },
     {
       "id": "outpost-banker",
-      "basis": "Fast TRENCH-capable 45-FUEL cycler with trimmed turret cycling across active HUB shift windows.",
+      "basis": "Fast TRENCH-capable 45-FUEL cycler/banker with trimmed turret banking in CORRAL when HUB closed and scoring when active.",
       "concept": {
         "file": "../concepts/outpost-banker.json",
         "sha256": "5c258c9fe46349f5efcf99fe9645d7ec4a279c35b5aa6f36801cc1776fcfe95b"
       },
       "behavior": {
-        "file": "../behaviors/cycler-full.json",
-        "sha256": "921e5be2f5f8ba5a695d22e8861754e3d792e07f3788bd78cfe6434bb45ffe72"
+        "file": "../behaviors/banker-corral.json",
+        "sha256": "f59f62b9d33f556ca641e9290854610e4898b1ecafb865bb95483d12f3e05bfa"
       }
     }
   ],

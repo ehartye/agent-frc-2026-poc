@@ -3,7 +3,7 @@
   "label": "Cycler + AUTO LEVEL 1 climb (unlatch at TELEOP) + TELEOP LEVEL 3 staged climb",
   "arbiter": {
     "decision_interval_s": 0.25,
-    "commitment_s": 0.45,
+    "commitment_s": 0.75,
     "confirm_s": 1.2,
     "recovery_s": 1.0,
     "cooldown_s": 1.5
@@ -54,19 +54,6 @@
         "only_when_window_closed": true,
         "min_next_window_s": 7.5
       }
-    },
-    {
-      "module": "defend_zone",
-      "priority": 1.2,
-      "when": {
-        "phases": [
-          "DRIVER_OPERATED"
-        ],
-        "window_open": false
-      },
-      "params": {
-        "pin_margin_frac": 0.78
-      }
     }
   ],
   "stock_selector": {
@@ -81,11 +68,11 @@
         "max_route_m": 28.0
       },
       "zone.alliance-zone blue 1": {
-        "priority": 2.0,
+        "priority": 2.5,
         "max_route_m": 28.0
       },
       "zone.alliance-zone red 1": {
-        "priority": 2.0,
+        "priority": 2.5,
         "max_route_m": 28.0
       },
       "zone.chute blue 1": {

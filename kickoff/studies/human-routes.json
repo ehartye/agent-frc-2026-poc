@@ -20,19 +20,19 @@
       },
       "behavior": {
         "file": "../behaviors/banker-corral.json",
-        "sha256": "d359e1513782909717a0a59e0d39b6988c4723a293c1c83dae17b7c2791aebdf"
+        "sha256": "f59f62b9d33f556ca641e9290854610e4898b1ecafb865bb95483d12f3e05bfa"
       }
     },
     {
       "id": "trench-drum-cycler",
-      "basis": "Fast 50-FUEL TRENCH cycler receiving human-fed FUEL across CHUTE and over-wall routes.",
+      "basis": "Fast 50-FUEL TRENCH cycler receiving human-fed FUEL across CHUTE and over-wall routes (8-FUEL human-route batch).",
       "concept": {
         "file": "../concepts/trench-drum.json",
-        "sha256": "9e29f5d8e0c11db1835a2a7e964f713f04f3167fb3e5875aa3516923fd800253"
+        "sha256": "badb8f7eedf0f3319d05b9157272bb09f6cb1700cdd7ddf10da576f90af3797c"
       },
       "behavior": {
-        "file": "../behaviors/cycler-full.json",
-        "sha256": "921e5be2f5f8ba5a695d22e8861754e3d792e07f3788bd78cfe6434bb45ffe72"
+        "file": "../behaviors/cycler-human-route.json",
+        "sha256": "a817b3a9f878eb6698e76360eb9dcfb7267f8ab28981ce32d9257862b7cf552f"
       }
     }
   ],

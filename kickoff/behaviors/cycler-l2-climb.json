@@ -70,11 +70,11 @@
         "max_route_m": 28.0
       },
       "zone.alliance-zone blue 1": {
-        "priority": 2.0,
+        "priority": 2.5,
         "max_route_m": 28.0
       },
       "zone.alliance-zone red 1": {
-        "priority": 2.0,
+        "priority": 2.5,
         "max_route_m": 28.0
       },
       "zone.chute blue 1": {

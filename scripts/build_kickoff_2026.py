@@ -23,11 +23,13 @@ from frc_design_kernel.trials.concept_field import extract_launch_zone_guards
 from frc_design_kernel.trials.concept_geometry import extract_season_supplies
 from frc_design_kernel.trials.concept_human_routes import extract_season_human_routes
 from frc_design_kernel.trials.corridor_compiler import (
+    _edge_clear,
+    _point_clear,
     compile_field_graph,
     corridor_graph_to_dict,
     validate_corridor_graph,
 )
-from frc_design_kernel.trials.corridor_nav import BotEnvelope, CorridorGraph, NavEdge
+from frc_design_kernel.trials.corridor_nav import BotEnvelope, CorridorGraph, NavEdge, NavNode
 from frc_design_kernel.trials.spatial_oracle import (
     discover_scoring_targets_from_field,
     sample_feasible_launch_poses,
@@ -73,10 +75,14 @@ def r(v: float) -> float:
     return round(float(v), 4)
 
 
-def _normalize_graph_for_2026(compiled: CorridorGraph) -> CorridorGraph:
-    """Apply project BUMP edge tags ("bump") and clearance floor while preserving compiled geometry."""
+def _normalize_graph_for_2026(compiled: CorridorGraph, field=None) -> CorridorGraph:
+    """Apply project BUMP edge tags ("bump"), clearance floor, and alliance-side neutral-zone transit columns."""
+    nodes = dict(compiled.points)
     edges: list[NavEdge] = []
+    seen: set[tuple[str, str]] = set()
     for e in compiled.edges:
+        pair = (e.from_id, e.to_id) if e.from_id < e.to_id else (e.to_id, e.from_id)
+        seen.add(pair)
         is_ramp = e.grade_deg >= 5.0 or (e.tag or "").lower().startswith("ramp")
         if is_ramp:
             edges.append(NavEdge(
@@ -92,8 +98,62 @@ def _normalize_graph_for_2026(compiled: CorridorGraph) -> CorridorGraph:
             ))
         else:
             edges.append(e)
+
+    # Add symmetric alliance-side neutral-zone columns (x = +/-1.35 m) so robots returning from the
+    # neutral zone snap to their own side of the center line and never detour across x = 0 in AUTO.
+    ground_polys = tuple(p for p in compiled.solid_polygons if p.z0 <= 0.35)
+    grid_polys = tuple(p for p in compiled.solid_polygons if p.z0 <= 1.15)
+    ramp_boxes = []
+    for e in edges:
+        if e.tag == "bump":
+            a, b = nodes[e.from_id], nodes[e.to_id]
+            ramp_boxes.append((min(a.x_m, b.x_m), max(a.x_m, b.x_m), min(a.y_m, b.y_m), max(a.y_m, b.y_m)))
+    boundary = tuple((float(p[0]), float(p[1])) for p in getattr(field, "boundary", ())) if field is not None else ()
+    if len(boundary) < 3:
+        boundary = ((-8.27, -4.035), (8.27, -4.035), (8.27, 4.035), (-8.27, 4.035))
+
+    ys = (-3.415, -1.707, 0.0, 1.707, 3.415)
+    for prefix, x_m, reg, center_prefix, outer_ids in (
+        ("nz_blue", 1.35, "east", "g_3", ("pass_1_a", "ramp_1_a", "g_4_2", "ramp_0_a", "pass_0_a")),
+        ("nz_red", -1.35, "west", "g_3", ("pass_3_b", "ramp_3_b", "g_2_2", "ramp_2_b", "pass_2_b")),
+    ):
+        col_ids = []
+        for idx, y_m in enumerate(ys):
+            nid = f"{prefix}_{idx}"
+            pt = (x_m, y_m)
+            if _point_clear(pt, grid_polys, boundary, 0.35, z_high=1.15):
+                nodes[nid] = NavNode(nid, x_m, y_m, region=reg)
+                col_ids.append((idx, nid))
+        for k in range(len(col_ids) - 1):
+            _, u = col_ids[k]
+            _, v = col_ids[k + 1]
+            if _edge_clear((nodes[u].x_m, nodes[u].y_m), (nodes[v].x_m, nodes[v].y_m), ground_polys, compiled.ceiling_zones, ramp_boxes, boundary, 0.30):
+                pair = (u, v) if u < v else (v, u)
+                if pair not in seen:
+                    seen.add(pair)
+                    edges.append(NavEdge(u, v))
+        for idx, u in col_ids:
+            for cand in (f"{center_prefix}_{idx}", outer_ids[idx]):
+                if cand in nodes and _edge_clear((nodes[u].x_m, nodes[u].y_m), (nodes[cand].x_m, nodes[cand].y_m), ground_polys, compiled.ceiling_zones, ramp_boxes, boundary, 0.30):
+                    pair = (u, cand) if u < cand else (cand, u)
+                    if pair not in seen:
+                        seen.add(pair)
+                        edges.append(NavEdge(u, cand))
+
+    # Connect supply nodes directly toward their inward alliance-zone transit nodes (g_5_3 / g_1_1)
+    # so tall robots departing the corner chute never dogleg backward through g_6_4 / g_0_0.
+    for u, v in (("supply_1", "g_5_3"), ("supply_2", "g_1_1")):
+        if u in nodes and v in nodes and _edge_clear(
+            (nodes[u].x_m, nodes[u].y_m), (nodes[v].x_m, nodes[v].y_m),
+            ground_polys, compiled.ceiling_zones, ramp_boxes, boundary, 0.30,
+        ):
+            pair = (u, v) if u < v else (v, u)
+            if pair not in seen:
+                seen.add(pair)
+                edges.append(NavEdge(u, v))
+
     return CorridorGraph(
-        compiled.points,
+        nodes,
         edges,
         ceiling_zones=compiled.ceiling_zones,
         solid_polygons=compiled.solid_polygons,
@@ -113,7 +173,7 @@ def build():
         include_ceilings=True,
         supplies=sup.get("staffed_supplies", ()),
     )
-    graph = _normalize_graph_for_2026(raw_graph)
+    graph = _normalize_graph_for_2026(raw_graph, field=field)
 
     for label, height_m in (("trench-0.50m", 0.50), ("tall-0.75m", 0.75)):
         rep = validate_corridor_graph(graph, BotEnvelope(0.84, height_m, 0.063, 25.0, 4.5), margin_m=0.02)
@@ -411,8 +471,8 @@ def build():
         {**robots[1], "bot": f"{cast}/bots/median-cycler.json", "behavior": f"{cast}/behaviors/corridor-warden.json", "driver": "veteran"},
         {**robots[2], "bot": f"{cast}/bots/median-cycler.json", "behavior": f"{cast}/behaviors/corridor-warden.json", "driver": "veteran"},
         {**robots[3], "bot": "../concepts/trench-turret.json", "behavior": "../behaviors/cycler-full.json", "driver": "elite"},
-        {**robots[4], "bot": "../concepts/trench-turret.json", "behavior": "../behaviors/cycler-full.json", "driver": "elite"},
-        {**robots[5], "bot": "../concepts/trench-turret.json", "behavior": "../behaviors/cycler-full.json", "driver": "elite"},
+        {**robots[4], "bot": f"{cast}/bots/strong-cycler.json", "behavior": f"{cast}/behaviors/independent-cycler.json", "driver": "elite"},
+        {**robots[5], "bot": f"{cast}/bots/strong-cycler.json", "behavior": f"{cast}/behaviors/independent-cycler.json", "driver": "elite"},
     ]
     not_auto_leader_scenario = {
         **base_scenario,

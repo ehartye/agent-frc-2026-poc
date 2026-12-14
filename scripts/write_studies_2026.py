@@ -44,26 +44,30 @@ def roles():
     bot = "../seeded-cast/bots/median-cycler.json"
     beh = {"independent-cycler": "../seeded-cast/behaviors/independent-cycler.json",
            "cycler-no-climb": "../behaviors/cycler-no-climb.json",
-           "ferry-feeder": "../seeded-cast/behaviors/ferry-feeder.json",
+           "ferry-feeder": "../behaviors/ferry-feeder.json",
            "corridor-warden": "../seeded-cast/behaviors/corridor-warden.json",
            "pin-defender": "../seeded-cast/behaviors/pin-defender.json",
            "source-denier": "../seeded-cast/behaviors/source-denier.json"}
     study("roles", "Matched role comparison: B1 is the seeded median cycler; only its behavior changes.",
           [role(k, bot, v, f"median cycler running {k}") for k, v in beh.items()],
-          [REGIONAL], [1, 2], referenceCandidate="independent-cycler")
+          [REGIONAL], [1, 2], referenceCandidate="independent-cycler", strictQc=True)
 
 
 CANDIDATES = [
-    ("trench-turret", "../concepts/trench-turret.json", "../behaviors/cycler-full.json",
-     "Low turret, 35 FUEL, TRENCH and BUMP, fires while moving, no climb."),
-    ("bump-hopper", "../concepts/bump-hopper.json", "../behaviors/cycler-full.json",
-     "Tall 70-FUEL hopper, BUMPS only, adjustable hood; carries a LEVEL 1 climber but does not climb by default."),
     ("trench-drum", "../concepts/trench-drum.json", "../behaviors/cycler-full.json",
-     "Low drum v2, 50 FUEL at about 12 FUEL/s, fixed hood, no turret, no climb."),
+     "Low 0.50 m TRENCH-capable drum scorer, 50 FUEL at ~12.5 FUEL/s, fixed hood, no turret, no climb."),
+    ("trench-climber-l3", "../concepts/trench-climber-l3.json", "../behaviors/cycler-auto-l1-teleop-l3.json",
+     "Low 0.50 m TRENCH-capable 35-FUEL scorer (0.60 m narrow frame) with R107 3-stage telescoping climber (AUTO L1 + TELEOP L3)."),
+    ("bump-hopper-l2", "../concepts/bump-hopper-l2.json", "../behaviors/cycler-l2-climb.json",
+     "Tall 0.70 m BUMP-only 70-FUEL hopper, 0.12 s/FUEL adjustable hood, R107 2-stage TELEOP L2 climb (20 pts)."),
+    ("trench-turret", "../concepts/trench-turret.json", "../behaviors/cycler-full.json",
+     "Low 0.50 m TRENCH-capable 35-FUEL full turret (+/-180 deg) firing while moving (<= 3.0 m/s), no climb."),
+    ("outpost-banker", "../concepts/outpost-banker.json", "../behaviors/cycler-full.json",
+     "Fast 4.9 m/s TRENCH-capable 45-FUEL cycler with trimmed turret (0.10 s/FUEL) and front CORRAL banking port."),
 ]
 REFERENCE = ("median-reference", "../seeded-cast/bots/median-cycler.json",
-             "../seeded-cast/behaviors/independent-cycler.json",
-             "Reference: seeded median cycler (17 FUEL, turret) with the seeded independent-cycler behavior.")
+             "../behaviors/cycler-full-climb.json",
+             "Reference: seeded median cycler (17 FUEL, turret, L1 climb) with cycler-full-climb behavior (alliance-zone priority 2.5).")
 STRONG = {"id": "strong-opponents", "scenario": "../field/scenario.json", "slot": "B1",
           "ecosystem": pin("../contexts/strong-red.json"),
           "basis": "Same field and partners; RED is three seeded strong cyclers with elite drivers."}
@@ -74,59 +78,59 @@ def _roles(extra=()):
 
 
 def ranking():
-    extra = [("bump-hopper-climb", "../concepts/bump-hopper.json", "../behaviors/cycler-full-climb.json",
-              "The bump-hopper attempting its LEVEL 1 climb from 14 s out: measures what the climb is worth."),
-             ("trench-drum-v1", "../concepts/trench-drum-v1.json", "../behaviors/cycler-full.json",
-              "The first drum (25 FUEL), kept to show what v2's larger hopper bought.")]
-    study("ranking", "Rank the three candidates against the reference in two matched contexts over six seeds. "
-          "Every robot fills to capacity before scoring. The climbing hopper and drum v1 are iteration evidence.",
-          _roles(extra), [REGIONAL, STRONG], [1, 2, 3, 4, 5, 6], referenceCandidate="median-reference",
-          soloFoundation=["../results/solo-scoring.json"], requireSoloFoundation=True)
+    study("ranking", "Rank the five discovered 2026 candidates against the median reference in two matched contexts over six seeds. "
+          "Every robot runs its verified solo-scoring configuration.",
+          _roles(), [REGIONAL, STRONG], [1, 2, 3, 4, 5, 6], referenceCandidate="median-reference",
+          soloFoundation=["../results/solo-scoring.json"], requireSoloFoundation=True, strictQc=True)
 
 
 def break_even():
     acc = "/outputs/0/successFraction/value"
     cap = "/storage/capacity/fuel/value"
+    rate = "/outputs/0/secondsPerPiece/value"
     study("break-even", "Break-even points: each sweep moves one premise of one candidate, others at base. "
-          "Every robot fills to capacity before scoring, so a capacity sweep changes how much it carries. "
           "Regional context, seeds 1-2.", _roles(), [REGIONAL], [1, 2], referenceCandidate="median-reference",
+          strictQc=True,
           conceptSweeps={"defaults": False, "axes": {
+              "trench-drum": [{"pointer": rate, "values": [0.08, 0.16, 0.25]},
+                              {"pointer": cap, "values": [35, 50, 65]}],
+              "trench-climber-l3": [{"pointer": acc, "values": [0.75, 0.85, 0.9]},
+                                    {"pointer": cap, "values": [25, 35, 50]}],
+              "bump-hopper-l2": [{"pointer": cap, "values": [40, 55, 70]},
+                                 {"pointer": acc, "values": [0.75, 0.85, 0.9]}],
               "trench-turret": [{"pointer": acc, "values": [0.7, 0.8, 0.88]},
                                 {"pointer": cap, "values": [25, 35, 50]}],
-              "bump-hopper": [{"pointer": cap, "values": [40, 55, 70]},
-                              {"pointer": acc, "values": [0.75, 0.9]}],
-              "trench-drum": [{"pointer": "/outputs/0/secondsPerPiece/value", "values": [0.08, 0.15, 0.25]},
-                              {"pointer": cap, "values": [35, 50, 65]}]}})
+              "outpost-banker": [{"pointer": rate, "values": [0.1, 0.16, 0.24]},
+                                 {"pointer": cap, "values": [30, 45, 60]}]}})
 
 
 def bump_speed():
     study("bump-speed", "BUMP crossing premise: speed factor on every BUMP edge, base candidates only.",
-          _roles(), [REGIONAL], [1, 2], referenceCandidate="median-reference",
+          _roles(), [REGIONAL], [1, 2], referenceCandidate="median-reference", strictQc=True,
           scenarioSweeps=[{"id": "bump-speed", "kind": "corridorSpeedFactor", "target": "bump", "base": 0.6,
-                           "values": [0.3, 0.6, 1.0],
-                           "basis": "0.6 is the scenario premise, 0.3 a slow loaded crossing, 1.0 no penalty."}])
+                           "values": [0.4, 0.6, 1.0],
+                           "basis": "0.6 is the scenario premise, 0.4 a slow loaded crossing, 1.0 no penalty."}])
 
 
 def partners():
     sets = []
     # "mid" (two median cyclers, veteran) is the base regional context itself, so it is not repeated.
     for pid, label in (("weak", "two kit workhorses, rookie drivers"),
-                       ("mixed", "one strong elite + one kit rookie"), ("strong", "two strong cyclers, elite"),
-                       ("ferry", "a median ferry feeder + a median cycler")):
+                       ("strong", "two strong cyclers, elite")):
         sets.append({"id": pid, "basis": f"BLUE B2-B3: {label} (seeded partners/{pid}.json); RED unchanged.",
                      "ecosystem": pin(f"../seeded-cast/partners/{pid}.json")})
-    study("partners", "Partner versatility: each candidate and the reference with four seeded partner pairs plus the base (median) pair, "
-          "seeds 1-2.", _roles(), [REGIONAL], [1, 2], referenceCandidate="median-reference", partnerSets=sets)
+    sets.append({"id": "mixed", "basis": "BLUE B2-B3: one strong elite + one kit rookie (project kit-cycler.json with endgame defense fallback); RED unchanged.",
+                 "ecosystem": pin("../contexts/partner-mixed.json")})
+    sets.append({"id": "ferry", "basis": "BLUE B2-B3: one dedicated ferry feeder (project ferry-feeder.json) + one median cycler; RED unchanged.",
+                 "ecosystem": pin("../contexts/partner-ferry.json")})
+    study("partners", "Partner versatility: each candidate and the reference with four partner pairs plus the base (median) pair, "
+          "seeds 1-2.", _roles(), [REGIONAL], [1, 2], referenceCandidate="median-reference", partnerSets=sets, strictQc=True)
 
 
 def solo_scoring():
-    extra = [("bump-hopper-climb", "../concepts/bump-hopper.json", "../behaviors/cycler-full-climb.json",
-              "The bump-hopper attempting its LEVEL 1 climb from 14 s out: measures solo climb vs cycle trade-off."),
-             ("trench-drum-v1", "../concepts/trench-drum-v1.json", "../behaviors/cycler-full.json",
-              "The first drum (25 FUEL), kept as a solo comparison against v2's 50-FUEL hopper.")]
     study("solo-scoring", "3D MuJoCo solo-robot scoring capability study (B1 only, no partners or opponents, seeds 1-3). "
           "Isolates transit, acquisition, closed-window fallback, ballistic aiming, delivery, and climb.",
-          _roles(extra), [SOLO], [1, 2, 3], referenceCandidate="median-reference", mode="physics3d", solo=True)
+          _roles(), [SOLO], [1, 2, 3], referenceCandidate="median-reference", mode="physics3d", solo=True, strictQc=True)
 
 
 def tower_climb_levels():
@@ -156,8 +160,8 @@ def human_routes():
     route_roles = [
         role("outpost-banker-corral", "../concepts/outpost-banker.json", "../behaviors/banker-corral.json",
              "Fast TRENCH collector/banker pushing FUEL into thing.corral during closed HUB windows (route.robot-to-corral) and scoring when open."),
-        role("trench-drum-cycler", "../concepts/trench-drum.json", "../behaviors/cycler-full.json",
-             "Fast 50-FUEL TRENCH cycler receiving human-fed FUEL across CHUTE and over-wall routes."),
+        role("trench-drum-cycler", "../concepts/trench-drum.json", "../behaviors/cycler-human-route.json",
+             "Fast 50-FUEL TRENCH cycler receiving human-fed FUEL across CHUTE and over-wall routes (8-FUEL human-route batch)."),
     ]
     ctxs = [
         {"id": "chute-feed", "scenario": "../field/scenario-route-chute-feed.json", "slot": "B1",
@@ -179,8 +183,8 @@ def scoring_windows_rp():
     win_roles = [
         role("trench-turret", "../concepts/trench-turret.json", "../behaviors/cycler-full.json",
              "Low turret scorer (35 FUEL, fires while moving) cycling across all active HUB shift windows."),
-        role("outpost-banker", "../concepts/outpost-banker.json", "../behaviors/cycler-full.json",
-             "Fast TRENCH-capable 45-FUEL cycler with trimmed turret cycling across active HUB shift windows."),
+        role("outpost-banker", "../concepts/outpost-banker.json", "../behaviors/banker-corral.json",
+             "Fast TRENCH-capable 45-FUEL cycler/banker with trimmed turret banking in CORRAL when HUB closed and scoring when active."),
     ]
     ctxs = [
         {"id": "auto-leader", "scenario": "../field/scenario-auto-leader.json", "slot": "B1",

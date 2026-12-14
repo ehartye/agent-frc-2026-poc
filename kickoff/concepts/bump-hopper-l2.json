@@ -187,11 +187,11 @@
           "basis": "Seeded aiming tolerance"
         },
         "turret": {
-          "min": -5.0,
-          "max": 5.0,
+          "min": -25.0,
+          "max": 25.0,
           "unit": "deg",
           "label": "assumed",
-          "basis": "No turret: the drivetrain aims; small tolerance band only"
+          "basis": "Limited +/-25 deg aim trim on the hood so 70-FUEL stationary bursts finish cleanly"
         },
         "turretSlew": {
           "value": 360.0,

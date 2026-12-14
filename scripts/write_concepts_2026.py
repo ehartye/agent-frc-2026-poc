@@ -1,4 +1,4 @@
-"""Write the 2026 candidate concept bots (and drum v1) and the fill-to-capacity cycler behaviors.
+"""Write the 2026 candidate concept bots and match behaviors.
 
 Each concept starts from the seeded median cycler (kickoff/seeded-cast/bots/median-cycler.json) and
 changes only the premises named below; every changed value is labelled "assumed" with its basis.
@@ -66,7 +66,7 @@ def bump_hopper():
     o["successFraction"] = q(0.9, "1", "Assumed stationary accuracy from a stop; a premise to measure")
     o["ranged"]["releaseHeight"] = q(0.68, "m", "Shooter exit at the top of the 0.70 m hopper")
     o["ranged"]["elevation"] = rng(50.0, 75.0, "deg", "Adjustable hood")
-    o["ranged"]["turret"] = rng(-5.0, 5.0, "deg", "No turret: the drivetrain aims; small tolerance band only")
+    o["ranged"]["turret"] = rng(-25.0, 25.0, "deg", "Limited +/-25 deg aim trim on the hood so 70-FUEL stationary bursts finish cleanly")
     o["ranged"].pop("firesWhileMoving", None)
     b["endgame"] = {"climbTime": q(3.0, "s", "Assumed LEVEL 1 hook-and-lift time"),
                     "reachHeight": q(0.74, "m", "Hook up to 0.74 m above carpet, above the 0.6858 m LOW RUNG with R107 headroom")}
@@ -101,9 +101,8 @@ def trench_drum_v1():
 def trench_drum():
     b = base()
     b.update(id="trench-drum", name="Trench Drum",
-             basis="Low, light robot with a fixed-hood drum shooter that empties in a few seconds whenever its HUB is "
-                   "active. TRENCH and BUMP access, no turret, no climb. v2: 50 FUEL in a full-length low hopper; v1 "
-                   "(25 FUEL) sat full for 42 s a match and ranked last of the three.")
+             basis="Low, light robot with a fixed-hood drum shooter and 50-FUEL full-length low hopper that empties in "
+                   "~4 s whenever its HUB is active. TRENCH and BUMP access, no turret, no climb.")
     b["body"]["stowedHeight"] = q(0.50, "m", "Under the 0.5652 m TRENCH arm with margin")
     b["body"]["maxHeight"] = q(0.50, "m", "Nothing extends upward")
     b["mass"] = rng(42.0, 47.0, "kg", "No turret, no climber, larger hopper; 81-90 % of the 52.16 kg limit")
@@ -233,12 +232,16 @@ def behavior(climb):
     beh = json.loads((SEED / "behaviors" / "independent-cycler.json").read_text(encoding="utf-8"))
     beh["label"] = "Cycler, fill to capacity" + (" + LEVEL 1 climb" if climb else "")
     seeded_climb = [m for m in beh["behaviors"] if m["module"] == "endgame_climb"]
-    beh["behaviors"] = [m for m in beh["behaviors"] if m["module"] != "endgame_climb"]  # 0.175.0 seeds a climb
+    beh["behaviors"] = [m for m in beh["behaviors"] if m["module"] != "endgame_climb"]
     for m in beh["behaviors"]:
         if m["module"] == "score_target":
             m["params"]["min_batch"] = 200
         if m["module"] == "collect_stock":
             m["params"]["fill_target"] = 200
+    areas = beh.get("stock_selector", {}).get("areas", {})
+    for key in ("zone.alliance-zone blue 1", "zone.alliance-zone red 1"):
+        if key in areas:
+            areas[key]["priority"] = 2.5
     if climb:
         beh["behaviors"].insert(0, seeded_climb[0] if seeded_climb else {"module": "endgame_climb", "priority": 4.0,
                                     "params": {"start_remaining_s": 14.0, "expected_points": 10.0, "cycle_points": 8.0}})
@@ -293,9 +296,13 @@ def behavior_l3_climb():
     return beh
 
 
-def behavior_auto_l1_teleop_l3(teleop_start_s=15.0):
+def behavior_auto_l1_teleop_l3(teleop_start_s=15.0, include_defend=True, commitment_s=None):
     beh = behavior(False)
     beh["label"] = "Cycler + AUTO LEVEL 1 climb (unlatch at TELEOP) + TELEOP LEVEL 3 staged climb"
+    if not include_defend:
+        beh["behaviors"] = [m for m in beh["behaviors"] if m["module"] != "defend_zone"]
+    if commitment_s is not None:
+        beh.setdefault("arbiter", {})["commitment_s"] = commitment_s
     beh["behaviors"].insert(0, {
         "module": "endgame_climb",
         "priority": 4.0,
@@ -344,6 +351,71 @@ def behavior_banker_corral():
             "min_batch": 6,
         },
     })
+    areas = beh.get("stock_selector", {}).get("areas", {})
+    for key in ("zone.alliance-zone blue 1", "zone.alliance-zone red 1",
+                "zone.outpost-area blue 1", "zone.outpost-area red 1",
+                "zone.corral blue 1", "zone.corral red 1",
+                "zone.chute blue 1", "zone.chute red 1"):
+        if key in areas:
+            areas[key]["priority"] = 2.6
+    return beh
+
+
+def behavior_human_route():
+    """Alliance/human-route cycler: prioritize DEPOT, OUTPOST, and CHUTE feeds with batch=8 and closed-window patrol."""
+    beh = behavior(False)
+    beh["label"] = "Cycler, human-route alliance-zone priority + 8-FUEL batch"
+    beh["behaviors"] = [m for m in beh["behaviors"] if m["module"] not in ("ferry_stock", "defend_zone")]
+    for m in beh["behaviors"]:
+        if m["module"] == "score_target":
+            m["params"]["min_batch"] = 8
+        elif m["module"] == "collect_stock":
+            m["params"]["fill_target"] = 50
+    areas = beh.get("stock_selector", {}).get("areas", {})
+    for key in ("zone.alliance-zone blue 1", "zone.alliance-zone red 1",
+                "zone.outpost-area blue 1", "zone.outpost-area red 1",
+                "zone.corral blue 1", "zone.corral red 1",
+                "zone.chute blue 1", "zone.chute red 1"):
+        if key in areas:
+            areas[key]["priority"] = 2.8
+    if "zone.neutral-zone none 1" in areas:
+        areas["zone.neutral-zone none 1"]["priority"] = 2.0
+        areas["zone.neutral-zone none 1"]["max_route_m"] = 28.0
+    return beh
+
+
+def behavior_ferry_feeder():
+    """Dedicated ferry feeder: collects neutral/field stock and ferries batches back to alliance zone without starving score_target."""
+    beh = json.loads((SEED / "behaviors" / "ferry-feeder.json").read_text(encoding="utf-8"))
+    beh["label"] = "Dedicated Ferry Feeder (project)"
+    beh["behaviors"] = [
+        {
+            "module": "ferry_stock",
+            "priority": 3.0,
+            "params": {
+                "min_batch": 8,
+                "only_when_window_closed": False,
+            },
+        },
+        {
+            "module": "collect_stock",
+            "priority": 2.0,
+            "params": {
+                "fill_target": 17,
+            },
+        },
+    ]
+    return beh
+
+
+def behavior_kit_cycler():
+    """Kit cycler with low-priority endgame defense fallback when final-seconds stock fails score_clock."""
+    beh = json.loads((SEED / "behaviors" / "kit-cycler.json").read_text(encoding="utf-8"))
+    beh["label"] = "Kit Cycler (No Climber, endgame defense fallback)"
+    for m in beh.get("behaviors", []):
+        if m["module"] == "defend_zone":
+            m["priority"] = 0.8
+            m["when"] = {"phases": ["DRIVER_OPERATED"]}
     return beh
 
 
@@ -353,7 +425,7 @@ def write(path, doc):
 
 
 if __name__ == "__main__":
-    for make in (trench_turret, bump_hopper, trench_drum, trench_drum_v1, bump_hopper_l2, trench_climber_l3, outpost_banker):
+    for make in (trench_turret, bump_hopper, trench_drum, bump_hopper_l2, trench_climber_l3, outpost_banker):
         bot, cap = make()
         write(CONCEPTS / f"{bot['id']}.json", bot)
         print("wrote", bot["id"], cap)
@@ -363,8 +435,11 @@ if __name__ == "__main__":
     write(BEHAVIORS / "cycler-l2-climb.json", behavior_l2_climb())
     write(BEHAVIORS / "cycler-l3-climb.json", behavior_l3_climb())
     write(BEHAVIORS / "cycler-auto-l1-teleop-l3.json", behavior_auto_l1_teleop_l3(15.0))
-    write(BEHAVIORS / "partner-auto-l1-early-l3.json", behavior_auto_l1_teleop_l3(30.0))
+    write(BEHAVIORS / "partner-auto-l1-early-l3.json", behavior_auto_l1_teleop_l3(30.0, include_defend=False, commitment_s=0.75))
     write(BEHAVIORS / "banker-corral.json", behavior_banker_corral())
+    write(BEHAVIORS / "cycler-human-route.json", behavior_human_route())
+    write(BEHAVIORS / "ferry-feeder.json", behavior_ferry_feeder())
+    write(BEHAVIORS / "kit-cycler.json", behavior_kit_cycler())
     plain = json.loads((SEED / "behaviors" / "independent-cycler.json").read_text(encoding="utf-8"))
     plain["label"] = "Independent Cycler without its seeded climb"
     plain["behaviors"] = [m for m in plain["behaviors"] if m["module"] != "endgame_climb"]

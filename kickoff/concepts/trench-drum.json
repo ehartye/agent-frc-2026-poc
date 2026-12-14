@@ -2,7 +2,7 @@
   "schema": "frc-design-kernel/concept@1",
   "id": "trench-drum",
   "name": "Trench Drum",
-  "basis": "Low, light robot with a fixed-hood drum shooter that empties in a few seconds whenever its HUB is active. TRENCH and BUMP access, no turret, no climb. v2: 50 FUEL in a full-length low hopper; v1 (25 FUEL) sat full for 42 s a match and ranked last of the three.",
+  "basis": "Low, light robot with a fixed-hood drum shooter and 50-FUEL full-length low hopper that empties in ~4 s whenever its HUB is active. TRENCH and BUMP access, no turret, no climb.",
   "body": {
     "frameLength": {
       "value": 0.671,

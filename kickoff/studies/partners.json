@@ -5,58 +5,82 @@
   "kernelRevision": "eed23396f1d93265c2d84e1319250f79601b695d",
   "seconds": 166,
   "id": "partners",
-  "basis": "Partner versatility: each candidate and the reference with four seeded partner pairs plus the base (median) pair, seeds 1-2.",
+  "basis": "Partner versatility: each candidate and the reference with four partner pairs plus the base (median) pair, seeds 1-2.",
   "seeds": [
     1,
     2
   ],
   "roles": [
     {
+      "id": "trench-drum",
+      "basis": "Low 0.50 m TRENCH-capable drum scorer, 50 FUEL at ~12.5 FUEL/s, fixed hood, no turret, no climb.",
+      "concept": {
+        "file": "../concepts/trench-drum.json",
+        "sha256": "badb8f7eedf0f3319d05b9157272bb09f6cb1700cdd7ddf10da576f90af3797c"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-full.json",
+        "sha256": "342f794518fdade30fffcacd59d0cf7c9c1ac42f355a75e5ede53cb585ec1a0d"
+      }
+    },
+    {
+      "id": "trench-climber-l3",
+      "basis": "Low 0.50 m TRENCH-capable 35-FUEL scorer (0.60 m narrow frame) with R107 3-stage telescoping climber (AUTO L1 + TELEOP L3).",
+      "concept": {
+        "file": "../concepts/trench-climber-l3.json",
+        "sha256": "8019e2a495ba2cdc782359702d58bef8b6601b340788bc365d4512ef7f5f2737"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-auto-l1-teleop-l3.json",
+        "sha256": "a0e3b947f000bb779b39f832bc65118f408e437d7df96ef6675009e6394da430"
+      }
+    },
+    {
+      "id": "bump-hopper-l2",
+      "basis": "Tall 0.70 m BUMP-only 70-FUEL hopper, 0.12 s/FUEL adjustable hood, R107 2-stage TELEOP L2 climb (20 pts).",
+      "concept": {
+        "file": "../concepts/bump-hopper-l2.json",
+        "sha256": "6911f0b4a5a93135d290fcc9f5f3c96a9d015623798cf248707eb9d4aa5702dd"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-l2-climb.json",
+        "sha256": "b1d1b735d3f8cf66a218fa4fbce15a5b2ba8d399e6dcfcf9942e6674dce4cbc5"
+      }
+    },
+    {
       "id": "trench-turret",
-      "basis": "Low turret, 35 FUEL, TRENCH and BUMP, fires while moving, no climb.",
+      "basis": "Low 0.50 m TRENCH-capable 35-FUEL full turret (+/-180 deg) firing while moving (<= 3.0 m/s), no climb.",
       "concept": {
         "file": "../concepts/trench-turret.json",
         "sha256": "3c635722fcbd38e63de14ec2d8173b26f4bdac6ce1d043f78f422353869632f2"
       },
       "behavior": {
         "file": "../behaviors/cycler-full.json",
-        "sha256": "921e5be2f5f8ba5a695d22e8861754e3d792e07f3788bd78cfe6434bb45ffe72"
+        "sha256": "342f794518fdade30fffcacd59d0cf7c9c1ac42f355a75e5ede53cb585ec1a0d"
       }
     },
     {
-      "id": "bump-hopper",
-      "basis": "Tall 70-FUEL hopper, BUMPS only, adjustable hood; carries a LEVEL 1 climber but does not climb by default.",
+      "id": "outpost-banker",
+      "basis": "Fast 4.9 m/s TRENCH-capable 45-FUEL cycler with trimmed turret (0.10 s/FUEL) and front CORRAL banking port.",
       "concept": {
-        "file": "../concepts/bump-hopper.json",
-        "sha256": "35709085ca8e7439d23921201eca0c35c7e3bb11320d3af5e0e955e13b673f68"
+        "file": "../concepts/outpost-banker.json",
+        "sha256": "5c258c9fe46349f5efcf99fe9645d7ec4a279c35b5aa6f36801cc1776fcfe95b"
       },
       "behavior": {
         "file": "../behaviors/cycler-full.json",
-        "sha256": "921e5be2f5f8ba5a695d22e8861754e3d792e07f3788bd78cfe6434bb45ffe72"
-      }
-    },
-    {
-      "id": "trench-drum",
-      "basis": "Low drum v2, 50 FUEL at about 12 FUEL/s, fixed hood, no turret, no climb.",
-      "concept": {
-        "file": "../concepts/trench-drum.json",
-        "sha256": "9e29f5d8e0c11db1835a2a7e964f713f04f3167fb3e5875aa3516923fd800253"
-      },
-      "behavior": {
-        "file": "../behaviors/cycler-full.json",
-        "sha256": "921e5be2f5f8ba5a695d22e8861754e3d792e07f3788bd78cfe6434bb45ffe72"
+        "sha256": "342f794518fdade30fffcacd59d0cf7c9c1ac42f355a75e5ede53cb585ec1a0d"
       }
     },
     {
       "id": "median-reference",
-      "basis": "Reference: seeded median cycler (17 FUEL, turret) with the seeded independent-cycler behavior.",
+      "basis": "Reference: seeded median cycler (17 FUEL, turret, L1 climb) with cycler-full-climb behavior (alliance-zone priority 2.5).",
       "concept": {
         "file": "../seeded-cast/bots/median-cycler.json",
         "sha256": "b8e3f4c482d98868f430218b91452780bf3f2364498ec27dab89172815c3e3ee"
       },
       "behavior": {
-        "file": "../seeded-cast/behaviors/independent-cycler.json",
-        "sha256": "5785298894baee2fb5dffced91a6ec94c26e3438e8c7301148fed13818de8267"
+        "file": "../behaviors/cycler-full-climb.json",
+        "sha256": "d4939feebd29245446c9e67e0de4d28b5f1f28ba863d3080d41d5eb805c2cb6a"
       }
     }
   ],
@@ -83,14 +107,6 @@
       }
     },
     {
-      "id": "mixed",
-      "basis": "BLUE B2-B3: one strong elite + one kit rookie (seeded partners/mixed.json); RED unchanged.",
-      "ecosystem": {
-        "file": "../seeded-cast/partners/mixed.json",
-        "sha256": "efa0b82c4e9074a80da462f846571a12eca9cd1b2dbb3e18ab02a30ca47acfa7"
-      }
-    },
-    {
       "id": "strong",
       "basis": "BLUE B2-B3: two strong cyclers, elite (seeded partners/strong.json); RED unchanged.",
       "ecosystem": {
@@ -99,12 +115,21 @@
       }
     },
     {
-      "id": "ferry",
-      "basis": "BLUE B2-B3: a median ferry feeder + a median cycler (seeded partners/ferry.json); RED unchanged.",
+      "id": "mixed",
+      "basis": "BLUE B2-B3: one strong elite + one kit rookie (project kit-cycler.json with endgame defense fallback); RED unchanged.",
       "ecosystem": {
-        "file": "../seeded-cast/partners/ferry.json",
-        "sha256": "875c868ab726645d75f3a58d18b1d98b5b2781020841b42e5d8ded85b8bc973d"
+        "file": "../contexts/partner-mixed.json",
+        "sha256": "0e2aef6d98ab378a8ccbf6ffc95c92db442dcdf421759ac4d7ebf181b2a3ae74"
+      }
+    },
+    {
+      "id": "ferry",
+      "basis": "BLUE B2-B3: one dedicated ferry feeder (project ferry-feeder.json) + one median cycler; RED unchanged.",
+      "ecosystem": {
+        "file": "../contexts/partner-ferry.json",
+        "sha256": "a8f3d140791a63c7f3d4d9a9e8408ff294fb8c3addd202e2459228430dccd01e"
       }
     }
-  ]
+  ],
+  "strictQc": true
 }

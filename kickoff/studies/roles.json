@@ -43,8 +43,8 @@
         "sha256": "b8e3f4c482d98868f430218b91452780bf3f2364498ec27dab89172815c3e3ee"
       },
       "behavior": {
-        "file": "../seeded-cast/behaviors/ferry-feeder.json",
-        "sha256": "7781e3af351dd04426bb7127ae5b90b2a77aefc175b7d6f5e5d6b8e0647b99b8"
+        "file": "../behaviors/ferry-feeder.json",
+        "sha256": "b8a645aef4b5d99fe1033df7b690d060b19dff405dc986499ce761478a0abd54"
       }
     },
     {
@@ -96,5 +96,6 @@
     "defaults": false,
     "axes": {}
   },
-  "referenceCandidate": "independent-cycler"
+  "referenceCandidate": "independent-cycler",
+  "strictQc": true
 }

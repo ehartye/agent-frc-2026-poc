@@ -285,6 +285,66 @@
       "x_m": -7.296,
       "y_m": -3.151,
       "region": "supply"
+    },
+    {
+      "id": "nz_blue_0",
+      "x_m": 1.35,
+      "y_m": -3.415,
+      "region": "east"
+    },
+    {
+      "id": "nz_blue_1",
+      "x_m": 1.35,
+      "y_m": -1.707,
+      "region": "east"
+    },
+    {
+      "id": "nz_blue_2",
+      "x_m": 1.35,
+      "y_m": 0.0,
+      "region": "east"
+    },
+    {
+      "id": "nz_blue_3",
+      "x_m": 1.35,
+      "y_m": 1.707,
+      "region": "east"
+    },
+    {
+      "id": "nz_blue_4",
+      "x_m": 1.35,
+      "y_m": 3.415,
+      "region": "east"
+    },
+    {
+      "id": "nz_red_0",
+      "x_m": -1.35,
+      "y_m": -3.415,
+      "region": "west"
+    },
+    {
+      "id": "nz_red_1",
+      "x_m": -1.35,
+      "y_m": -1.707,
+      "region": "west"
+    },
+    {
+      "id": "nz_red_2",
+      "x_m": -1.35,
+      "y_m": 0.0,
+      "region": "west"
+    },
+    {
+      "id": "nz_red_3",
+      "x_m": -1.35,
+      "y_m": 1.707,
+      "region": "west"
+    },
+    {
+      "id": "nz_red_4",
+      "x_m": -1.35,
+      "y_m": 3.415,
+      "region": "west"
     }
   ],
   "edges": [
@@ -759,6 +819,110 @@
     {
       "from": "supply_2",
       "to": "g_1_0"
+    },
+    {
+      "from": "nz_blue_0",
+      "to": "nz_blue_1"
+    },
+    {
+      "from": "nz_blue_1",
+      "to": "nz_blue_2"
+    },
+    {
+      "from": "nz_blue_2",
+      "to": "nz_blue_3"
+    },
+    {
+      "from": "nz_blue_3",
+      "to": "nz_blue_4"
+    },
+    {
+      "from": "nz_blue_0",
+      "to": "g_3_0"
+    },
+    {
+      "from": "nz_blue_0",
+      "to": "pass_1_a"
+    },
+    {
+      "from": "nz_blue_1",
+      "to": "g_3_1"
+    },
+    {
+      "from": "nz_blue_2",
+      "to": "g_3_2"
+    },
+    {
+      "from": "nz_blue_2",
+      "to": "g_4_2"
+    },
+    {
+      "from": "nz_blue_3",
+      "to": "g_3_3"
+    },
+    {
+      "from": "nz_blue_4",
+      "to": "g_3_4"
+    },
+    {
+      "from": "nz_blue_4",
+      "to": "pass_0_a"
+    },
+    {
+      "from": "nz_red_0",
+      "to": "nz_red_1"
+    },
+    {
+      "from": "nz_red_1",
+      "to": "nz_red_2"
+    },
+    {
+      "from": "nz_red_2",
+      "to": "nz_red_3"
+    },
+    {
+      "from": "nz_red_3",
+      "to": "nz_red_4"
+    },
+    {
+      "from": "nz_red_0",
+      "to": "g_3_0"
+    },
+    {
+      "from": "nz_red_0",
+      "to": "pass_3_b"
+    },
+    {
+      "from": "nz_red_1",
+      "to": "g_3_1"
+    },
+    {
+      "from": "nz_red_2",
+      "to": "g_3_2"
+    },
+    {
+      "from": "nz_red_2",
+      "to": "g_2_2"
+    },
+    {
+      "from": "nz_red_3",
+      "to": "g_3_3"
+    },
+    {
+      "from": "nz_red_4",
+      "to": "g_3_4"
+    },
+    {
+      "from": "nz_red_4",
+      "to": "pass_2_b"
+    },
+    {
+      "from": "supply_1",
+      "to": "g_5_3"
+    },
+    {
+      "from": "supply_2",
+      "to": "g_1_1"
     }
   ],
   "ceiling_zones": [
