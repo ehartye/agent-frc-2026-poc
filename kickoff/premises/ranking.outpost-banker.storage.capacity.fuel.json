@@ -1,0 +1,29 @@
+{
+  "id": "ranking.outpost-banker.storage.capacity.fuel",
+  "scenario": "outpost-banker as the focal blue robot in concept study ranking, contexts regional, strong-opponents.",
+  "scenarioId": "ranking",
+  "phase": "conceptual-design",
+  "source": {
+    "file": "kickoff/concept-selection.json"
+  },
+  "category": "storage",
+  "basis": "Conceptual storage capacity 24 pieces of fuel, labelled assumed: Full-length low hopper below 0.50 m stowed height (<= 27 FUEL envelope bound).",
+  "unit": "pieces",
+  "interfaces": [
+    "fuel_payload"
+  ],
+  "criterion": {
+    "range": [
+      24,
+      200
+    ]
+  },
+  "observes": "storage.capacity.fuel",
+  "pointer": "/storage/capacity/fuel/value",
+  "betterDirection": "higher",
+  "base": 24,
+  "authored": {
+    "value": 24,
+    "unit": "pieces"
+  }
+}

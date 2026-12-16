@@ -2,13 +2,14 @@
 
 A design-first FRC project for the `2026` game **REBUILT**.
 
-**Where it stands:** **preliminary design `Outpost Banker 1.0` effective — ready for detailed design in Fusion.** Five robot concepts (`outpost-banker`, `trench-drum`, `trench-climber-l3`, `bump-hopper-l2`, `trench-turret`) plus `median-reference` were checked, solo-verified in 3D MuJoCo, and ranked; the team selected `#1 outpost-banker` ([`kickoff/concept-selection.json`](kickoff/concept-selection.json)), promoted it to whole-robot blockout `Outpost Banker 1.0` (`48` solids, `45.115 kg`, `486.6 mm` max height, `249.5 mm` max reach), verified `floor_acquire` (planar) and `corral_bank` (planar + 3D MuJoCo) `17/17` bracket checks, passed the stage gate (`3/3` readiness criteria met), and marked release `1.0` **effective**.
+**Where it stands:** **preliminary design `Outpost Banker 1.1` effective — ready for detailed design in Fusion.** Six robot concepts (`outpost-banker`, `trench-drum`, `trench-climber-l3`, `bump-hopper-l2`, `trench-turret`, `bump-hopper`) were right-sized to physically feasible FUEL capacities inside their envelopes (`6/6` `concept:check` pass), solo-verified in 3D MuJoCo (`18/18` Strict QC pass), and ranked; the team selected `outpost-banker` ([`kickoff/concept-selection.json`](kickoff/concept-selection.json)), preserved `Outpost Banker 1.0` ([`cad/preliminary-design/releases/1.0/design.json`](cad/preliminary-design/releases/1.0/design.json)) as the controlled failing regression baseline (`115.0 mm` bridge throat `< 150.114 mm` FUEL, `45`-FUEL capacity vs `22` conservative / `30` theoretical max, `0.215 kg` single-piece payload, dropped `storage.capacity.fuel` premise), and promoted `Outpost Banker 1.1` (`48` solids, `44.76 kg` loaded [`39.60 kg` dry + `5.16 kg` for `24` FUEL], `494.99 mm` max height, `249.52 mm` max reach, `156.0 mm` turret-bridge throat, `+1.744 mm` swept passage clearance, hydrated official `2026` field GLB in the preliminary viewer), verified `floor_acquire` (planar) and `corral_bank` (planar + 3D MuJoCo) `17/17` bracket checks, passed the stage gate, and marked release `1.1` **effective**.
 
 - [Strategy brief (provisional role)](kickoff/strategy.md)
 - [Conceptual design: candidate pool, ConOps, 3D studies, ranking & selection](kickoff/conceptual-design.md)
 - [Solo 3D expected-vs-actual audit (18/18 PASS)](kickoff/solo-evaluation.md)
-- [Preliminary design interactive review (`Outpost Banker 1.0`, effective)](docs/preliminary-design/index.html)
-- [Detailed design handoff (`Outpost Banker 1.0`)](cad/preliminary-design/releases/1.0/HANDOFF.md)
+- [Preliminary design interactive review (`Outpost Banker 1.1`, effective)](docs/preliminary-design/index.html)
+- [Detailed design handoff (`Outpost Banker 1.1`)](cad/preliminary-design/releases/1.1/HANDOFF.md)
+- [Controlled failing regression (`Outpost Banker 1.0`)](cad/preliminary-design/releases/1.0/design.json)
 - [Workflow index](docs/workflow.md)
 
 ## How the evidence was produced

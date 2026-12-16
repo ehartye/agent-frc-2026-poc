@@ -1,0 +1,2182 @@
+{
+  "schema": "frc-design-kernel/manifest@1",
+  "design": {
+    "name": "Outpost Banker 1.1",
+    "source": "design.json",
+    "sourceSha256": "44495f1588233a393f7dd7cb17e8d677dc6c4d31a8b46db24c28da07193912e1",
+    "frame": "Origin on floor (Z = 0) at robot center; +X forward, +Y left, +Z up, millimetres."
+  },
+  "units": {
+    "length": "mm",
+    "mass": "kg"
+  },
+  "generator": {
+    "library": "frc-design-kernel",
+    "version": "0.1.0",
+    "commit": null
+  },
+  "pose": null,
+  "files": {
+    "design": "design.step",
+    "fixtures": "fixtures.step"
+  },
+  "robotBoundsMm": [
+    -415.5,
+    -415.5,
+    0.0,
+    487.3,
+    415.5,
+    484.0
+  ],
+  "mass": {
+    "totalKg": 44.76,
+    "rangeKg": [
+      42.322,
+      47.198
+    ],
+    "groups": {
+      "structure": {
+        "massKg": 12.2,
+        "rangeKg": [
+          11.55,
+          12.85
+        ],
+        "from": "group massKg",
+        "extra": [
+          "wiring_fasteners"
+        ]
+      },
+      "bumper": {
+        "massKg": 2.8,
+        "rangeKg": [
+          2.65,
+          2.95
+        ],
+        "from": "group massKg",
+        "extra": []
+      },
+      "drive": {
+        "massKg": 9.5,
+        "rangeKg": [
+          9.0,
+          10.0
+        ],
+        "from": "group massKg",
+        "extra": []
+      },
+      "battery": {
+        "massKg": 5.8,
+        "rangeKg": [
+          5.6,
+          6.0
+        ],
+        "from": "group massKg",
+        "extra": []
+      },
+      "intake": {
+        "massKg": 3.0,
+        "rangeKg": [
+          2.8,
+          3.2
+        ],
+        "from": "group massKg",
+        "extra": []
+      },
+      "corral_banker": {
+        "massKg": 2.0,
+        "rangeKg": [
+          1.85,
+          2.15
+        ],
+        "from": "group massKg",
+        "extra": []
+      },
+      "turret": {
+        "massKg": 3.4,
+        "rangeKg": [
+          3.2,
+          3.6
+        ],
+        "from": "group massKg",
+        "extra": []
+      },
+      "hood": {
+        "massKg": 0.9,
+        "rangeKg": [
+          0.8,
+          1.0
+        ],
+        "from": "group massKg",
+        "extra": []
+      },
+      "fuel_payload": {
+        "massKg": 5.16,
+        "rangeKg": [
+          4.872,
+          5.448
+        ],
+        "from": "group massKg",
+        "extra": []
+      }
+    },
+    "unweighed": []
+  },
+  "solids": [
+    {
+      "name": "frame_belly_pan",
+      "group": "structure",
+      "kind": "prism",
+      "volumeMm3": 2674431.54,
+      "boundsMm": [
+        -335.5,
+        -335.5,
+        63.0,
+        335.5,
+        335.5,
+        69.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "frame_perimeter_ring",
+      "group": "structure",
+      "kind": "difference",
+      "volumeMm3": 5571815.78,
+      "boundsMm": [
+        -335.5,
+        -335.5,
+        69.0,
+        335.5,
+        335.5,
+        115.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "frame_cross_mid",
+      "group": "structure",
+      "kind": "box",
+      "volumeMm3": 1313300.0,
+      "boundsMm": [
+        -25.0,
+        -285.5,
+        69.0,
+        25.0,
+        285.5,
+        115.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "electronics_deck",
+      "group": "structure",
+      "kind": "box",
+      "volumeMm3": 898700.0,
+      "boundsMm": [
+        -250.0,
+        -190.0,
+        69.0,
+        -195.0,
+        190.0,
+        112.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "hopper_floor",
+      "group": "structure",
+      "kind": "box",
+      "volumeMm3": 2517500.0,
+      "boundsMm": [
+        -265.0,
+        -265.0,
+        150.0,
+        210.0,
+        265.0,
+        160.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "hopper_wall_l",
+      "group": "structure",
+      "kind": "box",
+      "volumeMm3": 1957500.0,
+      "boundsMm": [
+        -265.0,
+        265.0,
+        115.0,
+        315.0,
+        280.0,
+        340.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "hopper_wall_r",
+      "group": "structure",
+      "kind": "box",
+      "volumeMm3": 1957500.0,
+      "boundsMm": [
+        -265.0,
+        -280.0,
+        115.0,
+        315.0,
+        -265.0,
+        340.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "hopper_wall_rear",
+      "group": "structure",
+      "kind": "box",
+      "volumeMm3": 1788750.0,
+      "boundsMm": [
+        -280.0,
+        -265.0,
+        115.0,
+        -265.0,
+        265.0,
+        340.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "intake_ramp",
+      "group": "structure",
+      "kind": "prism",
+      "volumeMm3": 636000.0,
+      "boundsMm": [
+        210.0,
+        -265.0,
+        150.0,
+        330.0,
+        265.0,
+        206.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "turret_bridge",
+      "group": "structure",
+      "kind": "box",
+      "volumeMm3": 1632400.0,
+      "boundsMm": [
+        -195.0,
+        -265.0,
+        316.0,
+        25.0,
+        265.0,
+        330.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "intake_pivot_bracket_l",
+      "group": "structure",
+      "kind": "box",
+      "volumeMm3": 84490.0,
+      "boundsMm": [
+        298.0,
+        280.0,
+        115.0,
+        333.5,
+        300.0,
+        234.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "intake_pivot_bracket_r",
+      "group": "structure",
+      "kind": "box",
+      "volumeMm3": 84490.0,
+      "boundsMm": [
+        298.0,
+        -300.0,
+        115.0,
+        333.5,
+        -280.0,
+        234.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "intake_deploy_motor",
+      "group": "structure",
+      "kind": "cylinder",
+      "volumeMm3": 45238.934212,
+      "boundsMm": [
+        264.0,
+        240.0,
+        208.0,
+        312.0,
+        265.0,
+        256.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "bumper_front",
+      "group": "bumper",
+      "kind": "box",
+      "volumeMm3": 6817360.0,
+      "boundsMm": [
+        335.5,
+        -335.5,
+        63.0,
+        415.5,
+        335.5,
+        190.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "bumper_left",
+      "group": "bumper",
+      "kind": "prism",
+      "volumeMm3": 7116759.96,
+      "boundsMm": [
+        -301.537,
+        335.5,
+        63.0,
+        415.5,
+        415.5,
+        190.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "bumper_right",
+      "group": "bumper",
+      "kind": "prism",
+      "volumeMm3": 7116759.96,
+      "boundsMm": [
+        -301.537,
+        -415.5,
+        63.0,
+        415.5,
+        -335.5,
+        190.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "bumper_rear",
+      "group": "bumper",
+      "kind": "prism",
+      "volumeMm3": 5790559.92,
+      "boundsMm": [
+        -415.5,
+        -301.537,
+        63.0,
+        -335.5,
+        301.537,
+        190.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "bumper_chamfer_rl",
+      "group": "bumper",
+      "kind": "prism",
+      "volumeMm3": 1300792.714069,
+      "boundsMm": [
+        -415.5,
+        268.4,
+        63.0,
+        -268.4,
+        415.5,
+        190.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "bumper_chamfer_rr",
+      "group": "bumper",
+      "kind": "prism",
+      "volumeMm3": 1300792.714069,
+      "boundsMm": [
+        -415.5,
+        -415.5,
+        63.0,
+        -268.4,
+        -268.4,
+        190.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "module_fl",
+      "group": "drive",
+      "kind": "box",
+      "volumeMm3": 558900.0,
+      "boundsMm": [
+        195.0,
+        195.0,
+        0.0,
+        285.0,
+        285.0,
+        69.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "module_fr",
+      "group": "drive",
+      "kind": "box",
+      "volumeMm3": 558900.0,
+      "boundsMm": [
+        195.0,
+        -285.0,
+        0.0,
+        285.0,
+        -195.0,
+        69.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "module_bl",
+      "group": "drive",
+      "kind": "box",
+      "volumeMm3": 558900.0,
+      "boundsMm": [
+        -255.0,
+        195.0,
+        0.0,
+        -165.0,
+        285.0,
+        69.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "module_br",
+      "group": "drive",
+      "kind": "box",
+      "volumeMm3": 558900.0,
+      "boundsMm": [
+        -255.0,
+        -285.0,
+        0.0,
+        -165.0,
+        -195.0,
+        69.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "swerve_motor_fl",
+      "group": "drive",
+      "kind": "cylinder",
+      "volumeMm3": 161402.464171,
+      "boundsMm": [
+        214.0,
+        206.0,
+        69.0,
+        266.0,
+        258.0,
+        145.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "swerve_motor_fr",
+      "group": "drive",
+      "kind": "cylinder",
+      "volumeMm3": 161402.464171,
+      "boundsMm": [
+        214.0,
+        -258.0,
+        69.0,
+        266.0,
+        -206.0,
+        145.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "swerve_motor_bl",
+      "group": "drive",
+      "kind": "cylinder",
+      "volumeMm3": 161402.464171,
+      "boundsMm": [
+        -236.0,
+        206.0,
+        69.0,
+        -184.0,
+        258.0,
+        145.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "swerve_motor_br",
+      "group": "drive",
+      "kind": "cylinder",
+      "volumeMm3": 161402.464171,
+      "boundsMm": [
+        -236.0,
+        -258.0,
+        69.0,
+        -184.0,
+        -206.0,
+        145.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "battery_pack",
+      "group": "battery",
+      "kind": "box",
+      "volumeMm3": 2217600.0,
+      "boundsMm": [
+        -190.0,
+        -90.0,
+        69.0,
+        -30.0,
+        90.0,
+        146.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "intake_arm_l",
+      "group": "intake",
+      "kind": "prism",
+      "volumeMm3": 540741.225,
+      "boundsMm": [
+        142.0,
+        300.0,
+        206.0,
+        487.3,
+        315.0,
+        474.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "intake_arm_r",
+      "group": "intake",
+      "kind": "prism",
+      "volumeMm3": 540741.225,
+      "boundsMm": [
+        142.0,
+        -315.0,
+        206.0,
+        487.3,
+        -300.0,
+        474.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "intake_scoop",
+      "group": "intake",
+      "kind": "prism",
+      "volumeMm3": 495480.0,
+      "boundsMm": [
+        319.2,
+        -300.0,
+        232.5,
+        487.3,
+        300.0,
+        427.8
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "intake_roller",
+      "group": "intake",
+      "kind": "cylinder",
+      "volumeMm3": 937313.017754,
+      "boundsMm": [
+        289.0,
+        -300.0,
+        436.9,
+        335.0,
+        264.0,
+        482.9
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "intake_upper_roller",
+      "group": "intake",
+      "kind": "cylinder",
+      "volumeMm3": 753982.236862,
+      "boundsMm": [
+        128.3,
+        -300.0,
+        347.4,
+        168.3,
+        300.0,
+        387.4
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "intake_roller_motor",
+      "group": "intake",
+      "kind": "cylinder",
+      "volumeMm3": 33589.908652,
+      "boundsMm": [
+        294.0,
+        267.0,
+        441.9,
+        330.0,
+        300.0,
+        477.9
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "banker_hood",
+      "group": "corral_banker",
+      "kind": "prism",
+      "volumeMm3": 413100.0,
+      "boundsMm": [
+        228.0,
+        -135.0,
+        380.0,
+        330.0,
+        135.0,
+        402.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "banker_roller",
+      "group": "corral_banker",
+      "kind": "cylinder",
+      "volumeMm3": 395338.019528,
+      "boundsMm": [
+        273.0,
+        -130.0,
+        356.0,
+        317.0,
+        130.0,
+        400.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "banker_motor",
+      "group": "corral_banker",
+      "kind": "cylinder",
+      "volumeMm3": 45804.420889,
+      "boundsMm": [
+        230.0,
+        85.0,
+        362.0,
+        266.0,
+        130.0,
+        398.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "turret_ring",
+      "group": "turret",
+      "kind": "cylinder",
+      "volumeMm3": 1056831.768668,
+      "boundsMm": [
+        -230.0,
+        -145.0,
+        330.0,
+        60.0,
+        145.0,
+        346.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "turret_cheek_l",
+      "group": "turret",
+      "kind": "box",
+      "volumeMm3": 392000.0,
+      "boundsMm": [
+        -170.0,
+        95.0,
+        346.0,
+        5.0,
+        115.0,
+        458.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "turret_cheek_r",
+      "group": "turret",
+      "kind": "box",
+      "volumeMm3": 392000.0,
+      "boundsMm": [
+        -170.0,
+        -115.0,
+        346.0,
+        5.0,
+        -95.0,
+        458.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "shooter_flywheel",
+      "group": "turret",
+      "kind": "cylinder",
+      "volumeMm3": 955044.166691,
+      "boundsMm": [
+        -100.0,
+        -95.0,
+        366.0,
+        -20.0,
+        95.0,
+        446.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "turret_drive_motor",
+      "group": "turret",
+      "kind": "cylinder",
+      "volumeMm3": 62831.853072,
+      "boundsMm": [
+        -105.0,
+        118.0,
+        346.0,
+        -65.0,
+        158.0,
+        396.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "shooter_flywheel_motor",
+      "group": "turret",
+      "kind": "cylinder",
+      "volumeMm3": 73890.259212,
+      "boundsMm": [
+        -88.0,
+        -145.0,
+        378.0,
+        -32.0,
+        -115.0,
+        434.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "shooter_hood",
+      "group": "hood",
+      "kind": "prism",
+      "volumeMm3": 496945.0,
+      "boundsMm": [
+        -165.0,
+        -95.0,
+        429.0,
+        -30.0,
+        95.0,
+        484.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "hood_actuator",
+      "group": "hood",
+      "kind": "box",
+      "volumeMm3": 29400.0,
+      "boundsMm": [
+        -150.0,
+        95.0,
+        422.0,
+        -115.0,
+        125.0,
+        450.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "fuel_piece",
+      "group": "fuel_payload",
+      "kind": "sphere",
+      "volumeMm3": 1771390.411551,
+      "boundsMm": [
+        54.94,
+        -75.06,
+        160.0,
+        205.06,
+        75.06,
+        310.12
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "banker_mount_l",
+      "group": "structure",
+      "kind": "box",
+      "volumeMm3": 270400.0,
+      "boundsMm": [
+        228.0,
+        135.0,
+        320.0,
+        254.0,
+        265.0,
+        400.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "banker_mount_r",
+      "group": "structure",
+      "kind": "box",
+      "volumeMm3": 270400.0,
+      "boundsMm": [
+        228.0,
+        -265.0,
+        320.0,
+        254.0,
+        -135.0,
+        400.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    }
+  ],
+  "fixtures": [
+    {
+      "name": "outpost_wall",
+      "group": "fixtures",
+      "kind": "difference",
+      "volumeMm3": 36632997.12,
+      "boundsMm": [
+        755.0,
+        -480.0,
+        0.0,
+        812.0,
+        480.0,
+        820.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null,
+      "note": "2026 REBUILT OUTPOST wall at 339.5 mm bumper standoff with exact 812.8 x 177.8 mm bottom opening (47.75 to 225.55 mm above floor)."
+    },
+    {
+      "name": "corral_box",
+      "group": "fixtures",
+      "kind": "difference",
+      "volumeMm3": 26758923.9,
+      "boundsMm": [
+        812.0,
+        -454.66,
+        0.0,
+        1767.0,
+        454.66,
+        206.5
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null,
+      "note": "2026 REBUILT CORRAL containment curb (955 x 909.3 x 206.5 mm) behind OUTPOST bottom opening."
+    },
+    {
+      "name": "trench_portal",
+      "group": "fixtures",
+      "kind": "union",
+      "volumeMm3": 42754800.0,
+      "boundsMm": [
+        -1050.0,
+        -680.0,
+        0.0,
+        -900.0,
+        680.0,
+        675.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null,
+      "note": "2026 REBUILT TRENCH clearance arm (565.15 mm underside above carpet)."
+    },
+    {
+      "name": "field_carpet",
+      "group": "fixtures",
+      "kind": "box",
+      "volumeMm3": 16200000.0,
+      "boundsMm": [
+        450.0,
+        -600.0,
+        -10.0,
+        1800.0,
+        600.0,
+        0.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null,
+      "note": "Field carpet floor slab in front of robot for 3D MuJoCo Corral banking."
+    }
+  ],
+  "groups": {
+    "structure": {
+      "role": "structure",
+      "carriedBy": null,
+      "members": [
+        "frame_belly_pan",
+        "frame_perimeter_ring",
+        "frame_cross_mid",
+        "electronics_deck",
+        "hopper_floor",
+        "hopper_wall_l",
+        "hopper_wall_r",
+        "hopper_wall_rear",
+        "intake_ramp",
+        "turret_bridge",
+        "intake_pivot_bracket_l",
+        "intake_pivot_bracket_r",
+        "intake_deploy_motor",
+        "banker_mount_l",
+        "banker_mount_r"
+      ]
+    },
+    "bumper": {
+      "role": "bumper",
+      "carriedBy": null,
+      "members": [
+        "bumper_front",
+        "bumper_left",
+        "bumper_right",
+        "bumper_rear",
+        "bumper_chamfer_rl",
+        "bumper_chamfer_rr"
+      ]
+    },
+    "drive": {
+      "role": "drive",
+      "carriedBy": null,
+      "members": [
+        "module_fl",
+        "module_fr",
+        "module_bl",
+        "module_br",
+        "swerve_motor_fl",
+        "swerve_motor_fr",
+        "swerve_motor_bl",
+        "swerve_motor_br"
+      ]
+    },
+    "battery": {
+      "role": "battery",
+      "carriedBy": null,
+      "members": [
+        "battery_pack"
+      ]
+    },
+    "intake": {
+      "role": "mechanism",
+      "carriedBy": "structure",
+      "members": [
+        "intake_arm_l",
+        "intake_arm_r",
+        "intake_scoop",
+        "intake_roller",
+        "intake_upper_roller",
+        "intake_roller_motor"
+      ]
+    },
+    "corral_banker": {
+      "role": "mechanism",
+      "carriedBy": "structure",
+      "members": [
+        "banker_hood",
+        "banker_roller",
+        "banker_motor"
+      ]
+    },
+    "turret": {
+      "role": "mechanism",
+      "carriedBy": "structure",
+      "members": [
+        "turret_ring",
+        "turret_cheek_l",
+        "turret_cheek_r",
+        "shooter_flywheel",
+        "turret_drive_motor",
+        "shooter_flywheel_motor"
+      ]
+    },
+    "hood": {
+      "role": "mechanism",
+      "carriedBy": "turret",
+      "members": [
+        "shooter_hood",
+        "hood_actuator"
+      ]
+    },
+    "fuel_payload": {
+      "role": "payload",
+      "carriedBy": "turret",
+      "members": [
+        "fuel_piece"
+      ]
+    },
+    "fixtures": {
+      "role": "fixture",
+      "carriedBy": null,
+      "members": [
+        "outpost_wall",
+        "corral_box",
+        "trench_portal",
+        "field_carpet"
+      ]
+    }
+  },
+  "extraMass": [
+    {
+      "name": "wiring_fasteners",
+      "group": "structure",
+      "massKg": {
+        "value": 0.7,
+        "assumed": [
+          0.55,
+          0.85
+        ]
+      },
+      "note": "CAN/power harness, rivets, gussets and fasteners."
+    }
+  ],
+  "mounts": [
+    {
+      "group": "turret",
+      "member": "turret_ring",
+      "on": "turret_bridge",
+      "atMm": [
+        -85.0,
+        0.0,
+        330.0
+      ],
+      "note": "Turret slewing bearing ring mounted on hopper bridge."
+    },
+    {
+      "group": "hood",
+      "member": "shooter_hood",
+      "on": "turret_cheek_l",
+      "atMm": [
+        -85.0,
+        95.0,
+        406.0
+      ],
+      "note": "Hood elevation pivot axle on turret cheek."
+    },
+    {
+      "group": "corral_banker",
+      "member": "banker_hood",
+      "on": "banker_mount_l",
+      "atMm": [
+        230.0,
+        135.0,
+        392.0
+      ],
+      "note": "Corral banker hood pivot pin on hopper cheek."
+    },
+    {
+      "group": "intake",
+      "member": "intake_arm_l",
+      "on": "intake_pivot_bracket_l",
+      "atMm": [
+        325.0,
+        300.0,
+        218.0
+      ],
+      "note": "Over-bumper intake pivot bearing block."
+    }
+  ],
+  "contacts": [
+    {
+      "pair": [
+        "banker_hood",
+        "banker_mount_l"
+      ],
+      "note": "Banker hood pivot pin."
+    },
+    {
+      "pair": [
+        "banker_hood",
+        "banker_mount_r"
+      ],
+      "note": "Banker hood pivot pin."
+    },
+    {
+      "pair": [
+        "banker_hood",
+        "banker_roller"
+      ],
+      "note": "Banker roller shaft bearings seated in hood plates."
+    },
+    {
+      "pair": [
+        "banker_motor",
+        "banker_hood"
+      ],
+      "note": "Banker roller motor mounted under hood."
+    },
+    {
+      "pair": [
+        "battery_pack",
+        "frame_belly_pan"
+      ],
+      "note": "Battery seated in belly pan tray."
+    },
+    {
+      "pair": [
+        "bumper_chamfer_rl",
+        "frame_belly_pan"
+      ],
+      "note": "Rear-left chamfer bumper flush with belly pan."
+    },
+    {
+      "pair": [
+        "bumper_chamfer_rl",
+        "frame_perimeter_ring"
+      ],
+      "note": "Rear-left chamfer bumper backed against chamfer rail."
+    },
+    {
+      "pair": [
+        "bumper_chamfer_rr",
+        "frame_belly_pan"
+      ],
+      "note": "Rear-right chamfer bumper flush with belly pan."
+    },
+    {
+      "pair": [
+        "bumper_chamfer_rr",
+        "frame_perimeter_ring"
+      ],
+      "note": "Rear-right chamfer bumper backed against chamfer rail."
+    },
+    {
+      "pair": [
+        "bumper_front",
+        "bumper_left"
+      ],
+      "note": "Mitered bumper corner."
+    },
+    {
+      "pair": [
+        "bumper_front",
+        "bumper_right"
+      ],
+      "note": "Mitered bumper corner."
+    },
+    {
+      "pair": [
+        "bumper_front",
+        "frame_belly_pan"
+      ],
+      "note": "Front bumper flush with belly pan."
+    },
+    {
+      "pair": [
+        "bumper_front",
+        "frame_perimeter_ring"
+      ],
+      "note": "Front bumper backed against front frame rail."
+    },
+    {
+      "pair": [
+        "bumper_left",
+        "bumper_chamfer_rl"
+      ],
+      "note": "Mitered rear chamfer corner."
+    },
+    {
+      "pair": [
+        "bumper_left",
+        "frame_belly_pan"
+      ],
+      "note": "Left bumper flush with belly pan."
+    },
+    {
+      "pair": [
+        "bumper_left",
+        "frame_perimeter_ring"
+      ],
+      "note": "Left bumper backed against left frame rail."
+    },
+    {
+      "pair": [
+        "bumper_rear",
+        "bumper_chamfer_rl"
+      ],
+      "note": "Mitered rear chamfer corner."
+    },
+    {
+      "pair": [
+        "bumper_rear",
+        "bumper_chamfer_rr"
+      ],
+      "note": "Mitered rear chamfer corner."
+    },
+    {
+      "pair": [
+        "bumper_rear",
+        "frame_belly_pan"
+      ],
+      "note": "Rear bumper flush with belly pan."
+    },
+    {
+      "pair": [
+        "bumper_rear",
+        "frame_perimeter_ring"
+      ],
+      "note": "Rear bumper backed against rear frame rail."
+    },
+    {
+      "pair": [
+        "bumper_right",
+        "bumper_chamfer_rr"
+      ],
+      "note": "Mitered rear chamfer corner."
+    },
+    {
+      "pair": [
+        "bumper_right",
+        "frame_belly_pan"
+      ],
+      "note": "Right bumper flush with belly pan."
+    },
+    {
+      "pair": [
+        "bumper_right",
+        "frame_perimeter_ring"
+      ],
+      "note": "Right bumper backed against right frame rail."
+    },
+    {
+      "pair": [
+        "corral_box",
+        "outpost_wall"
+      ],
+      "note": "Corral curb abuts Outpost wall on field."
+    },
+    {
+      "pair": [
+        "field_carpet",
+        "corral_box"
+      ],
+      "note": "Corral curb sits on field carpet."
+    },
+    {
+      "pair": [
+        "field_carpet",
+        "outpost_wall"
+      ],
+      "note": "Outpost wall sits on field carpet."
+    },
+    {
+      "pair": [
+        "frame_belly_pan",
+        "electronics_deck"
+      ],
+      "note": "Electronics deck mounted on belly pan."
+    },
+    {
+      "pair": [
+        "frame_belly_pan",
+        "frame_cross_mid"
+      ],
+      "note": "Belly pan riveted to center crossmember."
+    },
+    {
+      "pair": [
+        "frame_belly_pan",
+        "frame_perimeter_ring"
+      ],
+      "note": "Belly pan riveted to frame perimeter."
+    },
+    {
+      "pair": [
+        "frame_belly_pan",
+        "swerve_motor_bl"
+      ],
+      "note": "BL swerve motor seats on belly pan."
+    },
+    {
+      "pair": [
+        "frame_belly_pan",
+        "swerve_motor_br"
+      ],
+      "note": "BR swerve motor seats on belly pan."
+    },
+    {
+      "pair": [
+        "frame_belly_pan",
+        "swerve_motor_fl"
+      ],
+      "note": "FL swerve motor seats on belly pan."
+    },
+    {
+      "pair": [
+        "frame_belly_pan",
+        "swerve_motor_fr"
+      ],
+      "note": "FR swerve motor seats on belly pan."
+    },
+    {
+      "pair": [
+        "frame_cross_mid",
+        "frame_perimeter_ring"
+      ],
+      "note": "Center crossmember gusseted to frame perimeter."
+    },
+    {
+      "pair": [
+        "frame_cross_mid",
+        "hopper_wall_l"
+      ],
+      "note": "Left hopper wall bolted to center crossmember."
+    },
+    {
+      "pair": [
+        "frame_cross_mid",
+        "hopper_wall_r"
+      ],
+      "note": "Right hopper wall bolted to center crossmember."
+    },
+    {
+      "pair": [
+        "frame_perimeter_ring",
+        "hopper_wall_l"
+      ],
+      "note": "Left hopper wall gusseted to frame perimeter."
+    },
+    {
+      "pair": [
+        "frame_perimeter_ring",
+        "hopper_wall_r"
+      ],
+      "note": "Right hopper wall gusseted to frame perimeter."
+    },
+    {
+      "pair": [
+        "frame_perimeter_ring",
+        "hopper_wall_rear"
+      ],
+      "note": "Rear hopper wall gusseted to frame perimeter."
+    },
+    {
+      "pair": [
+        "frame_perimeter_ring",
+        "module_bl"
+      ],
+      "note": "BL swerve module bolted inside frame corner."
+    },
+    {
+      "pair": [
+        "frame_perimeter_ring",
+        "module_br"
+      ],
+      "note": "BR swerve module bolted inside frame corner."
+    },
+    {
+      "pair": [
+        "frame_perimeter_ring",
+        "module_fl"
+      ],
+      "note": "FL swerve module bolted inside frame corner."
+    },
+    {
+      "pair": [
+        "frame_perimeter_ring",
+        "module_fr"
+      ],
+      "note": "FR swerve module bolted inside frame corner."
+    },
+    {
+      "pair": [
+        "hood_actuator",
+        "shooter_hood"
+      ],
+      "note": "Hood actuator clevis."
+    },
+    {
+      "pair": [
+        "hood_actuator",
+        "turret_cheek_l"
+      ],
+      "note": "Hood actuator link."
+    },
+    {
+      "pair": [
+        "hopper_floor",
+        "fuel_piece"
+      ],
+      "note": "Representative FUEL sphere resting in hopper."
+    },
+    {
+      "pair": [
+        "hopper_floor",
+        "hopper_wall_l"
+      ],
+      "note": "Hopper floor joined to left wall."
+    },
+    {
+      "pair": [
+        "hopper_floor",
+        "hopper_wall_r"
+      ],
+      "note": "Hopper floor joined to right wall."
+    },
+    {
+      "pair": [
+        "hopper_floor",
+        "hopper_wall_rear"
+      ],
+      "note": "Hopper floor joined to rear wall."
+    },
+    {
+      "pair": [
+        "hopper_floor",
+        "intake_ramp"
+      ],
+      "note": "Intake throat ramp meets hopper floor."
+    },
+    {
+      "pair": [
+        "hopper_wall_l",
+        "banker_mount_l"
+      ],
+      "note": "Left banker mount bolted to hopper wall."
+    },
+    {
+      "pair": [
+        "hopper_wall_l",
+        "hopper_wall_rear"
+      ],
+      "note": "Hopper corner joint."
+    },
+    {
+      "pair": [
+        "hopper_wall_l",
+        "intake_pivot_bracket_l"
+      ],
+      "note": "Left intake pivot bracket gusseted to hopper wall."
+    },
+    {
+      "pair": [
+        "hopper_wall_l",
+        "intake_ramp"
+      ],
+      "note": "Intake ramp joined to left hopper wall."
+    },
+    {
+      "pair": [
+        "hopper_wall_l",
+        "turret_bridge"
+      ],
+      "note": "Turret bridge mounted on left hopper wall."
+    },
+    {
+      "pair": [
+        "hopper_wall_r",
+        "banker_mount_r"
+      ],
+      "note": "Right banker mount bolted to hopper wall."
+    },
+    {
+      "pair": [
+        "hopper_wall_r",
+        "hopper_wall_rear"
+      ],
+      "note": "Hopper corner joint."
+    },
+    {
+      "pair": [
+        "hopper_wall_r",
+        "intake_pivot_bracket_r"
+      ],
+      "note": "Right intake pivot bracket gusseted to hopper wall."
+    },
+    {
+      "pair": [
+        "hopper_wall_r",
+        "intake_ramp"
+      ],
+      "note": "Intake ramp joined to right hopper wall."
+    },
+    {
+      "pair": [
+        "hopper_wall_r",
+        "turret_bridge"
+      ],
+      "note": "Turret bridge mounted on right hopper wall."
+    },
+    {
+      "pair": [
+        "intake_arm_l",
+        "intake_pivot_bracket_l"
+      ],
+      "note": "Intake pivot shaft and bearing."
+    },
+    {
+      "pair": [
+        "intake_arm_l",
+        "intake_scoop"
+      ],
+      "note": "UHMW intake scoop bolted between intake arms."
+    },
+    {
+      "pair": [
+        "intake_arm_l",
+        "intake_upper_roller"
+      ],
+      "note": "Upper roller shaft bearings in left intake arm."
+    },
+    {
+      "pair": [
+        "intake_arm_r",
+        "intake_pivot_bracket_r"
+      ],
+      "note": "Intake pivot shaft and bearing."
+    },
+    {
+      "pair": [
+        "intake_arm_r",
+        "intake_roller"
+      ],
+      "note": "Roller shaft bearings in intake arms."
+    },
+    {
+      "pair": [
+        "intake_arm_r",
+        "intake_scoop"
+      ],
+      "note": "UHMW intake scoop bolted between intake arms."
+    },
+    {
+      "pair": [
+        "intake_arm_r",
+        "intake_upper_roller"
+      ],
+      "note": "Upper roller shaft bearings in right intake arm."
+    },
+    {
+      "pair": [
+        "intake_deploy_motor",
+        "hopper_wall_l"
+      ],
+      "note": "Intake deploy motor mounted to left hopper wall."
+    },
+    {
+      "pair": [
+        "intake_pivot_bracket_l",
+        "frame_perimeter_ring"
+      ],
+      "note": "Left intake pivot bracket seated on front frame rail."
+    },
+    {
+      "pair": [
+        "intake_pivot_bracket_r",
+        "frame_perimeter_ring"
+      ],
+      "note": "Right intake pivot bracket seated on front frame rail."
+    },
+    {
+      "pair": [
+        "intake_roller_motor",
+        "intake_arm_l"
+      ],
+      "note": "Intake roller motor bolted to left arm."
+    },
+    {
+      "pair": [
+        "module_bl",
+        "frame_belly_pan"
+      ],
+      "note": "BL swerve module bolted to belly pan."
+    },
+    {
+      "pair": [
+        "module_bl",
+        "swerve_motor_bl"
+      ],
+      "note": "BL swerve motors bolted to module housing."
+    },
+    {
+      "pair": [
+        "module_br",
+        "frame_belly_pan"
+      ],
+      "note": "BR swerve module bolted to belly pan."
+    },
+    {
+      "pair": [
+        "module_br",
+        "swerve_motor_br"
+      ],
+      "note": "BR swerve motors bolted to module housing."
+    },
+    {
+      "pair": [
+        "module_fl",
+        "frame_belly_pan"
+      ],
+      "note": "FL swerve module bolted to belly pan."
+    },
+    {
+      "pair": [
+        "module_fl",
+        "swerve_motor_fl"
+      ],
+      "note": "FL swerve motors bolted to module housing."
+    },
+    {
+      "pair": [
+        "module_fr",
+        "frame_belly_pan"
+      ],
+      "note": "FR swerve module bolted to belly pan."
+    },
+    {
+      "pair": [
+        "module_fr",
+        "swerve_motor_fr"
+      ],
+      "note": "FR swerve motors bolted to module housing."
+    },
+    {
+      "pair": [
+        "shooter_flywheel_motor",
+        "turret_cheek_r"
+      ],
+      "note": "Flywheel motor mounted to right cheek."
+    },
+    {
+      "pair": [
+        "shooter_hood",
+        "turret_cheek_l"
+      ],
+      "note": "Hood pivot pin in left turret cheek."
+    },
+    {
+      "pair": [
+        "shooter_hood",
+        "turret_cheek_r"
+      ],
+      "note": "Hood pivot pin in right turret cheek."
+    },
+    {
+      "pair": [
+        "turret_cheek_l",
+        "shooter_flywheel"
+      ],
+      "note": "Flywheel axle bearing in left turret cheek."
+    },
+    {
+      "pair": [
+        "turret_cheek_r",
+        "shooter_flywheel"
+      ],
+      "note": "Flywheel axle bearing in right turret cheek."
+    },
+    {
+      "pair": [
+        "turret_drive_motor",
+        "turret_ring"
+      ],
+      "note": "Turret pinion motor."
+    },
+    {
+      "pair": [
+        "turret_ring",
+        "turret_bridge"
+      ],
+      "note": "Turret bearing race seated on bridge."
+    },
+    {
+      "pair": [
+        "turret_ring",
+        "turret_cheek_l"
+      ],
+      "note": "Left turret cheek bolted to turret ring."
+    },
+    {
+      "pair": [
+        "turret_ring",
+        "turret_cheek_r"
+      ],
+      "note": "Right turret cheek bolted to turret ring."
+    }
+  ],
+  "poses": {
+    "stowed": {
+      "groups": {},
+      "robotBoundsMm": [
+        -415.5,
+        -415.5,
+        0.0,
+        487.3,
+        415.5,
+        484.0
+      ]
+    },
+    "intake_deployed": {
+      "groups": {
+        "intake": [
+          {
+            "kind": "rotation",
+            "originMm": [
+              325.0,
+              0.0,
+              218.0
+            ],
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "travelDeg": 105.0
+          }
+        ]
+      },
+      "robotBoundsMm": [
+        -415.5,
+        -415.5,
+        0.0,
+        585.022105,
+        415.5,
+        484.0
+      ]
+    },
+    "aimed_hub": {
+      "groups": {
+        "turret": [
+          {
+            "kind": "rotation",
+            "originMm": [
+              -85.0,
+              0.0,
+              330.0
+            ],
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "travelDeg": 25.0
+          }
+        ],
+        "hood": [
+          {
+            "kind": "rotation",
+            "originMm": [
+              -85.0,
+              0.0,
+              406.0
+            ],
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "travelDeg": -14.0
+          }
+        ]
+      },
+      "robotBoundsMm": [
+        -415.5,
+        -415.5,
+        0.0,
+        487.3,
+        415.5,
+        494.988771
+      ]
+    },
+    "bank_corral": {
+      "groups": {
+        "intake": [
+          {
+            "kind": "rotation",
+            "originMm": [
+              325.0,
+              0.0,
+              218.0
+            ],
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "travelDeg": 105.0
+          }
+        ],
+        "corral_banker": [
+          {
+            "kind": "rotation",
+            "originMm": [
+              230.0,
+              0.0,
+              392.0
+            ],
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "travelDeg": 9.5
+          }
+        ]
+      },
+      "robotBoundsMm": [
+        -415.5,
+        -415.5,
+        0.0,
+        585.022105,
+        415.5,
+        484.0
+      ]
+    }
+  },
+  "motions": {
+    "acquire": {
+      "from": "stowed",
+      "drive": {
+        "intake_deploy": {
+          "to": 105.0
+        }
+      },
+      "alsoRunning": [
+        {
+          "drive": "intake_roller_drive",
+          "currentA": {
+            "value": 14.0,
+            "assumed": [
+              9.0,
+              20.0
+            ]
+          }
+        }
+      ],
+      "durationS": {
+        "value": 0.45,
+        "assumed": [
+          0.38,
+          0.55
+        ]
+      },
+      "note": "Deploy over-bumper intake over front bumper toward floor FUEL.",
+      "commands": {
+        "intake_deploy": {
+          "group": "intake",
+          "kind": "rotation",
+          "from": 0.0,
+          "to": 105.0,
+          "change": 105.0,
+          "motorTurns": 10.5
+        }
+      }
+    },
+    "transfer": {
+      "from": {
+        "after": "acquire"
+      },
+      "drive": {
+        "intake_deploy": {
+          "to": 0.0
+        },
+        "turret_slew": {
+          "to": 25.0
+        },
+        "hood_drive": {
+          "to": -14.0
+        }
+      },
+      "durationS": {
+        "value": 0.45,
+        "assumed": [
+          0.38,
+          0.55
+        ]
+      },
+      "note": "Retract intake under 500 mm TRENCH envelope and slew trimmed turret & hood with staged FUEL.",
+      "commands": {
+        "hood_drive": {
+          "group": "hood",
+          "kind": "rotation",
+          "from": 0.0,
+          "to": -14.0,
+          "change": -14.0,
+          "motorTurns": -2.333333
+        },
+        "intake_deploy": {
+          "group": "intake",
+          "kind": "rotation",
+          "from": 105.0,
+          "to": 0.0,
+          "change": -105.0,
+          "motorTurns": -10.5
+        },
+        "turret_slew": {
+          "group": "turret",
+          "kind": "rotation",
+          "from": 0.0,
+          "to": 25.0,
+          "change": 25.0,
+          "motorTurns": 3.472222
+        }
+      }
+    },
+    "deliver_hub": {
+      "from": {
+        "after": "transfer"
+      },
+      "drive": {
+        "turret_slew": {
+          "to": 0.0
+        },
+        "hood_drive": {
+          "to": 0.0
+        }
+      },
+      "alsoRunning": [
+        {
+          "drive": "shooter_wheel_drive",
+          "currentA": {
+            "value": 24.0,
+            "assumed": [
+              16.0,
+              32.0
+            ]
+          }
+        }
+      ],
+      "durationS": {
+        "value": 0.42,
+        "assumed": [
+          0.34,
+          0.52
+        ]
+      },
+      "note": "Fire FUEL from turret flywheel and reset turret/hood to center for TRENCH transit.",
+      "commands": {
+        "hood_drive": {
+          "group": "hood",
+          "kind": "rotation",
+          "from": -14.0,
+          "to": 0.0,
+          "change": 14.0,
+          "motorTurns": 2.333333
+        },
+        "turret_slew": {
+          "group": "turret",
+          "kind": "rotation",
+          "from": 25.0,
+          "to": 0.0,
+          "change": -25.0,
+          "motorTurns": -3.472222
+        }
+      }
+    },
+    "bank_corral": {
+      "from": {
+        "after": "deliver_hub"
+      },
+      "drive": {
+        "intake_deploy": {
+          "to": 105.0
+        },
+        "banker_pivot": {
+          "to": 9.5
+        }
+      },
+      "durationS": {
+        "value": 0.45,
+        "assumed": [
+          0.38,
+          0.55
+        ]
+      },
+      "note": "Deploy intake throat and tilt front Corral banker hood for low-release Outpost banking.",
+      "commands": {
+        "banker_pivot": {
+          "group": "corral_banker",
+          "kind": "rotation",
+          "from": 0.0,
+          "to": 9.5,
+          "change": 9.5,
+          "motorTurns": 0.659722
+        },
+        "intake_deploy": {
+          "group": "intake",
+          "kind": "rotation",
+          "from": 0.0,
+          "to": 105.0,
+          "change": 105.0,
+          "motorTurns": 10.5
+        }
+      }
+    },
+    "park": {
+      "from": {
+        "after": "bank_corral"
+      },
+      "drive": {
+        "intake_deploy": {
+          "to": 0.0
+        },
+        "banker_pivot": {
+          "to": 0.0
+        }
+      },
+      "durationS": {
+        "value": 0.42,
+        "assumed": [
+          0.35,
+          0.5
+        ]
+      },
+      "note": "Retract intake and Corral banker to stowed 500 mm TRENCH envelope.",
+      "commands": {
+        "banker_pivot": {
+          "group": "corral_banker",
+          "kind": "rotation",
+          "from": 9.5,
+          "to": 0.0,
+          "change": -9.5,
+          "motorTurns": -0.659722
+        },
+        "intake_deploy": {
+          "group": "intake",
+          "kind": "rotation",
+          "from": 105.0,
+          "to": 0.0,
+          "change": -105.0,
+          "motorTurns": -10.5
+        }
+      }
+    },
+    "service_intake": {
+      "from": "stowed",
+      "by": "hand",
+      "moves": {
+        "intake": [
+          {
+            "kind": "translation",
+            "travelMm": [
+              65.0,
+              0.0,
+              300.0
+            ]
+          }
+        ]
+      },
+      "note": "Unpin and lift over-bumper intake subassembly forward-and-up for pit roller service."
+    }
+  },
+  "parameters": {
+    "intake_deploy_deg": 105.0,
+    "intake_slot_mm": 0.0,
+    "banker_tilt_deg": 9.5,
+    "turret_trim_deg": 25.0,
+    "hood_tilt_deg": -14.0
+  },
+  "parts": [],
+  "custom": []
+}

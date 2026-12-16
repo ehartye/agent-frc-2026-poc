@@ -2,7 +2,7 @@
   "schema": "agent-frc/concept-study@2",
   "side": "blue",
   "mode": "kinematic",
-  "kernelRevision": "eed23396f1d93265c2d84e1319250f79601b695d",
+  "kernelRevision": "5443e51ab7e3de0139ca82e448b64767a8a016c3",
   "seconds": 166,
   "id": "ranking",
   "basis": "Rank the five discovered 2026 candidates against the median reference in two matched contexts over six seeds. Every robot runs its verified solo-scoring configuration.",
@@ -17,10 +17,10 @@
   "roles": [
     {
       "id": "trench-drum",
-      "basis": "Low 0.50 m TRENCH-capable drum scorer, 50 FUEL at ~12.5 FUEL/s, fixed hood, no turret, no climb.",
+      "basis": "Low 0.50 m TRENCH-capable drum scorer, 27 FUEL at ~12.5 FUEL/s, fixed hood, no turret, no climb.",
       "concept": {
         "file": "../concepts/trench-drum.json",
-        "sha256": "badb8f7eedf0f3319d05b9157272bb09f6cb1700cdd7ddf10da576f90af3797c"
+        "sha256": "cfc79ecc9207f2cf45fbaba96a602138b5f5ca53ec79dca5a6cf4e0b7a5840f8"
       },
       "behavior": {
         "file": "../behaviors/cycler-full.json",
@@ -29,22 +29,22 @@
     },
     {
       "id": "trench-climber-l3",
-      "basis": "Low 0.50 m TRENCH-capable 35-FUEL scorer (0.60 m narrow frame) with R107 3-stage telescoping climber (AUTO L1 + TELEOP L3).",
+      "basis": "Low 0.50 m TRENCH-capable 22-FUEL scorer (0.60 m narrow frame) with R107 3-stage telescoping climber (TELEOP L3).",
       "concept": {
         "file": "../concepts/trench-climber-l3.json",
-        "sha256": "8019e2a495ba2cdc782359702d58bef8b6601b340788bc365d4512ef7f5f2737"
+        "sha256": "d9373dc0ec7b7f05b988eba7281711a0b47d0ba2de70fdd40a4df8b98cf5916b"
       },
       "behavior": {
-        "file": "../behaviors/cycler-auto-l1-teleop-l3.json",
-        "sha256": "a0e3b947f000bb779b39f832bc65118f408e437d7df96ef6675009e6394da430"
+        "file": "../behaviors/cycler-l3-climb.json",
+        "sha256": "654f5c1939f0efe5dbbbffa8083657658fe5d94c9535e15fa70d9934ea1c3c6f"
       }
     },
     {
       "id": "bump-hopper-l2",
-      "basis": "Tall 0.70 m BUMP-only 70-FUEL hopper, 0.12 s/FUEL adjustable hood, R107 2-stage TELEOP L2 climb (20 pts).",
+      "basis": "Tall 0.70 m BUMP-only 38-FUEL hopper, 0.12 s/FUEL adjustable hood, R107 2-stage TELEOP L2 climb (20 pts).",
       "concept": {
         "file": "../concepts/bump-hopper-l2.json",
-        "sha256": "6911f0b4a5a93135d290fcc9f5f3c96a9d015623798cf248707eb9d4aa5702dd"
+        "sha256": "b83d7512e1c250896c0c18ce403abecac38de8ca0a2b204ccd01493e019ea144"
       },
       "behavior": {
         "file": "../behaviors/cycler-l2-climb.json",
@@ -53,10 +53,10 @@
     },
     {
       "id": "trench-turret",
-      "basis": "Low 0.50 m TRENCH-capable 35-FUEL full turret (+/-180 deg) firing while moving (<= 3.0 m/s), no climb.",
+      "basis": "Low 0.50 m TRENCH-capable 24-FUEL full turret (+/-180 deg) firing while moving (<= 3.0 m/s), no climb.",
       "concept": {
         "file": "../concepts/trench-turret.json",
-        "sha256": "3c635722fcbd38e63de14ec2d8173b26f4bdac6ce1d043f78f422353869632f2"
+        "sha256": "c54fb8445fa9fcfc0295032aa03ecc07e574b74103794650bd76d383f4fb418a"
       },
       "behavior": {
         "file": "../behaviors/cycler-full.json",
@@ -65,10 +65,10 @@
     },
     {
       "id": "outpost-banker",
-      "basis": "Fast 4.9 m/s TRENCH-capable 45-FUEL cycler with trimmed turret (0.10 s/FUEL) and front CORRAL banking port.",
+      "basis": "Fast 4.9 m/s TRENCH-capable 24-FUEL cycler with trimmed turret (0.10 s/FUEL) and front CORRAL banking port.",
       "concept": {
         "file": "../concepts/outpost-banker.json",
-        "sha256": "5c258c9fe46349f5efcf99fe9645d7ec4a279c35b5aa6f36801cc1776fcfe95b"
+        "sha256": "ac6921ea1665dc03fb1a76a14e1a0ae0935a229ff5af7c3e9f144d3a37db7388"
       },
       "behavior": {
         "file": "../behaviors/cycler-full.json",

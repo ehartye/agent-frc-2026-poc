@@ -4,7 +4,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 STUDIES = ROOT / "kickoff" / "studies"
-KERNEL = "eed23396f1d93265c2d84e1319250f79601b695d"
+KERNEL = "5443e51ab7e3de0139ca82e448b64767a8a016c3"
 SECONDS = 166
 
 
@@ -55,15 +55,15 @@ def roles():
 
 CANDIDATES = [
     ("trench-drum", "../concepts/trench-drum.json", "../behaviors/cycler-full.json",
-     "Low 0.50 m TRENCH-capable drum scorer, 50 FUEL at ~12.5 FUEL/s, fixed hood, no turret, no climb."),
-    ("trench-climber-l3", "../concepts/trench-climber-l3.json", "../behaviors/cycler-auto-l1-teleop-l3.json",
-     "Low 0.50 m TRENCH-capable 35-FUEL scorer (0.60 m narrow frame) with R107 3-stage telescoping climber (AUTO L1 + TELEOP L3)."),
+     "Low 0.50 m TRENCH-capable drum scorer, 27 FUEL at ~12.5 FUEL/s, fixed hood, no turret, no climb."),
+    ("trench-climber-l3", "../concepts/trench-climber-l3.json", "../behaviors/cycler-l3-climb.json",
+     "Low 0.50 m TRENCH-capable 22-FUEL scorer (0.60 m narrow frame) with R107 3-stage telescoping climber (TELEOP L3)."),
     ("bump-hopper-l2", "../concepts/bump-hopper-l2.json", "../behaviors/cycler-l2-climb.json",
-     "Tall 0.70 m BUMP-only 70-FUEL hopper, 0.12 s/FUEL adjustable hood, R107 2-stage TELEOP L2 climb (20 pts)."),
+     "Tall 0.70 m BUMP-only 38-FUEL hopper, 0.12 s/FUEL adjustable hood, R107 2-stage TELEOP L2 climb (20 pts)."),
     ("trench-turret", "../concepts/trench-turret.json", "../behaviors/cycler-full.json",
-     "Low 0.50 m TRENCH-capable 35-FUEL full turret (+/-180 deg) firing while moving (<= 3.0 m/s), no climb."),
+     "Low 0.50 m TRENCH-capable 24-FUEL full turret (+/-180 deg) firing while moving (<= 3.0 m/s), no climb."),
     ("outpost-banker", "../concepts/outpost-banker.json", "../behaviors/cycler-full.json",
-     "Fast 4.9 m/s TRENCH-capable 45-FUEL cycler with trimmed turret (0.10 s/FUEL) and front CORRAL banking port."),
+     "Fast 4.9 m/s TRENCH-capable 24-FUEL cycler with trimmed turret (0.10 s/FUEL) and front CORRAL banking port."),
 ]
 REFERENCE = ("median-reference", "../seeded-cast/bots/median-cycler.json",
              "../behaviors/cycler-full-climb.json",
@@ -93,15 +93,15 @@ def break_even():
           strictQc=True,
           conceptSweeps={"defaults": False, "axes": {
               "trench-drum": [{"pointer": rate, "values": [0.08, 0.16, 0.25]},
-                              {"pointer": cap, "values": [35, 50, 65]}],
+                              {"pointer": cap, "values": [18, 22, 27]}],
               "trench-climber-l3": [{"pointer": acc, "values": [0.75, 0.85, 0.9]},
-                                    {"pointer": cap, "values": [25, 35, 50]}],
-              "bump-hopper-l2": [{"pointer": cap, "values": [40, 55, 70]},
+                                    {"pointer": cap, "values": [15, 19, 24]}],
+              "bump-hopper-l2": [{"pointer": cap, "values": [24, 31, 38]},
                                  {"pointer": acc, "values": [0.75, 0.85, 0.9]}],
               "trench-turret": [{"pointer": acc, "values": [0.7, 0.8, 0.88]},
-                                {"pointer": cap, "values": [25, 35, 50]}],
+                                {"pointer": cap, "values": [16, 20, 24]}],
               "outpost-banker": [{"pointer": rate, "values": [0.1, 0.16, 0.24]},
-                                 {"pointer": cap, "values": [30, 45, 60]}]}})
+                                 {"pointer": cap, "values": [16, 20, 24]}]}})
 
 
 def bump_speed():
@@ -161,7 +161,7 @@ def human_routes():
         role("outpost-banker-corral", "../concepts/outpost-banker.json", "../behaviors/banker-corral.json",
              "Fast TRENCH collector/banker pushing FUEL into thing.corral during closed HUB windows (route.robot-to-corral) and scoring when open."),
         role("trench-drum-cycler", "../concepts/trench-drum.json", "../behaviors/cycler-human-route.json",
-             "Fast 50-FUEL TRENCH cycler receiving human-fed FUEL across CHUTE and over-wall routes (8-FUEL human-route batch)."),
+             "Fast 27-FUEL TRENCH cycler receiving human-fed FUEL across CHUTE and over-wall routes (8-FUEL human-route batch)."),
     ]
     ctxs = [
         {"id": "chute-feed", "scenario": "../field/scenario-route-chute-feed.json", "slot": "B1",
@@ -182,9 +182,9 @@ def human_routes():
 def scoring_windows_rp():
     win_roles = [
         role("trench-turret", "../concepts/trench-turret.json", "../behaviors/cycler-full.json",
-             "Low turret scorer (35 FUEL, fires while moving) cycling across all active HUB shift windows."),
+             "Low turret scorer (24 FUEL, fires while moving) cycling across all active HUB shift windows."),
         role("outpost-banker", "../concepts/outpost-banker.json", "../behaviors/banker-corral.json",
-             "Fast TRENCH-capable 45-FUEL cycler/banker with trimmed turret banking in CORRAL when HUB closed and scoring when active."),
+             "Fast TRENCH-capable 24-FUEL cycler/banker with trimmed turret banking in CORRAL when HUB closed and scoring when active."),
     ]
     ctxs = [
         {"id": "auto-leader", "scenario": "../field/scenario-auto-leader.json", "slot": "B1",

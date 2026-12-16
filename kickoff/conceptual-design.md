@@ -1,6 +1,6 @@
 # 2026 REBUILT Conceptual Design: Candidate Pool & Evaluation
 
-Season `2026` REBUILT conceptual design review for team and student inspection. **Team selection recorded: `#1 outpost-banker`** ([`concept-selection.json`](concept-selection.json)), promoted to effective Preliminary Design **`Outpost Banker 1.0`** ([review](../docs/preliminary-design/index.html), [handoff](../cad/preliminary-design/releases/1.0/HANDOFF.md)).
+Season `2026` REBUILT conceptual design review for team and student inspection. **Team selection recorded: `outpost-banker`** ([`concept-selection.json`](concept-selection.json)), promoted to effective Preliminary Design **`Outpost Banker 1.1`** ([review](../docs/preliminary-design/index.html), [handoff](../cad/preliminary-design/releases/1.1/HANDOFF.md)); [`Outpost Banker 1.0`](../cad/preliminary-design/releases/1.0/design.json) is retained untouched as the controlled failing regression baseline.
 
 ---
 
@@ -14,7 +14,7 @@ Season `2026` REBUILT conceptual design review for team and student inspection. 
   - `END GAME` (`130–160 s`): both `HUB`s active, with final `TOWER` dock/climb window (`start_remaining_s`: `13.0–17.5 s`).
 - **Piece lifecycle:**
   1. **Floor acquisition (`front`, `0.00–0.25 m`):** fast full-width over-bumper intake (`0.16–0.25 s/FUEL`) without stopping (`requiresStop: false`).
-  2. **Hopper buffer (`35–70 FUEL`):** [`behaviors/cycler-full.json`](behaviors/cycler-full.json) sets `fill_target: 200` and `min_batch: 200` (clamped by robot capacity) so robots collect through closed windows rather than dumping prematurely.
+  2. **Hopper buffer (`22–40 FUEL`, right-sized to envelope bounds):** [`behaviors/cycler-full.json`](behaviors/cycler-full.json) sets `fill_target: 200` and `min_batch: 200` (clamped by robot capacity) so robots collect through closed windows rather than dumping prematurely. Every concept capacity satisfies the volumetric envelope screen (`realisticMax = 27` for `0.671 x 0.671 x 0.50 m`, `24` for `0.671 x 0.600 x 0.50 m`, `40` for `0.671 x 0.671 x 0.70 m`).
   3. **Closed-window staging & fallbacks:** `score_target` uses `when_closed: "defer"` with `stage_lead_s: 2.5 s` to pre-stage before a `HUB` opens. While the `HUB` is closed (`min_next_window_s`), robots run opportunistic `ferry_stock`, optional `bank_stock` into `thing.corral` ([`behaviors/banker-corral.json`](behaviors/banker-corral.json)), or closed-window `defend_zone` shadow defense (`pin_margin_frac: 0.78`).
   4. **Active-window ranged HUB launch:** high-cadence unload (`0.08–0.12 s/FUEL` stationary, or `0.20 s/FUEL` moving turret up to `3.0 m/s`) aiming into `thing.hub-opening`.
   5. **Endgame TOWER dock/climb:** optional R107-compliant single- or multi-stage rung climb (`LEVEL 1` `10 pts`, `LEVEL 2` `20 pts`, `LEVEL 3` `30 pts`, or `AUTO L1 + TELEOP L3` `45 pts`) to push alliance `TOWER` totals toward `TRAVERSAL RP` (`>= 50` pts).
@@ -26,17 +26,17 @@ Season `2026` REBUILT conceptual design review for team and student inspection. 
 Starting from the four 2026 scoring-opportunity foundations—corridor clearance & burst throughput (`solo-scoring`), staged rung height & `AUTO L1` (`tower-climb-levels`), OUTPOST/CORRAL delivery routes (`human-routes`), and `25 s` HUB shift timing & RP thresholds (`scoring-windows-rp`)—the team's active pool evaluates **five distinct robot architectures** against the seeded `median-reference`:
 
 - **Included candidates:**
-  1. **`outpost-banker`** ([`concepts/outpost-banker.json`](concepts/outpost-banker.json)): Fast `4.9 m/s` TRENCH-legal (`0.50 m`) chassis, `45-FUEL` hopper, `0.16 s/FUEL` intake, `0.10 s/FUEL` shooter with `±35°` trim, and a front low-release `CORRAL` banking port (`0.08–0.22 m`). Evaluated in `ranking` with `behaviors/cycler-full.json` and in `human-routes`/`scoring-windows-rp` with `behaviors/banker-corral.json`.
-  2. **`trench-drum`** ([`concepts/trench-drum.json`](concepts/trench-drum.json), [`behaviors/cycler-full.json`](behaviors/cycler-full.json)): Low `0.50 m` TRENCH-legal frame, `4.8 m/s`, `50-FUEL` full-length hopper, fixed `65°` hood drum shooter at `0.08 s/FUEL` (`~12.5 FUEL/s`, empties in `~4 s`), no turret, no climb. Pure throughput benchmark.
-  3. **`trench-climber-l3`** ([`concepts/trench-climber-l3.json`](concepts/trench-climber-l3.json), [`behaviors/cycler-auto-l1-teleop-l3.json`](behaviors/cycler-auto-l1-teleop-l3.json)): Narrow `0.60 m` TRENCH-legal (`0.50 m` stowed) chassis, `35-FUEL` hopper, `0.10 s/FUEL` shooter with `±35°` trim, and an R107-compliant 3-stage telescoping climber (`maxHeight = 0.75 m <= 0.762 m`, `reachHeight = 0.74 m`, `4.5 s` climb) supporting `AUTO L1` (`15 pts`), TELEOP unlatch, and `TELEOP L3` (`30 pts`).
-  4. **`bump-hopper-l2`** ([`concepts/bump-hopper-l2.json`](concepts/bump-hopper-l2.json), [`behaviors/cycler-l2-climb.json`](behaviors/cycler-l2-climb.json)): Tall `0.70 m` BUMPS-only hopper (`70 FUEL`, `0.12 s/FUEL` adjustable hood with `±25°` trim) paired with an R107-compliant 2-stage `TELEOP L2` climber (`20 pts`, `4.0 s`).
-  5. **`trench-turret`** ([`concepts/trench-turret.json`](concepts/trench-turret.json), [`behaviors/cycler-full.json`](behaviors/cycler-full.json)): Low `0.50 m` TRENCH-legal `35-FUEL` chassis with a full `±180°` turret firing while moving (`<= 3.0 m/s`, `0.20 s/FUEL`, `0.80` moving accuracy), trading peak cadence for aim-free mobility.
+  1. **`outpost-banker`** ([`concepts/outpost-banker.json`](concepts/outpost-banker.json)): Fast `4.9 m/s` TRENCH-legal (`0.50 m`) chassis, `24-FUEL` hopper (`<= 27` envelope bound), `0.16 s/FUEL` intake, `0.10 s/FUEL` shooter with `±35°` trim, and a front low-release `CORRAL` banking port (`0.08–0.22 m`).
+  2. **`trench-drum`** ([`concepts/trench-drum.json`](concepts/trench-drum.json), [`behaviors/cycler-full.json`](behaviors/cycler-full.json)): Low `0.50 m` TRENCH-legal frame, `4.8 m/s`, `27-FUEL` full-length hopper (`27` envelope bound), fixed `65°` hood drum shooter at `0.08 s/FUEL` (`~12.5 FUEL/s`), no turret, no climb. Pure throughput benchmark.
+  3. **`trench-climber-l3`** ([`concepts/trench-climber-l3.json`](concepts/trench-climber-l3.json), [`behaviors/cycler-l3-climb.json`](behaviors/cycler-l3-climb.json)): Narrow `0.60 m` TRENCH-legal (`0.50 m` stowed) chassis, `22-FUEL` hopper (`<= 24` envelope bound), `0.10 s/FUEL` shooter with `±35°` trim, and an R107-compliant 3-stage telescoping climber (`maxHeight = 0.75 m <= 0.762 m`, `reachHeight = 0.74 m`, `4.5 s` climb) supporting `TELEOP L3` (`30 pts`).
+  4. **`bump-hopper-l2`** ([`concepts/bump-hopper-l2.json`](concepts/bump-hopper-l2.json), [`behaviors/cycler-l2-climb.json`](behaviors/cycler-l2-climb.json)): Tall `0.70 m` BUMPS-only hopper (`38 FUEL <= 40` envelope bound, `0.12 s/FUEL` adjustable hood with `±25°` trim) paired with an R107-compliant 2-stage `TELEOP L2` climber (`20 pts`, `4.0 s`).
+  5. **`trench-turret`** ([`concepts/trench-turret.json`](concepts/trench-turret.json), [`behaviors/cycler-full.json`](behaviors/cycler-full.json)): Low `0.50 m` TRENCH-legal `24-FUEL` chassis (`<= 27` envelope bound) with a full `±180°` turret firing while moving (`<= 3.0 m/s`, `0.20 s/FUEL`, `0.80` moving accuracy), trading peak cadence for aim-free mobility.
   6. **`median-reference`** (`seeded-cast/bots/median-cycler.json`, [`behaviors/cycler-full-climb.json`](behaviors/cycler-full-climb.json)): Seeded `17-FUEL` turret + `LEVEL 1` reference bot.
 - **Pruned & consolidated variants:**
-  - **`trench-drum-v1` (`25 FUEL`) removed:** capacity-starved across `25 s` closed shifts and strictly dominated by `50-FUEL` `trench-drum`.
-  - **`bump-hopper` (`LEVEL 1`) consolidated:** replaced in the primary 6-entry tournament pool by `bump-hopper-l2` (`TELEOP L2`, `20 pts`), while [`concepts/bump-hopper.json`](concepts/bump-hopper.json) remains isolated in `tower-climb-levels` as the `L1` climb reference.
+  - **`trench-drum-v1` removed:** consolidated into `27-FUEL` `trench-drum`.
+  - **`bump-hopper` (`LEVEL 1`, `40 FUEL`):** retained in [`concepts/bump-hopper.json`](concepts/bump-hopper.json) as the `L1` climb reference (`40 <= 40` envelope bound).
 
-All six concept files pass `concept:check` ([`concepts/checks/`](concepts/checks/), `6/6` `valid: true`, `7/7` `designIntent` pass, `0` fail). Every geometry, mass, cadence, accuracy, and climb parameter below is labelled `assumed` in the concept JSONs and should be verified on prototypes first.
+All six concept files pass `concept:check` ([`concepts/checks/`](concepts/checks/), `6/6` `valid: true, feasible: true`). Every geometry, mass, cadence, accuracy, and climb parameter below is labelled `assumed` in the concept JSONs and should be verified on prototypes first.
 
 | Parameter | `outpost-banker` | `trench-drum` | `trench-climber-l3` | `bump-hopper-l2` | `trench-turret` | `median-reference` |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -45,7 +45,7 @@ All six concept files pass `concept:check` ([`concepts/checks/`](concepts/checks
 | Ground clearance (`m`) | `0.063` (R405-legal) | `0.063` (R405-legal) | `0.063` (R405-legal) | `0.063` (R405-legal) | `0.063` (R405-legal) | `0.063` (R405-legal) |
 | Mass range (`kg`, assumed) | `43–48` | `42–47` | `47–51` | `49–52` | `46–51` | `42.8–48.0` |
 | Top speed / accel | `4.9 m/s`, `5.0 m/s²` | `4.8 m/s`, `4.5 m/s²` | `4.6 m/s`, `4.5 m/s²` | `4.4 m/s`, `4.5 m/s²` | `4.4 m/s`, `4.5 m/s²` | `4.4 m/s`, `4.5 m/s²` |
-| FUEL capacity (assumed) | `45` | `50` | `35` | `70` | `35` | `17` |
+| FUEL capacity (assumed / `realisticMax`) | **`24`** / `27` | **`27`** / `27` | **`22`** / `24` | **`38`** / `40` | **`24`** / `27` | `17` / `27` |
 | Intake (`width`, cadence) | `0.62 m`, `0.16 s/FUEL` | `0.62 m`, `0.20 s/FUEL` | `0.62 m`, `0.20 s/FUEL` | `0.55 m`, `0.25 s/FUEL` | `0.62 m`, `0.20 s/FUEL` | `0.55 m`, `0.30 s/FUEL` |
 | Shooter (`s/FUEL`, stop?) | `0.10 s` (stop) | `0.08 s` (stop) | `0.10 s` (stop) | `0.12 s` (stop) | `0.20 s` (moving `<= 3.0 m/s`) | `0.25 s` (moving `<= 2.5 m/s`) |
 | Accuracy (stat / move) | `0.88` / — | `0.88` / — | `0.90` / — | `0.90` / — | `0.88` / `0.80` | `0.85` / `0.78` |
@@ -54,11 +54,11 @@ All six concept files pass `concept:check` ([`concepts/checks/`](concepts/checks
 | Delivery ports | Ranged `HUB` + `CORRAL` place (`0.12 s`, `0.08–0.22 m`) | Ranged `HUB` | Ranged `HUB` | Ranged `HUB` | Ranged `HUB` | Ranged `HUB` |
 
 **Assumed parameters to verify first on physical prototypes:**
-1. **`trench-drum` (`0.08 s/FUEL`, `50 FUEL <= 0.50 m`):** verify multi-wheel drum recovery at `12.5 FUEL/s` and single-layer/two-layer hopper packaging without jamming below `0.50 m`.
-2. **`outpost-banker` (`0.16 s/FUEL` intake, `0.10 s/FUEL` shooter, `0.98` corral place):** verify `CORRAL` low-release ejection through the `0.178 m` OUTPOST bottom opening and packaging of both front intake and corral placer.
-3. **`trench-climber-l3` (`4.5 s` 3-stage climb, `0.60 m` frame, `47–51 kg`):** verify `R107` stage extension (`<= 0.762 m`), `AUTO L1` unlatch reliability, and swerve packaging inside `0.60 m` width.
-4. **`bump-hopper-l2` (`70 FUEL`, `49–52 kg`, `0.6` BUMP speed):** verify actual BUMP crossing speed, pitch stability (`<= 19.4°` solo / `21.0°` alliance in 3D), and weight margin under `52.16 kg`.
-5. **`trench-turret` (`0.80` moving accuracy at `<= 3.0 m/s`):** verify shoot-on-the-move hit rate and `35-FUEL` packaging below a `0.50 m` turret ring.
+1. **`trench-drum` (`0.08 s/FUEL`, `27 FUEL <= 0.50 m`):** verify multi-wheel drum recovery at `12.5 FUEL/s` and two-layer hopper packaging without jamming below `0.50 m`.
+2. **`outpost-banker` (`0.16 s/FUEL` intake, `0.10 s/FUEL` shooter, `24 FUEL`, `0.98` corral place):** verify `CORRAL` low-release ejection through the `0.178 m` OUTPOST bottom opening and `>= 152 mm` hopper throat clearance.
+3. **`trench-climber-l3` (`4.5 s` 3-stage climb, `0.60 m` frame, `47–51 kg`):** verify `R107` stage extension (`<= 0.762 m`) and swerve packaging inside `0.60 m` width with `22-FUEL` hopper.
+4. **`bump-hopper-l2` (`38 FUEL`, `49–52 kg`, `0.6` BUMP speed):** verify actual BUMP crossing speed, pitch stability, and weight margin under `52.16 kg`.
+5. **`trench-turret` (`0.80` moving accuracy at `<= 3.0 m/s`):** verify shoot-on-the-move hit rate and `24-FUEL` packaging below a `0.50 m` turret ring.
 
 ---
 
@@ -70,16 +70,16 @@ Every capability and opportunity study ran in 166 s 3D MuJoCo with `--strict-qc`
 
 ### 3.1 Solo 3D Foundation ([`results/solo-scoring.json`](results/solo-scoring.json), [page](results/solo-scoring.html))
 
-`18` matches (`6` roles × `3` seeds), `18/18` QC PASS, `0` violations, `soloExpectation.allPassed: true` ([full 18/18 audit table](solo-evaluation.md)), `maxPeakPitchDeg: 19.42°`:
+`18` matches (`6` roles × `3` seeds), `18/18` QC PASS, `0` violations, `soloExpectation.allPassed: true` ([full audit table](solo-evaluation.md)):
 
 | Rank | Candidate | Solo 3D mean margin | 95% CI | Mean RP | Climb / route highlights |
 | ---: | --- | ---: | --- | ---: | --- |
-| 1 | `trench-drum` | **+163.33** | 121.07 to 205.59 | 4.0 | `100%` `ENERGIZED RP`, `pareto: true`, `12.33` chute feeds |
-| 2 | `outpost-banker` | **+141.00** | 128.09 to 153.91 | 4.0 | `100%` `ENERGIZED RP`, `12.00` chute feeds |
-| 3 | `trench-climber-l3` | **+136.67** | 110.10 to 163.23 | 4.0 | `100%` `TELEOP L3` (`30 pts`), `100%` `ENERGIZED RP` |
-| 4 | `bump-hopper-l2` | **+135.33** | 129.08 to 141.59 | 4.0 | `66.7%` `L2` (`20 pts`) / `33.3%` `L1` (`10 pts`), `100%` `ENERGIZED RP` |
-| 5 | `trench-turret` | **+112.00** | 101.17 to 122.83 | 4.0 | `100%` `ENERGIZED RP`, lowest pitch (`11.8°`) |
-| 6 | `median-reference` | **+82.00** | 68.85 to 95.15 | 3.0 | `100%` `TELEOP L1` (`10 pts`) |
+| 1 | `bump-hopper-l2` | **+143.00** | 116.13 to 169.87 | 4.000 | `100%` `ENERGIZED RP`, `TELEOP L2` |
+| 2 | `trench-climber-l3` | **+132.67** | 99.59 to 165.75 | 3.667 | `66.7%` `ENERGIZED RP`, `TELEOP L3` |
+| 3 | `trench-turret` | **+113.67** | 106.08 to 121.26 | 4.000 | `100%` `ENERGIZED RP` |
+| 4 | `trench-drum` | **+112.67** | 68.90 to 156.43 | 3.667 | `66.7%` `ENERGIZED RP` |
+| 5 | `outpost-banker` | **+107.33** | 64.50 to 150.17 | 3.667 | `66.7%` `ENERGIZED RP` |
+| 6 | `median-reference` | **+85.33** | 67.36 to 103.31 | 3.000 | `TELEOP L1` (`10 pts`) |
 
 ### 3.2 TOWER Climb Levels ([`results/tower-climb-levels.json`](results/tower-climb-levels.json), [page](results/tower-climb-levels.html))
 
@@ -120,17 +120,16 @@ Every capability and opportunity study ran in 166 s 3D MuJoCo with `--strict-qc`
 
 | Rank | Candidate | Mean margin | Worst margin | 95% CI | Regional | Strong opponents | Mean RP | Bonus RPs | Pareto |
 | ---: | --- | ---: | ---: | --- | ---: | ---: | ---: | --- | --- |
-| 1 | **`outpost-banker`** | **+103.92** | **+83.83** | 86.56 to 121.27 | **+124.00** | **+83.83** | **4.167** | `100%` `ENERGIZED`, `16.7%` `SUPERCHARGED` | **yes** |
-| 2 | **`trench-drum`** | **+99.25** | **+83.33** | 82.20 to 116.30 | +115.17 | +83.33 | 4.000 | `100%` `ENERGIZED` | **yes** |
-| 3 | `trench-climber-l3` | +80.50 | +65.50 | 59.79 to 101.21 | +95.50 | +65.50 | 3.833 | `100%` `ENERGIZED` | no |
-| 4 | `bump-hopper-l2` | +62.17 | +17.67 | 26.38 to 97.96 | +106.67 | +17.67 | 3.750 | `100%` `ENERGIZED` | no |
-| 5 | `trench-turret` | +41.08 | +18.00 | 21.66 to 60.51 | +64.17 | +18.00 | 4.000 | `100%` `ENERGIZED` | no |
-| 6 | `median-reference` | −10.08 | −36.17 | −28.90 to +8.74 | +16.00 | −36.17 | 2.500 | `100%` `ENERGIZED` | no |
+| 1 | `trench-drum` | **+59.00** | **+40.83** | 41.51 to 76.49 | **+77.17** | **+40.83** | **4.000** | `100%` `ENERGIZED` | **yes** |
+| 2 | `trench-climber-l3` | +45.17 | +29.67 | 29.06 to 61.27 | +60.67 | +29.67 | 3.833 | `100%` `ENERGIZED` | no |
+| 3 | **`outpost-banker`** *(selected)* | **+40.08** | +14.67 | 17.79 to 62.38 | +65.50 | +14.67 | 3.583 | `100%` `ENERGIZED` | no |
+| 4 | `bump-hopper-l2` | +40.00 | +14.33 | 19.46 to 60.54 | +65.67 | +14.33 | 3.500 | `100%` `ENERGIZED` | no |
+| 5 | `trench-turret` | +27.00 | +18.00 | 10.51 to 43.49 | +36.00 | +18.00 | 3.750 | `100%` `ENERGIZED` | no |
+| 6 | `median-reference` | −13.33 | −20.50 | −27.49 to +0.83 | −6.17 | −20.50 | 1.750 | `100%` `ENERGIZED` | no |
 
 **Key ranking insights:**
-- **`outpost-banker` (`+103.92`) and `trench-drum` (`+99.25`) form the Pareto frontier** (`83.83` vs `83.33` against `strong-opponents`), separating cleanly from `trench-climber-l3` (`+80.50`), `bump-hopper-l2` (`+62.17`), and `trench-turret` (`+41.08`).
-- **`bump-hopper-l2` is strong in `regional` (`+106.67`)** thanks to its `70-FUEL` buffer and `L2` climb, but **drops sharply against `strong-opponents` (`+17.67`)** because BUMP-only transit and `4.4 m/s` speed lose neutral-zone contested stock.
-- **`trench-climber-l3` holds up solidly against `strong-opponents` (`+65.50`)** as `TRENCH` clearance plus `TELEOP L3` (`30 pts`) stabilizes scoring when neutral-zone FUEL is contested.
+- **`trench-drum` (`+59.00`, `27 FUEL`) leads on pure HUB throughput** once every robot's hopper is bounded inside its stowed envelope (`realisticMax = 24–40 FUEL`).
+- **`outpost-banker` (`+40.08`, `+65.50` regional, `24 FUEL`)** is selected for its unique dual-delivery architecture combining `TRENCH` clearance, `0.16 s/FUEL` intake, and closed-window `CORRAL` banking (`route.robot-to-corral`).
 
 ### 4.2 Break-Even Sensitivity ([`results/break-even.json`](results/break-even.json), [page](results/break-even.html))
 
@@ -186,5 +185,5 @@ All `12` consequential `ranking` matches (`2` contexts × `6` base roles) passed
 | 6 | `median-reference` | `median-reference-regional-s6` | `233–218` (4–1 RP) | `median-reference-strong-opponents-s2` | `253–240` (4–1 RP) |
 
 **Selection & Preliminary Design Status:**
-- **Selected concept (`concept:select` -> [`concept-selection.json`](concept-selection.json)):** **`outpost-banker`** (`#1` overall in `ranking` at `+103.92` mean margin and `4.167` RP, `#1` against strong opponents at `+83.83`, `#1` with a ferry partner at `+36.0`, `#2` solo 3D at `+141.00`, and `13.25` CORRAL banks in `human-routes`), with North Star premises written in [`premises/`](premises/).
-- **Effective Preliminary Design ([`docs/preliminary-design/index.html`](../docs/preliminary-design/index.html), [`cad/preliminary-design/releases/1.0/HANDOFF.md`](../cad/preliminary-design/releases/1.0/HANDOFF.md)):** `Outpost Banker 1.0` (`48` solids, `45.115 kg`, `486.6 mm` max height, `249.5 mm` reach) passed `layout-checked`, all `3/3` readiness criteria, planar `floor_acquire`, and planar + 3D MuJoCo `corral_bank`, and cleared the stage gate to **effective** status.
+- **Selected concept (`concept:select` -> [`concept-selection.json`](concept-selection.json)):** **`outpost-banker`** (`24 FUEL`, `+40.08` mean margin in `ranking`, `+65.50` regional, `+107.33` solo 3D), with all 7 North Star premises (including `storage.capacity.fuel >= 24`) written in [`premises/`](premises/).
+- **Effective Preliminary Design ([`docs/preliminary-design/index.html`](../docs/preliminary-design/index.html), [`cad/preliminary-design/releases/1.1/HANDOFF.md`](../cad/preliminary-design/releases/1.1/HANDOFF.md)):** `Outpost Banker 1.1` (`48` solids, `44.76 kg` loaded [`39.60 kg` dry + `5.16 kg` for `24` FUEL], `494.99 mm` max height, `249.52 mm` reach, `156.0 mm` bridge throat) passed `layout-checked` (including `cargo: pass`), all readiness criteria, planar `floor_acquire`, and planar + 3D MuJoCo `corral_bank`, and cleared the stage gate to **effective** status (`1.0` preserved untouched as controlled failing regression).

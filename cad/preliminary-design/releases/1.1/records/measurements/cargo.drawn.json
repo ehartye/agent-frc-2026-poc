@@ -1,0 +1,127 @@
+{
+ "schema": "frc-design-kernel/measurement-job@2",
+ "generator": {
+  "library": "frc-design-kernel",
+  "version": "0.1.0",
+  "commit": null
+ },
+ "id": "cargo.drawn",
+ "job": {
+  "kind": "cargo",
+  "pose": null,
+  "absent": []
+ },
+ "result": {
+  "pose": "stowed",
+  "group": "fuel_payload",
+  "capacity": 24,
+  "pieceShape": "sphere",
+  "pieceNarrowMm": 150.114,
+  "pieceVolumeM3": 0.0017713,
+  "packingFactor": 0.55,
+  "theoreticalPackingFraction": 0.7404804896930609,
+  "stowedEnvelopeBoundsMm": [
+   -415.5,
+   -415.5,
+   0.0,
+   487.3,
+   415.5,
+   484.0
+  ],
+  "bays": [
+   {
+    "name": "main_hopper",
+    "declaredBoundsMm": [
+     -265.0,
+     -265.0,
+     160.0,
+     228.0,
+     265.0,
+     482.0
+    ],
+    "clippedBoundsMm": [
+     -265.0,
+     -265.0,
+     160.0,
+     228.0,
+     265.0,
+     482.0
+    ],
+    "exceedsEnvelope": false
+   }
+  ],
+  "bayEnvelopeOk": true,
+  "bayEnvelopeViolations": [],
+  "clearVolumeM3": 0.078368,
+  "theoreticalMaxCount": 32,
+  "packedCapacityEstimate": 24,
+  "packedGridCount": 9,
+  "capacityOk": true,
+  "ignoredSolids": [
+   "intake_scoop"
+  ],
+  "invalidIgnoredSolids": [],
+  "ignoreAuditOk": true,
+  "passages": [
+   {
+    "name": "intake_to_rear_hopper",
+    "samplesChecked": 12,
+    "minClearanceMm": 1.744,
+    "worstPointMm": [
+     225.0,
+     0.0,
+     248.0
+    ],
+    "worstSolid": "intake_ramp",
+    "ok": true
+   },
+   {
+    "name": "hopper_to_banker_exit",
+    "samplesChecked": 8,
+    "minClearanceMm": 2.943,
+    "worstPointMm": [
+     130.0,
+     0.0,
+     238.0
+    ],
+    "worstSolid": "hopper_floor",
+    "ok": true
+   }
+  ],
+  "minPassageClearanceMm": 1.744,
+  "passagesOk": true,
+  "bayBlocked": false,
+  "bayBlockages": [],
+  "dryInspectionMassKg": {
+   "value": 39.6,
+   "range": [
+    37.45,
+    41.75
+   ]
+  },
+  "modeledPayloadMassKg": {
+   "value": 5.16,
+   "range": [
+    4.872,
+    5.448
+   ]
+  },
+  "expectedFullLoadKg": {
+   "value": 5.16,
+   "range": [
+    4.872,
+    5.448
+   ]
+  },
+  "loadedOperatingMassKg": {
+   "value": 44.76,
+   "range": [
+    42.322,
+    47.198
+   ]
+  },
+  "payloadMassOk": true,
+  "ok": true,
+  "failures": []
+ }
+}

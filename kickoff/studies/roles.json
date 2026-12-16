@@ -2,7 +2,7 @@
   "schema": "agent-frc/concept-study@2",
   "side": "blue",
   "mode": "kinematic",
-  "kernelRevision": "eed23396f1d93265c2d84e1319250f79601b695d",
+  "kernelRevision": "5443e51ab7e3de0139ca82e448b64767a8a016c3",
   "seconds": 166,
   "id": "roles",
   "basis": "Matched role comparison: B1 is the seeded median cycler; only its behavior changes.",

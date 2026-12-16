@@ -2,7 +2,7 @@
   "schema": "frc-design-kernel/concept@1",
   "id": "outpost-banker",
   "name": "Outpost Banker",
-  "basis": "Fast TRENCH-capable 45-FUEL collector/feeder with a front low-release corral banking mode and ranged HUB shooter. Banks FUEL into thing.corral via route.robot-to-corral when HUB is closed and scores when HUB opens.",
+  "basis": "Fast TRENCH-capable 24-FUEL collector/feeder with a front low-release corral banking mode and ranged HUB shooter. Banks FUEL into thing.corral via route.robot-to-corral when HUB is closed and scores when HUB opens.",
   "body": {
     "frameLength": {
       "value": 0.671,
@@ -52,7 +52,7 @@
     "max": 48.0,
     "unit": "kg",
     "label": "assumed",
-    "basis": "Low 45-FUEL hopper, fast intake, low corral release, and shooter; 82-92 % of 52.16 kg limit"
+    "basis": "Low 24-FUEL hopper, fast intake, low corral release, and shooter; 82-92 % of 52.16 kg limit"
   },
   "drive": {
     "type": "swerve",
@@ -119,10 +119,10 @@
   "storage": {
     "capacity": {
       "fuel": {
-        "value": 45.0,
+        "value": 24.0,
         "unit": "pieces",
         "label": "assumed",
-        "basis": "Full-length low hopper below 0.50 m stowed height"
+        "basis": "Full-length low hopper below 0.50 m stowed height (<= 27 FUEL envelope bound)"
       }
     },
     "transferTime": {

@@ -2,7 +2,7 @@
   "schema": "agent-frc/concept-study@2",
   "side": "blue",
   "mode": "physics3d",
-  "kernelRevision": "eed23396f1d93265c2d84e1319250f79601b695d",
+  "kernelRevision": "5443e51ab7e3de0139ca82e448b64767a8a016c3",
   "seconds": 166,
   "id": "human-routes",
   "basis": "3D MuJoCo study of all 2026 OUTPOST/CORRAL human delivery routes (G425-A, G425-B, G425-C field & HUB, robot-to-corral).",
@@ -16,7 +16,7 @@
       "basis": "Fast TRENCH collector/banker pushing FUEL into thing.corral during closed HUB windows (route.robot-to-corral) and scoring when open.",
       "concept": {
         "file": "../concepts/outpost-banker.json",
-        "sha256": "5c258c9fe46349f5efcf99fe9645d7ec4a279c35b5aa6f36801cc1776fcfe95b"
+        "sha256": "ac6921ea1665dc03fb1a76a14e1a0ae0935a229ff5af7c3e9f144d3a37db7388"
       },
       "behavior": {
         "file": "../behaviors/banker-corral.json",
@@ -25,10 +25,10 @@
     },
     {
       "id": "trench-drum-cycler",
-      "basis": "Fast 50-FUEL TRENCH cycler receiving human-fed FUEL across CHUTE and over-wall routes (8-FUEL human-route batch).",
+      "basis": "Fast 27-FUEL TRENCH cycler receiving human-fed FUEL across CHUTE and over-wall routes (8-FUEL human-route batch).",
       "concept": {
         "file": "../concepts/trench-drum.json",
-        "sha256": "badb8f7eedf0f3319d05b9157272bb09f6cb1700cdd7ddf10da576f90af3797c"
+        "sha256": "cfc79ecc9207f2cf45fbaba96a602138b5f5ca53ec79dca5a6cf4e0b7a5840f8"
       },
       "behavior": {
         "file": "../behaviors/cycler-human-route.json",

@@ -52,7 +52,7 @@
     "max": 51.0,
     "unit": "kg",
     "label": "assumed",
-    "basis": "Turret, two flywheels and a 35-FUEL hopper on a low swerve; 88-98 % of the 52.16 kg limit"
+    "basis": "Turret, two flywheels and a 24-FUEL hopper on a low swerve; 88-98 % of the 52.16 kg limit"
   },
   "drive": {
     "type": "swerve",
@@ -119,10 +119,10 @@
   "storage": {
     "capacity": {
       "fuel": {
-        "value": 35.0,
+        "value": 24.0,
         "unit": "pieces",
         "label": "assumed",
-        "basis": "Low wide hopper over the full 0.671 m frame below 0.50 m"
+        "basis": "Low wide hopper over the full 0.671 m frame below 0.50 m (<= 27 FUEL envelope bound)"
       }
     },
     "transferTime": {

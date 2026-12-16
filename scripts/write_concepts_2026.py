@@ -35,8 +35,8 @@ def trench_turret():
                    "Mid capacity, fastest cycle through the shortest lane.")
     b["body"]["stowedHeight"] = q(0.50, "m", "Under the 0.5652 m TRENCH arm with the 0.02 m scenario margin and 0.045 m spare")
     b["body"]["maxHeight"] = q(0.50, "m", "Nothing extends upward; the robot must stay TRENCH-legal all match")
-    b["mass"] = rng(46.0, 51.0, "kg", "Turret, two flywheels and a 35-FUEL hopper on a low swerve; 88-98 % of the 52.16 kg limit")
-    b["storage"]["capacity"]["fuel"] = q(35.0, "pieces", "Low wide hopper over the full 0.671 m frame below 0.50 m")
+    b["mass"] = rng(46.0, 51.0, "kg", "Turret, two flywheels and a 24-FUEL hopper on a low swerve; 88-98 % of the 52.16 kg limit")
+    b["storage"]["capacity"]["fuel"] = q(24.0, "pieces", "Low wide hopper over the full 0.671 m frame below 0.50 m (<= 27 FUEL envelope bound)")
     b["inputs"][0]["width"] = q(0.62, "m", "Full-width over-bumper roller intake")
     b["inputs"][0]["secondsPerPiece"] = q(0.2, "s", "Full-width intake indexing about 5 FUEL/s")
     o = b["outputs"][0]
@@ -47,7 +47,7 @@ def trench_turret():
     o["ranged"]["firesWhileMoving"]["maxRobotSpeed"] = q(3.0, "m/s", "Shoot-on-the-move speed limit")
     o["ranged"]["firesWhileMoving"]["successFraction"] = q(0.8, "1", "Assumed moving accuracy; a premise to measure")
     b.pop("endgame", None)
-    return b, 35
+    return b, 24
 
 
 def bump_hopper():
@@ -58,7 +58,7 @@ def bump_hopper():
     b["body"]["stowedHeight"] = q(0.70, "m", "Tall BUMPS-only hopper with R107 margin below 0.762 m; cannot pass the 0.5652 m TRENCH")
     b["body"]["maxHeight"] = q(0.75, "m", "R107-compliant headroom below the 0.762 m vertical limit")
     b["mass"] = rng(48.0, 52.0, "kg", "Large hopper, hood shooter and a LEVEL 1 hook; 92-100 % of the 52.16 kg limit")
-    b["storage"]["capacity"]["fuel"] = q(70.0, "pieces", "Full-height hopper over the 0.671 m frame")
+    b["storage"]["capacity"]["fuel"] = q(40.0, "pieces", "Full-height hopper over the 0.671 m frame (40 FUEL envelope bound)")
     b["inputs"][0]["secondsPerPiece"] = q(0.25, "s", "Front roller intake about 4 FUEL/s")
     o = b["outputs"][0]
     o["secondsPerPiece"] = q(0.12, "s", "Three-wheel hood shooter about 8 FUEL/s")
@@ -66,11 +66,11 @@ def bump_hopper():
     o["successFraction"] = q(0.9, "1", "Assumed stationary accuracy from a stop; a premise to measure")
     o["ranged"]["releaseHeight"] = q(0.68, "m", "Shooter exit at the top of the 0.70 m hopper")
     o["ranged"]["elevation"] = rng(50.0, 75.0, "deg", "Adjustable hood")
-    o["ranged"]["turret"] = rng(-25.0, 25.0, "deg", "Limited +/-25 deg aim trim on the hood so 70-FUEL stationary bursts finish cleanly")
+    o["ranged"]["turret"] = rng(-25.0, 25.0, "deg", "Limited +/-25 deg aim trim on the hood so 40-FUEL stationary bursts finish cleanly")
     o["ranged"].pop("firesWhileMoving", None)
     b["endgame"] = {"climbTime": q(3.0, "s", "Assumed LEVEL 1 hook-and-lift time"),
                     "reachHeight": q(0.74, "m", "Hook up to 0.74 m above carpet, above the 0.6858 m LOW RUNG with R107 headroom")}
-    return b, 70
+    return b, 40
 
 
 def trench_drum_v1():
@@ -101,13 +101,13 @@ def trench_drum_v1():
 def trench_drum():
     b = base()
     b.update(id="trench-drum", name="Trench Drum",
-             basis="Low, light robot with a fixed-hood drum shooter and 50-FUEL full-length low hopper that empties in "
-                   "~4 s whenever its HUB is active. TRENCH and BUMP access, no turret, no climb.")
+             basis="Low, light robot with a fixed-hood drum shooter and 27-FUEL full-length low hopper that empties in "
+                   "~2.2 s whenever its HUB is active. TRENCH and BUMP access, no turret, no climb.")
     b["body"]["stowedHeight"] = q(0.50, "m", "Under the 0.5652 m TRENCH arm with margin")
     b["body"]["maxHeight"] = q(0.50, "m", "Nothing extends upward")
-    b["mass"] = rng(42.0, 47.0, "kg", "No turret, no climber, larger hopper; 81-90 % of the 52.16 kg limit")
+    b["mass"] = rng(42.0, 47.0, "kg", "No turret, no climber, full-length low hopper; 81-90 % of the 52.16 kg limit")
     b["drive"]["topSpeed"] = q(4.8, "m/s", "Lighter robot geared for speed")
-    b["storage"]["capacity"]["fuel"] = q(50.0, "pieces", "Full-length low hopper over the 0.671 m frame below 0.50 m")
+    b["storage"]["capacity"]["fuel"] = q(27.0, "pieces", "Full-length low hopper over the 0.671 m frame below 0.50 m (27 FUEL envelope bound)")
     b["inputs"][0]["width"] = q(0.62, "m", "Full-width intake")
     b["inputs"][0]["secondsPerPiece"] = q(0.2, "s", "Full-width intake about 5 FUEL/s")
     o = b["outputs"][0]
@@ -120,7 +120,7 @@ def trench_drum():
     o["ranged"].pop("elevationSlew", None)
     o["ranged"].pop("firesWhileMoving", None)
     b.pop("endgame", None)
-    return b, 50
+    return b, 27
 
 
 def bump_hopper_l2():
@@ -128,9 +128,10 @@ def bump_hopper_l2():
     b.update(
         id="bump-hopper-l2",
         name="Bump Hopper L2",
-        basis="Tall 70-FUEL bumper-crosser with an R107-compliant staged two-rung climber (<= 0.75 m per stage) "
+        basis="Tall 38-FUEL bumper-crosser with an R107-compliant staged two-rung climber (<= 0.75 m per stage) "
               "that climbs RUNG LOW -> RUNG MID for LEVEL 2 (20 pts) in TELEOP.",
     )
+    b["storage"]["capacity"]["fuel"] = q(38.0, "pieces", "Full-height hopper beside 2-stage climber over the 0.671 m frame (<= 40 FUEL envelope bound)")
     b["mass"] = rng(49.0, 52.0, "kg", "Large hopper, hood shooter, and 2-stage L2 climber; 94-100 % of the 52.16 kg limit")
     b["endgame"] = {
         "climbTime": q(4.0, "s", "Assumed staged two-rung L1->L2 climb time"),
@@ -140,7 +141,7 @@ def bump_hopper_l2():
         "multiStage": True,
         "maxStages": 2,
     }
-    return b, 70
+    return b, 38
 
 
 def trench_climber_l3():
@@ -148,15 +149,15 @@ def trench_climber_l3():
     b.update(
         id="trench-climber-l3",
         name="Trench Climber L3",
-        basis="Low 35-FUEL TRENCH-capable scorer (stowed <= 0.50 m) with a compact R107-compliant 3-stage telescoping "
+        basis="Low 22-FUEL TRENCH-capable scorer (stowed <= 0.50 m) with a compact R107-compliant 3-stage telescoping "
               "climber (<= 0.75 m per stage) capable of LEVEL 1 Auto (15 pts), unlatching at TELEOP, and LEVEL 3 Teleop (30 pts).",
     )
     b["body"]["frameWidth"] = q(0.60, "m", "Slightly narrower 0.60 m frame for side-by-side Tower climbing clearance")
     b["body"]["stowedHeight"] = q(0.50, "m", "Under the 0.5652 m TRENCH arm when stowed")
     b["body"]["maxHeight"] = q(0.75, "m", "R107-compliant telescoping climb reach <= 0.762 m vertical limit")
-    b["mass"] = rng(47.0, 51.0, "kg", "Low 35-FUEL hopper, shooter, and 3-stage telescoping climber; 90-98 % of 52.16 kg limit")
+    b["mass"] = rng(47.0, 51.0, "kg", "Low 22-FUEL hopper, shooter, and 3-stage telescoping climber; 90-98 % of 52.16 kg limit")
     b["drive"]["topSpeed"] = q(4.6, "m/s", "Light low-CG swerve geared for TRENCH cycles")
-    b["storage"]["capacity"]["fuel"] = q(35.0, "pieces", "Low wide hopper below the 0.50 m stowed height")
+    b["storage"]["capacity"]["fuel"] = q(22.0, "pieces", "Low wide hopper below the 0.50 m stowed height on 0.60 m frame (<= 24 FUEL envelope bound)")
     b["inputs"][0]["width"] = q(0.62, "m", "Full-width over-bumper roller intake")
     b["inputs"][0]["secondsPerPiece"] = q(0.2, "s", "Full-width intake indexing about 5 FUEL/s")
     o = b["outputs"][0]
@@ -176,7 +177,7 @@ def trench_climber_l3():
         "multiStage": True,
         "maxStages": 3,
     }
-    return b, 35
+    return b, 22
 
 
 def outpost_banker():
@@ -184,15 +185,15 @@ def outpost_banker():
     b.update(
         id="outpost-banker",
         name="Outpost Banker",
-        basis="Fast TRENCH-capable 45-FUEL collector/feeder with a front low-release corral banking mode and ranged HUB "
+        basis="Fast TRENCH-capable 24-FUEL collector/feeder with a front low-release corral banking mode and ranged HUB "
               "shooter. Banks FUEL into thing.corral via route.robot-to-corral when HUB is closed and scores when HUB opens.",
     )
     b["body"]["stowedHeight"] = q(0.50, "m", "Under the 0.5652 m TRENCH arm with margin")
     b["body"]["maxHeight"] = q(0.50, "m", "Nothing extends upward; TRENCH-legal all match")
-    b["mass"] = rng(43.0, 48.0, "kg", "Low 45-FUEL hopper, fast intake, low corral release, and shooter; 82-92 % of 52.16 kg limit")
+    b["mass"] = rng(43.0, 48.0, "kg", "Low 24-FUEL hopper, fast intake, low corral release, and shooter; 82-92 % of 52.16 kg limit")
     b["drive"]["topSpeed"] = q(4.9, "m/s", "Fast TRENCH-capable swerve for OUTPOST cycling")
     b["drive"]["accel"] = q(5.0, "m/s2", "Crisp acceleration for short-turn banking runs")
-    b["storage"]["capacity"]["fuel"] = q(45.0, "pieces", "Full-length low hopper below 0.50 m stowed height")
+    b["storage"]["capacity"]["fuel"] = q(24.0, "pieces", "Full-length low hopper below 0.50 m stowed height (<= 27 FUEL envelope bound)")
     b["inputs"][0]["width"] = q(0.62, "m", "Full-width intake")
     b["inputs"][0]["secondsPerPiece"] = q(0.16, "s", "Fast full-width roller intake (~6.25 FUEL/s)")
     o = b["outputs"][0]
@@ -219,7 +220,7 @@ def outpost_banker():
         },
     })
     b.pop("endgame", None)
-    return b, 45
+    return b, 24
 
 
 def behavior(climb):

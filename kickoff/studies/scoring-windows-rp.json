@@ -2,7 +2,7 @@
   "schema": "agent-frc/concept-study@2",
   "side": "blue",
   "mode": "physics3d",
-  "kernelRevision": "eed23396f1d93265c2d84e1319250f79601b695d",
+  "kernelRevision": "5443e51ab7e3de0139ca82e448b64767a8a016c3",
   "seconds": 166,
   "id": "scoring-windows-rp",
   "basis": "3D MuJoCo study of all 2026 FUEL shift awards (Auto, both-active, auto-leader, not-auto-leader) and ENERGIZED/SUPERCHARGED RP thresholds.",
@@ -13,10 +13,10 @@
   "roles": [
     {
       "id": "trench-turret",
-      "basis": "Low turret scorer (35 FUEL, fires while moving) cycling across all active HUB shift windows.",
+      "basis": "Low turret scorer (24 FUEL, fires while moving) cycling across all active HUB shift windows.",
       "concept": {
         "file": "../concepts/trench-turret.json",
-        "sha256": "3c635722fcbd38e63de14ec2d8173b26f4bdac6ce1d043f78f422353869632f2"
+        "sha256": "c54fb8445fa9fcfc0295032aa03ecc07e574b74103794650bd76d383f4fb418a"
       },
       "behavior": {
         "file": "../behaviors/cycler-full.json",
@@ -25,10 +25,10 @@
     },
     {
       "id": "outpost-banker",
-      "basis": "Fast TRENCH-capable 45-FUEL cycler/banker with trimmed turret banking in CORRAL when HUB closed and scoring when active.",
+      "basis": "Fast TRENCH-capable 24-FUEL cycler/banker with trimmed turret banking in CORRAL when HUB closed and scoring when active.",
       "concept": {
         "file": "../concepts/outpost-banker.json",
-        "sha256": "5c258c9fe46349f5efcf99fe9645d7ec4a279c35b5aa6f36801cc1776fcfe95b"
+        "sha256": "ac6921ea1665dc03fb1a76a14e1a0ae0935a229ff5af7c3e9f144d3a37db7388"
       },
       "behavior": {
         "file": "../behaviors/banker-corral.json",

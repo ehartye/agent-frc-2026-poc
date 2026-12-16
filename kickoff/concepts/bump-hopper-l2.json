@@ -2,7 +2,7 @@
   "schema": "frc-design-kernel/concept@1",
   "id": "bump-hopper-l2",
   "name": "Bump Hopper L2",
-  "basis": "Tall 70-FUEL bumper-crosser with an R107-compliant staged two-rung climber (<= 0.75 m per stage) that climbs RUNG LOW -> RUNG MID for LEVEL 2 (20 pts) in TELEOP.",
+  "basis": "Tall 38-FUEL bumper-crosser with an R107-compliant staged two-rung climber (<= 0.75 m per stage) that climbs RUNG LOW -> RUNG MID for LEVEL 2 (20 pts) in TELEOP.",
   "body": {
     "frameLength": {
       "value": 0.671,
@@ -119,10 +119,10 @@
   "storage": {
     "capacity": {
       "fuel": {
-        "value": 70.0,
+        "value": 38.0,
         "unit": "pieces",
         "label": "assumed",
-        "basis": "Full-height hopper over the 0.671 m frame"
+        "basis": "Full-height hopper beside 2-stage climber over the 0.671 m frame (<= 40 FUEL envelope bound)"
       }
     },
     "transferTime": {
@@ -191,7 +191,7 @@
           "max": 25.0,
           "unit": "deg",
           "label": "assumed",
-          "basis": "Limited +/-25 deg aim trim on the hood so 70-FUEL stationary bursts finish cleanly"
+          "basis": "Limited +/-25 deg aim trim on the hood so 40-FUEL stationary bursts finish cleanly"
         },
         "turretSlew": {
           "value": 360.0,

@@ -2,7 +2,7 @@
   "schema": "agent-frc/concept-study@2",
   "side": "blue",
   "mode": "physics3d",
-  "kernelRevision": "eed23396f1d93265c2d84e1319250f79601b695d",
+  "kernelRevision": "5443e51ab7e3de0139ca82e448b64767a8a016c3",
   "seconds": 166,
   "id": "tower-climb-levels",
   "basis": "3D MuJoCo study of all 2026 TOWER climb levels (L1 Auto, L1 Teleop, L2, L3) and TRAVERSAL RP (>= 50 TOWER pts).",
@@ -16,7 +16,7 @@
       "basis": "Bump Hopper executing TELEOP LEVEL 1 climb (award.tower-level-1-teleop, 10 pts).",
       "concept": {
         "file": "../concepts/bump-hopper.json",
-        "sha256": "e6e1ce77abb456a6694424c3b8895f6bcab1dd424b105d29488ea513e3c986c7"
+        "sha256": "c4b2964ad90af8d359890708145474b290082c9f7575651544f4df995b3b7f31"
       },
       "behavior": {
         "file": "../behaviors/cycler-l1-climb.json",
@@ -28,7 +28,7 @@
       "basis": "Bump Hopper L2 executing R107-compliant staged 2-rung TELEOP LEVEL 2 climb (award.tower-level-2, 20 pts).",
       "concept": {
         "file": "../concepts/bump-hopper-l2.json",
-        "sha256": "6911f0b4a5a93135d290fcc9f5f3c96a9d015623798cf248707eb9d4aa5702dd"
+        "sha256": "b83d7512e1c250896c0c18ce403abecac38de8ca0a2b204ccd01493e019ea144"
       },
       "behavior": {
         "file": "../behaviors/cycler-l2-climb.json",
@@ -40,7 +40,7 @@
       "basis": "Trench Climber L3 executing R107-compliant staged 3-rung TELEOP LEVEL 3 climb (award.tower-level-3, 30 pts).",
       "concept": {
         "file": "../concepts/trench-climber-l3.json",
-        "sha256": "8019e2a495ba2cdc782359702d58bef8b6601b340788bc365d4512ef7f5f2737"
+        "sha256": "d9373dc0ec7b7f05b988eba7281711a0b47d0ba2de70fdd40a4df8b98cf5916b"
       },
       "behavior": {
         "file": "../behaviors/cycler-l3-climb.json",
@@ -52,7 +52,7 @@
       "basis": "Trench Climber L3 executing AUTO LEVEL 1 (15 pts), unlatching at TELEOP, and staged LEVEL 3 climb (30 pts) = 45 solo TOWER pts.",
       "concept": {
         "file": "../concepts/trench-climber-l3.json",
-        "sha256": "8019e2a495ba2cdc782359702d58bef8b6601b340788bc365d4512ef7f5f2737"
+        "sha256": "d9373dc0ec7b7f05b988eba7281711a0b47d0ba2de70fdd40a4df8b98cf5916b"
       },
       "behavior": {
         "file": "../behaviors/cycler-auto-l1-teleop-l3.json",

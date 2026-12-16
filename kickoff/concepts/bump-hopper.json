@@ -119,10 +119,10 @@
   "storage": {
     "capacity": {
       "fuel": {
-        "value": 70.0,
+        "value": 40.0,
         "unit": "pieces",
         "label": "assumed",
-        "basis": "Full-height hopper over the 0.671 m frame"
+        "basis": "Full-height hopper over the 0.671 m frame (40 FUEL envelope bound)"
       }
     },
     "transferTime": {
@@ -191,7 +191,7 @@
           "max": 25.0,
           "unit": "deg",
           "label": "assumed",
-          "basis": "Limited +/-25 deg aim trim on the hood so 70-FUEL stationary bursts finish cleanly"
+          "basis": "Limited +/-25 deg aim trim on the hood so 40-FUEL stationary bursts finish cleanly"
         },
         "turretSlew": {
           "value": 360.0,
