@@ -1,0 +1,12 @@
+{
+  "schema": "agent-frc/stage-gate@1",
+  "phase": "preliminary-design",
+  "design": "1.1",
+  "verdict": "pass",
+  "date": "2026-12-16",
+  "commit": "9d538b41b6cec04b58aa8294e7fb4e12f62a8bec",
+  "elapsedSeconds": 7,
+  "planSha256": "b3af06dcdb6565c65249cb3d28207504369f827d654d65bde33794a9f5adbe04",
+  "physics": "355a43c942da8b0030b9b565803488631a6a7963042b4e84301a1e0b67901f6a",
+  "readinessReport": "Effective-readiness report for Outpost Banker 1.1 (outpost-banker-1.1)\nThe stage gate marks a design effective only when every criterion is met.\n[met]     1. Whole mission cycle checked for clearance, weight and bus voltage\n            · retain: not applicable, Hopper walls and intake ramp retain FUEL passively while driving.\n            · reset: not applicable, Turret and hood reset during bank_corral; banker resets during park.\n            · endgame: not applicable, Selected outpost-banker architecture has no endgame climber (scores into both-active HUB).\n[met]     2. Every deciding interaction meets the bar its screen verdict sets, and every mission case is backed by a passing trial\n            · corral_bank: needs 3D; trial corral_bank (mujoco): passed; leans most on drives.banker_wheel_drive.efficiency\n            · floor_acquire: planar is enough; trial floor_acquire (planar): passed; leans most on drives.banker_wheel_drive.efficiency\n[met]     3. Every open risk closed by a design change or carried as a bench test with numbers\n            · floor-acquire-over-bumper: closed by Trial floor_acquire (covered by adjustment intake_roller_slot +/-4 mm across all 17 parameter brackets with half-step agreement and unpowered control rejection).\n            · corral-outpost-opening: closed by Trials corral_bank_planar and 3D MuJoCo corral_bank (both passed 17 of 17 bracket checks with half-step agreement and low-speed control rejection).\n            · turret-hub-spinup-bench: bench test, First-pass HUB entry ratio at 3.2 m range after 450 ms recovery — pass 0.9, fail 0.7 ratio\nBench tests to carry as verification items (results are not required to mark the design effective): turret-hub-spinup-bench\nResult: 3 of 3 criteria met.\n"
+}
