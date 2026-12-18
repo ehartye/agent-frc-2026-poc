@@ -1,0 +1,250 @@
+{
+ "schema": "frc-design-kernel/adjustments@2",
+ "generator": {
+  "library": "frc-design-kernel",
+  "version": "0.1.0",
+  "commit": null
+ },
+ "adjustments": {
+  "intake_roller_slot": {
+   "parameter": "intake_slot_mm",
+   "kind": "mechanical",
+   "range": [
+    -4.0,
+    4.0
+   ],
+   "settings": [
+    {
+     "setting": -4.0,
+     "motions": {
+      "acquire": {
+       "closer": [],
+       "unresolved": [],
+       "closest": {
+        "pair": [
+         "intake_pivot_bracket_l",
+         "intake_scoop"
+        ],
+        "gapMm": 2.1754541587787344,
+        "t": 1.0,
+        "overlapMm3": 0.0
+       }
+      },
+      "transfer": {
+       "closer": [],
+       "unresolved": [],
+       "closest": {
+        "pair": [
+         "intake_pivot_bracket_l",
+         "intake_scoop"
+        ],
+        "gapMm": 2.1754541585960396,
+        "t": 0.0,
+        "overlapMm3": 0.0
+       }
+      },
+      "deliver_hub": {
+       "closer": [],
+       "unresolved": [],
+       "closest": {
+        "pair": [
+         "turret_cheek_l",
+         "turret_drive_motor"
+        ],
+        "gapMm": 3.0000000000008735,
+        "t": 0.0,
+        "overlapMm3": 0.0
+       }
+      },
+      "bank_corral": {
+       "closer": [],
+       "unresolved": [],
+       "closest": {
+        "pair": [
+         "intake_pivot_bracket_l",
+         "intake_scoop"
+        ],
+        "gapMm": 2.1754541587787344,
+        "t": 1.0,
+        "overlapMm3": 0.0
+       }
+      },
+      "park": {
+       "closer": [],
+       "unresolved": [],
+       "closest": {
+        "pair": [
+         "intake_pivot_bracket_l",
+         "intake_scoop"
+        ],
+        "gapMm": 2.1754541585960396,
+        "t": 0.0,
+        "overlapMm3": 0.0
+       }
+      },
+      "service_intake": {
+       "closer": [],
+       "unresolved": [],
+       "closest": {
+        "pair": [
+         "banker_motor",
+         "intake_upper_roller"
+        ],
+        "gapMm": 56.89989791880703,
+        "t": 0.125,
+        "overlapMm3": 0.0
+       }
+      }
+     },
+     "poses": [
+      {
+       "pose": null,
+       "closer": [],
+       "unresolved": [],
+       "closest": null
+      },
+      {
+       "pose": "stowed",
+       "closer": [],
+       "unresolved": [],
+       "closest": null
+      },
+      {
+       "pose": "intake_deployed",
+       "closer": [],
+       "unresolved": [],
+       "closest": null
+      },
+      {
+       "pose": "aimed_hub",
+       "closer": [],
+       "unresolved": [],
+       "closest": null
+      },
+      {
+       "pose": "bank_corral",
+       "closer": [],
+       "unresolved": [],
+       "closest": null
+      }
+     ]
+    },
+    {
+     "setting": 4.0,
+     "motions": {
+      "acquire": {
+       "closer": [],
+       "unresolved": [],
+       "closest": {
+        "pair": [
+         "intake_pivot_bracket_l",
+         "intake_scoop"
+        ],
+        "gapMm": 2.1754541587787344,
+        "t": 1.0,
+        "overlapMm3": 0.0
+       }
+      },
+      "transfer": {
+       "closer": [],
+       "unresolved": [],
+       "closest": {
+        "pair": [
+         "intake_pivot_bracket_l",
+         "intake_scoop"
+        ],
+        "gapMm": 2.1754541585960396,
+        "t": 0.0,
+        "overlapMm3": 0.0
+       }
+      },
+      "deliver_hub": {
+       "closer": [],
+       "unresolved": [],
+       "closest": {
+        "pair": [
+         "turret_cheek_l",
+         "turret_drive_motor"
+        ],
+        "gapMm": 3.0000000000008735,
+        "t": 0.0,
+        "overlapMm3": 0.0
+       }
+      },
+      "bank_corral": {
+       "closer": [],
+       "unresolved": [],
+       "closest": {
+        "pair": [
+         "intake_pivot_bracket_l",
+         "intake_scoop"
+        ],
+        "gapMm": 2.1754541587787344,
+        "t": 1.0,
+        "overlapMm3": 0.0
+       }
+      },
+      "park": {
+       "closer": [],
+       "unresolved": [],
+       "closest": {
+        "pair": [
+         "intake_pivot_bracket_l",
+         "intake_scoop"
+        ],
+        "gapMm": 2.1754541585960396,
+        "t": 0.0,
+        "overlapMm3": 0.0
+       }
+      },
+      "service_intake": {
+       "closer": [],
+       "unresolved": [],
+       "closest": {
+        "pair": [
+         "banker_motor",
+         "intake_upper_roller"
+        ],
+        "gapMm": 56.89989791880703,
+        "t": 0.125,
+        "overlapMm3": 0.0
+       }
+      }
+     },
+     "poses": [
+      {
+       "pose": null,
+       "closer": [],
+       "unresolved": [],
+       "closest": null
+      },
+      {
+       "pose": "stowed",
+       "closer": [],
+       "unresolved": [],
+       "closest": null
+      },
+      {
+       "pose": "intake_deployed",
+       "closer": [],
+       "unresolved": [],
+       "closest": null
+      },
+      {
+       "pose": "aimed_hub",
+       "closer": [],
+       "unresolved": [],
+       "closest": null
+      },
+      {
+       "pose": "bank_corral",
+       "closer": [],
+       "unresolved": [],
+       "closest": null
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

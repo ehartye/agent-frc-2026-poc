@@ -15,17 +15,10 @@ What a coding agent runs for which change to a design. The agent's design tool w
 | The physics of an effective design | Do not edit it in place. Open the next minor version as a draft |
 
 - The design tool belongs to the agent. The project never runs it: the project's CI is the project's own files, and a push only publishes.
-- The project's CI scans for personal paths and secrets, checks that the published site is whole and publishes it. It runs no design check.
+- When the project has CI configured, it scans for personal paths and secrets, checks that the published site is whole and publishes it. It runs no design check.
 - Run the publication check before every push. It never runs the layout check.
 - Time guidelines: about 1 minute while editing, 5 before merging, 15 at a stage gate.
 - When a run is heading past its guideline, stop and tell the owner what is slow and why. Agree a budget before going on.
 - Do not repeat a run whose inputs have not changed.
 - Read what each command prints: it says what ran, what did not and what a push will do.
 <!-- design-checks:end -->
-
-## Project setup and concept work
-
-- Use Python 3.14 or later and Node 22 or later for the native game tools.
-- Use the native kernel selection recorded in the current Kickoff scenario. Store project scenarios, decisions and receipts here. Use the kernel directly for rules and field geometry.
-- Use a feature branch for a change to project design or evidence. Publish to GitHub Pages through the repository workflow once reviewed design evidence is on main.
-- Before moving into Preliminary Design, review the native limit findings, accept a concept explicitly and record any open requirements with their next tests.

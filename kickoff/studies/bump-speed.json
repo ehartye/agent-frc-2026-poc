@@ -1,0 +1,115 @@
+{
+  "schema": "agent-frc/concept-study@2",
+  "side": "blue",
+  "mode": "kinematic",
+  "kernelRevision": "5443e51ab7e3de0139ca82e448b64767a8a016c3",
+  "seconds": 166,
+  "id": "bump-speed",
+  "basis": "BUMP crossing premise: speed factor on every BUMP edge, base candidates only.",
+  "seeds": [
+    1,
+    2
+  ],
+  "roles": [
+    {
+      "id": "trench-drum",
+      "basis": "Low 0.50 m TRENCH-capable drum scorer, 27 FUEL at ~12.5 FUEL/s, fixed hood, no turret, no climb.",
+      "concept": {
+        "file": "../concepts/trench-drum.json",
+        "sha256": "cfc79ecc9207f2cf45fbaba96a602138b5f5ca53ec79dca5a6cf4e0b7a5840f8"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-full.json",
+        "sha256": "342f794518fdade30fffcacd59d0cf7c9c1ac42f355a75e5ede53cb585ec1a0d"
+      }
+    },
+    {
+      "id": "trench-climber-l3",
+      "basis": "Low 0.50 m TRENCH-capable 22-FUEL scorer (0.60 m narrow frame) with R107 3-stage telescoping climber (TELEOP L3).",
+      "concept": {
+        "file": "../concepts/trench-climber-l3.json",
+        "sha256": "d9373dc0ec7b7f05b988eba7281711a0b47d0ba2de70fdd40a4df8b98cf5916b"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-l3-climb.json",
+        "sha256": "654f5c1939f0efe5dbbbffa8083657658fe5d94c9535e15fa70d9934ea1c3c6f"
+      }
+    },
+    {
+      "id": "bump-hopper-l2",
+      "basis": "Tall 0.70 m BUMP-only 38-FUEL hopper, 0.12 s/FUEL adjustable hood, R107 2-stage TELEOP L2 climb (20 pts).",
+      "concept": {
+        "file": "../concepts/bump-hopper-l2.json",
+        "sha256": "b83d7512e1c250896c0c18ce403abecac38de8ca0a2b204ccd01493e019ea144"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-l2-climb.json",
+        "sha256": "b1d1b735d3f8cf66a218fa4fbce15a5b2ba8d399e6dcfcf9942e6674dce4cbc5"
+      }
+    },
+    {
+      "id": "trench-turret",
+      "basis": "Low 0.50 m TRENCH-capable 24-FUEL full turret (+/-180 deg) firing while moving (<= 3.0 m/s), no climb.",
+      "concept": {
+        "file": "../concepts/trench-turret.json",
+        "sha256": "c54fb8445fa9fcfc0295032aa03ecc07e574b74103794650bd76d383f4fb418a"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-full.json",
+        "sha256": "342f794518fdade30fffcacd59d0cf7c9c1ac42f355a75e5ede53cb585ec1a0d"
+      }
+    },
+    {
+      "id": "outpost-banker",
+      "basis": "Fast 4.9 m/s TRENCH-capable 24-FUEL cycler with trimmed turret (0.10 s/FUEL) and front CORRAL banking port.",
+      "concept": {
+        "file": "../concepts/outpost-banker.json",
+        "sha256": "ac6921ea1665dc03fb1a76a14e1a0ae0935a229ff5af7c3e9f144d3a37db7388"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-full.json",
+        "sha256": "342f794518fdade30fffcacd59d0cf7c9c1ac42f355a75e5ede53cb585ec1a0d"
+      }
+    },
+    {
+      "id": "median-reference",
+      "basis": "Reference: seeded median cycler (17 FUEL, turret, L1 climb) with cycler-full-climb behavior (alliance-zone priority 2.5).",
+      "concept": {
+        "file": "../seeded-cast/bots/median-cycler.json",
+        "sha256": "b8e3f4c482d98868f430218b91452780bf3f2364498ec27dab89172815c3e3ee"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-full-climb.json",
+        "sha256": "d4939feebd29245446c9e67e0de4d28b5f1f28ba863d3080d41d5eb805c2cb6a"
+      }
+    }
+  ],
+  "contexts": [
+    {
+      "id": "regional",
+      "scenario": "../field/scenario.json",
+      "slot": "B1",
+      "basis": "Full 2026 field: B2-B3 and RED are seeded median cyclers with the seeded independent-cycler behavior."
+    }
+  ],
+  "conceptSweeps": {
+    "defaults": false,
+    "axes": {}
+  },
+  "referenceCandidate": "median-reference",
+  "strictQc": true,
+  "scenarioSweeps": [
+    {
+      "id": "bump-speed",
+      "kind": "corridorSpeedFactor",
+      "target": "bump",
+      "base": 0.6,
+      "values": [
+        0.4,
+        0.6,
+        1.0
+      ],
+      "basis": "0.6 is the scenario premise, 0.4 a slow loaded crossing, 1.0 no penalty."
+    }
+  ]
+}

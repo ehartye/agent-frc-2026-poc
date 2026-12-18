@@ -1,6 +1,5 @@
-artifacts/
-.env
-.env.*
-.venv/
+/artifacts/*
+!/artifacts/.gitkeep
+/.wiki-master.json
 __pycache__/
-.playwright-mcp/
+*.partial.jsonl

@@ -1,0 +1,32 @@
+{
+  "releases": [
+    "1.0",
+    "1.1"
+  ],
+  "designs": {
+    "1": {
+      "name": "Outpost Banker"
+    }
+  },
+  "revision": {
+    "1.0": {
+      "number": 1,
+      "date": "2026-12-14",
+      "commit": "55ff04db137b75934188dd365b8dc26270c18c1e"
+    },
+    "1.1": {
+      "number": 3,
+      "date": "2026-12-15",
+      "commit": "ef1cae2aa4c0bd06bd4be0b093a79be5c5f54868"
+    }
+  },
+  "designStatus": {
+    "1.0": "superseded",
+    "1.1": "effective"
+  },
+  "current": "1.1",
+  "accepted": {
+    "1.0": "2026-12-14",
+    "1.1": "2026-12-15"
+  }
+}

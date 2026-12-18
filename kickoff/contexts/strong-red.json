@@ -1,0 +1,11 @@
+{
+  "schema": "agent-frc/concept-ecosystem@1",
+  "id": "strong-red",
+  "name": "Strong RED opponents",
+  "basis": "RED is three seeded strong cyclers with elite drivers; BLUE partners are unchanged.",
+  "slots": {
+    "R1": {"bot": "../seeded-cast/bots/strong-cycler.json", "behavior": "../seeded-cast/behaviors/independent-cycler.json", "driver": "elite"},
+    "R2": {"bot": "../seeded-cast/bots/strong-cycler.json", "behavior": "../seeded-cast/behaviors/independent-cycler.json", "driver": "elite"},
+    "R3": {"bot": "../seeded-cast/bots/strong-cycler.json", "behavior": "../seeded-cast/behaviors/independent-cycler.json", "driver": "elite"}
+  }
+}

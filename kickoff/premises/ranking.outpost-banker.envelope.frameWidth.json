@@ -1,0 +1,28 @@
+{
+  "id": "ranking.outpost-banker.envelope.frameWidth",
+  "scenario": "outpost-banker as the focal blue robot in concept study ranking, contexts regional, strong-opponents.",
+  "scenarioId": "ranking",
+  "phase": "conceptual-design",
+  "source": {
+    "file": "kickoff/concept-selection.json"
+  },
+  "category": "geometry",
+  "basis": "Conceptual envelope frame width 0.671 m (671 mm), labelled assumed: Seeded square swerve frame within 2.794 m perimeter limit.",
+  "unit": "mm",
+  "interfaces": [
+    "robot"
+  ],
+  "criterion": {
+    "range": [
+      0,
+      671
+    ]
+  },
+  "observes": "envelope.frameWidthMm",
+  "betterDirection": "lower",
+  "base": 671,
+  "authored": {
+    "value": 0.671,
+    "unit": "m"
+  }
+}

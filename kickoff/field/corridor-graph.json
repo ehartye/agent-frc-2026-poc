@@ -1,0 +1,963 @@
+{
+  "nodes": [
+    {
+      "id": "ramp_0_a",
+      "x_m": 2.531,
+      "y_m": 1.636,
+      "region": "ramp"
+    },
+    {
+      "id": "ramp_0_crest",
+      "x_m": 3.645,
+      "y_m": 1.636,
+      "region": "ramp",
+      "min_clearance_m": 0.025
+    },
+    {
+      "id": "ramp_0_b",
+      "x_m": 4.759,
+      "y_m": 1.636,
+      "region": "ramp"
+    },
+    {
+      "id": "ramp_1_a",
+      "x_m": 2.531,
+      "y_m": -1.636,
+      "region": "ramp"
+    },
+    {
+      "id": "ramp_1_crest",
+      "x_m": 3.645,
+      "y_m": -1.636,
+      "region": "ramp",
+      "min_clearance_m": 0.025
+    },
+    {
+      "id": "ramp_1_b",
+      "x_m": 4.759,
+      "y_m": -1.636,
+      "region": "ramp"
+    },
+    {
+      "id": "ramp_2_a",
+      "x_m": -4.759,
+      "y_m": 1.636,
+      "region": "ramp"
+    },
+    {
+      "id": "ramp_2_crest",
+      "x_m": -3.645,
+      "y_m": 1.636,
+      "region": "ramp",
+      "min_clearance_m": 0.025
+    },
+    {
+      "id": "ramp_2_b",
+      "x_m": -2.531,
+      "y_m": 1.636,
+      "region": "ramp"
+    },
+    {
+      "id": "ramp_3_a",
+      "x_m": -4.759,
+      "y_m": -1.636,
+      "region": "ramp"
+    },
+    {
+      "id": "ramp_3_crest",
+      "x_m": -3.645,
+      "y_m": -1.636,
+      "region": "ramp",
+      "min_clearance_m": 0.025
+    },
+    {
+      "id": "ramp_3_b",
+      "x_m": -2.531,
+      "y_m": -1.636,
+      "region": "ramp"
+    },
+    {
+      "id": "pass_0_a",
+      "x_m": 2.548,
+      "y_m": 3.395,
+      "region": "passage"
+    },
+    {
+      "id": "pass_0_b",
+      "x_m": 4.742,
+      "y_m": 3.395,
+      "region": "passage"
+    },
+    {
+      "id": "pass_1_a",
+      "x_m": 2.548,
+      "y_m": -3.395,
+      "region": "passage"
+    },
+    {
+      "id": "pass_1_b",
+      "x_m": 4.742,
+      "y_m": -3.395,
+      "region": "passage"
+    },
+    {
+      "id": "pass_2_a",
+      "x_m": -4.742,
+      "y_m": 3.395,
+      "region": "passage"
+    },
+    {
+      "id": "pass_2_b",
+      "x_m": -2.548,
+      "y_m": 3.395,
+      "region": "passage"
+    },
+    {
+      "id": "pass_3_a",
+      "x_m": -4.742,
+      "y_m": -3.395,
+      "region": "passage"
+    },
+    {
+      "id": "pass_3_b",
+      "x_m": -2.548,
+      "y_m": -3.395,
+      "region": "passage"
+    },
+    {
+      "id": "g_0_0",
+      "x_m": -7.651,
+      "y_m": -3.415,
+      "region": "west"
+    },
+    {
+      "id": "g_0_1",
+      "x_m": -7.651,
+      "y_m": -1.707,
+      "region": "west"
+    },
+    {
+      "id": "g_0_3",
+      "x_m": -7.651,
+      "y_m": 1.707,
+      "region": "west"
+    },
+    {
+      "id": "g_0_4",
+      "x_m": -7.651,
+      "y_m": 3.415,
+      "region": "west"
+    },
+    {
+      "id": "g_1_0",
+      "x_m": -5.1,
+      "y_m": -3.415,
+      "region": "west"
+    },
+    {
+      "id": "g_1_1",
+      "x_m": -5.1,
+      "y_m": -1.707,
+      "region": "west"
+    },
+    {
+      "id": "g_1_2",
+      "x_m": -5.1,
+      "y_m": 0.0,
+      "region": "west"
+    },
+    {
+      "id": "g_1_3",
+      "x_m": -5.1,
+      "y_m": 1.707,
+      "region": "west"
+    },
+    {
+      "id": "g_1_4",
+      "x_m": -5.1,
+      "y_m": 3.415,
+      "region": "west"
+    },
+    {
+      "id": "g_2_2",
+      "x_m": -2.55,
+      "y_m": 0.0,
+      "region": "west"
+    },
+    {
+      "id": "g_3_0",
+      "x_m": 0.0,
+      "y_m": -3.415,
+      "region": "center"
+    },
+    {
+      "id": "g_3_1",
+      "x_m": 0.0,
+      "y_m": -1.707,
+      "region": "center"
+    },
+    {
+      "id": "g_3_2",
+      "x_m": 0.0,
+      "y_m": 0.0,
+      "region": "center"
+    },
+    {
+      "id": "g_3_3",
+      "x_m": 0.0,
+      "y_m": 1.707,
+      "region": "center"
+    },
+    {
+      "id": "g_3_4",
+      "x_m": 0.0,
+      "y_m": 3.415,
+      "region": "center"
+    },
+    {
+      "id": "g_4_2",
+      "x_m": 2.55,
+      "y_m": 0.0,
+      "region": "east"
+    },
+    {
+      "id": "g_5_0",
+      "x_m": 5.1,
+      "y_m": -3.415,
+      "region": "east"
+    },
+    {
+      "id": "g_5_1",
+      "x_m": 5.1,
+      "y_m": -1.707,
+      "region": "east"
+    },
+    {
+      "id": "g_5_2",
+      "x_m": 5.1,
+      "y_m": 0.0,
+      "region": "east"
+    },
+    {
+      "id": "g_5_3",
+      "x_m": 5.1,
+      "y_m": 1.707,
+      "region": "east"
+    },
+    {
+      "id": "g_5_4",
+      "x_m": 5.1,
+      "y_m": 3.415,
+      "region": "east"
+    },
+    {
+      "id": "g_6_0",
+      "x_m": 7.651,
+      "y_m": -3.415,
+      "region": "east"
+    },
+    {
+      "id": "g_6_1",
+      "x_m": 7.651,
+      "y_m": -1.707,
+      "region": "east"
+    },
+    {
+      "id": "g_6_3",
+      "x_m": 7.651,
+      "y_m": 1.707,
+      "region": "east"
+    },
+    {
+      "id": "g_6_4",
+      "x_m": 7.651,
+      "y_m": 3.415,
+      "region": "east"
+    },
+    {
+      "id": "supply_1",
+      "x_m": 7.296,
+      "y_m": 3.151,
+      "region": "supply"
+    },
+    {
+      "id": "supply_2",
+      "x_m": -7.296,
+      "y_m": -3.151,
+      "region": "supply"
+    },
+    {
+      "id": "nz_blue_0",
+      "x_m": 1.35,
+      "y_m": -3.415,
+      "region": "east"
+    },
+    {
+      "id": "nz_blue_1",
+      "x_m": 1.35,
+      "y_m": -1.707,
+      "region": "east"
+    },
+    {
+      "id": "nz_blue_2",
+      "x_m": 1.35,
+      "y_m": 0.0,
+      "region": "east"
+    },
+    {
+      "id": "nz_blue_3",
+      "x_m": 1.35,
+      "y_m": 1.707,
+      "region": "east"
+    },
+    {
+      "id": "nz_blue_4",
+      "x_m": 1.35,
+      "y_m": 3.415,
+      "region": "east"
+    },
+    {
+      "id": "nz_red_0",
+      "x_m": -1.35,
+      "y_m": -3.415,
+      "region": "west"
+    },
+    {
+      "id": "nz_red_1",
+      "x_m": -1.35,
+      "y_m": -1.707,
+      "region": "west"
+    },
+    {
+      "id": "nz_red_2",
+      "x_m": -1.35,
+      "y_m": 0.0,
+      "region": "west"
+    },
+    {
+      "id": "nz_red_3",
+      "x_m": -1.35,
+      "y_m": 1.707,
+      "region": "west"
+    },
+    {
+      "id": "nz_red_4",
+      "x_m": -1.35,
+      "y_m": 3.415,
+      "region": "west"
+    }
+  ],
+  "edges": [
+    {
+      "from": "ramp_0_a",
+      "to": "ramp_0_crest",
+      "min_clearance_m": 0.055,
+      "grade_deg": 15.0,
+      "speed_factor": 0.55,
+      "tag": "bump"
+    },
+    {
+      "from": "ramp_0_crest",
+      "to": "ramp_0_b",
+      "min_clearance_m": 0.055,
+      "grade_deg": 15.0,
+      "speed_factor": 0.55,
+      "tag": "bump"
+    },
+    {
+      "from": "ramp_1_a",
+      "to": "ramp_1_crest",
+      "min_clearance_m": 0.055,
+      "grade_deg": 15.0,
+      "speed_factor": 0.55,
+      "tag": "bump"
+    },
+    {
+      "from": "ramp_1_crest",
+      "to": "ramp_1_b",
+      "min_clearance_m": 0.055,
+      "grade_deg": 15.0,
+      "speed_factor": 0.55,
+      "tag": "bump"
+    },
+    {
+      "from": "ramp_2_a",
+      "to": "ramp_2_crest",
+      "min_clearance_m": 0.055,
+      "grade_deg": 15.0,
+      "speed_factor": 0.55,
+      "tag": "bump"
+    },
+    {
+      "from": "ramp_2_crest",
+      "to": "ramp_2_b",
+      "min_clearance_m": 0.055,
+      "grade_deg": 15.0,
+      "speed_factor": 0.55,
+      "tag": "bump"
+    },
+    {
+      "from": "ramp_3_a",
+      "to": "ramp_3_crest",
+      "min_clearance_m": 0.055,
+      "grade_deg": 15.0,
+      "speed_factor": 0.55,
+      "tag": "bump"
+    },
+    {
+      "from": "ramp_3_crest",
+      "to": "ramp_3_b",
+      "min_clearance_m": 0.055,
+      "grade_deg": 15.0,
+      "speed_factor": 0.55,
+      "tag": "bump"
+    },
+    {
+      "from": "pass_0_a",
+      "to": "pass_0_b",
+      "max_height_m": 0.5652,
+      "tag": "under-trench-arm-blue-1"
+    },
+    {
+      "from": "pass_1_a",
+      "to": "pass_1_b",
+      "max_height_m": 0.5652,
+      "tag": "under-trench-arm-blue-2"
+    },
+    {
+      "from": "pass_2_a",
+      "to": "pass_2_b",
+      "max_height_m": 0.5652,
+      "tag": "under-trench-arm-red-1"
+    },
+    {
+      "from": "pass_3_a",
+      "to": "pass_3_b",
+      "max_height_m": 0.5652,
+      "tag": "under-trench-arm-red-2"
+    },
+    {
+      "from": "g_0_0",
+      "to": "g_1_0"
+    },
+    {
+      "from": "g_0_0",
+      "to": "g_0_1"
+    },
+    {
+      "from": "g_0_0",
+      "to": "g_1_1"
+    },
+    {
+      "from": "g_0_1",
+      "to": "g_1_1"
+    },
+    {
+      "from": "g_0_1",
+      "to": "g_1_2"
+    },
+    {
+      "from": "g_0_1",
+      "to": "g_1_0"
+    },
+    {
+      "from": "g_0_3",
+      "to": "g_1_3"
+    },
+    {
+      "from": "g_0_3",
+      "to": "g_0_4"
+    },
+    {
+      "from": "g_0_3",
+      "to": "g_1_4"
+    },
+    {
+      "from": "g_0_3",
+      "to": "g_1_2"
+    },
+    {
+      "from": "g_0_4",
+      "to": "g_1_4"
+    },
+    {
+      "from": "g_0_4",
+      "to": "g_1_3"
+    },
+    {
+      "from": "g_1_0",
+      "to": "g_1_1"
+    },
+    {
+      "from": "g_1_1",
+      "to": "g_1_2"
+    },
+    {
+      "from": "g_1_2",
+      "to": "g_1_3"
+    },
+    {
+      "from": "g_1_3",
+      "to": "g_1_4"
+    },
+    {
+      "from": "g_2_2",
+      "to": "g_3_2"
+    },
+    {
+      "from": "g_2_2",
+      "to": "g_3_3"
+    },
+    {
+      "from": "g_2_2",
+      "to": "g_3_1"
+    },
+    {
+      "from": "g_3_0",
+      "to": "g_3_1"
+    },
+    {
+      "from": "g_3_1",
+      "to": "g_3_2"
+    },
+    {
+      "from": "g_3_1",
+      "to": "g_4_2"
+    },
+    {
+      "from": "g_3_2",
+      "to": "g_4_2"
+    },
+    {
+      "from": "g_3_2",
+      "to": "g_3_3"
+    },
+    {
+      "from": "g_3_3",
+      "to": "g_3_4"
+    },
+    {
+      "from": "g_3_3",
+      "to": "g_4_2"
+    },
+    {
+      "from": "g_5_0",
+      "to": "g_6_0"
+    },
+    {
+      "from": "g_5_0",
+      "to": "g_5_1"
+    },
+    {
+      "from": "g_5_0",
+      "to": "g_6_1"
+    },
+    {
+      "from": "g_5_1",
+      "to": "g_6_1"
+    },
+    {
+      "from": "g_5_1",
+      "to": "g_5_2"
+    },
+    {
+      "from": "g_5_1",
+      "to": "g_6_0"
+    },
+    {
+      "from": "g_5_2",
+      "to": "g_5_3"
+    },
+    {
+      "from": "g_5_2",
+      "to": "g_6_3"
+    },
+    {
+      "from": "g_5_2",
+      "to": "g_6_1"
+    },
+    {
+      "from": "g_5_3",
+      "to": "g_6_3"
+    },
+    {
+      "from": "g_5_3",
+      "to": "g_5_4"
+    },
+    {
+      "from": "g_5_3",
+      "to": "g_6_4"
+    },
+    {
+      "from": "g_5_4",
+      "to": "g_6_4"
+    },
+    {
+      "from": "g_5_4",
+      "to": "g_6_3"
+    },
+    {
+      "from": "g_6_0",
+      "to": "g_6_1"
+    },
+    {
+      "from": "g_6_3",
+      "to": "g_6_4"
+    },
+    {
+      "from": "ramp_0_a",
+      "to": "g_4_2"
+    },
+    {
+      "from": "ramp_0_a",
+      "to": "pass_0_a"
+    },
+    {
+      "from": "ramp_0_a",
+      "to": "g_3_3"
+    },
+    {
+      "from": "ramp_0_b",
+      "to": "g_5_3"
+    },
+    {
+      "from": "ramp_0_b",
+      "to": "g_5_2"
+    },
+    {
+      "from": "ramp_0_b",
+      "to": "pass_0_b"
+    },
+    {
+      "from": "ramp_1_a",
+      "to": "g_4_2"
+    },
+    {
+      "from": "ramp_1_a",
+      "to": "pass_1_a"
+    },
+    {
+      "from": "ramp_1_a",
+      "to": "g_3_1"
+    },
+    {
+      "from": "ramp_1_b",
+      "to": "g_5_1"
+    },
+    {
+      "from": "ramp_1_b",
+      "to": "g_5_2"
+    },
+    {
+      "from": "ramp_1_b",
+      "to": "pass_1_b"
+    },
+    {
+      "from": "ramp_2_a",
+      "to": "g_1_3"
+    },
+    {
+      "from": "ramp_2_a",
+      "to": "g_1_2"
+    },
+    {
+      "from": "ramp_2_a",
+      "to": "pass_2_a"
+    },
+    {
+      "from": "ramp_2_b",
+      "to": "g_2_2"
+    },
+    {
+      "from": "ramp_2_b",
+      "to": "pass_2_b"
+    },
+    {
+      "from": "ramp_2_b",
+      "to": "g_3_3"
+    },
+    {
+      "from": "ramp_3_a",
+      "to": "g_1_1"
+    },
+    {
+      "from": "ramp_3_a",
+      "to": "g_1_2"
+    },
+    {
+      "from": "ramp_3_a",
+      "to": "pass_3_a"
+    },
+    {
+      "from": "ramp_3_b",
+      "to": "g_2_2"
+    },
+    {
+      "from": "ramp_3_b",
+      "to": "pass_3_b"
+    },
+    {
+      "from": "ramp_3_b",
+      "to": "g_3_1"
+    },
+    {
+      "from": "pass_0_a",
+      "to": "g_3_4"
+    },
+    {
+      "from": "pass_0_a",
+      "to": "g_3_3"
+    },
+    {
+      "from": "pass_0_b",
+      "to": "g_5_4"
+    },
+    {
+      "from": "pass_0_b",
+      "to": "g_5_3"
+    },
+    {
+      "from": "pass_1_a",
+      "to": "g_3_0"
+    },
+    {
+      "from": "pass_1_a",
+      "to": "g_3_1"
+    },
+    {
+      "from": "pass_1_b",
+      "to": "g_5_0"
+    },
+    {
+      "from": "pass_1_b",
+      "to": "g_5_1"
+    },
+    {
+      "from": "pass_2_a",
+      "to": "g_1_4"
+    },
+    {
+      "from": "pass_2_a",
+      "to": "g_1_3"
+    },
+    {
+      "from": "pass_2_b",
+      "to": "g_3_4"
+    },
+    {
+      "from": "pass_2_b",
+      "to": "g_3_3"
+    },
+    {
+      "from": "pass_3_a",
+      "to": "g_1_0"
+    },
+    {
+      "from": "pass_3_a",
+      "to": "g_1_1"
+    },
+    {
+      "from": "pass_3_b",
+      "to": "g_3_0"
+    },
+    {
+      "from": "pass_3_b",
+      "to": "g_3_1"
+    },
+    {
+      "from": "g_0_0",
+      "to": "supply_2"
+    },
+    {
+      "from": "g_0_1",
+      "to": "supply_2"
+    },
+    {
+      "from": "g_0_3",
+      "to": "ramp_2_a"
+    },
+    {
+      "from": "g_0_4",
+      "to": "pass_2_a"
+    },
+    {
+      "from": "g_1_0",
+      "to": "ramp_3_a"
+    },
+    {
+      "from": "g_1_4",
+      "to": "ramp_2_a"
+    },
+    {
+      "from": "g_5_0",
+      "to": "ramp_1_b"
+    },
+    {
+      "from": "g_5_4",
+      "to": "ramp_0_b"
+    },
+    {
+      "from": "g_6_0",
+      "to": "pass_1_b"
+    },
+    {
+      "from": "g_6_1",
+      "to": "ramp_1_b"
+    },
+    {
+      "from": "g_6_3",
+      "to": "supply_1"
+    },
+    {
+      "from": "g_6_4",
+      "to": "supply_1"
+    },
+    {
+      "from": "supply_1",
+      "to": "g_5_4"
+    },
+    {
+      "from": "supply_2",
+      "to": "g_1_0"
+    },
+    {
+      "from": "nz_blue_0",
+      "to": "nz_blue_1"
+    },
+    {
+      "from": "nz_blue_1",
+      "to": "nz_blue_2"
+    },
+    {
+      "from": "nz_blue_2",
+      "to": "nz_blue_3"
+    },
+    {
+      "from": "nz_blue_3",
+      "to": "nz_blue_4"
+    },
+    {
+      "from": "nz_blue_0",
+      "to": "g_3_0"
+    },
+    {
+      "from": "nz_blue_0",
+      "to": "pass_1_a"
+    },
+    {
+      "from": "nz_blue_1",
+      "to": "g_3_1"
+    },
+    {
+      "from": "nz_blue_2",
+      "to": "g_3_2"
+    },
+    {
+      "from": "nz_blue_2",
+      "to": "g_4_2"
+    },
+    {
+      "from": "nz_blue_3",
+      "to": "g_3_3"
+    },
+    {
+      "from": "nz_blue_4",
+      "to": "g_3_4"
+    },
+    {
+      "from": "nz_blue_4",
+      "to": "pass_0_a"
+    },
+    {
+      "from": "nz_red_0",
+      "to": "nz_red_1"
+    },
+    {
+      "from": "nz_red_1",
+      "to": "nz_red_2"
+    },
+    {
+      "from": "nz_red_2",
+      "to": "nz_red_3"
+    },
+    {
+      "from": "nz_red_3",
+      "to": "nz_red_4"
+    },
+    {
+      "from": "nz_red_0",
+      "to": "g_3_0"
+    },
+    {
+      "from": "nz_red_0",
+      "to": "pass_3_b"
+    },
+    {
+      "from": "nz_red_1",
+      "to": "g_3_1"
+    },
+    {
+      "from": "nz_red_2",
+      "to": "g_3_2"
+    },
+    {
+      "from": "nz_red_2",
+      "to": "g_2_2"
+    },
+    {
+      "from": "nz_red_3",
+      "to": "g_3_3"
+    },
+    {
+      "from": "nz_red_4",
+      "to": "g_3_4"
+    },
+    {
+      "from": "nz_red_4",
+      "to": "pass_2_b"
+    },
+    {
+      "from": "supply_1",
+      "to": "g_5_3"
+    },
+    {
+      "from": "supply_2",
+      "to": "g_1_1"
+    }
+  ],
+  "ceiling_zones": [
+    {
+      "id": "under-trench-arm-blue-1",
+      "x_min_m": 3.048,
+      "x_max_m": 4.2418,
+      "y_min_m": 2.7559,
+      "y_max_m": 4.0345,
+      "max_height_m": 0.5652
+    },
+    {
+      "id": "under-trench-arm-blue-2",
+      "x_min_m": 3.048,
+      "x_max_m": 4.2418,
+      "y_min_m": -4.0345,
+      "y_max_m": -2.7559,
+      "max_height_m": 0.5652
+    },
+    {
+      "id": "under-trench-arm-red-1",
+      "x_min_m": -4.2418,
+      "x_max_m": -3.048,
+      "y_min_m": 2.7559,
+      "y_max_m": 4.0345,
+      "max_height_m": 0.5652
+    },
+    {
+      "id": "under-trench-arm-red-2",
+      "x_min_m": -4.2418,
+      "x_max_m": -3.048,
+      "y_min_m": -4.0345,
+      "y_max_m": -2.7559,
+      "max_height_m": 0.5652
+    }
+  ],
+  "basis": "Compiled from installed 2026 field geometry via frc_design_kernel.trials.corridor_compiler (obstacle-cleared grid, TRENCH ceiling zones, BUMP ramp approach/crest/exit triples with min_clearance_m=0.055 and conservative speed_factor<=0.55)."
+}

@@ -1,0 +1,7 @@
+# Transient layout check runs and local working review bundles.
+# The published preliminary site (docs/preliminary-design/) carries the committed review bundle,
+# layout-verdict.json, and gate.json.
+releases/*/review-scene.json.gz
+releases/*/review.html
+releases/*/records/layout-*/
+releases/*/records/.native-*

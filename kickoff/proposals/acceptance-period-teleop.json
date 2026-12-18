@@ -1,0 +1,77 @@
+{
+  "schema": "agent-frc/kickoff-proposal@1",
+  "authors": [
+    "2026 rerun 2"
+  ],
+  "feasibilityAssumptions": {
+    "freeSpeedMps": 4.4,
+    "efficiencyFactor": 0.72,
+    "defaultRoundTripM": 8.0,
+    "defaultHandlingS": 2.0,
+    "piecesPerTrip": 17,
+    "recycledStock": true
+  },
+  "id": "acceptance-period-teleop",
+  "title": "Acceptance repro: FUEL logged in period.teleop",
+  "basis": "Reproduces attempt 1 of the uncredited-count backlog item: BLUE 196 FUEL + three LEVEL 1 climbs; RED 360 FUEL. FUEL logged in period.auto and period.teleop.",
+  "matchLog": {
+    "level": "QUALIFICATION",
+    "events": [
+      "event.regional-district"
+    ],
+    "alliances": [
+      {
+        "alliance": "BLUE",
+        "happened": [
+          {
+            "achievement": "ach.fuel-scored",
+            "period": "period.auto",
+            "robot": null,
+            "count": 24
+          },
+          {
+            "achievement": "ach.fuel-scored",
+            "period": "period.teleop",
+            "robot": null,
+            "count": 172
+          },
+          {
+            "achievement": "ach.tower-level-1",
+            "period": "period.teleop",
+            "robot": 1,
+            "count": 1
+          },
+          {
+            "achievement": "ach.tower-level-1",
+            "period": "period.teleop",
+            "robot": 2,
+            "count": 1
+          },
+          {
+            "achievement": "ach.tower-level-1",
+            "period": "period.teleop",
+            "robot": 3,
+            "count": 1
+          }
+        ]
+      },
+      {
+        "alliance": "RED",
+        "happened": [
+          {
+            "achievement": "ach.fuel-scored",
+            "period": "period.auto",
+            "robot": null,
+            "count": 24
+          },
+          {
+            "achievement": "ach.fuel-scored",
+            "period": "period.teleop",
+            "robot": null,
+            "count": 336
+          }
+        ]
+      }
+    ]
+  }
+}

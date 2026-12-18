@@ -1,0 +1,230 @@
+{
+  "schema": "frc-design-kernel/concept@1",
+  "id": "trench-climber-l3",
+  "name": "Trench Climber L3",
+  "basis": "Low 22-FUEL TRENCH-capable scorer (stowed <= 0.50 m) with a compact R107-compliant 3-stage telescoping climber (<= 0.75 m per stage) capable of LEVEL 1 Auto (15 pts), unlatching at TELEOP, and LEVEL 3 Teleop (30 pts).",
+  "body": {
+    "frameLength": {
+      "value": 0.671,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Seeded square swerve frame within 2.794 m perimeter limit"
+    },
+    "frameWidth": {
+      "value": 0.6,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Slightly narrower 0.60 m frame for side-by-side Tower climbing clearance"
+    },
+    "bumper": {
+      "value": 0.08,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Seeded standard bumper depth"
+    },
+    "stowedHeight": {
+      "value": 0.5,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Under the 0.5652 m TRENCH arm when stowed"
+    },
+    "maxHeight": {
+      "value": 0.75,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "R107-compliant telescoping climb reach <= 0.762 m vertical limit"
+    },
+    "maxReach": {
+      "value": 0.25,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Seeded intake/mechanism horizontal reach"
+    },
+    "groundClearance": {
+      "value": 0.063,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Seeded bumper-zone high clearance for traversable interior ramps"
+    }
+  },
+  "mass": {
+    "min": 47.0,
+    "max": 51.0,
+    "unit": "kg",
+    "label": "assumed",
+    "basis": "Low 22-FUEL hopper, shooter, and 3-stage telescoping climber; 90-98 % of 52.16 kg limit"
+  },
+  "drive": {
+    "type": "swerve",
+    "topSpeed": {
+      "value": 4.6,
+      "unit": "m/s",
+      "label": "assumed",
+      "basis": "Light low-CG swerve geared for TRENCH cycles"
+    },
+    "accel": {
+      "value": 4.5,
+      "unit": "m/s2",
+      "label": "assumed",
+      "basis": "Seeded swerve acceleration"
+    },
+    "rotation": {
+      "value": 280.0,
+      "unit": "deg/s",
+      "label": "assumed",
+      "basis": "Seeded yaw rate"
+    }
+  },
+  "inputs": [
+    {
+      "id": "in",
+      "face": "front",
+      "pieces": [
+        "fuel"
+      ],
+      "width": {
+        "value": 0.62,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Full-width over-bumper roller intake"
+      },
+      "extension": {
+        "value": 0.16,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Seeded intake deployment reach"
+      },
+      "headingTolerance": {
+        "value": 40.0,
+        "unit": "deg",
+        "label": "assumed",
+        "basis": "Seeded acquisition heading tolerance"
+      },
+      "secondsPerPiece": {
+        "value": 0.2,
+        "unit": "s",
+        "label": "assumed",
+        "basis": "Full-width intake indexing about 5 FUEL/s"
+      },
+      "requiresStop": false,
+      "acquireHeight": {
+        "min": 0.0,
+        "max": 0.25,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Floor pickup height band"
+      }
+    }
+  ],
+  "storage": {
+    "capacity": {
+      "fuel": {
+        "value": 22.0,
+        "unit": "pieces",
+        "label": "assumed",
+        "basis": "Low wide hopper below the 0.50 m stowed height on 0.60 m frame (<= 24 FUEL envelope bound)"
+      }
+    },
+    "transferTime": {
+      "value": 0.15,
+      "unit": "s",
+      "label": "assumed",
+      "basis": "Seeded internal transfer latency"
+    }
+  },
+  "outputs": [
+    {
+      "id": "out",
+      "face": "front",
+      "kind": "ranged",
+      "pieces": [
+        "fuel"
+      ],
+      "secondsPerPiece": {
+        "value": 0.1,
+        "unit": "s",
+        "label": "assumed",
+        "basis": "Compact dual-roller shooter about 10 FUEL/s"
+      },
+      "requiresStop": true,
+      "successFraction": {
+        "value": 0.9,
+        "unit": "1",
+        "label": "assumed",
+        "basis": "Assumed stationary accuracy; a premise to measure"
+      },
+      "ranged": {
+        "releaseHeight": {
+          "value": 0.46,
+          "unit": "m",
+          "label": "assumed",
+          "basis": "Shooter exit below the 0.50 m stowed height"
+        },
+        "launchSpeed": {
+          "min": 5.0,
+          "max": 10.5,
+          "unit": "m/s",
+          "label": "assumed",
+          "basis": "Seeded mid-range launch envelope"
+        },
+        "elevation": {
+          "min": 55.0,
+          "max": 72.0,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "Adjustable hood"
+        },
+        "elevationSlew": {
+          "value": 90.0,
+          "unit": "deg/s",
+          "label": "assumed",
+          "basis": "Seeded hood elevation slew rate"
+        },
+        "aimTolerance": {
+          "value": 6.0,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "Seeded aiming tolerance"
+        },
+        "turret": {
+          "min": -35.0,
+          "max": 35.0,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "Compact limited-sweep aim trim so stationary shots finish cleanly"
+        },
+        "turretSlew": {
+          "value": 360.0,
+          "unit": "deg/s",
+          "label": "assumed",
+          "basis": "Seeded turret slew rate"
+        }
+      }
+    }
+  ],
+  "concurrency": {
+    "intakeWhileScoring": false
+  },
+  "endgame": {
+    "climbTime": {
+      "value": 4.5,
+      "unit": "s",
+      "label": "assumed",
+      "basis": "Assumed R107-compliant 3-stage rung-by-rung L1->L2->L3 climb time (~1.5 s per rung)"
+    },
+    "reachHeight": {
+      "value": 0.74,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "R107-compliant 0.74 m vertical reach per stage with headroom below 0.762 m"
+    },
+    "targetKey": "thing.rung-high blue 1",
+    "periods": [
+      "AUTO",
+      "TELEOP"
+    ],
+    "unlatchAfterAuto": true,
+    "multiStage": true,
+    "maxStages": 3
+  }
+}
