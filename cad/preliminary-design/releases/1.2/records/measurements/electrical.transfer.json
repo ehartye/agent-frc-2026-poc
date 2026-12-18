@@ -1,0 +1,357 @@
+{
+ "schema": "frc-design-kernel/measurement-job@2",
+ "generator": {
+  "library": "frc-design-kernel",
+  "version": "0.1.0",
+  "commit": null
+ },
+ "id": "electrical.transfer",
+ "job": {
+  "kind": "electrical",
+  "motion": "transfer",
+  "samples": 32
+ },
+ "result": {
+  "motion": "transfer",
+  "profile": "triangle: each commanded joint speeds up evenly over the first half of durationS and slows evenly over the second, from rest to rest; peak speed 2 * change / durationS at mid-stroke, acceleration 4 * change / durationS^2",
+  "samples": 32,
+  "durationS": {
+   "value": 0.45,
+   "range": [
+    0.38,
+    0.55
+   ]
+  },
+  "drives": {
+   "hood_drive": {
+    "group": "hood",
+    "kind": "rotation",
+    "moved": [
+     "hood"
+    ],
+    "count": 1,
+    "change": -14.0,
+    "load": {
+     "unit": "N m",
+     "gravity": {
+      "value": 0.16321655298313562,
+      "range": [
+       0.1450813804294543,
+       0.1813517255368176
+      ]
+     },
+     "acceleration": {
+      "value": 0.01814780732918407,
+      "range": [
+       0.010798695270258288,
+       0.028277400616803436
+      ]
+     },
+     "extra": {
+      "value": 0.0,
+      "range": [
+       0.0,
+       0.0
+      ]
+     },
+     "hold": {
+      "value": 0.16321655298313562,
+      "range": [
+       0.1450813804294543,
+       0.1813517255368176
+      ]
+     },
+     "peak": {
+      "value": 0.18136436031231967,
+      "range": [
+       0.15588007569971257,
+       0.20962912615362103
+      ]
+     }
+    },
+    "peakSpeed": {
+     "unit": "deg/s",
+     "value": 62.22222222222222,
+     "range": [
+      50.90909090909091,
+      73.6842105263158
+     ]
+    },
+    "motorRadPerS": {
+     "value": 65.15895874112164,
+     "range": [
+      53.31187533364497,
+      77.16192482501248
+     ]
+    },
+    "neededA": {
+     "value": 0.4293663833151507,
+     "range": [
+      0.30752855843535465,
+      0.6065657585463572
+     ]
+    },
+    "limitA": 15.0,
+    "clamped": false,
+    "currentA": {
+     "value": 0.4293663833151507,
+     "range": [
+      0.30752855843535465,
+      0.6065657585463572
+     ]
+    },
+    "holdA": {
+     "value": 0.386402824297196,
+     "range": [
+      0.28622431429422013,
+      0.5247445762060695
+     ]
+    },
+    "motorV": {
+     "value": 0.6744737716126948,
+     "range": [
+      0.5105597338463402,
+      0.8920865880663893
+     ]
+    },
+    "busA": {
+     "value": 0.4293663833151507,
+     "range": [
+      0.30752855843535465,
+      0.6065657585463572
+     ]
+    },
+    "unweighed": []
+   },
+   "intake_deploy": {
+    "group": "intake",
+    "kind": "rotation",
+    "moved": [
+     "intake"
+    ],
+    "count": 1,
+    "change": -105.0,
+    "load": {
+     "unit": "N m",
+     "gravity": {
+      "value": 5.641569968393822,
+      "range": [
+       5.265465303834235,
+       6.017674632953412
+      ]
+     },
+     "acceleration": {
+      "value": 5.229653711023153,
+      "range": [
+       3.267453062424383,
+       7.822750703469537
+      ]
+     },
+     "extra": {
+      "value": 0.0,
+      "range": [
+       0.0,
+       0.0
+      ]
+     },
+     "hold": {
+      "value": 0.41842737100454613,
+      "range": [
+       0.390532212937575,
+       0.44632252907151393
+      ]
+     },
+     "peak": {
+      "value": 10.871223679416971,
+      "range": [
+       8.532918366258615,
+       13.840425336422943
+      ]
+     }
+    },
+    "peakSpeed": {
+     "unit": "deg/s",
+     "value": 466.66666666666663,
+     "range": [
+      381.8181818181818,
+      552.6315789473684
+     ]
+    },
+    "motorRadPerS": {
+     "value": 293.21531433504737,
+     "range": [
+      239.9034390014024,
+      347.22866171255606
+     ]
+    },
+    "neededA": {
+     "value": 18.312822046049746,
+     "range": [
+      12.661619133218506,
+      27.3829244547779
+     ]
+    },
+    "limitA": 40.0,
+    "clamped": false,
+    "currentA": {
+     "value": 18.312822046049746,
+     "range": [
+      12.661619133218506,
+      27.3829244547779
+     ]
+    },
+    "holdA": {
+     "value": 0.7048503655490636,
+     "range": [
+      0.5794934308784054,
+      0.8830376089575696
+     ]
+    },
+    "motorV": {
+     "value": 6.056401772746043,
+     "range": [
+      4.59681752295605,
+      7.939675298750737
+     ]
+    },
+    "busA": {
+     "value": 18.312822046049746,
+     "range": [
+      12.661619133218506,
+      27.3829244547779
+     ]
+    },
+    "unweighed": []
+   },
+   "turret_slew": {
+    "group": "turret",
+    "kind": "rotation",
+    "moved": [
+     "turret",
+     "hood"
+    ],
+    "count": 1,
+    "change": 25.0,
+    "load": {
+     "unit": "N m",
+     "gravity": {
+      "value": 0.0,
+      "range": [
+       0.0,
+       0.0
+      ]
+     },
+     "acceleration": {
+      "value": 0.06283214774133607,
+      "range": [
+       0.03920475262970197,
+       0.09409682939581901
+      ]
+     },
+     "extra": {
+      "value": 0.0,
+      "range": [
+       0.0,
+       0.0
+      ]
+     },
+     "hold": {
+      "value": 0.0,
+      "range": [
+       0.0,
+       0.0
+      ]
+     },
+     "peak": {
+      "value": 0.06283214774133607,
+      "range": [
+       0.03920475262970197,
+       0.09409682939581901
+      ]
+     }
+    },
+    "peakSpeed": {
+     "unit": "deg/s",
+     "value": 111.11111111111111,
+     "range": [
+      90.9090909090909,
+      131.57894736842104
+     ]
+    },
+    "motorRadPerS": {
+     "value": 96.96273622190719,
+     "range": [
+      79.33314781792407,
+      114.82429289436378
+     ]
+    },
+    "neededA": {
+     "value": 0.16800039503031033,
+     "range": [
+      0.09075174219838418,
+      0.30159240190967623
+     ]
+    },
+    "limitA": 25.0,
+    "clamped": false,
+    "currentA": {
+     "value": 0.16800039503031033,
+     "range": [
+      0.09075174219838418,
+      0.30159240190967623
+     ]
+    },
+    "holdA": {
+     "value": 0.0,
+     "range": [
+      0.0,
+      0.0
+     ]
+    },
+    "motorV": {
+     "value": 0.9499943127637644,
+     "range": [
+      0.7230735045811549,
+      1.246370049648626
+     ]
+    },
+    "busA": {
+     "value": 0.16800039503031033,
+     "range": [
+      0.09075174219838418,
+      0.30159240190967623
+     ]
+    },
+    "unweighed": []
+   }
+  },
+  "alsoRunning": [],
+  "bus": {
+   "loadA": {
+    "value": 18.910188824395206,
+    "range": [
+     13.059899433852244,
+     28.291082615233933
+    ]
+   },
+   "openCircuitV": [
+    12.6,
+    12.1,
+    12.9
+   ],
+   "resistanceOhm": [
+    0.02,
+    0.016,
+    0.028
+   ],
+   "volts": {
+    "value": 12.221796223512095,
+    "range": [
+     11.30784968677345,
+     12.691041609058365
+    ]
+   }
+  },
+  "conservative": "conservative: each drive's peak current is added to the others as though the peaks came at once, and each motor's winding current is counted as drawn from the bus in full"
+ }
+}

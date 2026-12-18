@@ -1,7 +1,8 @@
 {
   "releases": [
     "1.0",
-    "1.1"
+    "1.1",
+    "1.2"
   ],
   "designs": {
     "1": {
@@ -18,15 +19,22 @@
       "number": 3,
       "date": "2026-12-15",
       "commit": "ef1cae2aa4c0bd06bd4be0b093a79be5c5f54868"
+    },
+    "1.2": {
+      "number": 1,
+      "date": "2026-12-17",
+      "commit": "d702a3458a28c42abf18e4ee4fb02238d95fe607"
     }
   },
   "designStatus": {
     "1.0": "superseded",
-    "1.1": "effective"
+    "1.1": "superseded",
+    "1.2": "effective"
   },
-  "current": "1.1",
+  "current": "1.2",
   "accepted": {
     "1.0": "2026-12-14",
-    "1.1": "2026-12-15"
+    "1.1": "2026-12-15",
+    "1.2": "2026-12-17"
   }
 }

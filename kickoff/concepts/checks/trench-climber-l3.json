@@ -10,7 +10,7 @@
   },
   "limits": {
     "basis": {
-      "kernelRevision": "5443e51ab7e3de0139ca82e448b64767a8a016c3",
+      "kernelRevision": "a1278fc394b07e663e1deb8f28678964e9427fe4",
       "season": "2026",
       "edition": [
         {
@@ -66,7 +66,9 @@
           }
         }
       ],
-      "events": [],
+      "events": [
+        "event.regional-district"
+      ],
       "reading": null
     },
     "claims": [],
@@ -819,25 +821,25 @@
             {
               "rule": "limit.r616-a-count",
               "label": "VH-109 radio power sourced from at least one",
-              "status": "CANNOT_TELL",
+              "status": "DOES_NOT_APPLY",
               "margin": null,
-              "detail": "no claim for thing.vh-109-power-sources COUNT (MEASURED; per thing.radio-vh-109, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.other",
+              "detail": "when ALWAYS; only at event.other",
               "answers": []
             },
             {
               "rule": "limit.r616-b-count",
               "label": "only one of a, b",
-              "status": "CANNOT_TELL",
+              "status": "DOES_NOT_APPLY",
               "margin": null,
-              "detail": "no claim for thing.om5p-power-sources COUNT (MEASURED; per thing.radio-om5p, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.china",
+              "detail": "when ALWAYS; only at event.china",
               "answers": []
             },
             {
               "rule": "limit.r616-b-only-load",
               "label": "the radio the only load on the VRM 12V/2A terminals",
-              "status": "CANNOT_TELL",
+              "status": "DOES_NOT_APPLY",
               "margin": null,
-              "detail": "no claim for thing.vrm-12v-2a-loads COUNT (MEASURED; per thing.vrm-12v-2a-terminals, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.china",
+              "detail": "when ALWAYS; only at event.china",
               "answers": []
             },
             {
@@ -1275,25 +1277,25 @@
             {
               "rule": "limit.r702-count",
               "label": "1 Vivid Hosting wireless bridge",
-              "status": "CANNOT_TELL",
+              "status": "DOES_NOT_APPLY",
               "margin": null,
-              "detail": "no claim for thing.radio-vh-109 COUNT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.other",
+              "detail": "when INSPECTION; only at event.other",
               "answers": []
             },
             {
               "rule": "limit.r704-a",
               "label": "7.0Mbits/second for Vivid Hosting wireless bridge radios",
-              "status": "CANNOT_TELL",
+              "status": "DOES_NOT_APPLY",
               "margin": null,
-              "detail": "no claim for thing.robot-console-communication DATA_RATE (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.other",
+              "detail": "when INSPECTION; only at event.other",
               "answers": []
             },
             {
               "rule": "limit.r704-b",
               "label": "4.0Mbits/second for OpenMesh radios",
-              "status": "CANNOT_TELL",
+              "status": "DOES_NOT_APPLY",
               "margin": null,
-              "detail": "no claim for thing.robot-console-communication DATA_RATE (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.china",
+              "detail": "when INSPECTION; only at event.china",
               "answers": []
             },
             {
@@ -2363,17 +2365,17 @@
             {
               "rule": "req.r616-a",
               "label": "VH-109 radio power from one or both of a, b",
-              "status": "NEEDS_JUDGMENT",
+              "status": "DOES_NOT_APPLY",
               "margin": null,
-              "detail": "INSPECTORS judge; when ALWAYS; only at event.other",
+              "detail": "when ALWAYS; only at event.other",
               "answers": []
             },
             {
               "rule": "req.r616-b",
               "label": "OM5P radio power from only one of a, b (China events only)",
-              "status": "NEEDS_JUDGMENT",
+              "status": "DOES_NOT_APPLY",
               "margin": null,
-              "detail": "INSPECTORS judge; when ALWAYS; only at event.china",
+              "detail": "when ALWAYS; only at event.china",
               "answers": []
             },
             {
@@ -2483,17 +2485,17 @@
             {
               "rule": "req.r702",
               "label": "Communicate with the ROBOT with the specified radio: 1 Vivid Hosting VH-109",
-              "status": "NEEDS_JUDGMENT",
+              "status": "DOES_NOT_APPLY",
               "margin": null,
-              "detail": "INSPECTORS judge; when INSPECTION; only at event.other",
+              "detail": "when INSPECTION; only at event.other",
               "answers": []
             },
             {
               "rule": "req.r702-china",
               "label": "Events held in China: an OpenMesh (OM5P-AN or OM5P-AC) radio",
-              "status": "NEEDS_JUDGMENT",
+              "status": "DOES_NOT_APPLY",
               "margin": null,
-              "detail": "INSPECTORS judge; when INSPECTION; only at event.china",
+              "detail": "when INSPECTION; only at event.china",
               "answers": []
             },
             {
@@ -2507,25 +2509,25 @@
             {
               "rule": "req.r703-a",
               "label": "VH-109 v1.5: to the port labeled RIO",
-              "status": "NEEDS_JUDGMENT",
+              "status": "DOES_NOT_APPLY",
               "margin": null,
-              "detail": "INSPECTORS judge; when INSPECTION; only at event.other",
+              "detail": "when INSPECTION; only at event.other",
               "answers": []
             },
             {
               "rule": "req.r703-b",
               "label": "VH-109 v1.0: RIO port via injector or trimmed cable, or AUX 1/AUX 2 with the DIP switch off",
-              "status": "NEEDS_JUDGMENT",
+              "status": "DOES_NOT_APPLY",
               "margin": null,
-              "detail": "INSPECTORS judge; when INSPECTION; only at event.other",
+              "detail": "when INSPECTION; only at event.other",
               "answers": []
             },
             {
               "rule": "req.r703-c",
               "label": "OM5P radios (China events only): to the 18-24v PoE port",
-              "status": "NEEDS_JUDGMENT",
+              "status": "DOES_NOT_APPLY",
               "margin": null,
-              "detail": "INSPECTORS judge; when INSPECTION; only at event.china",
+              "detail": "when INSPECTION; only at event.china",
               "answers": []
             },
             {
@@ -3458,23 +3460,23 @@
           },
           {
             "rule": "limit.r616-a-count",
-            "status": "open",
+            "status": "not applicable",
             "reasons": [
-              "no claim for thing.vh-109-power-sources COUNT (MEASURED; per thing.radio-vh-109, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.other"
+              "The explicitly selected event context falls outside this rule."
             ]
           },
           {
             "rule": "limit.r616-b-count",
-            "status": "open",
+            "status": "not applicable",
             "reasons": [
-              "no claim for thing.om5p-power-sources COUNT (MEASURED; per thing.radio-om5p, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.china"
+              "The explicitly selected event context falls outside this rule."
             ]
           },
           {
             "rule": "limit.r616-b-only-load",
-            "status": "open",
+            "status": "not applicable",
             "reasons": [
-              "no claim for thing.vrm-12v-2a-loads COUNT (MEASURED; per thing.vrm-12v-2a-terminals, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.china"
+              "The explicitly selected event context falls outside this rule."
             ]
           },
           {
@@ -3857,23 +3859,23 @@
           },
           {
             "rule": "limit.r702-count",
-            "status": "open",
+            "status": "not applicable",
             "reasons": [
-              "no claim for thing.radio-vh-109 COUNT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.other"
+              "The explicitly selected event context falls outside this rule."
             ]
           },
           {
             "rule": "limit.r704-a",
-            "status": "open",
+            "status": "not applicable",
             "reasons": [
-              "no claim for thing.robot-console-communication DATA_RATE (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.other"
+              "The explicitly selected event context falls outside this rule."
             ]
           },
           {
             "rule": "limit.r704-b",
-            "status": "open",
+            "status": "not applicable",
             "reasons": [
-              "no claim for thing.robot-console-communication DATA_RATE (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.china"
+              "The explicitly selected event context falls outside this rule."
             ]
           },
           {
@@ -4809,16 +4811,16 @@
           },
           {
             "rule": "req.r616-a",
-            "status": "open",
+            "status": "not applicable",
             "reasons": [
-              "INSPECTORS judge; when ALWAYS; only at event.other"
+              "The explicitly selected event context falls outside this rule."
             ]
           },
           {
             "rule": "req.r616-b",
-            "status": "open",
+            "status": "not applicable",
             "reasons": [
-              "INSPECTORS judge; when ALWAYS; only at event.china"
+              "The explicitly selected event context falls outside this rule."
             ]
           },
           {
@@ -4914,16 +4916,16 @@
           },
           {
             "rule": "req.r702",
-            "status": "open",
+            "status": "not applicable",
             "reasons": [
-              "INSPECTORS judge; when INSPECTION; only at event.other"
+              "The explicitly selected event context falls outside this rule."
             ]
           },
           {
             "rule": "req.r702-china",
-            "status": "open",
+            "status": "not applicable",
             "reasons": [
-              "INSPECTORS judge; when INSPECTION; only at event.china"
+              "The explicitly selected event context falls outside this rule."
             ]
           },
           {
@@ -4935,23 +4937,23 @@
           },
           {
             "rule": "req.r703-a",
-            "status": "open",
+            "status": "not applicable",
             "reasons": [
-              "INSPECTORS judge; when INSPECTION; only at event.other"
+              "The explicitly selected event context falls outside this rule."
             ]
           },
           {
             "rule": "req.r703-b",
-            "status": "open",
+            "status": "not applicable",
             "reasons": [
-              "INSPECTORS judge; when INSPECTION; only at event.other"
+              "The explicitly selected event context falls outside this rule."
             ]
           },
           {
             "rule": "req.r703-c",
-            "status": "open",
+            "status": "not applicable",
             "reasons": [
-              "INSPECTORS judge; when INSPECTION; only at event.china"
+              "The explicitly selected event context falls outside this rule."
             ]
           },
           {

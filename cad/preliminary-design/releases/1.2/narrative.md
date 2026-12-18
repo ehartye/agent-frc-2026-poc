@@ -1,0 +1,12 @@
+# Outpost Banker 1.2 — Strategic Narrative & Architectural Scope
+
+## Role & Concept of Operations
+
+Promoted from right-sized conceptual candidate **`outpost-banker`** (`#3` overall in `kickoff/results/ranking.json` at `+40.08` mean margin, `+65.50` regional, `3.583` mean RP; `#5` in 3D solo scoring at `+107.33` in `kickoff/results/solo-scoring.json` with `18/18` Strict QC pass). Successor revision `1.2` resolves the `Outpost Banker 1.1` half-height hopper wall containment (`Z = 340 mm` walls on a `Z = 482 mm` bay) and discrete sphere-packing shortfall (`9 < 24`) defects while leaving `releases/1.0` and `releases/1.1` untouched as superseded baselines.
+
+1. **TRENCH-legal all match (`<= 500 mm` height):** Rear-chamfered `671 x 671 mm` swerve chassis (`63 mm` R405 ground clearance, lowered belly-pan battery pocket) stays strictly `<= 500 mm` in every stowed, intake-deployed, aimed, and banking pose, clearing both `TRENCH` portals (`565.15 mm`).
+2. **Full-height walled 24-FUEL hopper & rear `turret_well` isolation:** `hopper_floor` at `Z = 120 mm` with full-height `Z = 492 mm` perimeter containment walls (`hopper_wall_l/r`, `hopper_wall_rear`, `hopper_wall_front_l/r/top`) and a physical rear `turret_well` shroud isolating the `+/-35 deg` turret and `55-72 deg` hood from stored FUEL. Stationary `fuel_payload` (`carriedBy: "structure"`, `5.16 kg`) models all 24 discrete non-overlapping `150.114 mm` FUEL spheres (`bayContainmentOk = true`, `packedGridCount = 26 >= 24`, `0.1327 m^3` clear bay volume, `44.76 kg` loaded `swerve_drive.movingKg`).
+3. **Fast floor FUEL acquisition (`0.16 s/FUEL`):** Full-width over-bumper pivoting roller intake sweeps `150.1 mm` FUEL balls over the `190 mm` continuous front bumper (`floor_acquire` covered by `intake_roller_slot` `+/-4 mm` adjustment across all 17 parameter brackets).
+4. **Closed-window CORRAL banking (`0.12 s/FUEL`, `0.25-0.55 m` standoff):** Front low-release banker ejects FUEL over the front bumper through the `812.8 x 177.8 mm` (`47.75-225.55 mm` above floor) `OUTPOST` bottom opening into `thing.corral` (`corral_bank_planar` and 3D MuJoCo `corral_bank` `17/17` pass).
+5. **Active-window HUB scoring (`0.10 s/FUEL`):** Compact rear-mounted limited-sweep (`+/-35 deg`) turret with adjustable hood launches FUEL into `thing.hub-opening` inside its isolated `turret_well` shroud.
+6. **Endgame & climbing fallback:** Consistent with `outpost-banker` (`climb: none`), endgame climbing is out of scope.
