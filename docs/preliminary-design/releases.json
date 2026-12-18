@@ -28,12 +28,13 @@
   },
   "designStatus": {
     "1.0": "superseded",
-    "1.1": "effective",
-    "1.2": "in-progress"
+    "1.1": "superseded",
+    "1.2": "effective"
   },
-  "current": "1.1",
+  "current": "1.2",
   "accepted": {
     "1.0": "2026-12-14",
-    "1.1": "2026-12-15"
+    "1.1": "2026-12-15",
+    "1.2": "2026-12-17"
   }
 }
