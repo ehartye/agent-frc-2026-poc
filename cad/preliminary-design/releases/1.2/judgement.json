@@ -1,0 +1,201 @@
+{
+  "schema": "agent-frc/layout-judgement@2",
+  "issue": "outpost-banker-1.2",
+  "source": {
+    "file": "cad/preliminary-design/releases/1.2/design.json"
+  },
+  "records": {
+    "folder": "cad/preliminary-design/releases/1.2/records"
+  },
+  "requirements": {
+    "file": "cad/preliminary-design/requirements.json"
+  },
+  "narrative": {
+    "file": "cad/preliminary-design/releases/1.2/narrative.md",
+    "objectives": [
+      {
+        "objective": "Stay <= 500 mm TRENCH-legal across all stowed and operating poses",
+        "disposition": "represented",
+        "basis": "Checked across acquire, transfer, deliver_hub, bank_corral, and park against envelope.maxHeightMm <= 500 mm (494.99 mm max)."
+      },
+      {
+        "objective": "Hold 24 FUEL with >= 150.114 mm internal hopper throat clearance and full-load mass accounting",
+        "disposition": "represented",
+        "basis": "Verified via kernel cargo job: 0.1327 m^3 clear hopper bay with Z=492 mm perimeter walls (bayContainmentOk = true, packedGridCount = 26 >= 24), rear turret_well shroud, 24 discrete non-overlapping 150.114 mm FUEL spheres stationary on structure (5.16 kg fuel_payload), passagesOk = true, and 44.76 kg loaded swerve_drive.movingKg (39.60 kg dry)."
+      },
+      {
+        "objective": "Acquire 150.1 mm floor FUEL over continuous front bumper",
+        "disposition": "represented",
+        "basis": "Over-bumper intake deploys 105 deg forward in acquire motion; floor_acquire planar trial passes across all 17 parameter brackets with intake_roller_slot (+/-4 mm) covering 30 kN/m urethane stiffness."
+      },
+      {
+        "objective": "Bank FUEL through Outpost bottom opening into Corral when HUB is closed",
+        "disposition": "represented",
+        "basis": "Front low-release Corral banker tilts 9.5 deg in bank_corral; both corral_bank_planar and 3D MuJoCo corral_bank trials pass 17 of 17 bracket checks through outpost_wall bottom opening (47.75-225.55 mm) into corral_box."
+      },
+      {
+        "objective": "Score FUEL into active HUB with +/-35 deg trimmed turret and adjustable hood",
+        "disposition": "represented",
+        "basis": "Turret slews 25 deg and hood adjusts -14 deg in transfer/deliver_hub within 500 mm envelope."
+      },
+      {
+        "objective": "Endgame TOWER climbing",
+        "disposition": "out-of-scope",
+        "basis": "Selected outpost-banker concept has climb: none; endgame scoring uses both-active HUB shifts."
+      }
+    ]
+  },
+  "premises": [
+    {
+      "file": "kickoff/premises/ranking.outpost-banker.envelope.stowedHeight.json"
+    },
+    {
+      "file": "kickoff/premises/ranking.outpost-banker.envelope.maxHeight.json"
+    },
+    {
+      "file": "kickoff/premises/ranking.outpost-banker.envelope.frameLength.json"
+    },
+    {
+      "file": "kickoff/premises/ranking.outpost-banker.envelope.frameWidth.json"
+    },
+    {
+      "file": "kickoff/premises/ranking.outpost-banker.envelope.maxReach.json"
+    },
+    {
+      "file": "kickoff/premises/ranking.outpost-banker.storage.capacity.fuel.json"
+    },
+    {
+      "file": "kickoff/premises/ranking.outpost-banker.massKg.json"
+    }
+  ],
+  "rules": {
+    "minGapMm": 1,
+    "depth": 9,
+    "allowanceBasis": "1 mm minimum clearance reserve across blockout envelope and moving groups",
+    "pathToleranceMm": 20
+  },
+  "purposes": {
+    "park": [
+      "park"
+    ],
+    "service": {
+      "service_intake": {
+        "extract": true
+      }
+    }
+  },
+  "motions": {
+    "service_intake": {
+      "absent": [
+        "outpost_wall",
+        "corral_box",
+        "trench_portal"
+      ]
+    }
+  },
+  "cycle": [
+    {
+      "phase": "acquire",
+      "motions": [
+        "acquire"
+      ]
+    },
+    {
+      "phase": "retain",
+      "notApplicable": "Hopper walls and intake ramp retain FUEL passively while driving."
+    },
+    {
+      "phase": "transfer",
+      "motions": [
+        "transfer"
+      ]
+    },
+    {
+      "phase": "deliver",
+      "motions": [
+        "deliver_hub",
+        "bank_corral"
+      ]
+    },
+    {
+      "phase": "reset",
+      "notApplicable": "Turret and hood reset during bank_corral; banker resets during park."
+    },
+    {
+      "phase": "endgame",
+      "notApplicable": "Selected outpost-banker architecture has no endgame climber (scores into both-active HUB)."
+    },
+    {
+      "phase": "park",
+      "motions": [
+        "park"
+      ]
+    },
+    {
+      "phase": "service",
+      "motions": [
+        "service_intake"
+      ]
+    }
+  ],
+  "control": {
+    "motion": "acquire",
+    "displaced": "bumper_front",
+    "moving": "intake_arm_l",
+    "offsetMm": [
+      0,
+      0,
+      150
+    ],
+    "basis": "Raise fixed bumper_front 150 mm into the sweeping path of intake_arm_l during acquire to prove collision rejection."
+  },
+  "missionCases": [
+    {
+      "name": "floor-acquire-over-bumper",
+      "trial": "floor_acquire",
+      "accomplishes": "acquired",
+      "objective": "Acquire 150.1 mm floor FUEL over continuous front bumper"
+    },
+    {
+      "name": "corral-bank-3d-outpost",
+      "trial": "corral_bank",
+      "accomplishes": "delivered",
+      "objective": "Bank FUEL through Outpost bottom opening into Corral when HUB is closed"
+    }
+  ],
+  "interactions": {
+    "floor_acquire": {
+      "decides": "Whether the over-bumper roller intake sweeps 150.1 mm floor FUEL over the 190 mm front bumper across friction and roller compression tolerances, and what slotted arm adjustment covers them.",
+      "trial": "floor_acquire"
+    },
+    "corral_bank": {
+      "decides": "Whether the front low-release banker clears the 190 mm bumper and delivers FUEL through the 47.75-225.55 mm Outpost bottom opening into Corral at 0.34 m standoff.",
+      "trial": "corral_bank"
+    }
+  },
+  "risks": [
+    {
+      "id": "floor-acquire-over-bumper",
+      "risk": "Over-bumper roller must nip and lift 150.1 mm FUEL cleanly over the 190 mm front bumper across roller friction and stiffness uncertainties.",
+      "closedBy": "Trial floor_acquire (covered by adjustment intake_roller_slot +/-4 mm across all 17 parameter brackets with half-step agreement and unpowered control rejection)."
+    },
+    {
+      "id": "corral-outpost-opening",
+      "risk": "FUEL ejected over the 190 mm front bumper must pass cleanly through the 177.8 mm Outpost bottom opening (47.75-225.55 mm) into Corral.",
+      "closedBy": "Trials corral_bank_planar and 3D MuJoCo corral_bank (both passed 17 of 17 bracket checks with half-step agreement and low-speed control rejection)."
+    },
+    {
+      "id": "turret-hub-spinup-bench",
+      "risk": "Limited-sweep +/-35 deg turret shooter recovery and hood exit angle consistency on multi-ball HUB volleys.",
+      "benchTest": {
+        "measure": "First-pass HUB entry ratio at 3.2 m range after 450 ms recovery",
+        "pass": 0.9,
+        "fail": 0.7,
+        "unit": "ratio"
+      }
+    }
+  ],
+  "page": {
+    "file": "cad/preliminary-design/releases/1.2/page.json"
+  }
+}
