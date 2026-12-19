@@ -1,0 +1,134 @@
+{
+  "schema": "agent-frc/review-page@1",
+  "title": "Outpost Banker 1.3",
+  "context": "2026 REBUILT \u00b7 Preliminary Design",
+  "architecture": "Rear-chamfered 671 x 671 mm swerve drivetrain, lowered belly-pan battery pocket, full-height Z = 492 mm walled open-top 24-FUEL hopper, stepped rear turret_well shroud (Z = 378 mm front lip, Z = 456 mm forward side step) clearing the +/-35 deg turret & 55-72 deg adjustable hood launch cone, over-bumper front roller intake, and front low-release Corral banker.",
+  "focus": "Verify >= 12.6 mm 3D sphere-sweep firing clearance across +/-35 deg yaw x 55-72 deg elevation over the stepped turret_well_front (Z = 378 mm) and turret_well_l/r (Z = 456 mm forward of X = -215 mm), full-height Z = 492 mm physical hopper containment (bayContainmentOk = true), 24 discrete non-overlapping 150.114 mm FUEL spheres stationary on structure (5.16 kg payload), <= 500 mm TRENCH clearance, and official 2026 FIRST field GLB alignment at the Blue Outpost.",
+  "alliance": "blue",
+  "notes": [
+    "Successor release 1.3 (82 solids, 4 physical trial fixtures) resolves the 1.2 turret_well_front launch-cone obstruction (-67.9 mm interference at 55 deg elevation against the Z = 492 mm well front lip) by stepping turret_well_front to Z = 378 mm (still 28.5 mm above the Z = 349.5 mm midplane of forward upper FUEL spheres) and stepping turret_well_l/r forward of X = -215 mm to Z = 456 mm, achieving >= 12.6 mm sphere-sweep clearance across +/-35 deg yaw x 55-72 deg elevation while preserving bayContainmentOk = true and all 24 discrete FUEL spheres.",
+    "Superseded baselines: releases/1.0, releases/1.1, and releases/1.2 remain untouched (1.2 had full Z = 492 mm turret_well_front clipping low-elevation shots).",
+    "Hydrated official 2026 field CAD (viewer-field.glb) aligns Blue Outpost and Corral directly to the +X banking target via fieldTransformMm, suppressing coarse synthetic fixture overlays when loaded while supporting click-to-inspect and Fit whole field.",
+    "Slotted bearing block adjustment (intake_roller_slot, +/-4 mm) tunes over-bumper intake compression across 18-30 kN/m urethane stiffness without changing stowed envelope."
+  ],
+  "links": [
+    {
+      "label": "Conceptual Showcase",
+      "href": "../../../index.html"
+    },
+    {
+      "label": "Superseded 1.2 Unstepped Turret Well",
+      "href": "../../index.html?release=1.2"
+    },
+    {
+      "label": "Superseded 1.1 Half-Wall Baseline",
+      "href": "../../index.html?release=1.1"
+    },
+    {
+      "label": "Superseded 1.0 Regression",
+      "href": "../../index.html?release=1.0"
+    }
+  ],
+  "opening": "acquire",
+  "phases": {
+    "acquire": {
+      "title": "Deploy over-bumper intake and sweep floor FUEL",
+      "headline": true
+    },
+    "transfer": {
+      "title": "Stow intake under 500 mm and trim turret/hood",
+      "headline": true
+    },
+    "deliver": {
+      "title": "Launch FUEL to HUB or bank through Outpost opening",
+      "headline": true
+    },
+    "park": {
+      "title": "Park mechanisms inside 500 mm TRENCH envelope",
+      "headline": false
+    },
+    "service": {
+      "title": "Withdraw over-bumper intake assembly for pit service",
+      "headline": false
+    }
+  },
+  "solids": {
+    "frame_belly_pan": {
+      "subsystem": "Chassis",
+      "material": "6061-T6 aluminum plate",
+      "description": "Rear-chamfered 671 x 671 mm belly pan at 63 mm R405 ground clearance."
+    },
+    "bumper_front": {
+      "subsystem": "Bumpers",
+      "material": "3/4 in plywood + 2.5 in foam + blue Cordura",
+      "description": "Continuous 80 mm front bumper segment (z = 63-190 mm)."
+    },
+    "intake_roller": {
+      "subsystem": "Intake",
+      "material": "Urethane-treaded 60 mm OD roller",
+      "description": "600 mm wide over-bumper acquisition roller on slotted bearing blocks."
+    },
+    "banker_hood": {
+      "subsystem": "Corral Banker",
+      "material": "Polycarbonate / aluminum chute hood",
+      "description": "Low-release deflector directing FUEL over front bumper into Outpost bottom opening."
+    },
+    "turret_ring": {
+      "subsystem": "Shooter Turret",
+      "material": "Aluminum ring + IGUS bearing",
+      "description": "Compact +/-35 deg limited-sweep turret mounted on hopper bridge."
+    },
+    "shooter_hood": {
+      "subsystem": "Shooter Turret",
+      "material": "Polycarbonate hood + aluminum side plates",
+      "description": "Adjustable 55-72 deg launch hood keeping overall height <= 495 mm."
+    },
+    "battery_pack": {
+      "subsystem": "Power",
+      "material": "12 V 18 Ah SLA",
+      "description": "Low-CG battery pack nested flat in belly pan under hopper floor."
+    },
+    "outpost_wall": {
+      "subsystem": "Field Fixtures",
+      "material": "Trial fixture fallback",
+      "description": "Physical trial contact fixture (outpost_wall); hidden when official 2026 field GLB is active.",
+      "overlayHiddenWhenFieldGlb": true
+    },
+    "corral_box": {
+      "subsystem": "Field Fixtures",
+      "material": "Trial fixture fallback",
+      "description": "Physical trial contact fixture (corral_box); hidden when official 2026 field GLB is active.",
+      "overlayHiddenWhenFieldGlb": true
+    },
+    "trench_portal": {
+      "subsystem": "Field Fixtures",
+      "material": "Trial fixture fallback",
+      "description": "Physical trial contact fixture (trench_portal); hidden when official 2026 field GLB is active.",
+      "overlayHiddenWhenFieldGlb": true
+    },
+    "field_carpet": {
+      "subsystem": "Field Fixtures",
+      "material": "Trial fixture fallback",
+      "description": "Physical trial contact fixture (field_carpet); hidden when official 2026 field GLB is active.",
+      "overlayHiddenWhenFieldGlb": true
+    }
+  },
+  "fieldTransformMm": [
+    1000.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1000.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1000.0,
+    0.0,
+    -7507.8,
+    -3368.7,
+    0.0,
+    1.0
+  ]
+}
