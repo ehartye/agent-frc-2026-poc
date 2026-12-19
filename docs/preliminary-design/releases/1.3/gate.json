@@ -1,0 +1,12 @@
+{
+  "schema": "agent-frc/stage-gate@1",
+  "phase": "preliminary-design",
+  "design": "1.3",
+  "verdict": "pass",
+  "date": "2026-12-19",
+  "commit": "3f7a8e35733aaef9dcb039ed3bfd0dc61753203b",
+  "elapsedSeconds": 9,
+  "planSha256": "4adb21f96aa063fcd13528dbb942e2719dc89b2cdc0b02679e8669de9e212c2f",
+  "physics": "af4f7cbf79756ac56810f5a606e159758d1e820aaed9bb7412d7f1179e00801f",
+  "readinessReport": "Effective-readiness report for Outpost Banker 1.3 (outpost-banker-1.3)\nThe stage gate marks a design effective only when every criterion is met.\n[met]     1. Whole mission cycle checked for clearance, weight and bus voltage\n            · retain: not applicable, Hopper walls and intake ramp retain FUEL passively while driving.\n            · reset: not applicable, Turret and hood reset during bank_corral; banker resets during park.\n            · endgame: not applicable, Selected outpost-banker architecture has no endgame climber (scores into both-active HUB).\n[met]     2. Every deciding interaction meets the bar its screen verdict sets, and every mission case is backed by a passing trial\n            · corral_bank: needs 3D; trial corral_bank (mujoco): passed; leans most on drives.banker_wheel_drive.efficiency\n            · floor_acquire: planar is enough; trial floor_acquire (planar): covered by adjustment; leans most on drives.intake_roller_drive.inertiaKgM2\n[met]     3. Every open risk closed by a design change or carried as a bench test with numbers\n            · floor-acquire-over-bumper: closed by Trial floor_acquire (covered by adjustment intake_roller_slot +/-4 mm across all 17 parameter brackets with half-step agreement and unpowered control rejection).\n            · corral-outpost-opening: closed by Trials corral_bank_planar and 3D MuJoCo corral_bank (both passed 17 of 17 bracket checks with half-step agreement and low-speed control rejection).\n            · turret-hub-spinup-bench: bench test, First-pass HUB entry ratio at 3.2 m range after 450 ms recovery — pass 0.9, fail 0.7 ratio\nBench tests to carry as verification items (results are not required to mark the design effective): turret-hub-spinup-bench\nResult: 3 of 3 criteria met.\n"
+}

@@ -10,7 +10,7 @@
   },
   "limits": {
     "basis": {
-      "kernelRevision": "a1278fc394b07e663e1deb8f28678964e9427fe4",
+      "kernelRevision": "dcf9253f5a1087c2d4d5882472a68e7d787c1e30",
       "season": "2026",
       "edition": [
         {
@@ -66,9 +66,7 @@
           }
         }
       ],
-      "events": [
-        "event.regional-district"
-      ],
+      "events": [],
       "reading": null
     },
     "claims": [],
@@ -821,25 +819,25 @@
             {
               "rule": "limit.r616-a-count",
               "label": "VH-109 radio power sourced from at least one",
-              "status": "DOES_NOT_APPLY",
+              "status": "CANNOT_TELL",
               "margin": null,
-              "detail": "when ALWAYS; only at event.other",
+              "detail": "no claim for thing.vh-109-power-sources COUNT (MEASURED; per thing.radio-vh-109, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.other",
               "answers": []
             },
             {
               "rule": "limit.r616-b-count",
               "label": "only one of a, b",
-              "status": "DOES_NOT_APPLY",
+              "status": "CANNOT_TELL",
               "margin": null,
-              "detail": "when ALWAYS; only at event.china",
+              "detail": "no claim for thing.om5p-power-sources COUNT (MEASURED; per thing.radio-om5p, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.china",
               "answers": []
             },
             {
               "rule": "limit.r616-b-only-load",
               "label": "the radio the only load on the VRM 12V/2A terminals",
-              "status": "DOES_NOT_APPLY",
+              "status": "CANNOT_TELL",
               "margin": null,
-              "detail": "when ALWAYS; only at event.china",
+              "detail": "no claim for thing.vrm-12v-2a-loads COUNT (MEASURED; per thing.vrm-12v-2a-terminals, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.china",
               "answers": []
             },
             {
@@ -1028,7 +1026,7 @@
             },
             {
               "rule": "limit.r621-pcm-ph-with-compressor-breaker",
-              "label": "PCM/PH – with compressor: Up to 20A",
+              "label": "PCM/PH \u2013 with compressor: Up to 20A",
               "status": "CANNOT_TELL",
               "margin": null,
               "detail": "no claim for thing.pd-breaker-or-fuse CURRENT (STATED_BY_MAKER; per EACH_ITEM+thing.branch-circuit, from NOT_APPLICABLE, excluding []); when ALWAYS",
@@ -1036,7 +1034,7 @@
             },
             {
               "rule": "limit.r621-pcm-ph-with-compressor-quantity",
-              "label": "PCM/PH – with compressor: 1 per breaker",
+              "label": "PCM/PH \u2013 with compressor: 1 per breaker",
               "status": "CANNOT_TELL",
               "margin": null,
               "detail": "no claim for thing.pneumatics-controller COUNT (MEASURED; per thing.branch-circuit, from NOT_APPLICABLE, excluding []); when ALWAYS",
@@ -1092,7 +1090,7 @@
             },
             {
               "rule": "limit.r622-31-40a-breaker-protected-circuit",
-              "label": "31 – 40A breaker protected circuit: 12 AWG",
+              "label": "31 \u2013 40A breaker protected circuit: 12 AWG",
               "status": "CANNOT_TELL",
               "margin": null,
               "detail": "no claim for thing.wire WIRE_GAUGE (MEASURED; per EACH_ITEM+thing.branch-circuit, from NOT_APPLICABLE, excluding [ach.device-wire-on-smallest-breaker]); when ALWAYS",
@@ -1100,7 +1098,7 @@
             },
             {
               "rule": "limit.r622-21-30a-breaker-protected-circuit",
-              "label": "21 – 30A breaker protected circuit: 14 AWG",
+              "label": "21 \u2013 30A breaker protected circuit: 14 AWG",
               "status": "CANNOT_TELL",
               "margin": null,
               "detail": "no claim for thing.wire WIRE_GAUGE (MEASURED; per EACH_ITEM+thing.branch-circuit, from NOT_APPLICABLE, excluding [ach.device-wire-on-smallest-breaker]); when ALWAYS",
@@ -1108,7 +1106,7 @@
             },
             {
               "rule": "limit.r622-6-20a-breaker-protected-circuit",
-              "label": "6 – 20A breaker protected circuit: 18 AWG",
+              "label": "6 \u2013 20A breaker protected circuit: 18 AWG",
               "status": "CANNOT_TELL",
               "margin": null,
               "detail": "no claim for thing.wire WIRE_GAUGE (MEASURED; per EACH_ITEM+thing.branch-circuit, from NOT_APPLICABLE, excluding [ach.device-wire-on-smallest-breaker]); when ALWAYS",
@@ -1148,7 +1146,7 @@
             },
             {
               "rule": "limit.r622-5a-breaker-protected-circuit",
-              "label": "≤5A breaker protected circuit: 22 AWG",
+              "label": "\u22645A breaker protected circuit: 22 AWG",
               "status": "CANNOT_TELL",
               "margin": null,
               "detail": "no claim for thing.wire WIRE_GAUGE (MEASURED; per EACH_ITEM+thing.branch-circuit, from NOT_APPLICABLE, excluding [ach.device-wire-on-smallest-breaker]); when ALWAYS",
@@ -1156,7 +1154,7 @@
             },
             {
               "rule": "limit.r622-10a-fuse-protected-circuit",
-              "label": "≤10A fuse protected circuit: 22 AWG",
+              "label": "\u226410A fuse protected circuit: 22 AWG",
               "status": "CANNOT_TELL",
               "margin": null,
               "detail": "no claim for thing.wire WIRE_GAUGE (MEASURED; per EACH_ITEM+thing.branch-circuit, from NOT_APPLICABLE, excluding [ach.device-wire-on-smallest-breaker]); when ALWAYS",
@@ -1172,7 +1170,7 @@
             },
             {
               "rule": "limit.r622-2a-fuse-protected-circuit",
-              "label": "≤2A fuse protected circuit: 24 AWG",
+              "label": "\u22642A fuse protected circuit: 24 AWG",
               "status": "CANNOT_TELL",
               "margin": null,
               "detail": "no claim for thing.wire WIRE_GAUGE (MEASURED; per EACH_ITEM+thing.branch-circuit, from NOT_APPLICABLE, excluding [ach.device-wire-on-smallest-breaker]); when ALWAYS",
@@ -1196,7 +1194,7 @@
             },
             {
               "rule": "limit.r622-1a-fuse-protected-circuit",
-              "label": "≤1A fuse protected circuit: 26 AWG",
+              "label": "\u22641A fuse protected circuit: 26 AWG",
               "status": "CANNOT_TELL",
               "margin": null,
               "detail": "no claim for thing.wire WIRE_GAUGE (MEASURED; per EACH_ITEM+thing.branch-circuit, from NOT_APPLICABLE, excluding [ach.device-wire-on-smallest-breaker]); when ALWAYS",
@@ -1204,7 +1202,7 @@
             },
             {
               "rule": "limit.r622-signal-level-circuits-i-e-circuits-which",
-              "label": "SIGNAL LEVEL circuits (i.e. circuits which draw ≤1A continuous and hav: 28 AWG",
+              "label": "SIGNAL LEVEL circuits (i.e. circuits which draw \u22641A continuous and hav: 28 AWG",
               "status": "CANNOT_TELL",
               "margin": null,
               "detail": "no claim for thing.wire-signal-level WIRE_GAUGE (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when ALWAYS",
@@ -1277,25 +1275,25 @@
             {
               "rule": "limit.r702-count",
               "label": "1 Vivid Hosting wireless bridge",
-              "status": "DOES_NOT_APPLY",
+              "status": "CANNOT_TELL",
               "margin": null,
-              "detail": "when INSPECTION; only at event.other",
+              "detail": "no claim for thing.radio-vh-109 COUNT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.other",
               "answers": []
             },
             {
               "rule": "limit.r704-a",
               "label": "7.0Mbits/second for Vivid Hosting wireless bridge radios",
-              "status": "DOES_NOT_APPLY",
+              "status": "CANNOT_TELL",
               "margin": null,
-              "detail": "when INSPECTION; only at event.other",
+              "detail": "no claim for thing.robot-console-communication DATA_RATE (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.other",
               "answers": []
             },
             {
               "rule": "limit.r704-b",
               "label": "4.0Mbits/second for OpenMesh radios",
-              "status": "DOES_NOT_APPLY",
+              "status": "CANNOT_TELL",
               "margin": null,
-              "detail": "when INSPECTION; only at event.china",
+              "detail": "no claim for thing.robot-console-communication DATA_RATE (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.china",
               "answers": []
             },
             {
@@ -2365,17 +2363,17 @@
             {
               "rule": "req.r616-a",
               "label": "VH-109 radio power from one or both of a, b",
-              "status": "DOES_NOT_APPLY",
+              "status": "NEEDS_JUDGMENT",
               "margin": null,
-              "detail": "when ALWAYS; only at event.other",
+              "detail": "INSPECTORS judge; when ALWAYS; only at event.other",
               "answers": []
             },
             {
               "rule": "req.r616-b",
               "label": "OM5P radio power from only one of a, b (China events only)",
-              "status": "DOES_NOT_APPLY",
+              "status": "NEEDS_JUDGMENT",
               "margin": null,
-              "detail": "when ALWAYS; only at event.china",
+              "detail": "INSPECTORS judge; when ALWAYS; only at event.china",
               "answers": []
             },
             {
@@ -2485,17 +2483,17 @@
             {
               "rule": "req.r702",
               "label": "Communicate with the ROBOT with the specified radio: 1 Vivid Hosting VH-109",
-              "status": "DOES_NOT_APPLY",
+              "status": "NEEDS_JUDGMENT",
               "margin": null,
-              "detail": "when INSPECTION; only at event.other",
+              "detail": "INSPECTORS judge; when INSPECTION; only at event.other",
               "answers": []
             },
             {
               "rule": "req.r702-china",
               "label": "Events held in China: an OpenMesh (OM5P-AN or OM5P-AC) radio",
-              "status": "DOES_NOT_APPLY",
+              "status": "NEEDS_JUDGMENT",
               "margin": null,
-              "detail": "when INSPECTION; only at event.china",
+              "detail": "INSPECTORS judge; when INSPECTION; only at event.china",
               "answers": []
             },
             {
@@ -2509,25 +2507,25 @@
             {
               "rule": "req.r703-a",
               "label": "VH-109 v1.5: to the port labeled RIO",
-              "status": "DOES_NOT_APPLY",
+              "status": "NEEDS_JUDGMENT",
               "margin": null,
-              "detail": "when INSPECTION; only at event.other",
+              "detail": "INSPECTORS judge; when INSPECTION; only at event.other",
               "answers": []
             },
             {
               "rule": "req.r703-b",
               "label": "VH-109 v1.0: RIO port via injector or trimmed cable, or AUX 1/AUX 2 with the DIP switch off",
-              "status": "DOES_NOT_APPLY",
+              "status": "NEEDS_JUDGMENT",
               "margin": null,
-              "detail": "when INSPECTION; only at event.other",
+              "detail": "INSPECTORS judge; when INSPECTION; only at event.other",
               "answers": []
             },
             {
               "rule": "req.r703-c",
               "label": "OM5P radios (China events only): to the 18-24v PoE port",
-              "status": "DOES_NOT_APPLY",
+              "status": "NEEDS_JUDGMENT",
               "margin": null,
-              "detail": "when INSPECTION; only at event.china",
+              "detail": "INSPECTORS judge; when INSPECTION; only at event.china",
               "answers": []
             },
             {
@@ -3460,23 +3458,23 @@
           },
           {
             "rule": "limit.r616-a-count",
-            "status": "not applicable",
+            "status": "open",
             "reasons": [
-              "The explicitly selected event context falls outside this rule."
+              "no claim for thing.vh-109-power-sources COUNT (MEASURED; per thing.radio-vh-109, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.other"
             ]
           },
           {
             "rule": "limit.r616-b-count",
-            "status": "not applicable",
+            "status": "open",
             "reasons": [
-              "The explicitly selected event context falls outside this rule."
+              "no claim for thing.om5p-power-sources COUNT (MEASURED; per thing.radio-om5p, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.china"
             ]
           },
           {
             "rule": "limit.r616-b-only-load",
-            "status": "not applicable",
+            "status": "open",
             "reasons": [
-              "The explicitly selected event context falls outside this rule."
+              "no claim for thing.vrm-12v-2a-loads COUNT (MEASURED; per thing.vrm-12v-2a-terminals, from NOT_APPLICABLE, excluding []); when ALWAYS; only at event.china"
             ]
           },
           {
@@ -3859,23 +3857,23 @@
           },
           {
             "rule": "limit.r702-count",
-            "status": "not applicable",
+            "status": "open",
             "reasons": [
-              "The explicitly selected event context falls outside this rule."
+              "no claim for thing.radio-vh-109 COUNT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.other"
             ]
           },
           {
             "rule": "limit.r704-a",
-            "status": "not applicable",
+            "status": "open",
             "reasons": [
-              "The explicitly selected event context falls outside this rule."
+              "no claim for thing.robot-console-communication DATA_RATE (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.other"
             ]
           },
           {
             "rule": "limit.r704-b",
-            "status": "not applicable",
+            "status": "open",
             "reasons": [
-              "The explicitly selected event context falls outside this rule."
+              "no claim for thing.robot-console-communication DATA_RATE (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION; only at event.china"
             ]
           },
           {
@@ -4811,16 +4809,16 @@
           },
           {
             "rule": "req.r616-a",
-            "status": "not applicable",
+            "status": "open",
             "reasons": [
-              "The explicitly selected event context falls outside this rule."
+              "INSPECTORS judge; when ALWAYS; only at event.other"
             ]
           },
           {
             "rule": "req.r616-b",
-            "status": "not applicable",
+            "status": "open",
             "reasons": [
-              "The explicitly selected event context falls outside this rule."
+              "INSPECTORS judge; when ALWAYS; only at event.china"
             ]
           },
           {
@@ -4916,16 +4914,16 @@
           },
           {
             "rule": "req.r702",
-            "status": "not applicable",
+            "status": "open",
             "reasons": [
-              "The explicitly selected event context falls outside this rule."
+              "INSPECTORS judge; when INSPECTION; only at event.other"
             ]
           },
           {
             "rule": "req.r702-china",
-            "status": "not applicable",
+            "status": "open",
             "reasons": [
-              "The explicitly selected event context falls outside this rule."
+              "INSPECTORS judge; when INSPECTION; only at event.china"
             ]
           },
           {
@@ -4937,23 +4935,23 @@
           },
           {
             "rule": "req.r703-a",
-            "status": "not applicable",
+            "status": "open",
             "reasons": [
-              "The explicitly selected event context falls outside this rule."
+              "INSPECTORS judge; when INSPECTION; only at event.other"
             ]
           },
           {
             "rule": "req.r703-b",
-            "status": "not applicable",
+            "status": "open",
             "reasons": [
-              "The explicitly selected event context falls outside this rule."
+              "INSPECTORS judge; when INSPECTION; only at event.other"
             ]
           },
           {
             "rule": "req.r703-c",
-            "status": "not applicable",
+            "status": "open",
             "reasons": [
-              "The explicitly selected event context falls outside this rule."
+              "INSPECTORS judge; when INSPECTION; only at event.china"
             ]
           },
           {
@@ -5342,6 +5340,167 @@
         "reason": null
       }
     ],
+    "launcherClearance": {
+      "ok": true,
+      "applicable": true,
+      "pieceRadiusM": 0.075057,
+      "turretRotationClearOk": true,
+      "minTurretClearanceM": 0.10304,
+      "turretObstructingStructures": [],
+      "launchClearanceOk": true,
+      "minLaunchClearanceM": 0.012456,
+      "blockedYawRangesDeg": [],
+      "launchObstructingStructures": [],
+      "obstructingStructures": [],
+      "unobstructedCapacityOk": true,
+      "packedSlotCount": 40,
+      "requiredCapacity": 40,
+      "hopperBoundsM": {
+        "fromM": [
+          -0.3175,
+          -0.3175,
+          0.12
+        ],
+        "toM": [
+          0.3175,
+          0.3175,
+          0.692
+        ],
+        "wallThicknessM": 0.018,
+        "wallTopsM": {
+          "pos_x": 0.651029,
+          "neg_x": 0.692,
+          "pos_y": 0.692,
+          "neg_y": 0.692
+        },
+        "keepOutPocket": {
+          "fromM": [
+            -0.219709,
+            -0.219709,
+            0.573
+          ],
+          "toM": [
+            0.219709,
+            0.219709,
+            0.692
+          ]
+        }
+      },
+      "hopperPanelsM": [
+        {
+          "name": "hopper_floor",
+          "centerM": [
+            0,
+            0,
+            0.111
+          ],
+          "halfSizeM": [
+            0.3355,
+            0.3355,
+            0.009
+          ]
+        },
+        {
+          "name": "hopper_wall_pos_x",
+          "centerM": [
+            0.3265,
+            0,
+            0.385514
+          ],
+          "halfSizeM": [
+            0.009,
+            0.3355,
+            0.265514
+          ]
+        },
+        {
+          "name": "hopper_wall_neg_x",
+          "centerM": [
+            -0.3265,
+            0,
+            0.406
+          ],
+          "halfSizeM": [
+            0.009,
+            0.3355,
+            0.286
+          ]
+        },
+        {
+          "name": "hopper_wall_pos_y",
+          "centerM": [
+            0,
+            0.3265,
+            0.406
+          ],
+          "halfSizeM": [
+            0.3175,
+            0.009,
+            0.286
+          ]
+        },
+        {
+          "name": "hopper_wall_neg_y",
+          "centerM": [
+            0,
+            -0.3265,
+            0.406
+          ],
+          "halfSizeM": [
+            0.3175,
+            0.009,
+            0.286
+          ]
+        }
+      ],
+      "turretMountM": {
+        "kind": "turret",
+        "face": "front",
+        "faceAngleDeg": 0,
+        "pivotM": [
+          0,
+          0,
+          0.63
+        ],
+        "bodyOffsetM": [
+          0.08,
+          0,
+          0
+        ],
+        "bodyHalfSizeM": [
+          0.11,
+          0.1,
+          0.052
+        ],
+        "sweepRadiusM": 0.214709,
+        "yawMinDeg": -25,
+        "yawMaxDeg": 25,
+        "releaseHeightM": 0.68,
+        "muzzleReachM": 0.22814,
+        "elevMinDeg": 50,
+        "elevMaxDeg": 75
+      },
+      "climberMastM": {
+        "name": "climber_mast",
+        "centerM": [
+          -0.2635,
+          0,
+          0.5463
+        ],
+        "halfSizeM": [
+          0.068,
+          0.14,
+          0.025
+        ],
+        "mastPosLocalM": [
+          -0.2735,
+          0,
+          0.5
+        ],
+        "reachTravelM": 0.8035
+      },
+      "failures": []
+    },
     "massBudget": {
       "min": 105.821886,
       "max": 114.640376,

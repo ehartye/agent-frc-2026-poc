@@ -187,11 +187,11 @@
           "basis": "Seeded aiming tolerance"
         },
         "turret": {
-          "min": -120.0,
-          "max": 120.0,
+          "min": -85.0,
+          "max": 85.0,
           "unit": "deg",
           "label": "assumed",
-          "basis": "Seeded turret sweep"
+          "basis": "Forward-hemisphere +-85 deg turret sweep keeping shoot-on-the-move and ferry arcs clear of the rear climber mast and full-height rear hopper wall"
         },
         "turretSlew": {
           "value": 360.0,

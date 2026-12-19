@@ -2,7 +2,7 @@
   "schema": "frc-design-kernel/concept@1",
   "id": "trench-climber-l3",
   "name": "Trench Climber L3",
-  "basis": "Low 22-FUEL TRENCH-capable scorer (stowed <= 0.50 m) with a compact R107-compliant 3-stage telescoping climber (<= 0.75 m per stage) capable of LEVEL 1 Auto (15 pts), unlatching at TELEOP, and LEVEL 3 Teleop (30 pts).",
+  "basis": "Low 17-FUEL TRENCH-capable scorer (stowed <= 0.50 m) with a compact R107-compliant 3-stage telescoping climber (<= 0.75 m per stage) capable of LEVEL 1 Auto (15 pts), unlatching at TELEOP, and LEVEL 3 Teleop (30 pts).",
   "body": {
     "frameLength": {
       "value": 0.671,
@@ -52,7 +52,7 @@
     "max": 51.0,
     "unit": "kg",
     "label": "assumed",
-    "basis": "Low 22-FUEL hopper, shooter, and 3-stage telescoping climber; 90-98 % of 52.16 kg limit"
+    "basis": "Low 17-FUEL hopper, shooter, and 3-stage telescoping climber; 90-98 % of 52.16 kg limit"
   },
   "drive": {
     "type": "swerve",
@@ -119,10 +119,10 @@
   "storage": {
     "capacity": {
       "fuel": {
-        "value": 22.0,
+        "value": 17.0,
         "unit": "pieces",
         "label": "assumed",
-        "basis": "Low wide hopper below the 0.50 m stowed height on 0.60 m frame (<= 24 FUEL envelope bound)"
+        "basis": "Unobstructed low hopper on the narrower 0.60 m frame after reserving the 3-stage climber mast and stepped front turret firing-sector wall (17 FUEL packed inside unobstructed bay)"
       }
     },
     "transferTime": {

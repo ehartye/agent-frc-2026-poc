@@ -185,6 +185,19 @@
           "unit": "deg",
           "label": "assumed",
           "basis": "Seeded aiming tolerance"
+        },
+        "turret": {
+          "min": -5.0,
+          "max": 5.0,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "Narrow +-5 deg shooter mount trim set back behind the stepped front hopper wall for positive housing and launch clearance"
+        },
+        "turretSlew": {
+          "value": 120.0,
+          "unit": "deg/s",
+          "label": "assumed",
+          "basis": "Seeded narrow aim-trim slew rate"
         }
       }
     }
