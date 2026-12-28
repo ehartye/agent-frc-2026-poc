@@ -2,14 +2,15 @@
 
 A design-first FRC project for the `2026` game **REBUILT**.
 
-**Where it stands:** **preliminary design `Outpost Banker 1.2` effective — ready for detailed design in Fusion.** Six robot concepts (`outpost-banker`, `trench-drum`, `trench-climber-l3`, `bump-hopper-l2`, `trench-turret`, `bump-hopper`) were right-sized to physically feasible FUEL capacities inside their envelopes (`6/6` `concept:check` pass), solo-verified in 3D MuJoCo (`18/18` Strict QC pass), and ranked; the team selected `outpost-banker` ([`kickoff/concept-selection.json`](kickoff/concept-selection.json)), preserved `Outpost Banker 1.0` and `Outpost Banker 1.1` as superseded baselines (`1.1` fails `bayContainmentOk` on `Z = 340 mm` half-height walls vs `Z = 482 mm` bay and fits `9 < 24` discrete spheres), and promoted `Outpost Banker 1.2` (`82` solids, `44.76 kg` loaded [`39.60 kg` dry + `5.16 kg` stationary `fuel_payload` on `structure`], full-height `Z = 492 mm` enclosed open-top hopper walls, rear `turret_well` shroud, `24` discrete non-overlapping `150.114 mm` FUEL spheres, `bayContainmentOk = true`, `packedGridCount = 26 >= 24`, hydrated official `2026` field GLB in the preliminary viewer), verified `floor_acquire` (planar) and `corral_bank` (planar + 3D MuJoCo), passed the `3/3` stage gate, and marked release `1.2` **effective**.
+**Where it stands:** **preliminary design `Outpost Banker 1.4` effective — ready for detailed design in Fusion.** Six robot concepts (`outpost-banker`, `trench-drum`, `trench-climber-l3`, `bump-hopper-l2`, `trench-turret`, `bump-hopper`) were right-sized to physically feasible FUEL capacities inside their envelopes (`6/6` `concept:check` pass), solo-verified in 3D MuJoCo (`18/18` Strict QC pass), and ranked; the team selected `outpost-banker` ([`kickoff/concept-selection.json`](kickoff/concept-selection.json)), preserved `Outpost Banker 1.0`, `1.1`, `1.2`, and `1.3` as superseded baselines (`1.2` unstepped `Z = 492 mm` `turret_well_front` fails `v0.196.0` `cargo.launchPorts` at `-68.23 mm`; `1.3` introduced the stepped turret well prior to `cargo.launchPorts`), and promoted `Outpost Banker 1.4` (`82` solids, `44.76 kg` loaded [`39.60 kg` dry + `5.16 kg` stationary `fuel_payload` on `structure`], full-height `Z = 492 mm` enclosed open-top hopper walls, stepped rear `turret_well` shroud with first-class `cargo.launchPorts` `hub_turret_launcher` clearing `12.61 mm` min across `+/-35 deg` yaw x `55-72 deg` elevation, `24` discrete non-overlapping `150.114 mm` FUEL spheres, `bayContainmentOk = true`, `packedGridCount = 26 >= 24`, hydrated official `2026` field GLB in the preliminary viewer), verified `floor_acquire` (planar) and `corral_bank` (planar + 3D MuJoCo), passed the `3/3` stage gate, and marked release `1.4` **effective**.
 
 - [Strategy brief (provisional role)](kickoff/strategy.md)
 - [Conceptual design: candidate pool, ConOps, 3D studies, ranking & selection](kickoff/conceptual-design.md)
 - [Solo 3D expected-vs-actual audit (18/18 PASS)](kickoff/solo-evaluation.md)
-- [Preliminary design interactive review (`Outpost Banker 1.2`, effective)](docs/preliminary-design/index.html)
-- [Detailed design handoff (`Outpost Banker 1.2`)](cad/preliminary-design/releases/1.2/HANDOFF.md)
-- [Superseded baselines (`Outpost Banker 1.1` / `1.0`)](cad/preliminary-design/releases/1.1/design.json)
+- [Preliminary design interactive review (`Outpost Banker 1.4`, effective)](docs/preliminary-design/index.html)
+- [Detailed design handoff (`Outpost Banker 1.4`)](cad/preliminary-design/releases/1.4/HANDOFF.md)
+- [Controlled failing launch-cone regression (`Outpost Banker 1.2`)](cad/preliminary-design/releases/1.4/records/regression-1.2-launch-cone.json)
+- [Superseded baselines (`Outpost Banker 1.3` / `1.2` / `1.1` / `1.0`)](cad/preliminary-design/releases/1.3/design.json)
 - [Workflow index](docs/workflow.md)
 
 ## How the evidence was produced

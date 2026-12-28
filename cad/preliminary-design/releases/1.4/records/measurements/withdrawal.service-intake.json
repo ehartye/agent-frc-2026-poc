@@ -1,0 +1,46 @@
+{
+ "schema": "frc-design-kernel/measurement-job@2",
+ "generator": {
+  "library": "frc-design-kernel",
+  "version": "0.1.0",
+  "commit": null
+ },
+ "id": "withdrawal.service-intake",
+ "job": {
+  "kind": "withdrawal",
+  "motion": "service_intake",
+  "absent": [
+   "corral_box",
+   "outpost_wall",
+   "trench_portal"
+  ]
+ },
+ "result": {
+  "motion": "service_intake",
+  "moving": [
+   "intake_arm_l",
+   "intake_arm_r",
+   "intake_roller",
+   "intake_roller_motor",
+   "intake_scoop",
+   "intake_upper_roller"
+  ],
+  "restBoundsMm": [
+   -415.5,
+   -600.0,
+   -10.0,
+   1800.0,
+   600.0,
+   492.0
+  ],
+  "boxGapMm": {
+   "intake_arm_l": 14.0,
+   "intake_arm_r": 14.0,
+   "intake_roller": 244.89999999999998,
+   "intake_roller_motor": 249.89999999999998,
+   "intake_scoop": 40.5,
+   "intake_upper_roller": 210.0
+  },
+  "smallestBoxGapMm": 14.0
+ }
+}
