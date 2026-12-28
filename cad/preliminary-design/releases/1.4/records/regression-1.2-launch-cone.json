@@ -1,0 +1,86 @@
+{
+  "schema": "agent-frc-2026-poc/launch-cone-regression@1",
+  "description": "Controlled failing case run against an external scratch copy of untouched superseded Outpost Banker 1.2 design.json with cargo.launchPorts (hub_turret_launcher) added.",
+  "baselineDesign": "cad/preliminary-design/releases/1.2/design.json",
+  "baselineModified": false,
+  "pluginVersion": "0.196.0",
+  "pluginCommit": "9add8416560bb019bdd849e805282c4bdc0cc98f",
+  "kernelRevision": "ab7d92e31b8e162b8d999fc1d3d93aa4bbfcbf62",
+  "launchPort": {
+    "name": "hub_turret_launcher",
+    "pivotMm": [
+      -230.0,
+      0.0,
+      460.0
+    ],
+    "muzzleForwardMm": 36.0,
+    "baseYawDeg": 0.0,
+    "yawRangeDeg": [
+      -35.0,
+      35.0
+    ],
+    "elevationRangeDeg": [
+      55.0,
+      72.0
+    ],
+    "launchSpeedMps": [
+      5.0,
+      10.5
+    ],
+    "ignoreGroups": [
+      "turret",
+      "hood"
+    ],
+    "note": "Rear-mounted limited-sweep +/-35 deg turret launcher (55-72 deg adjustable hood, 460 mm release height)."
+  },
+  "verdict": {
+    "status": "blocked",
+    "firstUnmet": {
+      "kind": "cargo",
+      "text": "Launch-cone self-clearance: launch port 'hub_turret_launcher' min clearance -68.23 mm < 0.00 mm (against turret_well_front at yaw=0.0 deg, elev=55.0 deg)",
+      "limit": "every ranged launch port clears non-launcher robot solids across its full yaw and elevation sweep",
+      "found": "launch port 'hub_turret_launcher' min clearance -68.23 mm < 0.00 mm (against turret_well_front at yaw=0.0 deg, elev=55.0 deg)"
+    },
+    "unmet": [
+      {
+        "kind": "cargo",
+        "text": "Launch-cone self-clearance: launch port 'hub_turret_launcher' min clearance -68.23 mm < 0.00 mm (against turret_well_front at yaw=0.0 deg, elev=55.0 deg)",
+        "limit": "every ranged launch port clears non-launcher robot solids across its full yaw and elevation sweep",
+        "found": "launch port 'hub_turret_launcher' min clearance -68.23 mm < 0.00 mm (against turret_well_front at yaw=0.0 deg, elev=55.0 deg)"
+      }
+    ],
+    "cargo": {
+      "status": "fail",
+      "ignoreAuditOk": true,
+      "launchClearanceOk": false,
+      "minLaunchClearanceMm": -68.23,
+      "launchPorts": [
+        {
+          "name": "hub_turret_launcher",
+          "ok": false,
+          "minClearanceMm": -68.23,
+          "worstSolid": "turret_well_front",
+          "worstYawDeg": 0.0,
+          "worstElevationDeg": 55.0,
+          "worstPointMm": [
+            -168.39,
+            0.0,
+            496.18
+          ],
+          "minClearanceLimitMm": 0.0,
+          "raysChecked": 75,
+          "samplesChecked": 8044
+        }
+      ],
+      "launchClearanceFailures": [
+        "launch port 'hub_turret_launcher' min clearance -68.23 mm < 0.00 mm (against turret_well_front at yaw=0.0 deg, elev=55.0 deg)"
+      ],
+      "packedGridCount": 26,
+      "capacityOk": true,
+      "passagesOk": true,
+      "bayContainmentOk": true,
+      "payloadMassOk": true
+    },
+    "floatingCount": 0
+  }
+}

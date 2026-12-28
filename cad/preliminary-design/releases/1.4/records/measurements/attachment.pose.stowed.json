@@ -1,0 +1,1145 @@
+{
+ "schema": "frc-design-kernel/measurement-job@2",
+ "generator": {
+  "library": "frc-design-kernel",
+  "version": "0.1.0",
+  "commit": null
+ },
+ "id": "attachment.pose.stowed",
+ "job": {
+  "kind": "attachment",
+  "pose": "stowed",
+  "touchGapMm": 3.0,
+  "floorZMm": 0.0,
+  "ignore": [
+   "fuel_piece_01",
+   "fuel_piece_02",
+   "fuel_piece_03",
+   "fuel_piece_04",
+   "fuel_piece_05",
+   "fuel_piece_06",
+   "fuel_piece_07",
+   "fuel_piece_08",
+   "fuel_piece_09",
+   "fuel_piece_10",
+   "fuel_piece_11",
+   "fuel_piece_12",
+   "fuel_piece_13",
+   "fuel_piece_14",
+   "fuel_piece_15",
+   "fuel_piece_16",
+   "fuel_piece_17",
+   "fuel_piece_18",
+   "fuel_piece_19",
+   "fuel_piece_20",
+   "fuel_piece_21",
+   "fuel_piece_22",
+   "fuel_piece_23",
+   "fuel_piece_24"
+  ],
+  "base": null,
+  "contacts": "declared",
+  "absent": [],
+  "pairs": true
+ },
+ "result": {
+  "pose": "stowed",
+  "touchGapMm": 3.0,
+  "floorZMm": 0.0,
+  "ignored": [
+   "fuel_piece_01",
+   "fuel_piece_02",
+   "fuel_piece_03",
+   "fuel_piece_04",
+   "fuel_piece_05",
+   "fuel_piece_06",
+   "fuel_piece_07",
+   "fuel_piece_08",
+   "fuel_piece_09",
+   "fuel_piece_10",
+   "fuel_piece_11",
+   "fuel_piece_12",
+   "fuel_piece_13",
+   "fuel_piece_14",
+   "fuel_piece_15",
+   "fuel_piece_16",
+   "fuel_piece_17",
+   "fuel_piece_18",
+   "fuel_piece_19",
+   "fuel_piece_20",
+   "fuel_piece_21",
+   "fuel_piece_22",
+   "fuel_piece_23",
+   "fuel_piece_24"
+  ],
+  "robotSolids": 58,
+  "baseSolids": 58,
+  "connectedSets": [
+   [
+    "banker_hood",
+    "banker_motor",
+    "banker_mount_l",
+    "banker_mount_r",
+    "banker_roller",
+    "battery_pack",
+    "battery_tray",
+    "battery_tray_hangers_l",
+    "battery_tray_hangers_r",
+    "bumper_chamfer_rl",
+    "bumper_chamfer_rr",
+    "bumper_front",
+    "bumper_left",
+    "bumper_rear",
+    "bumper_right",
+    "electronics_deck",
+    "frame_belly_pan",
+    "frame_cross_mid",
+    "frame_perimeter_ring",
+    "hood_actuator",
+    "hopper_floor",
+    "hopper_floor_side_l",
+    "hopper_floor_side_r",
+    "hopper_wall_front_l",
+    "hopper_wall_front_r",
+    "hopper_wall_front_top",
+    "hopper_wall_l",
+    "hopper_wall_r",
+    "hopper_wall_rear",
+    "intake_arm_l",
+    "intake_arm_r",
+    "intake_deploy_motor",
+    "intake_pivot_bracket_l",
+    "intake_pivot_bracket_r",
+    "intake_ramp",
+    "intake_roller",
+    "intake_roller_motor",
+    "intake_scoop",
+    "intake_upper_roller",
+    "module_bl",
+    "module_br",
+    "module_fl",
+    "module_fr",
+    "shooter_flywheel",
+    "shooter_flywheel_motor",
+    "shooter_hood",
+    "swerve_motor_bl",
+    "swerve_motor_br",
+    "swerve_motor_fl",
+    "swerve_motor_fr",
+    "turret_cheek_l",
+    "turret_cheek_r",
+    "turret_drive_motor",
+    "turret_ring",
+    "turret_well_floor",
+    "turret_well_front",
+    "turret_well_l",
+    "turret_well_r"
+   ]
+  ],
+  "notConnectedToBase": [],
+  "heldByMountOnly": [],
+  "touching": [
+   {
+    "pair": [
+     "banker_hood",
+     "banker_motor"
+    ],
+    "gapMm": 1.1537329171293063
+   },
+   {
+    "pair": [
+     "banker_hood",
+     "banker_mount_l"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "banker_hood",
+     "banker_mount_r"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "banker_hood",
+     "banker_roller"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "banker_hood",
+     "hopper_wall_front_l"
+    ],
+    "gapMm": 3.0
+   },
+   {
+    "pair": [
+     "banker_hood",
+     "hopper_wall_front_r"
+    ],
+    "gapMm": 3.0
+   },
+   {
+    "pair": [
+     "banker_mount_l",
+     "banker_roller"
+    ],
+    "gapMm": 2.0
+   },
+   {
+    "pair": [
+     "banker_mount_l",
+     "hopper_wall_front_l"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "banker_mount_l",
+     "hopper_wall_front_top"
+    ],
+    "gapMm": 3.0
+   },
+   {
+    "pair": [
+     "banker_mount_r",
+     "banker_roller"
+    ],
+    "gapMm": 2.0
+   },
+   {
+    "pair": [
+     "banker_mount_r",
+     "hopper_wall_front_r"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "banker_mount_r",
+     "hopper_wall_front_top"
+    ],
+    "gapMm": 3.0
+   },
+   {
+    "pair": [
+     "battery_pack",
+     "battery_tray"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "battery_pack",
+     "battery_tray_hangers_l"
+    ],
+    "gapMm": 2.0
+   },
+   {
+    "pair": [
+     "battery_pack",
+     "battery_tray_hangers_r"
+    ],
+    "gapMm": 2.0
+   },
+   {
+    "pair": [
+     "battery_pack",
+     "frame_belly_pan"
+    ],
+    "gapMm": 2.0
+   },
+   {
+    "pair": [
+     "battery_pack",
+     "hopper_floor"
+    ],
+    "gapMm": 1.0
+   },
+   {
+    "pair": [
+     "battery_tray",
+     "battery_tray_hangers_l"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "battery_tray",
+     "battery_tray_hangers_r"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "battery_tray_hangers_l",
+     "frame_belly_pan"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "battery_tray_hangers_r",
+     "frame_belly_pan"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "bumper_chamfer_rl",
+     "bumper_left"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "bumper_chamfer_rl",
+     "bumper_rear"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "bumper_chamfer_rl",
+     "frame_belly_pan"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "bumper_chamfer_rl",
+     "frame_perimeter_ring"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "bumper_chamfer_rl",
+     "hopper_floor"
+    ],
+    "gapMm": 1.3435028842544243
+   },
+   {
+    "pair": [
+     "bumper_chamfer_rl",
+     "hopper_wall_l"
+    ],
+    "gapMm": 2.7577164466275192
+   },
+   {
+    "pair": [
+     "bumper_chamfer_rl",
+     "hopper_wall_rear"
+    ],
+    "gapMm": 2.7577164466275192
+   },
+   {
+    "pair": [
+     "bumper_chamfer_rr",
+     "bumper_rear"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "bumper_chamfer_rr",
+     "bumper_right"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "bumper_chamfer_rr",
+     "frame_belly_pan"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "bumper_chamfer_rr",
+     "frame_perimeter_ring"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "bumper_chamfer_rr",
+     "hopper_floor"
+    ],
+    "gapMm": 1.3435028842544243
+   },
+   {
+    "pair": [
+     "bumper_chamfer_rr",
+     "hopper_wall_r"
+    ],
+    "gapMm": 2.7577164466275192
+   },
+   {
+    "pair": [
+     "bumper_chamfer_rr",
+     "hopper_wall_rear"
+    ],
+    "gapMm": 2.7577164466275192
+   },
+   {
+    "pair": [
+     "bumper_front",
+     "bumper_left"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "bumper_front",
+     "bumper_right"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "bumper_front",
+     "frame_belly_pan"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "bumper_front",
+     "frame_perimeter_ring"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "bumper_front",
+     "intake_pivot_bracket_l"
+    ],
+    "gapMm": 2.0
+   },
+   {
+    "pair": [
+     "bumper_front",
+     "intake_pivot_bracket_r"
+    ],
+    "gapMm": 2.0
+   },
+   {
+    "pair": [
+     "bumper_left",
+     "frame_belly_pan"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "bumper_left",
+     "frame_perimeter_ring"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "bumper_left",
+     "intake_deploy_motor"
+    ],
+    "gapMm": 1.5
+   },
+   {
+    "pair": [
+     "bumper_rear",
+     "frame_belly_pan"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "bumper_rear",
+     "frame_perimeter_ring"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "bumper_right",
+     "frame_belly_pan"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "bumper_right",
+     "frame_perimeter_ring"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "electronics_deck",
+     "frame_belly_pan"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "electronics_deck",
+     "hopper_floor"
+    ],
+    "gapMm": 3.0
+   },
+   {
+    "pair": [
+     "frame_belly_pan",
+     "frame_cross_mid"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "frame_belly_pan",
+     "frame_perimeter_ring"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "frame_belly_pan",
+     "module_bl"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "frame_belly_pan",
+     "module_br"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "frame_belly_pan",
+     "module_fl"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "frame_belly_pan",
+     "module_fr"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "frame_belly_pan",
+     "swerve_motor_bl"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "frame_belly_pan",
+     "swerve_motor_br"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "frame_belly_pan",
+     "swerve_motor_fl"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "frame_belly_pan",
+     "swerve_motor_fr"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "frame_cross_mid",
+     "frame_perimeter_ring"
+    ],
+    "gapMm": 1.4210854715202004e-14
+   },
+   {
+    "pair": [
+     "frame_cross_mid",
+     "hopper_floor"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "frame_perimeter_ring",
+     "hopper_floor"
+    ],
+    "gapMm": 1.4210854715202004e-14
+   },
+   {
+    "pair": [
+     "frame_perimeter_ring",
+     "hopper_floor_side_l"
+    ],
+    "gapMm": 1.4210854715202004e-14
+   },
+   {
+    "pair": [
+     "frame_perimeter_ring",
+     "hopper_floor_side_r"
+    ],
+    "gapMm": 1.4210854715202004e-14
+   },
+   {
+    "pair": [
+     "frame_perimeter_ring",
+     "hopper_wall_front_l"
+    ],
+    "gapMm": 1.4210854715202004e-14
+   },
+   {
+    "pair": [
+     "frame_perimeter_ring",
+     "hopper_wall_front_r"
+    ],
+    "gapMm": 1.4210854715202004e-14
+   },
+   {
+    "pair": [
+     "frame_perimeter_ring",
+     "hopper_wall_l"
+    ],
+    "gapMm": 1.4210854715202004e-14
+   },
+   {
+    "pair": [
+     "frame_perimeter_ring",
+     "hopper_wall_r"
+    ],
+    "gapMm": 1.4210854715202004e-14
+   },
+   {
+    "pair": [
+     "frame_perimeter_ring",
+     "hopper_wall_rear"
+    ],
+    "gapMm": 1.4210854715202004e-14
+   },
+   {
+    "pair": [
+     "frame_perimeter_ring",
+     "intake_pivot_bracket_l"
+    ],
+    "gapMm": 1.4210854715202004e-14
+   },
+   {
+    "pair": [
+     "frame_perimeter_ring",
+     "intake_pivot_bracket_r"
+    ],
+    "gapMm": 1.4210854715202004e-14
+   },
+   {
+    "pair": [
+     "frame_perimeter_ring",
+     "module_bl"
+    ],
+    "gapMm": 1.4210854715202004e-14
+   },
+   {
+    "pair": [
+     "frame_perimeter_ring",
+     "module_br"
+    ],
+    "gapMm": 1.4210854715202004e-14
+   },
+   {
+    "pair": [
+     "frame_perimeter_ring",
+     "module_fl"
+    ],
+    "gapMm": 0.5
+   },
+   {
+    "pair": [
+     "frame_perimeter_ring",
+     "module_fr"
+    ],
+    "gapMm": 0.5
+   },
+   {
+    "pair": [
+     "hood_actuator",
+     "turret_cheek_l"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "hopper_floor",
+     "hopper_floor_side_l"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "hopper_floor",
+     "hopper_floor_side_r"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "hopper_floor",
+     "hopper_wall_l"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "hopper_floor",
+     "hopper_wall_r"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "hopper_floor",
+     "hopper_wall_rear"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "hopper_floor",
+     "intake_ramp"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "hopper_floor",
+     "swerve_motor_bl"
+    ],
+    "gapMm": 1.0
+   },
+   {
+    "pair": [
+     "hopper_floor",
+     "swerve_motor_br"
+    ],
+    "gapMm": 1.0
+   },
+   {
+    "pair": [
+     "hopper_floor_side_l",
+     "hopper_wall_front_l"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "hopper_floor_side_l",
+     "hopper_wall_l"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "hopper_floor_side_l",
+     "intake_ramp"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "hopper_floor_side_l",
+     "swerve_motor_fl"
+    ],
+    "gapMm": 1.0
+   },
+   {
+    "pair": [
+     "hopper_floor_side_r",
+     "hopper_wall_front_r"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "hopper_floor_side_r",
+     "hopper_wall_r"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "hopper_floor_side_r",
+     "intake_ramp"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "hopper_floor_side_r",
+     "swerve_motor_fr"
+    ],
+    "gapMm": 1.0
+   },
+   {
+    "pair": [
+     "hopper_wall_front_l",
+     "hopper_wall_front_top"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "hopper_wall_front_l",
+     "hopper_wall_l"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "hopper_wall_front_l",
+     "intake_ramp"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "hopper_wall_front_r",
+     "hopper_wall_front_top"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "hopper_wall_front_r",
+     "hopper_wall_r"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "hopper_wall_front_r",
+     "intake_ramp"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "hopper_wall_l",
+     "intake_pivot_bracket_l"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "hopper_wall_r",
+     "intake_pivot_bracket_r"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "hopper_wall_rear",
+     "turret_well_floor"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "hopper_wall_rear",
+     "turret_well_l"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "hopper_wall_rear",
+     "turret_well_r"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "intake_arm_l",
+     "intake_pivot_bracket_l"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "intake_arm_l",
+     "intake_roller_motor"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "intake_arm_l",
+     "intake_scoop"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "intake_arm_l",
+     "intake_upper_roller"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "intake_arm_r",
+     "intake_pivot_bracket_r"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "intake_arm_r",
+     "intake_roller"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "intake_arm_r",
+     "intake_scoop"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "intake_arm_r",
+     "intake_upper_roller"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "intake_deploy_motor",
+     "intake_pivot_bracket_l"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "intake_pivot_bracket_l",
+     "intake_scoop"
+    ],
+    "gapMm": 2.7332772671960304
+   },
+   {
+    "pair": [
+     "intake_pivot_bracket_r",
+     "intake_scoop"
+    ],
+    "gapMm": 2.7332772671960304
+   },
+   {
+    "pair": [
+     "intake_roller",
+     "intake_roller_motor"
+    ],
+    "gapMm": 3.0
+   },
+   {
+    "pair": [
+     "module_bl",
+     "swerve_motor_bl"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "module_br",
+     "swerve_motor_br"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "module_fl",
+     "swerve_motor_fl"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "module_fr",
+     "swerve_motor_fr"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "shooter_flywheel",
+     "turret_cheek_l"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "shooter_flywheel",
+     "turret_cheek_r"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "shooter_flywheel_motor",
+     "turret_cheek_r"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "shooter_hood",
+     "turret_cheek_l"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "shooter_hood",
+     "turret_cheek_r"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "turret_cheek_l",
+     "turret_drive_motor"
+    ],
+    "gapMm": 3.0
+   },
+   {
+    "pair": [
+     "turret_cheek_l",
+     "turret_ring"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "turret_cheek_r",
+     "turret_ring"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "turret_drive_motor",
+     "turret_ring"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "turret_ring",
+     "turret_well_floor"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "turret_well_floor",
+     "turret_well_front"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "turret_well_floor",
+     "turret_well_l"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "turret_well_floor",
+     "turret_well_r"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "turret_well_front",
+     "turret_well_l"
+    ],
+    "gapMm": 0.0
+   },
+   {
+    "pair": [
+     "turret_well_front",
+     "turret_well_r"
+    ],
+    "gapMm": 0.0
+   }
+  ],
+  "mounts": [
+   {
+    "group": "turret",
+    "member": "turret_ring",
+    "on": "turret_well_floor",
+    "atMm": [
+     -230.0,
+     0.0,
+     326.0
+    ],
+    "gapMm": 0.0,
+    "pointToMemberMm": 0.0,
+    "pointToOnMm": 0.0
+   },
+   {
+    "group": "hood",
+    "member": "shooter_hood",
+    "on": "turret_cheek_l",
+    "atMm": [
+     -230.0,
+     38.0,
+     404.0
+    ],
+    "gapMm": 0.0,
+    "pointToMemberMm": 42.80186911806539,
+    "pointToOnMm": 0.0
+   },
+   {
+    "group": "corral_banker",
+    "member": "banker_hood",
+    "on": "banker_mount_l",
+    "atMm": [
+     230.0,
+     132.0,
+     392.0
+    ],
+    "gapMm": 0.0,
+    "pointToMemberMm": 0.0,
+    "pointToOnMm": 0.0
+   },
+   {
+    "group": "intake",
+    "member": "intake_arm_l",
+    "on": "intake_pivot_bracket_l",
+    "atMm": [
+     325.0,
+     315.0,
+     218.0
+    ],
+    "gapMm": 0.0,
+    "pointToMemberMm": 0.0,
+    "pointToOnMm": 0.0
+   }
+  ],
+  "fixtures": 4,
+  "fixturesOffFloor": []
+ }
+}
