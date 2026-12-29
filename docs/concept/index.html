@@ -284,6 +284,10 @@ a.cp-step:hover{border-color:var(--blue)}
 .cp-pill--next{background:#fff0e0;color:#8a4018;border-color:#e8a870}
 .cp-pill--upcoming{background:#edf2f5;color:var(--muted);border-color:#d0dce2}
 .cp-pill--tweak{background:#eaf2fb;color:var(--blue);border-color:#9fc0e6}
+.cp-pill--flat{background:#edf2f5;color:#3d5163;border-color:#c2d0da}
+.cp-engine-pill{display:inline-flex;align-items:center;gap:4px;padding:2px 7px;border-radius:3px;font:700 .68rem var(--mono);letter-spacing:.03em;white-space:nowrap;border:1px solid transparent;cursor:help}
+.cp-engine-pill--kinematic{background:#eaf2fb;color:#14407a;border-color:#9fc0e6}
+.cp-engine-pill--physics3d{background:#e7f6ee;color:#0f5132;border-color:#8bc7a8}
 .cp-supply-box{background:#f3f7fa;border:1px solid #cddbe3;border-left:4px solid var(--blue);padding:11px 14px;border-radius:4px;margin:.7rem 0 1.2rem}
 .cp-supply-box h3{font-size:1.02rem;margin:0 0 6px}
 .cp-supply-list{margin:0;padding-left:1.15rem;display:grid;gap:4px;font-size:.88rem}
@@ -1871,10 +1875,13 @@ a.cp-step:hover{border-color:var(--blue)}
         <a class="cta secondary" href="replays/index.html?run=cp2-combo-trench-wait">Watch Motion Replay</a>
       </div>
       <p style="margin:.5rem 0 .7rem">On the 19.0 m flat under-TRENCH circuit (0.565 m clearance), solo score is driven far more by floor-intake speed (+41.67 pts to knee) and reaching an 18-piece hopper (+35.0 pts to knee) than by raw top speed (+4.33 pts to knee). Once intake reaches 0.14 s/piece and capacity reaches 18 FUEL, empty transit back to the Neutral Zone (~33.5% of active time) and loaded return (~26%) dominate the 160 s clock, capping solo output around 107-121 pts.</p>
-      <div class="cp-curve-grid"><figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="drive-speed" data-param="/drive/topSpeed/value" data-curve-points="{&quot;id&quot;:&quot;drive-speed&quot;,&quot;pointer&quot;:&quot;/drive/topSpeed/value&quot;,&quot;label&quot;:&quot;Drive Top Speed&quot;,&quot;unit&quot;:&quot;m/s&quot;,&quot;kneeValue&quot;:3.8,&quot;betterDirection&quot;:&quot;higher&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:3,&quot;xMax&quot;:5.6,&quot;yMin&quot;:102.0376,&quot;yMax&quot;:116.9624},&quot;points&quot;:[{&quot;value&quot;:3,&quot;meanPts&quot;:103.67,&quot;sePts&quot;:0},{&quot;value&quot;:3.8,&quot;meanPts&quot;:108,&quot;sePts&quot;:0},{&quot;value&quot;:4.4,&quot;meanPts&quot;:107,&quot;sePts&quot;:0},{&quot;value&quot;:5,&quot;meanPts&quot;:115.33,&quot;sePts&quot;:0},{&quot;value&quot;:5.6,&quot;meanPts&quot;:112,&quot;sePts&quot;:0}]}">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px">
+      <div class="cp-curve-grid"><figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="drive-speed" data-param="/drive/topSpeed/value" data-engine="kinematic" data-knee-status="resolved" data-curve-points="{&quot;id&quot;:&quot;drive-speed&quot;,&quot;pointer&quot;:&quot;/drive/topSpeed/value&quot;,&quot;label&quot;:&quot;Drive Top Speed&quot;,&quot;unit&quot;:&quot;m/s&quot;,&quot;kneeValue&quot;:3.8,&quot;betterDirection&quot;:&quot;higher&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:3,&quot;xMax&quot;:5.6,&quot;yMin&quot;:102.0376,&quot;yMax&quot;:116.9624},&quot;points&quot;:[{&quot;value&quot;:3,&quot;meanPts&quot;:103.67,&quot;sePts&quot;:0},{&quot;value&quot;:3.8,&quot;meanPts&quot;:108,&quot;sePts&quot;:0},{&quot;value&quot;:4.4,&quot;meanPts&quot;:107,&quot;sePts&quot;:0},{&quot;value&quot;:5,&quot;meanPts&quot;:115.33,&quot;sePts&quot;:0},{&quot;value&quot;:5.6,&quot;meanPts&quot;:112,&quot;sePts&quot;:0}]}">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
       <strong style="font-size:.95rem;color:var(--navy)">Drive Top Speed</strong>
-      <code class="cp-hash">/drive/topSpeed/value</code>
+      <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+        <span class="cp-engine-pill cp-engine-pill--kinematic" data-engine="kinematic" title="Cycle-clock screen (10 Hz 2D solid-OBB + piece conservation + native Referee); omits wheel slip, inertia, ramp pitch, and pushing — confirm cliffs in 3D">Kinematic · Solid-OBB</span>
+        <code class="cp-hash">/drive/topSpeed/value</code>
+      </div>
     </div>
     <svg class="cp-curve-svg" viewBox="0 0 440 205" role="img" aria-label="Drive Top Speed. Knee at 3.8 m/s. +7.3 pts beyond knee. Bottleneck at knee: travelEmpty (30%)">
       <title>Drive Top Speed</title>
@@ -1898,15 +1905,19 @@ a.cp-step:hover{border-color:var(--blue)}
       <text x="13" y="100.5" text-anchor="middle" fill="#182e49" font-size="10.5" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif" transform="rotate(-90 13 100.5)">Mean pts (±SE)</text>
     </svg>
     <figcaption class="cp-curve-caption">
+      
       <span><strong>+4.3 pts to knee</strong></span>
       <span>Marginal: <strong>+7.3 pts beyond knee</strong></span>
       <span><strong>Bottleneck at knee: travelEmpty (30%)</strong></span>
     </figcaption>
   </figure>
-<figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="hopper-capacity" data-param="/storage/capacity/fuel/value" data-curve-points="{&quot;id&quot;:&quot;hopper-capacity&quot;,&quot;pointer&quot;:&quot;/storage/capacity/fuel/value&quot;,&quot;label&quot;:&quot;Hopper Fuel Capacity&quot;,&quot;unit&quot;:&quot;pieces&quot;,&quot;kneeValue&quot;:18,&quot;betterDirection&quot;:&quot;higher&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:6,&quot;xMax&quot;:30,&quot;yMin&quot;:64.4438,&quot;yMax&quot;:112.2262},&quot;points&quot;:[{&quot;value&quot;:6,&quot;meanPts&quot;:69.67,&quot;sePts&quot;:0},{&quot;value&quot;:12,&quot;meanPts&quot;:94.33,&quot;sePts&quot;:0},{&quot;value&quot;:18,&quot;meanPts&quot;:104.67,&quot;sePts&quot;:0},{&quot;value&quot;:24,&quot;meanPts&quot;:107,&quot;sePts&quot;:0},{&quot;value&quot;:30,&quot;meanPts&quot;:107,&quot;sePts&quot;:0}]}">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px">
+<figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="hopper-capacity" data-param="/storage/capacity/fuel/value" data-engine="kinematic" data-knee-status="resolved" data-curve-points="{&quot;id&quot;:&quot;hopper-capacity&quot;,&quot;pointer&quot;:&quot;/storage/capacity/fuel/value&quot;,&quot;label&quot;:&quot;Hopper Fuel Capacity&quot;,&quot;unit&quot;:&quot;pieces&quot;,&quot;kneeValue&quot;:18,&quot;betterDirection&quot;:&quot;higher&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:6,&quot;xMax&quot;:30,&quot;yMin&quot;:64.4438,&quot;yMax&quot;:112.2262},&quot;points&quot;:[{&quot;value&quot;:6,&quot;meanPts&quot;:69.67,&quot;sePts&quot;:0},{&quot;value&quot;:12,&quot;meanPts&quot;:94.33,&quot;sePts&quot;:0},{&quot;value&quot;:18,&quot;meanPts&quot;:104.67,&quot;sePts&quot;:0},{&quot;value&quot;:24,&quot;meanPts&quot;:107,&quot;sePts&quot;:0},{&quot;value&quot;:30,&quot;meanPts&quot;:107,&quot;sePts&quot;:0}]}">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
       <strong style="font-size:.95rem;color:var(--navy)">Hopper Fuel Capacity</strong>
-      <code class="cp-hash">/storage/capacity/fuel/value</code>
+      <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+        <span class="cp-engine-pill cp-engine-pill--kinematic" data-engine="kinematic" title="Cycle-clock screen (10 Hz 2D solid-OBB + piece conservation + native Referee); omits wheel slip, inertia, ramp pitch, and pushing — confirm cliffs in 3D">Kinematic · Solid-OBB</span>
+        <code class="cp-hash">/storage/capacity/fuel/value</code>
+      </div>
     </div>
     <svg class="cp-curve-svg" viewBox="0 0 440 205" role="img" aria-label="Hopper Fuel Capacity. Knee at 18 pieces. +2.3 pts beyond knee. Bottleneck at knee: travelEmpty (34%)">
       <title>Hopper Fuel Capacity</title>
@@ -1930,15 +1941,19 @@ a.cp-step:hover{border-color:var(--blue)}
       <text x="13" y="100.5" text-anchor="middle" fill="#182e49" font-size="10.5" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif" transform="rotate(-90 13 100.5)">Mean pts (±SE)</text>
     </svg>
     <figcaption class="cp-curve-caption">
+      
       <span><strong>+35 pts to knee</strong></span>
       <span>Marginal: <strong>+2.3 pts beyond knee</strong></span>
       <span><strong>Bottleneck at knee: travelEmpty (34%)</strong></span>
     </figcaption>
   </figure>
-<figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="intake-cadence" data-param="/inputs/0/secondsPerPiece/value" data-curve-points="{&quot;id&quot;:&quot;intake-cadence&quot;,&quot;pointer&quot;:&quot;/inputs/0/secondsPerPiece/value&quot;,&quot;label&quot;:&quot;Intake Cadence&quot;,&quot;unit&quot;:&quot;s/piece&quot;,&quot;kneeValue&quot;:0.14,&quot;betterDirection&quot;:&quot;lower&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:0.1,&quot;xMax&quot;:0.45,&quot;yMin&quot;:66.6562,&quot;yMax&quot;:127.6738},&quot;points&quot;:[{&quot;value&quot;:0.1,&quot;meanPts&quot;:121,&quot;sePts&quot;:0},{&quot;value&quot;:0.14,&quot;meanPts&quot;:115,&quot;sePts&quot;:0},{&quot;value&quot;:0.2,&quot;meanPts&quot;:107,&quot;sePts&quot;:0},{&quot;value&quot;:0.3,&quot;meanPts&quot;:98.67,&quot;sePts&quot;:0},{&quot;value&quot;:0.45,&quot;meanPts&quot;:73.33,&quot;sePts&quot;:0}]}">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px">
+<figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="intake-cadence" data-param="/inputs/0/secondsPerPiece/value" data-engine="kinematic" data-knee-status="resolved" data-curve-points="{&quot;id&quot;:&quot;intake-cadence&quot;,&quot;pointer&quot;:&quot;/inputs/0/secondsPerPiece/value&quot;,&quot;label&quot;:&quot;Intake Cadence&quot;,&quot;unit&quot;:&quot;s/piece&quot;,&quot;kneeValue&quot;:0.14,&quot;betterDirection&quot;:&quot;lower&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:0.1,&quot;xMax&quot;:0.45,&quot;yMin&quot;:66.6562,&quot;yMax&quot;:127.6738},&quot;points&quot;:[{&quot;value&quot;:0.1,&quot;meanPts&quot;:121,&quot;sePts&quot;:0},{&quot;value&quot;:0.14,&quot;meanPts&quot;:115,&quot;sePts&quot;:0},{&quot;value&quot;:0.2,&quot;meanPts&quot;:107,&quot;sePts&quot;:0},{&quot;value&quot;:0.3,&quot;meanPts&quot;:98.67,&quot;sePts&quot;:0},{&quot;value&quot;:0.45,&quot;meanPts&quot;:73.33,&quot;sePts&quot;:0}]}">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
       <strong style="font-size:.95rem;color:var(--navy)">Intake Cadence</strong>
-      <code class="cp-hash">/inputs/0/secondsPerPiece/value</code>
+      <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+        <span class="cp-engine-pill cp-engine-pill--kinematic" data-engine="kinematic" title="Cycle-clock screen (10 Hz 2D solid-OBB + piece conservation + native Referee); omits wheel slip, inertia, ramp pitch, and pushing — confirm cliffs in 3D">Kinematic · Solid-OBB</span>
+        <code class="cp-hash">/inputs/0/secondsPerPiece/value</code>
+      </div>
     </div>
     <svg class="cp-curve-svg" viewBox="0 0 440 205" role="img" aria-label="Intake Cadence. Knee at 0.14 s/piece. +6 pts beyond knee. Bottleneck at knee: travelEmpty (34%)">
       <title>Intake Cadence</title>
@@ -1962,6 +1977,7 @@ a.cp-step:hover{border-color:var(--blue)}
       <text x="13" y="100.5" text-anchor="middle" fill="#182e49" font-size="10.5" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif" transform="rotate(-90 13 100.5)">Mean pts (±SE)</text>
     </svg>
     <figcaption class="cp-curve-caption">
+      
       <span><strong>+41.7 pts to knee</strong></span>
       <span>Marginal: <strong>+6 pts beyond knee</strong></span>
       <span><strong>Bottleneck at knee: travelEmpty (34%)</strong></span>
@@ -1981,10 +1997,13 @@ a.cp-step:hover{border-color:var(--blue)}
         <a class="cta secondary" href="replays/index.html?run=cp2-combo-bump-hoard-l2">Watch Motion Replay</a>
       </div>
       <p style="margin:.5rem 0 .7rem">On the shorter 12.1 m over-BUMP circuit, a tall Bump Hopper scores ~137 pts solo (outscoring the baseline Trench Turret by ~30 pts despite being height-blocked from the TRENCH). Performance climbs sharply until hopper capacity reaches 20 FUEL (+20.33 pts), unload cadence reaches 0.25 s/piece (+29.67 pts), and drive speed reaches 4.2 m/s (+17.0 pts), after which loaded transit over the BUMP (31-34% of active time) hard-caps solo throughput.</p>
-      <div class="cp-curve-grid"><figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="hopper-capacity" data-param="/storage/capacity/fuel/value" data-curve-points="{&quot;id&quot;:&quot;hopper-capacity&quot;,&quot;pointer&quot;:&quot;/storage/capacity/fuel/value&quot;,&quot;label&quot;:&quot;Hopper Fuel Capacity&quot;,&quot;unit&quot;:&quot;pieces&quot;,&quot;kneeValue&quot;:20,&quot;betterDirection&quot;:&quot;higher&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:10,&quot;xMax&quot;:55,&quot;yMin&quot;:114.1538,&quot;yMax&quot;:140.17620000000002},&quot;points&quot;:[{&quot;value&quot;:10,&quot;meanPts&quot;:117,&quot;sePts&quot;:0},{&quot;value&quot;:20,&quot;meanPts&quot;:137.33,&quot;sePts&quot;:0},{&quot;value&quot;:30,&quot;meanPts&quot;:137.33,&quot;sePts&quot;:0},{&quot;value&quot;:40,&quot;meanPts&quot;:137.33,&quot;sePts&quot;:0},{&quot;value&quot;:55,&quot;meanPts&quot;:137.33,&quot;sePts&quot;:0}]}">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px">
+      <div class="cp-curve-grid"><figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="hopper-capacity" data-param="/storage/capacity/fuel/value" data-engine="kinematic" data-knee-status="resolved" data-curve-points="{&quot;id&quot;:&quot;hopper-capacity&quot;,&quot;pointer&quot;:&quot;/storage/capacity/fuel/value&quot;,&quot;label&quot;:&quot;Hopper Fuel Capacity&quot;,&quot;unit&quot;:&quot;pieces&quot;,&quot;kneeValue&quot;:20,&quot;betterDirection&quot;:&quot;higher&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:10,&quot;xMax&quot;:55,&quot;yMin&quot;:114.1538,&quot;yMax&quot;:140.17620000000002},&quot;points&quot;:[{&quot;value&quot;:10,&quot;meanPts&quot;:117,&quot;sePts&quot;:0},{&quot;value&quot;:20,&quot;meanPts&quot;:137.33,&quot;sePts&quot;:0},{&quot;value&quot;:30,&quot;meanPts&quot;:137.33,&quot;sePts&quot;:0},{&quot;value&quot;:40,&quot;meanPts&quot;:137.33,&quot;sePts&quot;:0},{&quot;value&quot;:55,&quot;meanPts&quot;:137.33,&quot;sePts&quot;:0}]}">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
       <strong style="font-size:.95rem;color:var(--navy)">Hopper Fuel Capacity</strong>
-      <code class="cp-hash">/storage/capacity/fuel/value</code>
+      <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+        <span class="cp-engine-pill cp-engine-pill--kinematic" data-engine="kinematic" title="Cycle-clock screen (10 Hz 2D solid-OBB + piece conservation + native Referee); omits wheel slip, inertia, ramp pitch, and pushing — confirm cliffs in 3D">Kinematic · Solid-OBB</span>
+        <code class="cp-hash">/storage/capacity/fuel/value</code>
+      </div>
     </div>
     <svg class="cp-curve-svg" viewBox="0 0 440 205" role="img" aria-label="Hopper Fuel Capacity. Knee at 20 pieces. +0 pts beyond knee. Bottleneck at knee: travelLoaded (33%)">
       <title>Hopper Fuel Capacity</title>
@@ -2008,15 +2027,19 @@ a.cp-step:hover{border-color:var(--blue)}
       <text x="13" y="100.5" text-anchor="middle" fill="#182e49" font-size="10.5" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif" transform="rotate(-90 13 100.5)">Mean pts (±SE)</text>
     </svg>
     <figcaption class="cp-curve-caption">
+      
       <span><strong>+20.3 pts to knee</strong></span>
       <span>Marginal: <strong>+0 pts beyond knee</strong></span>
       <span><strong>Bottleneck at knee: travelLoaded (33%)</strong></span>
     </figcaption>
   </figure>
-<figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="unload-cadence" data-param="/outputs/0/secondsPerPiece/value" data-curve-points="{&quot;id&quot;:&quot;unload-cadence&quot;,&quot;pointer&quot;:&quot;/outputs/0/secondsPerPiece/value&quot;,&quot;label&quot;:&quot;Unload Cadence&quot;,&quot;unit&quot;:&quot;s/piece&quot;,&quot;kneeValue&quot;:0.25,&quot;betterDirection&quot;:&quot;lower&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:0.07,&quot;xMax&quot;:0.4,&quot;yMin&quot;:94.5662,&quot;yMax&quot;:135.10379999999998},&quot;points&quot;:[{&quot;value&quot;:0.07,&quot;meanPts&quot;:129.33,&quot;sePts&quot;:0},{&quot;value&quot;:0.1,&quot;meanPts&quot;:127.67,&quot;sePts&quot;:0},{&quot;value&quot;:0.15,&quot;meanPts&quot;:130.67,&quot;sePts&quot;:0},{&quot;value&quot;:0.25,&quot;meanPts&quot;:128.67,&quot;sePts&quot;:0},{&quot;value&quot;:0.4,&quot;meanPts&quot;:99,&quot;sePts&quot;:0}]}">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px">
+<figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="unload-cadence" data-param="/outputs/0/secondsPerPiece/value" data-engine="kinematic" data-knee-status="resolved" data-curve-points="{&quot;id&quot;:&quot;unload-cadence&quot;,&quot;pointer&quot;:&quot;/outputs/0/secondsPerPiece/value&quot;,&quot;label&quot;:&quot;Unload Cadence&quot;,&quot;unit&quot;:&quot;s/piece&quot;,&quot;kneeValue&quot;:0.25,&quot;betterDirection&quot;:&quot;lower&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:0.07,&quot;xMax&quot;:0.4,&quot;yMin&quot;:94.5662,&quot;yMax&quot;:135.10379999999998},&quot;points&quot;:[{&quot;value&quot;:0.07,&quot;meanPts&quot;:129.33,&quot;sePts&quot;:0},{&quot;value&quot;:0.1,&quot;meanPts&quot;:127.67,&quot;sePts&quot;:0},{&quot;value&quot;:0.15,&quot;meanPts&quot;:130.67,&quot;sePts&quot;:0},{&quot;value&quot;:0.25,&quot;meanPts&quot;:128.67,&quot;sePts&quot;:0},{&quot;value&quot;:0.4,&quot;meanPts&quot;:99,&quot;sePts&quot;:0}]}">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
       <strong style="font-size:.95rem;color:var(--navy)">Unload Cadence</strong>
-      <code class="cp-hash">/outputs/0/secondsPerPiece/value</code>
+      <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+        <span class="cp-engine-pill cp-engine-pill--kinematic" data-engine="kinematic" title="Cycle-clock screen (10 Hz 2D solid-OBB + piece conservation + native Referee); omits wheel slip, inertia, ramp pitch, and pushing — confirm cliffs in 3D">Kinematic · Solid-OBB</span>
+        <code class="cp-hash">/outputs/0/secondsPerPiece/value</code>
+      </div>
     </div>
     <svg class="cp-curve-svg" viewBox="0 0 440 205" role="img" aria-label="Unload Cadence. Knee at 0.25 s/piece. +2 pts beyond knee. Bottleneck at knee: deliver (31%)">
       <title>Unload Cadence</title>
@@ -2040,15 +2063,19 @@ a.cp-step:hover{border-color:var(--blue)}
       <text x="13" y="100.5" text-anchor="middle" fill="#182e49" font-size="10.5" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif" transform="rotate(-90 13 100.5)">Mean pts (±SE)</text>
     </svg>
     <figcaption class="cp-curve-caption">
+      
       <span><strong>+29.7 pts to knee</strong></span>
       <span>Marginal: <strong>+2 pts beyond knee</strong></span>
       <span><strong>Bottleneck at knee: deliver (31%)</strong></span>
     </figcaption>
   </figure>
-<figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="drive-speed" data-param="/drive/topSpeed/value" data-curve-points="{&quot;id&quot;:&quot;drive-speed&quot;,&quot;pointer&quot;:&quot;/drive/topSpeed/value&quot;,&quot;label&quot;:&quot;Drive Top Speed&quot;,&quot;unit&quot;:&quot;m/s&quot;,&quot;kneeValue&quot;:4.2,&quot;betterDirection&quot;:&quot;higher&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:3,&quot;xMax&quot;:5.4,&quot;yMin&quot;:118.29,&quot;yMax&quot;:140.04999999999998},&quot;points&quot;:[{&quot;value&quot;:3,&quot;meanPts&quot;:120.67,&quot;sePts&quot;:0},{&quot;value&quot;:3.6,&quot;meanPts&quot;:124.33,&quot;sePts&quot;:0},{&quot;value&quot;:4.2,&quot;meanPts&quot;:137.67,&quot;sePts&quot;:0},{&quot;value&quot;:4.8,&quot;meanPts&quot;:134.67,&quot;sePts&quot;:0},{&quot;value&quot;:5.4,&quot;meanPts&quot;:135.67,&quot;sePts&quot;:0}]}">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px">
+<figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="drive-speed" data-param="/drive/topSpeed/value" data-engine="kinematic" data-knee-status="resolved" data-curve-points="{&quot;id&quot;:&quot;drive-speed&quot;,&quot;pointer&quot;:&quot;/drive/topSpeed/value&quot;,&quot;label&quot;:&quot;Drive Top Speed&quot;,&quot;unit&quot;:&quot;m/s&quot;,&quot;kneeValue&quot;:4.2,&quot;betterDirection&quot;:&quot;higher&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:3,&quot;xMax&quot;:5.4,&quot;yMin&quot;:118.29,&quot;yMax&quot;:140.04999999999998},&quot;points&quot;:[{&quot;value&quot;:3,&quot;meanPts&quot;:120.67,&quot;sePts&quot;:0},{&quot;value&quot;:3.6,&quot;meanPts&quot;:124.33,&quot;sePts&quot;:0},{&quot;value&quot;:4.2,&quot;meanPts&quot;:137.67,&quot;sePts&quot;:0},{&quot;value&quot;:4.8,&quot;meanPts&quot;:134.67,&quot;sePts&quot;:0},{&quot;value&quot;:5.4,&quot;meanPts&quot;:135.67,&quot;sePts&quot;:0}]}">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
       <strong style="font-size:.95rem;color:var(--navy)">Drive Top Speed</strong>
-      <code class="cp-hash">/drive/topSpeed/value</code>
+      <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+        <span class="cp-engine-pill cp-engine-pill--kinematic" data-engine="kinematic" title="Cycle-clock screen (10 Hz 2D solid-OBB + piece conservation + native Referee); omits wheel slip, inertia, ramp pitch, and pushing — confirm cliffs in 3D">Kinematic · Solid-OBB</span>
+        <code class="cp-hash">/drive/topSpeed/value</code>
+      </div>
     </div>
     <svg class="cp-curve-svg" viewBox="0 0 440 205" role="img" aria-label="Drive Top Speed. Knee at 4.2 m/s. +0 pts beyond knee. Bottleneck at knee: travelLoaded (31%)">
       <title>Drive Top Speed</title>
@@ -2072,6 +2099,7 @@ a.cp-step:hover{border-color:var(--blue)}
       <text x="13" y="100.5" text-anchor="middle" fill="#182e49" font-size="10.5" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif" transform="rotate(-90 13 100.5)">Mean pts (±SE)</text>
     </svg>
     <figcaption class="cp-curve-caption">
+      
       <span><strong>+17 pts to knee</strong></span>
       <span>Marginal: <strong>+0 pts beyond knee</strong></span>
       <span><strong>Bottleneck at knee: travelLoaded (31%)</strong></span>
@@ -2091,10 +2119,13 @@ a.cp-step:hover{border-color:var(--blue)}
         <a class="cta secondary" href="replays/index.html?run=cp2-combo-chute-local-l2">Watch Motion Replay</a>
       </div>
       <p style="margin:.5rem 0 .7rem">On the short Alliance-Zone Outpost Chute-to-Hub circuit, throughput rises sharply with both faster Hub discharge (+33.0 pts down to 0.08 s/piece) and a larger hopper up to 22 FUEL (+22.0 pts), reaching 97.5-112.0 pts solo. Once the robot carries 22+ FUEL and unloads quickly, empty return transit to the Chute (39.2-40.4% of active time) and human-player supply cadence cap further gains.</p>
-      <div class="cp-curve-grid"><figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="unload-cadence" data-param="/outputs/0/secondsPerPiece/value" data-curve-points="{&quot;id&quot;:&quot;unload-cadence&quot;,&quot;pointer&quot;:&quot;/outputs/0/secondsPerPiece/value&quot;,&quot;label&quot;:&quot;Unload Cadence&quot;,&quot;unit&quot;:&quot;s/piece&quot;,&quot;kneeValue&quot;:0.08,&quot;betterDirection&quot;:&quot;lower&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:0.08,&quot;xMax&quot;:0.45,&quot;yMin&quot;:74.38,&quot;yMax&quot;:116.62},&quot;points&quot;:[{&quot;value&quot;:0.08,&quot;meanPts&quot;:112,&quot;sePts&quot;:0},{&quot;value&quot;:0.15,&quot;meanPts&quot;:95.5,&quot;sePts&quot;:0},{&quot;value&quot;:0.25,&quot;meanPts&quot;:86.5,&quot;sePts&quot;:0},{&quot;value&quot;:0.45,&quot;meanPts&quot;:79,&quot;sePts&quot;:0}]}">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px">
+      <div class="cp-curve-grid"><figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="unload-cadence" data-param="/outputs/0/secondsPerPiece/value" data-engine="kinematic" data-knee-status="resolved" data-curve-points="{&quot;id&quot;:&quot;unload-cadence&quot;,&quot;pointer&quot;:&quot;/outputs/0/secondsPerPiece/value&quot;,&quot;label&quot;:&quot;Unload Cadence&quot;,&quot;unit&quot;:&quot;s/piece&quot;,&quot;kneeValue&quot;:0.08,&quot;betterDirection&quot;:&quot;lower&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:0.08,&quot;xMax&quot;:0.45,&quot;yMin&quot;:74.38,&quot;yMax&quot;:116.62},&quot;points&quot;:[{&quot;value&quot;:0.08,&quot;meanPts&quot;:112,&quot;sePts&quot;:0},{&quot;value&quot;:0.15,&quot;meanPts&quot;:95.5,&quot;sePts&quot;:0},{&quot;value&quot;:0.25,&quot;meanPts&quot;:86.5,&quot;sePts&quot;:0},{&quot;value&quot;:0.45,&quot;meanPts&quot;:79,&quot;sePts&quot;:0}]}">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
       <strong style="font-size:.95rem;color:var(--navy)">Unload Cadence</strong>
-      <code class="cp-hash">/outputs/0/secondsPerPiece/value</code>
+      <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+        <span class="cp-engine-pill cp-engine-pill--kinematic" data-engine="kinematic" title="Cycle-clock screen (10 Hz 2D solid-OBB + piece conservation + native Referee); omits wheel slip, inertia, ramp pitch, and pushing — confirm cliffs in 3D">Kinematic · Solid-OBB</span>
+        <code class="cp-hash">/outputs/0/secondsPerPiece/value</code>
+      </div>
     </div>
     <svg class="cp-curve-svg" viewBox="0 0 440 205" role="img" aria-label="Unload Cadence. Knee at 0.08 s/piece. +0 pts beyond knee. Bottleneck at knee: travelEmpty (39%)">
       <title>Unload Cadence</title>
@@ -2118,15 +2149,19 @@ a.cp-step:hover{border-color:var(--blue)}
       <text x="13" y="100.5" text-anchor="middle" fill="#182e49" font-size="10.5" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif" transform="rotate(-90 13 100.5)">Mean pts (±SE)</text>
     </svg>
     <figcaption class="cp-curve-caption">
+      
       <span><strong>+33 pts to knee</strong></span>
       <span>Marginal: <strong>+0 pts beyond knee</strong></span>
       <span><strong>Bottleneck at knee: travelEmpty (39%)</strong></span>
     </figcaption>
   </figure>
-<figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="hopper-capacity" data-param="/storage/capacity/fuel/value" data-curve-points="{&quot;id&quot;:&quot;hopper-capacity&quot;,&quot;pointer&quot;:&quot;/storage/capacity/fuel/value&quot;,&quot;label&quot;:&quot;Hopper Fuel Capacity&quot;,&quot;unit&quot;:&quot;pieces&quot;,&quot;kneeValue&quot;:22,&quot;betterDirection&quot;:&quot;higher&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:6,&quot;xMax&quot;:30,&quot;yMin&quot;:72.14,&quot;yMax&quot;:102.86},&quot;points&quot;:[{&quot;value&quot;:6,&quot;meanPts&quot;:75.5,&quot;sePts&quot;:0},{&quot;value&quot;:14,&quot;meanPts&quot;:81.5,&quot;sePts&quot;:0},{&quot;value&quot;:22,&quot;meanPts&quot;:97.5,&quot;sePts&quot;:0},{&quot;value&quot;:30,&quot;meanPts&quot;:99.5,&quot;sePts&quot;:0}]}">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px">
+<figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="hopper-capacity" data-param="/storage/capacity/fuel/value" data-engine="kinematic" data-knee-status="resolved" data-curve-points="{&quot;id&quot;:&quot;hopper-capacity&quot;,&quot;pointer&quot;:&quot;/storage/capacity/fuel/value&quot;,&quot;label&quot;:&quot;Hopper Fuel Capacity&quot;,&quot;unit&quot;:&quot;pieces&quot;,&quot;kneeValue&quot;:22,&quot;betterDirection&quot;:&quot;higher&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:6,&quot;xMax&quot;:30,&quot;yMin&quot;:72.14,&quot;yMax&quot;:102.86},&quot;points&quot;:[{&quot;value&quot;:6,&quot;meanPts&quot;:75.5,&quot;sePts&quot;:0},{&quot;value&quot;:14,&quot;meanPts&quot;:81.5,&quot;sePts&quot;:0},{&quot;value&quot;:22,&quot;meanPts&quot;:97.5,&quot;sePts&quot;:0},{&quot;value&quot;:30,&quot;meanPts&quot;:99.5,&quot;sePts&quot;:0}]}">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
       <strong style="font-size:.95rem;color:var(--navy)">Hopper Fuel Capacity</strong>
-      <code class="cp-hash">/storage/capacity/fuel/value</code>
+      <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+        <span class="cp-engine-pill cp-engine-pill--kinematic" data-engine="kinematic" title="Cycle-clock screen (10 Hz 2D solid-OBB + piece conservation + native Referee); omits wheel slip, inertia, ramp pitch, and pushing — confirm cliffs in 3D">Kinematic · Solid-OBB</span>
+        <code class="cp-hash">/storage/capacity/fuel/value</code>
+      </div>
     </div>
     <svg class="cp-curve-svg" viewBox="0 0 440 205" role="img" aria-label="Hopper Fuel Capacity. Knee at 22 pieces. +2 pts beyond knee. Bottleneck at knee: travelEmpty (40%)">
       <title>Hopper Fuel Capacity</title>
@@ -2150,6 +2185,7 @@ a.cp-step:hover{border-color:var(--blue)}
       <text x="13" y="100.5" text-anchor="middle" fill="#182e49" font-size="10.5" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif" transform="rotate(-90 13 100.5)">Mean pts (±SE)</text>
     </svg>
     <figcaption class="cp-curve-caption">
+      
       <span><strong>+22 pts to knee</strong></span>
       <span>Marginal: <strong>+2 pts beyond knee</strong></span>
       <span><strong>Bottleneck at knee: travelEmpty (40%)</strong></span>
@@ -2168,10 +2204,13 @@ a.cp-step:hover{border-color:var(--blue)}
         <a class="cta secondary" href="replays/index.html?run=cp2-combo-trench-wait">Watch Motion Replay</a>
       </div>
       <p style="margin:.5rem 0 .7rem">In the 20 s Autonomous opening burst from the Alliance Depot, fast floor intake is the decisive lever (+11.5 pts from 0.45 to 0.10 s/piece, reaching 19.0 pts), whereas hopper capacity saturates early at 12 FUEL (+2.0 pts, flat at 14.0 pts from 12 to 24 pieces) because the 20 s clock limits how many pieces can be gathered and shot.</p>
-      <div class="cp-curve-grid"><figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="intake-cadence" data-param="/inputs/0/secondsPerPiece/value" data-curve-points="{&quot;id&quot;:&quot;intake-cadence&quot;,&quot;pointer&quot;:&quot;/inputs/0/secondsPerPiece/value&quot;,&quot;label&quot;:&quot;Intake Cadence&quot;,&quot;unit&quot;:&quot;s/piece&quot;,&quot;kneeValue&quot;:0.1,&quot;betterDirection&quot;:&quot;lower&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:0.1,&quot;xMax&quot;:0.45,&quot;yMin&quot;:5.89,&quot;yMax&quot;:20.61},&quot;points&quot;:[{&quot;value&quot;:0.1,&quot;meanPts&quot;:19,&quot;sePts&quot;:0},{&quot;value&quot;:0.15,&quot;meanPts&quot;:14,&quot;sePts&quot;:0},{&quot;value&quot;:0.25,&quot;meanPts&quot;:13,&quot;sePts&quot;:0},{&quot;value&quot;:0.45,&quot;meanPts&quot;:7.5,&quot;sePts&quot;:0}]}">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px">
+      <div class="cp-curve-grid"><figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="intake-cadence" data-param="/inputs/0/secondsPerPiece/value" data-engine="kinematic" data-knee-status="resolved" data-curve-points="{&quot;id&quot;:&quot;intake-cadence&quot;,&quot;pointer&quot;:&quot;/inputs/0/secondsPerPiece/value&quot;,&quot;label&quot;:&quot;Intake Cadence&quot;,&quot;unit&quot;:&quot;s/piece&quot;,&quot;kneeValue&quot;:0.1,&quot;betterDirection&quot;:&quot;lower&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:0.1,&quot;xMax&quot;:0.45,&quot;yMin&quot;:5.89,&quot;yMax&quot;:20.61},&quot;points&quot;:[{&quot;value&quot;:0.1,&quot;meanPts&quot;:19,&quot;sePts&quot;:0},{&quot;value&quot;:0.15,&quot;meanPts&quot;:14,&quot;sePts&quot;:0},{&quot;value&quot;:0.25,&quot;meanPts&quot;:13,&quot;sePts&quot;:0},{&quot;value&quot;:0.45,&quot;meanPts&quot;:7.5,&quot;sePts&quot;:0}]}">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
       <strong style="font-size:.95rem;color:var(--navy)">Intake Cadence</strong>
-      <code class="cp-hash">/inputs/0/secondsPerPiece/value</code>
+      <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+        <span class="cp-engine-pill cp-engine-pill--kinematic" data-engine="kinematic" title="Cycle-clock screen (10 Hz 2D solid-OBB + piece conservation + native Referee); omits wheel slip, inertia, ramp pitch, and pushing — confirm cliffs in 3D">Kinematic · Solid-OBB</span>
+        <code class="cp-hash">/inputs/0/secondsPerPiece/value</code>
+      </div>
     </div>
     <svg class="cp-curve-svg" viewBox="0 0 440 205" role="img" aria-label="Intake Cadence. Knee at 0.1 s/piece. +0 pts beyond knee. Bottleneck at knee: travelEmpty (45%)">
       <title>Intake Cadence</title>
@@ -2195,15 +2234,19 @@ a.cp-step:hover{border-color:var(--blue)}
       <text x="13" y="100.5" text-anchor="middle" fill="#182e49" font-size="10.5" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif" transform="rotate(-90 13 100.5)">Mean pts (±SE)</text>
     </svg>
     <figcaption class="cp-curve-caption">
+      
       <span><strong>+11.5 pts to knee</strong></span>
       <span>Marginal: <strong>+0 pts beyond knee</strong></span>
       <span><strong>Bottleneck at knee: travelEmpty (45%)</strong></span>
     </figcaption>
   </figure>
-<figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="hopper-capacity" data-param="/storage/capacity/fuel/value" data-curve-points="{&quot;id&quot;:&quot;hopper-capacity&quot;,&quot;pointer&quot;:&quot;/storage/capacity/fuel/value&quot;,&quot;label&quot;:&quot;Hopper Fuel Capacity&quot;,&quot;unit&quot;:&quot;pieces&quot;,&quot;kneeValue&quot;:12,&quot;betterDirection&quot;:&quot;higher&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:6,&quot;xMax&quot;:24,&quot;yMin&quot;:11,&quot;yMax&quot;:15},&quot;points&quot;:[{&quot;value&quot;:6,&quot;meanPts&quot;:12,&quot;sePts&quot;:0},{&quot;value&quot;:12,&quot;meanPts&quot;:14,&quot;sePts&quot;:0},{&quot;value&quot;:18,&quot;meanPts&quot;:14,&quot;sePts&quot;:0},{&quot;value&quot;:24,&quot;meanPts&quot;:14,&quot;sePts&quot;:0}]}">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px">
+<figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="hopper-capacity" data-param="/storage/capacity/fuel/value" data-engine="kinematic" data-knee-status="resolved" data-curve-points="{&quot;id&quot;:&quot;hopper-capacity&quot;,&quot;pointer&quot;:&quot;/storage/capacity/fuel/value&quot;,&quot;label&quot;:&quot;Hopper Fuel Capacity&quot;,&quot;unit&quot;:&quot;pieces&quot;,&quot;kneeValue&quot;:12,&quot;betterDirection&quot;:&quot;higher&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:6,&quot;xMax&quot;:24,&quot;yMin&quot;:11,&quot;yMax&quot;:15},&quot;points&quot;:[{&quot;value&quot;:6,&quot;meanPts&quot;:12,&quot;sePts&quot;:0},{&quot;value&quot;:12,&quot;meanPts&quot;:14,&quot;sePts&quot;:0},{&quot;value&quot;:18,&quot;meanPts&quot;:14,&quot;sePts&quot;:0},{&quot;value&quot;:24,&quot;meanPts&quot;:14,&quot;sePts&quot;:0}]}">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
       <strong style="font-size:.95rem;color:var(--navy)">Hopper Fuel Capacity</strong>
-      <code class="cp-hash">/storage/capacity/fuel/value</code>
+      <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+        <span class="cp-engine-pill cp-engine-pill--kinematic" data-engine="kinematic" title="Cycle-clock screen (10 Hz 2D solid-OBB + piece conservation + native Referee); omits wheel slip, inertia, ramp pitch, and pushing — confirm cliffs in 3D">Kinematic · Solid-OBB</span>
+        <code class="cp-hash">/storage/capacity/fuel/value</code>
+      </div>
     </div>
     <svg class="cp-curve-svg" viewBox="0 0 440 205" role="img" aria-label="Hopper Fuel Capacity. Knee at 12 pieces. +0 pts beyond knee. Bottleneck at knee: travelEmpty (40%)">
       <title>Hopper Fuel Capacity</title>
@@ -2227,6 +2270,7 @@ a.cp-step:hover{border-color:var(--blue)}
       <text x="13" y="100.5" text-anchor="middle" fill="#182e49" font-size="10.5" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif" transform="rotate(-90 13 100.5)">Mean pts (±SE)</text>
     </svg>
     <figcaption class="cp-curve-caption">
+      
       <span><strong>+2 pts to knee</strong></span>
       <span>Marginal: <strong>+0 pts beyond knee</strong></span>
       <span><strong>Bottleneck at knee: travelEmpty (40%)</strong></span>
@@ -2245,10 +2289,13 @@ a.cp-step:hover{border-color:var(--blue)}
         <a class="cta secondary" href="replays/index.html?run=cp2-combo-trench-bank-l1">Watch Motion Replay</a>
       </div>
       <p style="margin:.5rem 0 .7rem">Banking Neutral Zone Fuel under the TRENCH into the Corral during inactive Hub shifts lifts solo output to 137.5-143.0 pts while holding windowWait near zero (1.5-3.0 s). Hopper capacity drives +33.0 pts up to 24 FUEL (104.5 -&gt; 137.5 pts), after which empty transit (32.2%) and Neutral Zone acquisition (31.8-33.5%) cap marginal gains.</p>
-      <div class="cp-curve-grid"><figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="hopper-capacity" data-param="/storage/capacity/fuel/value" data-curve-points="{&quot;id&quot;:&quot;hopper-capacity&quot;,&quot;pointer&quot;:&quot;/storage/capacity/fuel/value&quot;,&quot;label&quot;:&quot;Hopper Fuel Capacity&quot;,&quot;unit&quot;:&quot;pieces&quot;,&quot;kneeValue&quot;:24,&quot;betterDirection&quot;:&quot;higher&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:8,&quot;xMax&quot;:32,&quot;yMin&quot;:99.11,&quot;yMax&quot;:148.39},&quot;points&quot;:[{&quot;value&quot;:8,&quot;meanPts&quot;:104.5,&quot;sePts&quot;:0},{&quot;value&quot;:16,&quot;meanPts&quot;:130.5,&quot;sePts&quot;:0},{&quot;value&quot;:24,&quot;meanPts&quot;:137.5,&quot;sePts&quot;:0},{&quot;value&quot;:32,&quot;meanPts&quot;:143,&quot;sePts&quot;:0}]}">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px">
+      <div class="cp-curve-grid"><figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="hopper-capacity" data-param="/storage/capacity/fuel/value" data-engine="kinematic" data-knee-status="resolved" data-curve-points="{&quot;id&quot;:&quot;hopper-capacity&quot;,&quot;pointer&quot;:&quot;/storage/capacity/fuel/value&quot;,&quot;label&quot;:&quot;Hopper Fuel Capacity&quot;,&quot;unit&quot;:&quot;pieces&quot;,&quot;kneeValue&quot;:24,&quot;betterDirection&quot;:&quot;higher&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:8,&quot;xMax&quot;:32,&quot;yMin&quot;:99.11,&quot;yMax&quot;:148.39},&quot;points&quot;:[{&quot;value&quot;:8,&quot;meanPts&quot;:104.5,&quot;sePts&quot;:0},{&quot;value&quot;:16,&quot;meanPts&quot;:130.5,&quot;sePts&quot;:0},{&quot;value&quot;:24,&quot;meanPts&quot;:137.5,&quot;sePts&quot;:0},{&quot;value&quot;:32,&quot;meanPts&quot;:143,&quot;sePts&quot;:0}]}">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
       <strong style="font-size:.95rem;color:var(--navy)">Hopper Fuel Capacity</strong>
-      <code class="cp-hash">/storage/capacity/fuel/value</code>
+      <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+        <span class="cp-engine-pill cp-engine-pill--kinematic" data-engine="kinematic" title="Cycle-clock screen (10 Hz 2D solid-OBB + piece conservation + native Referee); omits wheel slip, inertia, ramp pitch, and pushing — confirm cliffs in 3D">Kinematic · Solid-OBB</span>
+        <code class="cp-hash">/storage/capacity/fuel/value</code>
+      </div>
     </div>
     <svg class="cp-curve-svg" viewBox="0 0 440 205" role="img" aria-label="Hopper Fuel Capacity. Knee at 24 pieces. +5.5 pts beyond knee. Bottleneck at knee: travelEmpty (32%)">
       <title>Hopper Fuel Capacity</title>
@@ -2272,6 +2319,7 @@ a.cp-step:hover{border-color:var(--blue)}
       <text x="13" y="100.5" text-anchor="middle" fill="#182e49" font-size="10.5" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif" transform="rotate(-90 13 100.5)">Mean pts (±SE)</text>
     </svg>
     <figcaption class="cp-curve-caption">
+      
       <span><strong>+33 pts to knee</strong></span>
       <span>Marginal: <strong>+5.5 pts beyond knee</strong></span>
       <span><strong>Bottleneck at knee: travelEmpty (32%)</strong></span>
@@ -2289,10 +2337,13 @@ a.cp-step:hover{border-color:var(--blue)}
         <a class="cta secondary" href="replays/index.html?run=cp2-combo-bump-bank-l1">Watch Motion Replay</a>
       </div>
       <p style="margin:.5rem 0 .7rem">Over-BUMP closed-Hub Corral banking achieves the highest solo Fuel output among local banking motions (144.0-147.0 pts) while keeping windowWait to 1.8-2.1 s. Most of the capacity payoff arrives by 24 FUEL (+25.5 pts, 118.5 -&gt; 144.0 pts), after which Neutral Zone floor acquisition (44.3-46.3% of active time) hard-caps throughput.</p>
-      <div class="cp-curve-grid"><figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="hopper-capacity" data-param="/storage/capacity/fuel/value" data-curve-points="{&quot;id&quot;:&quot;hopper-capacity&quot;,&quot;pointer&quot;:&quot;/storage/capacity/fuel/value&quot;,&quot;label&quot;:&quot;Hopper Fuel Capacity&quot;,&quot;unit&quot;:&quot;pieces&quot;,&quot;kneeValue&quot;:24,&quot;betterDirection&quot;:&quot;higher&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:12,&quot;xMax&quot;:55,&quot;yMin&quot;:114.51,&quot;yMax&quot;:150.99},&quot;points&quot;:[{&quot;value&quot;:12,&quot;meanPts&quot;:118.5,&quot;sePts&quot;:0},{&quot;value&quot;:24,&quot;meanPts&quot;:144,&quot;sePts&quot;:0},{&quot;value&quot;:38,&quot;meanPts&quot;:137.5,&quot;sePts&quot;:0},{&quot;value&quot;:55,&quot;meanPts&quot;:147,&quot;sePts&quot;:0}]}">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px">
+      <div class="cp-curve-grid"><figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="hopper-capacity" data-param="/storage/capacity/fuel/value" data-engine="kinematic" data-knee-status="resolved" data-curve-points="{&quot;id&quot;:&quot;hopper-capacity&quot;,&quot;pointer&quot;:&quot;/storage/capacity/fuel/value&quot;,&quot;label&quot;:&quot;Hopper Fuel Capacity&quot;,&quot;unit&quot;:&quot;pieces&quot;,&quot;kneeValue&quot;:24,&quot;betterDirection&quot;:&quot;higher&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:12,&quot;xMax&quot;:55,&quot;yMin&quot;:114.51,&quot;yMax&quot;:150.99},&quot;points&quot;:[{&quot;value&quot;:12,&quot;meanPts&quot;:118.5,&quot;sePts&quot;:0},{&quot;value&quot;:24,&quot;meanPts&quot;:144,&quot;sePts&quot;:0},{&quot;value&quot;:38,&quot;meanPts&quot;:137.5,&quot;sePts&quot;:0},{&quot;value&quot;:55,&quot;meanPts&quot;:147,&quot;sePts&quot;:0}]}">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
       <strong style="font-size:.95rem;color:var(--navy)">Hopper Fuel Capacity</strong>
-      <code class="cp-hash">/storage/capacity/fuel/value</code>
+      <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+        <span class="cp-engine-pill cp-engine-pill--kinematic" data-engine="kinematic" title="Cycle-clock screen (10 Hz 2D solid-OBB + piece conservation + native Referee); omits wheel slip, inertia, ramp pitch, and pushing — confirm cliffs in 3D">Kinematic · Solid-OBB</span>
+        <code class="cp-hash">/storage/capacity/fuel/value</code>
+      </div>
     </div>
     <svg class="cp-curve-svg" viewBox="0 0 440 205" role="img" aria-label="Hopper Fuel Capacity. Knee at 24 pieces. +3 pts beyond knee. Bottleneck at knee: acquire (45%)">
       <title>Hopper Fuel Capacity</title>
@@ -2316,6 +2367,7 @@ a.cp-step:hover{border-color:var(--blue)}
       <text x="13" y="100.5" text-anchor="middle" fill="#182e49" font-size="10.5" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif" transform="rotate(-90 13 100.5)">Mean pts (±SE)</text>
     </svg>
     <figcaption class="cp-curve-caption">
+      
       <span><strong>+25.5 pts to knee</strong></span>
       <span>Marginal: <strong>+3 pts beyond knee</strong></span>
       <span><strong>Bottleneck at knee: acquire (45%)</strong></span>
@@ -2333,10 +2385,13 @@ a.cp-step:hover{border-color:var(--blue)}
         <a class="cta secondary" href="replays/index.html?run=cp2-combo-trench-autol1-l3">Watch Motion Replay</a>
       </div>
       <p style="margin:.5rem 0 .7rem">For the Level 1 Tower climb under the fixed 12.9 s endgame reservation, climb duration exhibits a sharp step threshold at 7.0 s: cutting climb time from 10.0 s to 7.0 s secures the 10-pt climb (+10.0 pts, 150.5 -&gt; 160.5 pts), while faster climbs down to 2.0 s add 0.0 pts because the robot still breaks off at the same match clock.</p>
-      <div class="cp-curve-grid"><figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="climb-time" data-param="/endgame/climbTime/value" data-curve-points="{&quot;id&quot;:&quot;climb-time&quot;,&quot;pointer&quot;:&quot;/endgame/climbTime/value&quot;,&quot;label&quot;:&quot;Tower Climb Time&quot;,&quot;unit&quot;:&quot;s&quot;,&quot;kneeValue&quot;:7,&quot;betterDirection&quot;:&quot;lower&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:2,&quot;xMax&quot;:10,&quot;yMin&quot;:149.1,&quot;yMax&quot;:161.9},&quot;points&quot;:[{&quot;value&quot;:2,&quot;meanPts&quot;:160.5,&quot;sePts&quot;:0},{&quot;value&quot;:4.5,&quot;meanPts&quot;:160.5,&quot;sePts&quot;:0},{&quot;value&quot;:7,&quot;meanPts&quot;:160.5,&quot;sePts&quot;:0},{&quot;value&quot;:10,&quot;meanPts&quot;:150.5,&quot;sePts&quot;:0}]}">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px">
+      <div class="cp-curve-grid"><figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="climb-time" data-param="/endgame/climbTime/value" data-engine="kinematic" data-knee-status="resolved" data-curve-points="{&quot;id&quot;:&quot;climb-time&quot;,&quot;pointer&quot;:&quot;/endgame/climbTime/value&quot;,&quot;label&quot;:&quot;Tower Climb Time&quot;,&quot;unit&quot;:&quot;s&quot;,&quot;kneeValue&quot;:7,&quot;betterDirection&quot;:&quot;lower&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:2,&quot;xMax&quot;:10,&quot;yMin&quot;:149.1,&quot;yMax&quot;:161.9},&quot;points&quot;:[{&quot;value&quot;:2,&quot;meanPts&quot;:160.5,&quot;sePts&quot;:0},{&quot;value&quot;:4.5,&quot;meanPts&quot;:160.5,&quot;sePts&quot;:0},{&quot;value&quot;:7,&quot;meanPts&quot;:160.5,&quot;sePts&quot;:0},{&quot;value&quot;:10,&quot;meanPts&quot;:150.5,&quot;sePts&quot;:0}]}">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
       <strong style="font-size:.95rem;color:var(--navy)">Tower Climb Time</strong>
-      <code class="cp-hash">/endgame/climbTime/value</code>
+      <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+        <span class="cp-engine-pill cp-engine-pill--kinematic" data-engine="kinematic" title="Cycle-clock screen (10 Hz 2D solid-OBB + piece conservation + native Referee); omits wheel slip, inertia, ramp pitch, and pushing — confirm cliffs in 3D">Kinematic · Solid-OBB</span>
+        <code class="cp-hash">/endgame/climbTime/value</code>
+      </div>
     </div>
     <svg class="cp-curve-svg" viewBox="0 0 440 205" role="img" aria-label="Tower Climb Time. Knee at 7 s. +0 pts beyond knee. Bottleneck at knee: acquire (30%)">
       <title>Tower Climb Time</title>
@@ -2360,6 +2415,7 @@ a.cp-step:hover{border-color:var(--blue)}
       <text x="13" y="100.5" text-anchor="middle" fill="#182e49" font-size="10.5" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif" transform="rotate(-90 13 100.5)">Mean pts (±SE)</text>
     </svg>
     <figcaption class="cp-curve-caption">
+      
       <span><strong>+10 pts to knee</strong></span>
       <span>Marginal: <strong>+0 pts beyond knee</strong></span>
       <span><strong>Bottleneck at knee: acquire (30%)</strong></span>
@@ -2377,10 +2433,13 @@ a.cp-step:hover{border-color:var(--blue)}
         <a class="cta secondary" href="replays/index.html?run=cp2-combo-bump-hoard-l2">Watch Motion Replay</a>
       </div>
       <p style="margin:.5rem 0 .7rem">Under the Level 2 climb behavior (14.9 s endgame window), total solo score is completely flat at 158.0 pts across climb times from 10.0 s down to 2.0 s (knee at 10.0 s, 0.0 pts gain). Every tested climb duration finishes inside the allocated endgame window while Neutral Zone acquisition (49.8% of active time) dominates full-match output.</p>
-      <div class="cp-curve-grid"><figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="climb-time" data-param="/endgame/climbTime/value" data-curve-points="{&quot;id&quot;:&quot;climb-time&quot;,&quot;pointer&quot;:&quot;/endgame/climbTime/value&quot;,&quot;label&quot;:&quot;Tower Climb Time&quot;,&quot;unit&quot;:&quot;s&quot;,&quot;kneeValue&quot;:10,&quot;betterDirection&quot;:&quot;lower&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:2,&quot;xMax&quot;:10,&quot;yMin&quot;:157,&quot;yMax&quot;:159},&quot;points&quot;:[{&quot;value&quot;:2,&quot;meanPts&quot;:158,&quot;sePts&quot;:0},{&quot;value&quot;:4.5,&quot;meanPts&quot;:158,&quot;sePts&quot;:0},{&quot;value&quot;:7,&quot;meanPts&quot;:158,&quot;sePts&quot;:0},{&quot;value&quot;:10,&quot;meanPts&quot;:158,&quot;sePts&quot;:0}]}">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px">
+      <div class="cp-curve-grid"><figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="climb-time" data-param="/endgame/climbTime/value" data-engine="kinematic" data-knee-status="resolved" data-curve-points="{&quot;id&quot;:&quot;climb-time&quot;,&quot;pointer&quot;:&quot;/endgame/climbTime/value&quot;,&quot;label&quot;:&quot;Tower Climb Time&quot;,&quot;unit&quot;:&quot;s&quot;,&quot;kneeValue&quot;:10,&quot;betterDirection&quot;:&quot;lower&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:2,&quot;xMax&quot;:10,&quot;yMin&quot;:157,&quot;yMax&quot;:159},&quot;points&quot;:[{&quot;value&quot;:2,&quot;meanPts&quot;:158,&quot;sePts&quot;:0},{&quot;value&quot;:4.5,&quot;meanPts&quot;:158,&quot;sePts&quot;:0},{&quot;value&quot;:7,&quot;meanPts&quot;:158,&quot;sePts&quot;:0},{&quot;value&quot;:10,&quot;meanPts&quot;:158,&quot;sePts&quot;:0}]}">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
       <strong style="font-size:.95rem;color:var(--navy)">Tower Climb Time</strong>
-      <code class="cp-hash">/endgame/climbTime/value</code>
+      <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+        <span class="cp-engine-pill cp-engine-pill--kinematic" data-engine="kinematic" title="Cycle-clock screen (10 Hz 2D solid-OBB + piece conservation + native Referee); omits wheel slip, inertia, ramp pitch, and pushing — confirm cliffs in 3D">Kinematic · Solid-OBB</span>
+        <code class="cp-hash">/endgame/climbTime/value</code>
+      </div>
     </div>
     <svg class="cp-curve-svg" viewBox="0 0 440 205" role="img" aria-label="Tower Climb Time. Knee at 10 s. +0 pts beyond knee. Bottleneck at knee: acquire (50%)">
       <title>Tower Climb Time</title>
@@ -2404,6 +2463,7 @@ a.cp-step:hover{border-color:var(--blue)}
       <text x="13" y="100.5" text-anchor="middle" fill="#182e49" font-size="10.5" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif" transform="rotate(-90 13 100.5)">Mean pts (±SE)</text>
     </svg>
     <figcaption class="cp-curve-caption">
+      
       <span><strong>+0 pts to knee</strong></span>
       <span>Marginal: <strong>+0 pts beyond knee</strong></span>
       <span><strong>Bottleneck at knee: acquire (50%)</strong></span>
@@ -2421,10 +2481,13 @@ a.cp-step:hover{border-color:var(--blue)}
         <a class="cta secondary" href="replays/index.html?run=cp2-combo-trench-autol1-l3">Watch Motion Replay</a>
       </div>
       <p style="margin:.5rem 0 .7rem">Under the Level 3 climb behavior (15.0 s endgame window), solo score holds flat at 160.5 pts from 10.0 s down to 2.0 s (knee at 10.0 s, 0.0 pts gain), locking in the 30-pt L3 endgame reward on every tested point while full-match throughput remains bounded by floor acquisition (29.9%) and empty transit (26.3%).</p>
-      <div class="cp-curve-grid"><figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="climb-time" data-param="/endgame/climbTime/value" data-curve-points="{&quot;id&quot;:&quot;climb-time&quot;,&quot;pointer&quot;:&quot;/endgame/climbTime/value&quot;,&quot;label&quot;:&quot;Tower Climb Time&quot;,&quot;unit&quot;:&quot;s&quot;,&quot;kneeValue&quot;:10,&quot;betterDirection&quot;:&quot;lower&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:2,&quot;xMax&quot;:10,&quot;yMin&quot;:159.5,&quot;yMax&quot;:161.5},&quot;points&quot;:[{&quot;value&quot;:2,&quot;meanPts&quot;:160.5,&quot;sePts&quot;:0},{&quot;value&quot;:4.5,&quot;meanPts&quot;:160.5,&quot;sePts&quot;:0},{&quot;value&quot;:7,&quot;meanPts&quot;:160.5,&quot;sePts&quot;:0},{&quot;value&quot;:10,&quot;meanPts&quot;:160.5,&quot;sePts&quot;:0}]}">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px">
+      <div class="cp-curve-grid"><figure class="cp-curve-card" style="margin:0" data-checkpoint="cp2" data-curve-id="climb-time" data-param="/endgame/climbTime/value" data-engine="kinematic" data-knee-status="resolved" data-curve-points="{&quot;id&quot;:&quot;climb-time&quot;,&quot;pointer&quot;:&quot;/endgame/climbTime/value&quot;,&quot;label&quot;:&quot;Tower Climb Time&quot;,&quot;unit&quot;:&quot;s&quot;,&quot;kneeValue&quot;:10,&quot;betterDirection&quot;:&quot;lower&quot;,&quot;plot&quot;:{&quot;W&quot;:440,&quot;H&quot;:205,&quot;padL&quot;:48,&quot;padR&quot;:20,&quot;padT&quot;:30,&quot;padB&quot;:34,&quot;xMin&quot;:2,&quot;xMax&quot;:10,&quot;yMin&quot;:159.5,&quot;yMax&quot;:161.5},&quot;points&quot;:[{&quot;value&quot;:2,&quot;meanPts&quot;:160.5,&quot;sePts&quot;:0},{&quot;value&quot;:4.5,&quot;meanPts&quot;:160.5,&quot;sePts&quot;:0},{&quot;value&quot;:7,&quot;meanPts&quot;:160.5,&quot;sePts&quot;:0},{&quot;value&quot;:10,&quot;meanPts&quot;:160.5,&quot;sePts&quot;:0}]}">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
       <strong style="font-size:.95rem;color:var(--navy)">Tower Climb Time</strong>
-      <code class="cp-hash">/endgame/climbTime/value</code>
+      <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+        <span class="cp-engine-pill cp-engine-pill--kinematic" data-engine="kinematic" title="Cycle-clock screen (10 Hz 2D solid-OBB + piece conservation + native Referee); omits wheel slip, inertia, ramp pitch, and pushing — confirm cliffs in 3D">Kinematic · Solid-OBB</span>
+        <code class="cp-hash">/endgame/climbTime/value</code>
+      </div>
     </div>
     <svg class="cp-curve-svg" viewBox="0 0 440 205" role="img" aria-label="Tower Climb Time. Knee at 10 s. +0 pts beyond knee. Bottleneck at knee: acquire (30%)">
       <title>Tower Climb Time</title>
@@ -2448,6 +2511,7 @@ a.cp-step:hover{border-color:var(--blue)}
       <text x="13" y="100.5" text-anchor="middle" fill="#182e49" font-size="10.5" font-weight="600" font-family="Source Sans 3,Segoe UI,sans-serif" transform="rotate(-90 13 100.5)">Mean pts (±SE)</text>
     </svg>
     <figcaption class="cp-curve-caption">
+      
       <span><strong>+0 pts to knee</strong></span>
       <span>Marginal: <strong>+0 pts beyond knee</strong></span>
       <span><strong>Bottleneck at knee: acquire (30%)</strong></span>
@@ -3227,9 +3291,9 @@ a.cp-step:hover{border-color:var(--blue)}
       </dl>
       <div class="opp-pills" style="margin-top:2px">
             <span class="opp-pill">Exp 89.7–166.7 · Act 123 (-5.2)</span>
-            <span class="opp-pill">under-trench-arm-blue-1 77% (10/13)</span>
+            <span class="opp-pill">under-trench-arm-blue-2 77% (10/13)</span>
             <span class="opp-pill">Path PASS (0 rev)</span>
-          </div><p class="muted" style="margin:2px 0 0;font-size:.82rem">PASS: actual 123.0 pts vs expected 128.2 [89.7, 166.7] (under-trench-arm-blue-1 77% (10/13)).</p>
+          </div><p class="muted" style="margin:2px 0 0;font-size:.82rem">PASS: actual 123.0 pts vs expected 128.2 [89.7, 166.7] (under-trench-arm-blue-2 77% (10/13)).</p>
       <div>
         <p class="eyebrow" style="margin-bottom:6px">3D Solo Replays (2)</p>
         <ul class="match-links"><li><a class="match-link" href="replays/index.html?run=cp2-combo-trench-autol1-l3&amp;bot=B1"><strong>Watch 3D solo: CP2 Combo C: Trench Climber L3 + Auto L1 Unlatch + Endgame L3 (162–0)</strong><small>Low-profile 17-FUEL Trench climber trading hopper capacity for an R107-compliant 3-stage telescoping climber scoring +15 Auto L1 (with Teleop unlatch) and +30 Endgame L3.</small></a></li>
@@ -3252,9 +3316,9 @@ a.cp-step:hover{border-color:var(--blue)}
       </dl>
       <div class="opp-pills" style="margin-top:2px">
             <span class="opp-pill">Exp 87.2–162 · Act 118 (-6.6)</span>
-            <span class="opp-pill">under-trench-arm-blue-1 93% (14/15)</span>
+            <span class="opp-pill">under-trench-arm-blue-2 93% (14/15)</span>
             <span class="opp-pill">Path PASS (0 rev)</span>
-          </div><p class="muted" style="margin:2px 0 0;font-size:.82rem">PASS: actual 118.0 pts vs expected 124.6 [87.2, 162.0] (under-trench-arm-blue-1 93% (14/15)).</p>
+          </div><p class="muted" style="margin:2px 0 0;font-size:.82rem">PASS: actual 118.0 pts vs expected 124.6 [87.2, 162.0] (under-trench-arm-blue-2 93% (14/15)).</p>
       <div>
         <p class="eyebrow" style="margin-bottom:6px">3D Solo Replays (2)</p>
         <ul class="match-links"><li><a class="match-link" href="replays/index.html?run=cp2-combo-trench-bank-l1&amp;bot=B1"><strong>Watch 3D solo: CP2 Combo B: Outpost Banker + Closed-Hub Corral/Ferry Loop (132–0)</strong><small>Fast Trench-capable 24-FUEL Outpost Banker (4.9 m/s, 10 FUEL/s shooter + low-release corral bank port) pairing Auto Depot and active-Hub Trench cycles with closed-Hub banking/ferrying.</small></a></li>
@@ -3303,9 +3367,9 @@ a.cp-step:hover{border-color:var(--blue)}
       </dl>
       <div class="opp-pills" style="margin-top:2px">
             <span class="opp-pill">Exp 64.7–120.3 · Act 84 (-8.5)</span>
-            <span class="opp-pill">under-trench-arm-blue-1 100% (9/9)</span>
+            <span class="opp-pill">under-trench-arm-blue-2 100% (9/9)</span>
             <span class="opp-pill">Path PASS (1 rev)</span>
-          </div><p class="muted" style="margin:2px 0 0;font-size:.82rem">PASS: actual 84.0 pts vs expected 92.5 [64.7, 120.3] (under-trench-arm-blue-1 100% (9/9)).</p>
+          </div><p class="muted" style="margin:2px 0 0;font-size:.82rem">PASS: actual 84.0 pts vs expected 92.5 [64.7, 120.3] (under-trench-arm-blue-2 100% (9/9)).</p>
       <div>
         <p class="eyebrow" style="margin-bottom:6px">3D Solo Replays (1)</p>
         <ul class="match-links"><li><a class="match-link" href="replays/index.html?run=solo-median-reference-solo-s1&amp;bot=B1"><strong>Watch 3D solo: #6 median-reference [solo] (seed 1, 84-0)</strong><small>Solo 3D MuJoCo baseline (median-reference, seed 1).</small></a></li></ul>
@@ -3314,15 +3378,69 @@ a.cp-step:hover{border-color:var(--blue)}
         <div class="opp-card" id="solo-expectation-audit" style="margin-top:16px">
           <div class="cand-head">
             <div>
-              <h3>Expected vs. Actual Solo Study Audit (6/6 PASS)</h3>
+              <h3>Expected vs. Actual Solo Study Audit (20/24 PASS)</h3>
               <p class="muted" style="margin:2px 0 0">First-principles cycle expectation compared against 3D physics across all solo runs (serial intake, path smoothness, lane fidelity, climb docking, and route exercise).</p>
             </div>
-            <span class="opp-pill">6/6 ALL CHECKS</span>
+            <span class="opp-pill warn">20/24 ALL CHECKS</span>
           </div>
           <div style="overflow-x:auto">
             <table class="opp-table">
               <thead><tr><th>Candidate / Study</th><th>Expected (Range)</th><th>Actual 3D (Δ)</th><th>Breakdown</th><th>Lane &amp; Path QC</th><th>Verdict &amp; Explanation</th><th>Replay</th></tr></thead>
               <tbody><tr>
+            <td><strong>trench-turret</strong></td>
+            <td class="n">87.8 (61.5–114.1)</td>
+            <td class="n"><strong>105</strong> <small class="muted">(+17.2)</small></td>
+            <td>A:72 / T:33</td>
+            <td>under-trench-arm-blue-1 93% (26/28) · Path PASS (0 rev)</td>
+            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 105.0 pts vs expected 87.8 [61.5, 114.1] (under-trench-arm-blue-1 93% (26/28)).</small></td>
+            <td><a href="replays/index.html?run=cp2-combo-trench-wait&amp;bot=B1">Watch 3D</a></td>
+          </tr>
+<tr>
+            <td><strong>outpost-banker</strong></td>
+            <td class="n">101.4 (71–131.8)</td>
+            <td class="n"><strong>132</strong> <small class="muted">(+30.6)</small></td>
+            <td>A:87 / T:45</td>
+            <td>under-trench-arm-blue-1 100% (22/22) · Path PASS (0 rev)</td>
+            <td><span class="opp-pill bad">FAIL</span>  <small class="muted">FAIL (expected_vs_actual_unexplained): actual 132.0 pts vs expected 101.4 [71.0, 131.8] (under-trench-arm-blue-1 100% (22/22)).</small></td>
+            <td><a href="replays/index.html?run=cp2-combo-trench-bank-l1&amp;bot=B1">Watch 3D</a></td>
+          </tr>
+<tr>
+            <td><strong>trench-climber-l3</strong></td>
+            <td class="n">139.9 (97.9–181.9)</td>
+            <td class="n"><strong>162</strong> <small class="muted">(+22.1)</small></td>
+            <td>A:89 / T:73 / C:30</td>
+            <td>under-trench-arm-blue-2 93% (14/15) · Path PASS (0 rev)</td>
+            <td><span class="opp-pill bad">FAIL</span>  <small class="muted">FAIL (climb_docking_violation): actual 162.0 pts vs expected 139.9 [97.9, 181.9] (under-trench-arm-blue-2 93% (14/15)).</small></td>
+            <td><a href="replays/index.html?run=cp2-combo-trench-autol1-l3&amp;bot=B1">Watch 3D</a></td>
+          </tr>
+<tr>
+            <td><strong>bump-hopper-l2</strong></td>
+            <td class="n">126.2 (88.3–164.1)</td>
+            <td class="n"><strong>187</strong> <small class="muted">(+60.8)</small></td>
+            <td>A:132 / T:55 / C:20</td>
+            <td>ramp 100% (12/12) · Path PASS (0 rev)</td>
+            <td><span class="opp-pill bad">FAIL</span>  <small class="muted">FAIL (expected_vs_actual_unexplained): actual 187.0 pts vs expected 126.2 [88.3, 164.1] (ramp 100% (12/12)).</small></td>
+            <td><a href="replays/index.html?run=cp2-combo-bump-hoard-l2&amp;bot=B1">Watch 3D</a></td>
+          </tr>
+<tr>
+            <td><strong>bump-hopper</strong></td>
+            <td class="n">76.6 (53.6–99.6)</td>
+            <td class="n"><strong>135</strong> <small class="muted">(+58.4)</small></td>
+            <td>A:84 / T:51</td>
+            <td>ramp 100% (17/17) · Path PASS (0 rev)</td>
+            <td><span class="opp-pill bad">FAIL</span>  <small class="muted">FAIL (expected_vs_actual_unexplained): actual 135.0 pts vs expected 76.6 [53.6, 99.6] (ramp 100% (17/17)).</small></td>
+            <td><a href="replays/index.html?run=cp2-combo-bump-bank-l1&amp;bot=B1">Watch 3D</a></td>
+          </tr>
+<tr>
+            <td><strong>trench-turret</strong></td>
+            <td class="n">90.3 (63.2–117.4)</td>
+            <td class="n"><strong>95</strong> <small class="muted">(+4.7)</small></td>
+            <td>A:65 / T:30</td>
+            <td>ramp 0% (0/22) · Path PASS (0 rev)</td>
+            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 95.0 pts vs expected 90.3 [63.2, 117.4] (ramp 0% (0/22)).</small></td>
+            <td><a href="replays/index.html?run=cp2-combo-chute-local-l2&amp;bot=B1">Watch 3D</a></td>
+          </tr>
+<tr>
             <td><strong>trench-drum</strong><br><small class="muted"><code>solo-scoring/solo</code></small></td>
             <td class="n">125.6 (87.9–163.3)</td>
             <td class="n"><strong>128</strong> <small class="muted">(+2.4)</small></td>
@@ -3336,8 +3454,8 @@ a.cp-step:hover{border-color:var(--blue)}
             <td class="n">128.2 (89.7–166.7)</td>
             <td class="n"><strong>123</strong> <small class="muted">(-5.2)</small></td>
             <td>A:67 / T:56 / C:30</td>
-            <td>under-trench-arm-blue-1 77% (10/13) · Path PASS (0 rev)</td>
-            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 123.0 pts vs expected 128.2 [89.7, 166.7] (under-trench-arm-blue-1 77% (10/13)).</small></td>
+            <td>under-trench-arm-blue-2 77% (10/13) · Path PASS (0 rev)</td>
+            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 123.0 pts vs expected 128.2 [89.7, 166.7] (under-trench-arm-blue-2 77% (10/13)).</small></td>
             <td><a href="replays/index.html?run=solo-trench-climber-l3-solo-s1&amp;bot=B1">Watch 3D</a></td>
           </tr>
 <tr>
@@ -3363,8 +3481,8 @@ a.cp-step:hover{border-color:var(--blue)}
             <td class="n">124.6 (87.2–162)</td>
             <td class="n"><strong>118</strong> <small class="muted">(-6.6)</small></td>
             <td>A:72 / T:46</td>
-            <td>under-trench-arm-blue-1 93% (14/15) · Path PASS (0 rev)</td>
-            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 118.0 pts vs expected 124.6 [87.2, 162.0] (under-trench-arm-blue-1 93% (14/15)).</small></td>
+            <td>under-trench-arm-blue-2 93% (14/15) · Path PASS (0 rev)</td>
+            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 118.0 pts vs expected 124.6 [87.2, 162.0] (under-trench-arm-blue-2 93% (14/15)).</small></td>
             <td><a href="replays/index.html?run=solo-outpost-banker-solo-s2&amp;bot=B1">Watch 3D</a></td>
           </tr>
 <tr>
@@ -3372,9 +3490,117 @@ a.cp-step:hover{border-color:var(--blue)}
             <td class="n">92.5 (64.7–120.3)</td>
             <td class="n"><strong>84</strong> <small class="muted">(-8.5)</small></td>
             <td>A:54 / T:30 / C:10</td>
-            <td>under-trench-arm-blue-1 100% (9/9) · Path PASS (1 rev)</td>
-            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 84.0 pts vs expected 92.5 [64.7, 120.3] (under-trench-arm-blue-1 100% (9/9)).</small></td>
+            <td>under-trench-arm-blue-2 100% (9/9) · Path PASS (1 rev)</td>
+            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 84.0 pts vs expected 92.5 [64.7, 120.3] (under-trench-arm-blue-2 100% (9/9)).</small></td>
             <td><a href="replays/index.html?run=solo-median-reference-solo-s1&amp;bot=B1">Watch 3D</a></td>
+          </tr>
+<tr>
+            <td><strong>bump-hopper-climb</strong><br><small class="muted"><code>tower-climb-levels/solo</code></small></td>
+            <td class="n">132 (92.4–171.6)</td>
+            <td class="n"><strong>153</strong> <small class="muted">(+21)</small></td>
+            <td>A:127 / T:26 / C:10</td>
+            <td>ramp 100% (10/10) · Path PASS (0 rev)</td>
+            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 153.0 pts vs expected 132.0 [92.4, 171.6] (ramp 100% (10/10)).</small></td>
+            <td><a href="replays/index.html?run=bump-hopper-climb-solo-s2&amp;bot=B1">Watch 3D</a></td>
+          </tr>
+<tr>
+            <td><strong>bump-hopper-l2</strong><br><small class="muted"><code>tower-climb-levels/solo</code></small></td>
+            <td class="n">138.9 (97.2–180.6)</td>
+            <td class="n"><strong>141</strong> <small class="muted">(+2.1)</small></td>
+            <td>A:97 / T:44 / C:20</td>
+            <td>ramp 100% (8/8) · Path PASS (0 rev)</td>
+            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 141.0 pts vs expected 138.9 [97.2, 180.6] (ramp 100% (8/8)).</small></td>
+            <td><a href="replays/index.html?run=bump-hopper-l2-solo-s2&amp;bot=B1">Watch 3D</a></td>
+          </tr>
+<tr>
+            <td><strong>trench-climber-l3-teleop</strong><br><small class="muted"><code>tower-climb-levels/solo</code></small></td>
+            <td class="n">149.8 (104.9–194.7)</td>
+            <td class="n"><strong>163</strong> <small class="muted">(+13.2)</small></td>
+            <td>A:106 / T:57 / C:30</td>
+            <td>under-trench-arm-blue-1 100% (8/8) · Path PASS (1 rev)</td>
+            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 163.0 pts vs expected 149.8 [104.9, 194.7] (under-trench-arm-blue-1 100% (8/8)).</small></td>
+            <td><a href="replays/index.html?run=trench-climber-l3-teleop-solo-s2&amp;bot=B1">Watch 3D</a></td>
+          </tr>
+<tr>
+            <td><strong>trench-climber-l3-auto-and-l3</strong><br><small class="muted"><code>tower-climb-levels/solo</code></small></td>
+            <td class="n">161.9 (113.3–210.5)</td>
+            <td class="n"><strong>162</strong> <small class="muted">(+0.1)</small></td>
+            <td>A:99 / T:63 / C:45</td>
+            <td>under-trench-arm-blue-2 100% (9/9) · Path PASS (0 rev)</td>
+            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 162.0 pts vs expected 161.9 [113.3, 210.5] (under-trench-arm-blue-2 100% (9/9)).</small></td>
+            <td><a href="replays/index.html?run=trench-climber-l3-auto-and-l3-solo-s1&amp;bot=B1">Watch 3D</a></td>
+          </tr>
+<tr>
+            <td><strong>outpost-banker-corral</strong><br><small class="muted"><code>human-routes/chute-feed</code></small></td>
+            <td class="n">127 (88.9–165.1)</td>
+            <td class="n"><strong>105</strong> <small class="muted">(-22)</small></td>
+            <td>A:75 / T:30</td>
+            <td>ramp 0% (0/16) · Path PASS (1 rev)</td>
+            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 105.0 pts vs expected 127.0 [88.9, 165.1] (ramp 0% (0/16)).</small></td>
+            <td><a href="replays/index.html?run=outpost-banker-corral-chute-feed-s2&amp;bot=B1">Watch 3D</a></td>
+          </tr>
+<tr>
+            <td><strong>trench-drum-cycler</strong><br><small class="muted"><code>human-routes/chute-feed</code></small></td>
+            <td class="n">107.4 (75.2–139.6)</td>
+            <td class="n"><strong>85</strong> <small class="muted">(-22.4)</small></td>
+            <td>A:59 / T:26</td>
+            <td>ramp 0% (0/20) · Path PASS (3 rev)</td>
+            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 85.0 pts vs expected 107.4 [75.2, 139.6] (ramp 0% (0/20)).</small></td>
+            <td><a href="replays/index.html?run=trench-drum-cycler-chute-feed-s2&amp;bot=B1">Watch 3D</a></td>
+          </tr>
+<tr>
+            <td><strong>outpost-banker-corral</strong><br><small class="muted"><code>human-routes/corral-floor-feed</code></small></td>
+            <td class="n">58.7 (41.1–76.3)</td>
+            <td class="n"><strong>75</strong> <small class="muted">(+16.3)</small></td>
+            <td>A:48 / T:27</td>
+            <td>under-trench-arm-blue-1 100% (20/20) · Path PASS (2 rev)</td>
+            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 75.0 pts vs expected 58.7 [41.1, 76.3] (under-trench-arm-blue-1 100% (20/20)).</small></td>
+            <td><a href="replays/index.html?run=outpost-banker-corral-corral-floor-feed-s1&amp;bot=B1">Watch 3D</a></td>
+          </tr>
+<tr>
+            <td><strong>trench-drum-cycler</strong><br><small class="muted"><code>human-routes/corral-floor-feed</code></small></td>
+            <td class="n">77.8 (54.5–101.1)</td>
+            <td class="n"><strong>83</strong> <small class="muted">(+5.2)</small></td>
+            <td>A:57 / T:26</td>
+            <td>under-trench-arm-blue-1 100% (23/23) · Path PASS (2 rev)</td>
+            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 83.0 pts vs expected 77.8 [54.5, 101.1] (under-trench-arm-blue-1 100% (23/23)).</small></td>
+            <td><a href="replays/index.html?run=trench-drum-cycler-corral-floor-feed-s2&amp;bot=B1">Watch 3D</a></td>
+          </tr>
+<tr>
+            <td><strong>outpost-banker-corral</strong><br><small class="muted"><code>human-routes/wall-throw-field</code></small></td>
+            <td class="n">83.9 (58.7–109.1)</td>
+            <td class="n"><strong>83</strong> <small class="muted">(-0.9)</small></td>
+            <td>A:52 / T:31</td>
+            <td>ramp 4% (1/23) · Path PASS (0 rev)</td>
+            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 83.0 pts vs expected 83.9 [58.7, 109.1] (ramp 4% (1/23)).</small></td>
+            <td><a href="replays/index.html?run=outpost-banker-corral-wall-throw-field-s2&amp;bot=B1">Watch 3D</a></td>
+          </tr>
+<tr>
+            <td><strong>trench-drum-cycler</strong><br><small class="muted"><code>human-routes/wall-throw-field</code></small></td>
+            <td class="n">107.4 (75.2–139.6)</td>
+            <td class="n"><strong>124</strong> <small class="muted">(+16.6)</small></td>
+            <td>A:101 / T:23</td>
+            <td>ramp 0% (0/19) · Path PASS (1 rev)</td>
+            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 124.0 pts vs expected 107.4 [75.2, 139.6] (ramp 0% (0/19)).</small></td>
+            <td><a href="replays/index.html?run=trench-drum-cycler-wall-throw-field-s2&amp;bot=B1">Watch 3D</a></td>
+          </tr>
+<tr>
+            <td><strong>outpost-banker-corral</strong><br><small class="muted"><code>human-routes/wall-throw-hub</code></small></td>
+            <td class="n">98.9 (69.2–128.6)</td>
+            <td class="n"><strong>90</strong> <small class="muted">(-8.9)</small></td>
+            <td>A:66 / T:24 / H:13</td>
+            <td>ramp 5% (1/20) · Path PASS (1 rev)</td>
+            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 90.0 pts vs expected 98.9 [69.2, 128.6] (ramp 5% (1/20)).</small></td>
+            <td><a href="replays/index.html?run=outpost-banker-corral-wall-throw-hub-s1&amp;bot=B1">Watch 3D</a></td>
+          </tr>
+<tr>
+            <td><strong>trench-drum-cycler</strong><br><small class="muted"><code>human-routes/wall-throw-hub</code></small></td>
+            <td class="n">122.4 (85.7–159.1)</td>
+            <td class="n"><strong>126</strong> <small class="muted">(+3.6)</small></td>
+            <td>A:95 / T:31 / H:15</td>
+            <td>ramp 5% (1/20) · Path PASS (0 rev)</td>
+            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 126.0 pts vs expected 122.4 [85.7, 159.1] (ramp 5% (1/20)).</small></td>
+            <td><a href="replays/index.html?run=trench-drum-cycler-wall-throw-hub-s2&amp;bot=B1">Watch 3D</a></td>
           </tr></tbody>
             </table>
           </div>
