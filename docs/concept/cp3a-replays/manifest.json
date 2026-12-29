@@ -1,0 +1,153 @@
+{
+  "schema": "agent-frc/concept-replay-manifest@1",
+  "seasonLabel": "Kickoff Alliance Tournament",
+  "runs": [
+    {
+      "id": "bump-trench-banker-vs-double-bump-banker",
+      "title": "Featured Match: bump-trench-banker (BLUE) vs double-bump-banker (RED)",
+      "mode": "kinematic",
+      "trace": "bump-trench-banker-vs-double-bump-banker.trace.json",
+      "native": "bump-trench-banker-vs-double-bump-banker.native.json",
+      "score": {
+        "blue": 486,
+        "red": 464
+      },
+      "candidates": [
+        {
+          "id": "bump-hopper-l2",
+          "name": "Bump Hopper L2",
+          "slots": [
+            "B1",
+            "R1",
+            "R2"
+          ]
+        },
+        {
+          "id": "trench-climber-l3",
+          "name": "Trench Climber L3",
+          "slots": [
+            "B2"
+          ]
+        },
+        {
+          "id": "outpost-banker",
+          "name": "Outpost Banker",
+          "slots": [
+            "B3",
+            "R3"
+          ]
+        }
+      ],
+      "qcPassed": true,
+      "peakPitchDeg": 15,
+      "missedShots": {
+        "B1": {
+          "total": 37,
+          "accuracyRollMiss": 37,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 29,
+          "accuracyRollMiss": 29,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 37,
+          "accuracyRollMiss": 37,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 42,
+          "accuracyRollMiss": 42,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 32,
+          "accuracyRollMiss": 32,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 37,
+          "accuracyRollMiss": 37,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 6,
+        "red": 3
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp",
+          "award.supercharged-rp",
+          "award.traversal-rp"
+        ],
+        "RED": [
+          "award.energized-rp",
+          "award.supercharged-rp",
+          "award.traversal-rp"
+        ]
+      },
+      "climbs": {
+        "B1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-mid blue 1",
+            "levelRank": 2,
+            "latchedAtS": 156.1,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-2"
+          }
+        ],
+        "B2": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-high blue 1",
+            "levelRank": 3,
+            "latchedAtS": 159.2,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-3"
+          }
+        ],
+        "B3": [],
+        "R1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-mid red 1",
+            "levelRank": 2,
+            "latchedAtS": 158.8,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-2"
+          }
+        ],
+        "R2": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-mid red 1",
+            "levelRank": 2,
+            "latchedAtS": 156.3,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-2"
+          }
+        ],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {
+          "route.g425-a-chute": 48
+        },
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
+    }
+  ],
+  "fieldCadSha256": "2ad90e42f2c2db0fab5b22bb65aa0851089e414d568d4ebd127624fa230c7671"
+}

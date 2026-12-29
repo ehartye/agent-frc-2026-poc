@@ -1,0 +1,12 @@
+{
+  "schema": "agent-frc/concept-alliance@1",
+  "id": "double-bump-banker",
+  "name": "Double Bump Hoarder + Banker",
+  "authors": ["Strategy Subteam"],
+  "basis": "Two high-capacity Bump hoarders (+20 L2 each) fed by one fast Trench Outpost banker during closed Hub shifts.",
+  "members": [
+    {"slot": 1, "bot": "../concepts/bump-hopper-l2.json", "behavior": "../behaviors/cycler-l2-climb.json", "driver": "veteran"},
+    {"slot": 2, "bot": "../concepts/bump-hopper-l2.json", "behavior": "../behaviors/cycler-l2-climb.json", "driver": "veteran"},
+    {"slot": 3, "bot": "../concepts/outpost-banker.json", "behavior": "../behaviors/banker-corral.json", "driver": "veteran"}
+  ]
+}

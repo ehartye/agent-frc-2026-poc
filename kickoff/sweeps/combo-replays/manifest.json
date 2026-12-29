@@ -1,0 +1,599 @@
+{
+  "schema": "agent-frc/concept-replay-manifest@1",
+  "seasonLabel": "Season rehearsal",
+  "runs": [
+    {
+      "id": "cp2-combo-trench-wait",
+      "title": "CP2 Combo A: Trench Turret + Active-Hub Wait (No Climb)",
+      "mode": "kinematic",
+      "trace": "cp2-combo-trench-wait.trace.json",
+      "native": "cp2-combo-trench-wait.native.json",
+      "score": {
+        "blue": 105.0,
+        "red": 0.0
+      },
+      "candidates": [
+        {
+          "id": "trench-turret",
+          "name": "Trench Turret",
+          "slots": [
+            "B1"
+          ]
+        }
+      ],
+      "why": "Baseline low-profile Trench turret cycler (20-FUEL, shoot-on-the-move) sweeping Auto Depot then cycling Neutral Zone under the Trench and deferring/ferrying during closed Hub shifts with no climb.",
+      "focalSlot": "B1",
+      "solo": true,
+      "qcPassed": true,
+      "peakPitchDeg": 15.0,
+      "missedShots": {
+        "B1": {
+          "total": 31,
+          "accuracyRollMiss": 31,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 4.0,
+        "red": 0.0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp"
+        ],
+        "RED": []
+      },
+      "climbs": {
+        "B1": []
+      },
+      "bankedCounts": {
+        "B1": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {},
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      },
+      "soloAudit": {
+        "runId": "cp2-combo-trench-wait",
+        "studyId": null,
+        "contextId": null,
+        "candidateId": "trench-turret",
+        "botId": "B1",
+        "expectedTotalPts": 87.8,
+        "expectedRangePts": [
+          61.5,
+          114.1
+        ],
+        "actualTotalPts": 105.0,
+        "deltaPts": 17.2,
+        "autoPts": 72.0,
+        "teleopPts": 33.0,
+        "climbPts": 0,
+        "humanPts": 0,
+        "captured": 172,
+        "shots": 136,
+        "placed": 0,
+        "banked": 0,
+        "primaryLane": "under-trench-arm-blue-1",
+        "laneSummary": "under-trench-arm-blue-1 93% (26/28)",
+        "sharpReversals": 0,
+        "uncommandedReversals": 0,
+        "minInwardFacingDot": 0.991,
+        "mannequinAlliances": [
+          "BLUE"
+        ],
+        "serialIntakeOk": true,
+        "pathSmoothnessOk": true,
+        "laneFidelityOk": true,
+        "climbDockingOk": true,
+        "routeExercisedOk": true,
+        "humanPlayersOk": true,
+        "expectedVsActualExplainedOk": true,
+        "allChecksPassed": true,
+        "failureCodes": [],
+        "explanation": "PASS: actual 105.0 pts vs expected 87.8 [61.5, 114.1] (under-trench-arm-blue-1 93% (26/28))."
+      }
+    },
+    {
+      "id": "cp2-combo-trench-bank-l1",
+      "title": "CP2 Combo B: Outpost Banker + Closed-Hub Corral/Ferry Loop",
+      "mode": "kinematic",
+      "trace": "cp2-combo-trench-bank-l1.trace.json",
+      "native": "cp2-combo-trench-bank-l1.native.json",
+      "score": {
+        "blue": 132.0,
+        "red": 0.0
+      },
+      "candidates": [
+        {
+          "id": "outpost-banker",
+          "name": "Outpost Banker",
+          "slots": [
+            "B1"
+          ]
+        }
+      ],
+      "why": "Fast Trench-capable 24-FUEL Outpost Banker (4.9 m/s, 10 FUEL/s shooter + low-release corral bank port) pairing Auto Depot and active-Hub Trench cycles with closed-Hub banking/ferrying.",
+      "focalSlot": "B1",
+      "solo": true,
+      "qcPassed": true,
+      "peakPitchDeg": 15.0,
+      "missedShots": {
+        "B1": {
+          "total": 30,
+          "accuracyRollMiss": 30,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 4.0,
+        "red": 0.0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp"
+        ],
+        "RED": []
+      },
+      "climbs": {
+        "B1": []
+      },
+      "bankedCounts": {
+        "B1": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {
+          "route.g425-a-chute": 24
+        },
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      },
+      "soloAudit": {
+        "runId": "cp2-combo-trench-bank-l1",
+        "studyId": null,
+        "contextId": null,
+        "candidateId": "outpost-banker",
+        "botId": "B1",
+        "expectedTotalPts": 101.4,
+        "expectedRangePts": [
+          71.0,
+          131.8
+        ],
+        "actualTotalPts": 132.0,
+        "deltaPts": 30.6,
+        "autoPts": 87.0,
+        "teleopPts": 45.0,
+        "climbPts": 0,
+        "humanPts": 0,
+        "captured": 180,
+        "shots": 164,
+        "placed": 0,
+        "banked": 0,
+        "primaryLane": "under-trench-arm-blue-1",
+        "laneSummary": "under-trench-arm-blue-1 100% (22/22)",
+        "sharpReversals": 3,
+        "uncommandedReversals": 0,
+        "minInwardFacingDot": 0.991,
+        "mannequinAlliances": [
+          "BLUE"
+        ],
+        "serialIntakeOk": true,
+        "pathSmoothnessOk": true,
+        "laneFidelityOk": true,
+        "climbDockingOk": true,
+        "routeExercisedOk": true,
+        "humanPlayersOk": true,
+        "expectedVsActualExplainedOk": false,
+        "allChecksPassed": false,
+        "failureCodes": [
+          "expected_vs_actual_unexplained"
+        ],
+        "explanation": "FAIL (expected_vs_actual_unexplained): actual 132.0 pts vs expected 101.4 [71.0, 131.8] (under-trench-arm-blue-1 100% (22/22))."
+      }
+    },
+    {
+      "id": "cp2-combo-trench-autol1-l3",
+      "title": "CP2 Combo C: Trench Climber L3 + Auto L1 Unlatch + Endgame L3",
+      "mode": "kinematic",
+      "trace": "cp2-combo-trench-autol1-l3.trace.json",
+      "native": "cp2-combo-trench-autol1-l3.native.json",
+      "score": {
+        "blue": 162.0,
+        "red": 0.0
+      },
+      "candidates": [
+        {
+          "id": "trench-climber-l3",
+          "name": "Trench Climber L3",
+          "slots": [
+            "B1"
+          ]
+        }
+      ],
+      "why": "Low-profile 17-FUEL Trench climber trading hopper capacity for an R107-compliant 3-stage telescoping climber scoring +15 Auto L1 (with Teleop unlatch) and +30 Endgame L3.",
+      "focalSlot": "B1",
+      "solo": true,
+      "qcPassed": true,
+      "peakPitchDeg": 15.0,
+      "missedShots": {
+        "B1": {
+          "total": 24,
+          "accuracyRollMiss": 24,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 4.0,
+        "red": 0.0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp"
+        ],
+        "RED": []
+      },
+      "climbs": {
+        "B1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-high blue 1",
+            "levelRank": 3,
+            "latchedAtS": 155.5,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-3"
+          }
+        ]
+      },
+      "bankedCounts": {
+        "B1": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {
+          "route.g425-a-chute": 24
+        },
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      },
+      "soloAudit": {
+        "runId": "cp2-combo-trench-autol1-l3",
+        "studyId": null,
+        "contextId": null,
+        "candidateId": "trench-climber-l3",
+        "botId": "B1",
+        "expectedTotalPts": 139.9,
+        "expectedRangePts": [
+          97.9,
+          181.9
+        ],
+        "actualTotalPts": 162.0,
+        "deltaPts": 22.1,
+        "autoPts": 89.0,
+        "teleopPts": 73.0,
+        "climbPts": 30.0,
+        "humanPts": 0,
+        "captured": 182,
+        "shots": 156,
+        "placed": 0,
+        "banked": 0,
+        "primaryLane": "under-trench-arm-blue-2",
+        "laneSummary": "under-trench-arm-blue-2 93% (14/15)",
+        "sharpReversals": 0,
+        "uncommandedReversals": 0,
+        "minInwardFacingDot": 0.991,
+        "mannequinAlliances": [
+          "BLUE"
+        ],
+        "serialIntakeOk": true,
+        "pathSmoothnessOk": true,
+        "laneFidelityOk": true,
+        "climbDockingOk": false,
+        "routeExercisedOk": true,
+        "humanPlayersOk": true,
+        "expectedVsActualExplainedOk": true,
+        "allChecksPassed": false,
+        "failureCodes": [
+          "climb_docking_violation"
+        ],
+        "explanation": "FAIL (climb_docking_violation): actual 162.0 pts vs expected 139.9 [97.9, 181.9] (under-trench-arm-blue-2 93% (14/15))."
+      }
+    },
+    {
+      "id": "cp2-combo-bump-hoard-l2",
+      "title": "CP2 Combo D: Bump Hopper L2 + Closed-Hub Hoard + Endgame L2",
+      "mode": "kinematic",
+      "trace": "cp2-combo-bump-hoard-l2.trace.json",
+      "native": "cp2-combo-bump-hoard-l2.native.json",
+      "score": {
+        "blue": 187.0,
+        "red": 0.0
+      },
+      "candidates": [
+        {
+          "id": "bump-hopper-l2",
+          "name": "Bump Hopper L2",
+          "slots": [
+            "B1"
+          ]
+        }
+      ],
+      "why": "Tall 38-FUEL Bump-crossing hopper that hoards/stages large batches through closed Hub windows, empties at 8.3 FUEL/s when the Hub opens, and finishes with a +20 Endgame L2 climb.",
+      "focalSlot": "B1",
+      "solo": true,
+      "qcPassed": true,
+      "peakPitchDeg": 15.0,
+      "missedShots": {
+        "B1": {
+          "total": 23,
+          "accuracyRollMiss": 23,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 4.0,
+        "red": 0.0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp"
+        ],
+        "RED": []
+      },
+      "climbs": {
+        "B1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-mid blue 1",
+            "levelRank": 2,
+            "latchedAtS": 154.5,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-2"
+          }
+        ]
+      },
+      "bankedCounts": {
+        "B1": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {
+          "route.g425-a-chute": 24
+        },
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      },
+      "soloAudit": {
+        "runId": "cp2-combo-bump-hoard-l2",
+        "studyId": null,
+        "contextId": null,
+        "candidateId": "bump-hopper-l2",
+        "botId": "B1",
+        "expectedTotalPts": 126.2,
+        "expectedRangePts": [
+          88.3,
+          164.1
+        ],
+        "actualTotalPts": 187.0,
+        "deltaPts": 60.8,
+        "autoPts": 132.0,
+        "teleopPts": 55.0,
+        "climbPts": 20.0,
+        "humanPts": 0,
+        "captured": 200,
+        "shots": 190,
+        "placed": 0,
+        "banked": 0,
+        "primaryLane": "bump",
+        "laneSummary": "ramp 100% (12/12)",
+        "sharpReversals": 0,
+        "uncommandedReversals": 0,
+        "minInwardFacingDot": 0.991,
+        "mannequinAlliances": [
+          "BLUE"
+        ],
+        "serialIntakeOk": true,
+        "pathSmoothnessOk": true,
+        "laneFidelityOk": true,
+        "climbDockingOk": true,
+        "routeExercisedOk": true,
+        "humanPlayersOk": true,
+        "expectedVsActualExplainedOk": false,
+        "allChecksPassed": false,
+        "failureCodes": [
+          "expected_vs_actual_unexplained"
+        ],
+        "explanation": "FAIL (expected_vs_actual_unexplained): actual 187.0 pts vs expected 126.2 [88.3, 164.1] (ramp 100% (12/12))."
+      }
+    },
+    {
+      "id": "cp2-combo-bump-bank-l1",
+      "title": "CP2 Combo E: Bump Hopper 40 + Closed-Hub Corral Banking",
+      "mode": "kinematic",
+      "trace": "cp2-combo-bump-bank-l1.trace.json",
+      "native": "cp2-combo-bump-bank-l1.native.json",
+      "score": {
+        "blue": 135.0,
+        "red": 0.0
+      },
+      "candidates": [
+        {
+          "id": "bump-hopper",
+          "name": "Bump Hopper",
+          "slots": [
+            "B1"
+          ]
+        }
+      ],
+      "why": "Maximum-capacity 40-FUEL Bump hopper testing whether closed-Hub banking/ferrying beats pure hoarding on a tall Bump chassis.",
+      "focalSlot": "B1",
+      "solo": true,
+      "qcPassed": false,
+      "peakPitchDeg": 15.0,
+      "missedShots": {
+        "B1": {
+          "total": 22,
+          "accuracyRollMiss": 22,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 4.0,
+        "red": 0.0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp"
+        ],
+        "RED": []
+      },
+      "climbs": {
+        "B1": []
+      },
+      "bankedCounts": {
+        "B1": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {
+          "route.g425-a-chute": 24
+        },
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      },
+      "soloAudit": {
+        "runId": "cp2-combo-bump-bank-l1",
+        "studyId": null,
+        "contextId": null,
+        "candidateId": "bump-hopper",
+        "botId": "B1",
+        "expectedTotalPts": 76.6,
+        "expectedRangePts": [
+          53.6,
+          99.6
+        ],
+        "actualTotalPts": 135.0,
+        "deltaPts": 58.4,
+        "autoPts": 84.0,
+        "teleopPts": 51.0,
+        "climbPts": 0,
+        "humanPts": 0,
+        "captured": 189,
+        "shots": 157,
+        "placed": 0,
+        "banked": 0,
+        "primaryLane": "bump",
+        "laneSummary": "ramp 100% (17/17)",
+        "sharpReversals": 1,
+        "uncommandedReversals": 0,
+        "minInwardFacingDot": 0.991,
+        "mannequinAlliances": [
+          "BLUE"
+        ],
+        "serialIntakeOk": true,
+        "pathSmoothnessOk": true,
+        "laneFidelityOk": true,
+        "climbDockingOk": true,
+        "routeExercisedOk": true,
+        "humanPlayersOk": true,
+        "expectedVsActualExplainedOk": false,
+        "allChecksPassed": false,
+        "failureCodes": [
+          "expected_vs_actual_unexplained"
+        ],
+        "explanation": "FAIL (expected_vs_actual_unexplained): actual 135.0 pts vs expected 76.6 [53.6, 99.6] (ramp 100% (17/17))."
+      }
+    },
+    {
+      "id": "cp2-combo-chute-local-l2",
+      "title": "CP2 Combo F: Trench Turret + Alliance-Zone Outpost Chute Local Loop",
+      "mode": "kinematic",
+      "trace": "cp2-combo-chute-local-l2.trace.json",
+      "native": "cp2-combo-chute-local-l2.native.json",
+      "score": {
+        "blue": 95.0,
+        "red": 0.0
+      },
+      "candidates": [
+        {
+          "id": "trench-turret",
+          "name": "Trench Turret",
+          "slots": [
+            "B1"
+          ]
+        }
+      ],
+      "why": "Short Alliance-Zone local loop drawing from Auto Depot and Human Player Outpost Chute drops without crossing midfield, measuring how Human Player cadence caps solo throughput.",
+      "focalSlot": "B1",
+      "solo": true,
+      "qcPassed": true,
+      "peakPitchDeg": 0.0,
+      "missedShots": {
+        "B1": {
+          "total": 32,
+          "accuracyRollMiss": 32,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 3.0,
+        "red": 0.0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [],
+        "RED": []
+      },
+      "climbs": {
+        "B1": []
+      },
+      "bankedCounts": {
+        "B1": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {
+          "route.g425-a-chute": 24
+        },
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      },
+      "soloAudit": {
+        "runId": "cp2-combo-chute-local-l2",
+        "studyId": null,
+        "contextId": null,
+        "candidateId": "trench-turret",
+        "botId": "B1",
+        "expectedTotalPts": 90.3,
+        "expectedRangePts": [
+          63.2,
+          117.4
+        ],
+        "actualTotalPts": 95.0,
+        "deltaPts": 4.7,
+        "autoPts": 65.0,
+        "teleopPts": 30.0,
+        "climbPts": 0,
+        "humanPts": 0,
+        "captured": 119,
+        "shots": 127,
+        "placed": 0,
+        "banked": 0,
+        "primaryLane": "direct",
+        "laneSummary": "ramp 0% (0/22)",
+        "sharpReversals": 0,
+        "uncommandedReversals": 0,
+        "minInwardFacingDot": 0.991,
+        "mannequinAlliances": [
+          "BLUE"
+        ],
+        "serialIntakeOk": true,
+        "pathSmoothnessOk": true,
+        "laneFidelityOk": true,
+        "climbDockingOk": true,
+        "routeExercisedOk": true,
+        "humanPlayersOk": true,
+        "expectedVsActualExplainedOk": true,
+        "allChecksPassed": true,
+        "failureCodes": [],
+        "explanation": "PASS: actual 95.0 pts vs expected 90.3 [63.2, 117.4] (ramp 0% (0/22))."
+      }
+    }
+  ],
+  "fieldCadSha256": "2ad90e42f2c2db0fab5b22bb65aa0851089e414d568d4ebd127624fa230c7671"
+}

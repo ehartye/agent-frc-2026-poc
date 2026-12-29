@@ -2,7 +2,7 @@
   "schema": "agent-frc/concept-study@2",
   "side": "blue",
   "mode": "kinematic",
-  "kernelRevision": "5443e51ab7e3de0139ca82e448b64767a8a016c3",
+  "kernelRevision": "972af0a4a0eeb21f1cde0302032cf483f664017f",
   "seconds": 166,
   "id": "ranking",
   "basis": "Rank the five discovered 2026 candidates against the median reference in two matched contexts over six seeds. Every robot runs its verified solo-scoring configuration.",
@@ -17,10 +17,10 @@
   "roles": [
     {
       "id": "trench-drum",
-      "basis": "Low 0.50 m TRENCH-capable drum scorer, 27 FUEL at ~12.5 FUEL/s, fixed hood, no turret, no climb.",
+      "basis": "Low 0.50 m TRENCH-capable drum scorer, 26 FUEL at ~12.5 FUEL/s, fixed hood, no turret, no climb.",
       "concept": {
         "file": "../concepts/trench-drum.json",
-        "sha256": "cfc79ecc9207f2cf45fbaba96a602138b5f5ca53ec79dca5a6cf4e0b7a5840f8"
+        "sha256": "8d7fef040d6dab90ccff4ff1b5e19b42a8c16c00e4c26198f22cf41c1a630595"
       },
       "behavior": {
         "file": "../behaviors/cycler-full.json",
@@ -29,10 +29,10 @@
     },
     {
       "id": "trench-climber-l3",
-      "basis": "Low 0.50 m TRENCH-capable 22-FUEL scorer (0.60 m narrow frame) with R107 3-stage telescoping climber (TELEOP L3).",
+      "basis": "Low 0.50 m TRENCH-capable 17-FUEL scorer (0.60 m narrow frame) with R107 3-stage telescoping climber (TELEOP L3).",
       "concept": {
         "file": "../concepts/trench-climber-l3.json",
-        "sha256": "d9373dc0ec7b7f05b988eba7281711a0b47d0ba2de70fdd40a4df8b98cf5916b"
+        "sha256": "b402d2f6316b9f6a584e7ded55c3b1b4beb100b3a5f4ce601bd97a8e069480bf"
       },
       "behavior": {
         "file": "../behaviors/cycler-l3-climb.json",
@@ -53,10 +53,10 @@
     },
     {
       "id": "trench-turret",
-      "basis": "Low 0.50 m TRENCH-capable 24-FUEL full turret (+/-180 deg) firing while moving (<= 3.0 m/s), no climb.",
+      "basis": "Low 0.50 m TRENCH-capable 20-FUEL full turret (+/-180 deg) firing while moving (<= 3.0 m/s), no climb.",
       "concept": {
         "file": "../concepts/trench-turret.json",
-        "sha256": "c54fb8445fa9fcfc0295032aa03ecc07e574b74103794650bd76d383f4fb418a"
+        "sha256": "6310556945cd608d39dc272f8729ddcc182be53d26c41322e7893445163ed3a7"
       },
       "behavior": {
         "file": "../behaviors/cycler-full.json",
@@ -80,7 +80,7 @@
       "basis": "Reference: seeded median cycler (17 FUEL, turret, L1 climb) with cycler-full-climb behavior (alliance-zone priority 2.5).",
       "concept": {
         "file": "../seeded-cast/bots/median-cycler.json",
-        "sha256": "b8e3f4c482d98868f430218b91452780bf3f2364498ec27dab89172815c3e3ee"
+        "sha256": "11bc5df38f4630a306cf2213318e04a8ef0708b5503651b966eb64818c14c20a"
       },
       "behavior": {
         "file": "../behaviors/cycler-full-climb.json",

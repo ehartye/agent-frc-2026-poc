@@ -1,0 +1,1172 @@
+{
+  "schema": "agent-frc/kickoff-motion-narratives@1",
+  "upstreamMotionScope": {
+    "file": "motion-scope.json",
+    "sha256": "ebdc6f10a3949395719332824c7fd678e15f496fa9c4bfdaf9ae0fca86dff0fc"
+  },
+  "studies": [
+    {
+      "motionId": "score-fuel-scored-in-an-active-hub-neutral-zone-under-trench",
+      "title": "FUEL scored in an active HUB (NEUTRAL ZONE <-> Under TRENCH)",
+      "evidenceFiles": [
+        {
+          "file": "sweeps/cp2-trench-hub.json",
+          "sha256": "ee861d3d9ec0e4dc7c0515b8b2568b732050caca4d9cdc75494360eb641253e7"
+        }
+      ],
+      "replayRunId": "cp2-combo-trench-wait",
+      "curves": [
+        {
+          "id": "drive-speed",
+          "pointer": "/drive/topSpeed/value",
+          "label": "Drive Top Speed",
+          "unit": "m/s",
+          "betterDirection": "higher",
+          "points": [
+            {
+              "value": 3,
+              "meanPts": 103.67,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.328
+            },
+            {
+              "value": 3.8,
+              "meanPts": 108,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.302
+            },
+            {
+              "value": 4.4,
+              "meanPts": 107,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.33
+            },
+            {
+              "value": 5,
+              "meanPts": 115.33,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.31
+            },
+            {
+              "value": 5.6,
+              "meanPts": 112,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.33
+            }
+          ],
+          "kneeValue": 3.8,
+          "kneeIndex": 1,
+          "gainToKneePts": 4.33,
+          "marginalGainBeyondKneePts": 7.33,
+          "dominantBottleneckAtKnee": "travelEmpty",
+          "dominantBottleneckShare": 0.302
+        },
+        {
+          "id": "hopper-capacity",
+          "pointer": "/storage/capacity/fuel/value",
+          "label": "Hopper Fuel Capacity",
+          "unit": "pieces",
+          "betterDirection": "higher",
+          "points": [
+            {
+              "value": 6,
+              "meanPts": 69.67,
+              "sePts": 0,
+              "dominantBucket": "travelLoaded",
+              "dominantShare": 0.365
+            },
+            {
+              "value": 12,
+              "meanPts": 94.33,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.332
+            },
+            {
+              "value": 18,
+              "meanPts": 104.67,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.335
+            },
+            {
+              "value": 24,
+              "meanPts": 107,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.33
+            },
+            {
+              "value": 30,
+              "meanPts": 107,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.33
+            }
+          ],
+          "kneeValue": 18,
+          "kneeIndex": 2,
+          "gainToKneePts": 35,
+          "marginalGainBeyondKneePts": 2.33,
+          "dominantBottleneckAtKnee": "travelEmpty",
+          "dominantBottleneckShare": 0.335
+        },
+        {
+          "id": "intake-cadence",
+          "pointer": "/inputs/0/secondsPerPiece/value",
+          "label": "Intake Cadence",
+          "unit": "s/piece",
+          "betterDirection": "lower",
+          "points": [
+            {
+              "value": 0.45,
+              "meanPts": 73.33,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.293
+            },
+            {
+              "value": 0.3,
+              "meanPts": 98.67,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.301
+            },
+            {
+              "value": 0.2,
+              "meanPts": 107,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.33
+            },
+            {
+              "value": 0.14,
+              "meanPts": 115,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.335
+            },
+            {
+              "value": 0.1,
+              "meanPts": 121,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.343
+            }
+          ],
+          "kneeValue": 0.14,
+          "kneeIndex": 3,
+          "gainToKneePts": 41.67,
+          "marginalGainBeyondKneePts": 6,
+          "dominantBottleneckAtKnee": "travelEmpty",
+          "dominantBottleneckShare": 0.335
+        }
+      ],
+      "narrative": {
+        "summary": "On the 19.0 m flat under-TRENCH circuit (0.565 m clearance), solo score is driven far more by floor-intake speed (+41.67 pts to knee) and reaching an 18-piece hopper (+35.0 pts to knee) than by raw top speed (+4.33 pts to knee). Once intake reaches 0.14 s/piece and capacity reaches 18 FUEL, empty transit back to the Neutral Zone (~33.5% of active time) and loaded return (~26%) dominate the 160 s clock, capping solo output around 107-121 pts.",
+        "diminishingReturns": [
+          {
+            "curveId": "drive-speed",
+            "pointer": "/drive/topSpeed/value",
+            "thresholdValue": 3.8,
+            "unit": "m/s",
+            "takeaway": "Increasing top speed from 3.0 to 3.8 m/s adds +4.33 pts (103.67 -> 108.0 pts). Above 3.8 m/s, gains become noisy and modest (+7.33 pts peak at 5.0 m/s, dipping to 112.0 pts at 5.6 m/s) because acceleration (4.5 m/s2), TRENCH-lane maneuvering, and the 3.0 m/s shoot-on-the-move cap keep travelEmpty at 30-33%."
+          },
+          {
+            "curveId": "hopper-capacity",
+            "pointer": "/storage/capacity/fuel/value",
+            "thresholdValue": 18,
+            "unit": "pieces",
+            "takeaway": "Growing hopper capacity from 6 to 18 FUEL adds +35.0 pts (69.67 -> 104.67 pts) by cutting loaded return time from 57.3 s to 40.8 s. Beyond 18 pieces, only +2.33 pts remain (flat at 107.0 pts from 24 to 30 pieces) because the cycler fill target is 17 FUEL and travelEmpty (33.5%) becomes the bottleneck."
+          },
+          {
+            "curveId": "intake-cadence",
+            "pointer": "/inputs/0/secondsPerPiece/value",
+            "thresholdValue": 0.14,
+            "unit": "s/piece",
+            "takeaway": "Speeding floor acquisition from 0.45 to 0.14 s/piece is the largest single lever (+41.67 pts, 73.33 -> 115.0 pts), cutting acquire time from 42.0 s (26.9%) to 16.2 s (10.2%). Pushing further to 0.10 s/piece yields only +6.0 pts (121.0 pts) as travelEmpty (33.5-34.3%) and deliver (27.2-30.3%) dominate."
+          }
+        ],
+        "archetypeImplications": "A low-profile TRENCH archetype should prioritize a fast, full-width floor intake (~0.14 s/piece) and an unobstructed 18-20 FUEL hopper over chasing >4.4 m/s drivetrain gearing. Because the 19.0 m under-TRENCH detour caps solo Hub scoring below the shorter over-BUMP route (107-121 pts vs. ~137 pts), a Trench Turret earns its keep through low-profile clearance, shoot-on-the-move flexibility, or pairing with high-value Endgame climbing and closed-Hub banking."
+      }
+    },
+    {
+      "motionId": "score-fuel-scored-in-an-active-hub-neutral-zone-over-bump",
+      "title": "FUEL scored in an active HUB (NEUTRAL ZONE <-> Over BUMP)",
+      "evidenceFiles": [
+        {
+          "file": "sweeps/cp2-bump-hub.json",
+          "sha256": "dfbfb4dbb30c1f34e017504e60306b5a76ec72c6ea22b1291d61a4c8e343d677"
+        }
+      ],
+      "replayRunId": "cp2-combo-bump-hoard-l2",
+      "curves": [
+        {
+          "id": "hopper-capacity",
+          "pointer": "/storage/capacity/fuel/value",
+          "label": "Hopper Fuel Capacity",
+          "unit": "pieces",
+          "betterDirection": "higher",
+          "points": [
+            {
+              "value": 10,
+              "meanPts": 117,
+              "sePts": 0,
+              "dominantBucket": "travelLoaded",
+              "dominantShare": 0.358
+            },
+            {
+              "value": 20,
+              "meanPts": 137.33,
+              "sePts": 0,
+              "dominantBucket": "travelLoaded",
+              "dominantShare": 0.326
+            },
+            {
+              "value": 30,
+              "meanPts": 137.33,
+              "sePts": 0,
+              "dominantBucket": "travelLoaded",
+              "dominantShare": 0.326
+            },
+            {
+              "value": 40,
+              "meanPts": 137.33,
+              "sePts": 0,
+              "dominantBucket": "travelLoaded",
+              "dominantShare": 0.326
+            },
+            {
+              "value": 55,
+              "meanPts": 137.33,
+              "sePts": 0,
+              "dominantBucket": "travelLoaded",
+              "dominantShare": 0.326
+            }
+          ],
+          "kneeValue": 20,
+          "kneeIndex": 1,
+          "gainToKneePts": 20.33,
+          "marginalGainBeyondKneePts": 0,
+          "dominantBottleneckAtKnee": "travelLoaded",
+          "dominantBottleneckShare": 0.326
+        },
+        {
+          "id": "unload-cadence",
+          "pointer": "/outputs/0/secondsPerPiece/value",
+          "label": "Unload Cadence",
+          "unit": "s/piece",
+          "betterDirection": "lower",
+          "points": [
+            {
+              "value": 0.4,
+              "meanPts": 99,
+              "sePts": 0,
+              "dominantBucket": "deliver",
+              "dominantShare": 0.378
+            },
+            {
+              "value": 0.25,
+              "meanPts": 128.67,
+              "sePts": 0,
+              "dominantBucket": "deliver",
+              "dominantShare": 0.307
+            },
+            {
+              "value": 0.15,
+              "meanPts": 130.67,
+              "sePts": 0,
+              "dominantBucket": "travelLoaded",
+              "dominantShare": 0.335
+            },
+            {
+              "value": 0.1,
+              "meanPts": 127.67,
+              "sePts": 0,
+              "dominantBucket": "travelLoaded",
+              "dominantShare": 0.343
+            },
+            {
+              "value": 0.07,
+              "meanPts": 129.33,
+              "sePts": 0,
+              "dominantBucket": "travelLoaded",
+              "dominantShare": 0.342
+            }
+          ],
+          "kneeValue": 0.25,
+          "kneeIndex": 1,
+          "gainToKneePts": 29.67,
+          "marginalGainBeyondKneePts": 2,
+          "dominantBottleneckAtKnee": "deliver",
+          "dominantBottleneckShare": 0.307
+        },
+        {
+          "id": "drive-speed",
+          "pointer": "/drive/topSpeed/value",
+          "label": "Drive Top Speed",
+          "unit": "m/s",
+          "betterDirection": "higher",
+          "points": [
+            {
+              "value": 3,
+              "meanPts": 120.67,
+              "sePts": 0,
+              "dominantBucket": "travelLoaded",
+              "dominantShare": 0.344
+            },
+            {
+              "value": 3.6,
+              "meanPts": 124.33,
+              "sePts": 0,
+              "dominantBucket": "travelLoaded",
+              "dominantShare": 0.337
+            },
+            {
+              "value": 4.2,
+              "meanPts": 137.67,
+              "sePts": 0,
+              "dominantBucket": "travelLoaded",
+              "dominantShare": 0.312
+            },
+            {
+              "value": 4.8,
+              "meanPts": 134.67,
+              "sePts": 0,
+              "dominantBucket": "travelLoaded",
+              "dominantShare": 0.334
+            },
+            {
+              "value": 5.4,
+              "meanPts": 135.67,
+              "sePts": 0,
+              "dominantBucket": "travelLoaded",
+              "dominantShare": 0.334
+            }
+          ],
+          "kneeValue": 4.2,
+          "kneeIndex": 2,
+          "gainToKneePts": 17,
+          "marginalGainBeyondKneePts": 0,
+          "dominantBottleneckAtKnee": "travelLoaded",
+          "dominantBottleneckShare": 0.312
+        }
+      ],
+      "narrative": {
+        "summary": "On the shorter 12.1 m over-BUMP circuit, a tall Bump Hopper scores ~137 pts solo (outscoring the baseline Trench Turret by ~30 pts despite being height-blocked from the TRENCH). Performance climbs sharply until hopper capacity reaches 20 FUEL (+20.33 pts), unload cadence reaches 0.25 s/piece (+29.67 pts), and drive speed reaches 4.2 m/s (+17.0 pts), after which loaded transit over the BUMP (31-34% of active time) hard-caps solo throughput.",
+        "diminishingReturns": [
+          {
+            "curveId": "hopper-capacity",
+            "pointer": "/storage/capacity/fuel/value",
+            "thresholdValue": 20,
+            "unit": "pieces",
+            "takeaway": "Expanding capacity from 10 to 20 FUEL adds +20.33 pts (117.0 -> 137.33 pts) and trims loaded transit from 56.4 s to 50.3 s. Beyond 20 pieces, marginal gain is 0.0 pts under the standard cycler policy (fill_target = 17), with travelLoaded fixed at 32.6%; larger 40-55 FUEL hoppers only pay off when paired with a higher-batch hoarding or closed-Hub banking routine."
+          },
+          {
+            "curveId": "unload-cadence",
+            "pointer": "/outputs/0/secondsPerPiece/value",
+            "thresholdValue": 0.25,
+            "unit": "s/piece",
+            "takeaway": "Speeding stationary Hub discharge from 0.40 to 0.25 s/piece captures +29.67 pts (99.0 -> 128.67 pts) and reduces deliver share from 37.8% to 30.7%. Faster fire rates down to 0.07 s/piece add at most +2.0 pts (peaking at 130.67 pts at 0.15 s/piece) as the bottleneck shifts immediately from deliver to travelLoaded (33.5-34.3%)."
+          },
+          {
+            "curveId": "drive-speed",
+            "pointer": "/drive/topSpeed/value",
+            "thresholdValue": 4.2,
+            "unit": "m/s",
+            "takeaway": "Raising drive speed from 3.0 to 4.2 m/s adds +17.0 pts (120.67 -> 137.67 pts) and lowers loaded return time from 52.7 s to 48.8 s. Above 4.2 m/s, marginal gain is 0.0 pts (134.67-135.67 pts at 4.8-5.4 m/s) because BUMP ramp traversal and short-leg acceleration cap usable speed while travelLoaded holds at 31.2-33.4%."
+          }
+        ],
+        "archetypeImplications": "An over-BUMP archetype does not need an ultra-fast 14+ FUEL/s shooter or >4.4 m/s drivetrain: a reliable 4-7 FUEL/s (0.15-0.25 s/piece) hood shooter and 4.2 m/s swerve capture essentially all solo cycling value. If a team invests the height envelope in a 35-55 FUEL hopper, its behavior must explicitly raise batch fill targets or bank during inactive Hub shifts rather than running a 17-piece cycler loop."
+      }
+    },
+    {
+      "motionId": "score-fuel-scored-in-an-active-hub-chute",
+      "title": "FUEL scored in an active HUB (CHUTE <-> HUB)",
+      "evidenceFiles": [
+        {
+          "file": "sweeps/cp2-chute-depot.json",
+          "sha256": "04ddb9dd7f0e21b18899210d7ca165d36e87dd7868300b9273b3d74d22006446"
+        }
+      ],
+      "replayRunId": "cp2-combo-chute-local-l2",
+      "curves": [
+        {
+          "id": "unload-cadence",
+          "pointer": "/outputs/0/secondsPerPiece/value",
+          "label": "Unload Cadence",
+          "unit": "s/piece",
+          "betterDirection": "lower",
+          "points": [
+            {
+              "value": 0.45,
+              "meanPts": 79,
+              "sePts": 0,
+              "dominantBucket": "deliver",
+              "dominantShare": 0.302
+            },
+            {
+              "value": 0.25,
+              "meanPts": 86.5,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.293
+            },
+            {
+              "value": 0.15,
+              "meanPts": 95.5,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.304
+            },
+            {
+              "value": 0.08,
+              "meanPts": 112,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.392
+            }
+          ],
+          "kneeValue": 0.08,
+          "kneeIndex": 3,
+          "gainToKneePts": 33,
+          "marginalGainBeyondKneePts": 0,
+          "dominantBottleneckAtKnee": "travelEmpty",
+          "dominantBottleneckShare": 0.392
+        },
+        {
+          "id": "hopper-capacity",
+          "pointer": "/storage/capacity/fuel/value",
+          "label": "Hopper Fuel Capacity",
+          "unit": "pieces",
+          "betterDirection": "higher",
+          "points": [
+            {
+              "value": 6,
+              "meanPts": 75.5,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.269
+            },
+            {
+              "value": 14,
+              "meanPts": 81.5,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.314
+            },
+            {
+              "value": 22,
+              "meanPts": 97.5,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.402
+            },
+            {
+              "value": 30,
+              "meanPts": 99.5,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.404
+            }
+          ],
+          "kneeValue": 22,
+          "kneeIndex": 2,
+          "gainToKneePts": 22,
+          "marginalGainBeyondKneePts": 2,
+          "dominantBottleneckAtKnee": "travelEmpty",
+          "dominantBottleneckShare": 0.402
+        }
+      ],
+      "narrative": {
+        "summary": "On the short Alliance-Zone Outpost Chute-to-Hub circuit, throughput rises sharply with both faster Hub discharge (+33.0 pts down to 0.08 s/piece) and a larger hopper up to 22 FUEL (+22.0 pts), reaching 97.5-112.0 pts solo. Once the robot carries 22+ FUEL and unloads quickly, empty return transit to the Chute (39.2-40.4% of active time) and human-player supply cadence cap further gains.",
+        "diminishingReturns": [
+          {
+            "curveId": "unload-cadence",
+            "pointer": "/outputs/0/secondsPerPiece/value",
+            "thresholdValue": 0.08,
+            "unit": "s/piece",
+            "takeaway": "Cutting Hub discharge time from 0.45 to 0.08 s/piece adds +33.0 pts (79.0 -> 112.0 pts) by slashing deliver time from 48.1 s (30.2%) to 15.4 s (9.8%) and fitting extra trips before Hub windows close. No knee is reached before 0.08 s/piece, where travelEmpty (39.2%) takes over as the dominant bottleneck."
+          },
+          {
+            "curveId": "hopper-capacity",
+            "pointer": "/storage/capacity/fuel/value",
+            "thresholdValue": 22,
+            "unit": "pieces",
+            "takeaway": "Expanding hopper capacity from 6 to 22 FUEL adds +22.0 pts (75.5 -> 97.5 pts) and cuts windowWait time from 34.8 s down to 10.8 s by letting the robot absorb full Chute batches. Above 22 pieces, only +2.0 pts remain (99.5 pts at 30 pieces) as travelEmpty (40.2-40.4%) dominates."
+          }
+        ],
+        "archetypeImplications": "A robot relying on the Outpost Chute loop benefits disproportionately from a rapid-fire shooter (<=0.10 s/piece) and a 22-FUEL hopper to buffer human-player drops, but cannot match midfield cycling (112 pts vs. 137-147 pts) on its own; treat Chute feeding as a secondary burst or low-congestion fallback rather than a primary match-long role."
+      }
+    },
+    {
+      "motionId": "score-fuel-scored-in-an-active-hub-depot",
+      "title": "FUEL scored in an active HUB (DEPOT <-> HUB)",
+      "evidenceFiles": [
+        {
+          "file": "sweeps/cp2-chute-depot.json",
+          "sha256": "04ddb9dd7f0e21b18899210d7ca165d36e87dd7868300b9273b3d74d22006446"
+        }
+      ],
+      "replayRunId": "cp2-combo-trench-wait",
+      "curves": [
+        {
+          "id": "intake-cadence",
+          "pointer": "/inputs/0/secondsPerPiece/value",
+          "label": "Intake Cadence",
+          "unit": "s/piece",
+          "betterDirection": "lower",
+          "points": [
+            {
+              "value": 0.45,
+              "meanPts": 7.5,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.345
+            },
+            {
+              "value": 0.25,
+              "meanPts": 13,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.355
+            },
+            {
+              "value": 0.15,
+              "meanPts": 14,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.38
+            },
+            {
+              "value": 0.1,
+              "meanPts": 19,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.45
+            }
+          ],
+          "kneeValue": 0.1,
+          "kneeIndex": 3,
+          "gainToKneePts": 11.5,
+          "marginalGainBeyondKneePts": 0,
+          "dominantBottleneckAtKnee": "travelEmpty",
+          "dominantBottleneckShare": 0.45
+        },
+        {
+          "id": "hopper-capacity",
+          "pointer": "/storage/capacity/fuel/value",
+          "label": "Hopper Fuel Capacity",
+          "unit": "pieces",
+          "betterDirection": "higher",
+          "points": [
+            {
+              "value": 6,
+              "meanPts": 12,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.4
+            },
+            {
+              "value": 12,
+              "meanPts": 14,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.4
+            },
+            {
+              "value": 18,
+              "meanPts": 14,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.4
+            },
+            {
+              "value": 24,
+              "meanPts": 14,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.4
+            }
+          ],
+          "kneeValue": 12,
+          "kneeIndex": 1,
+          "gainToKneePts": 2,
+          "marginalGainBeyondKneePts": 0,
+          "dominantBottleneckAtKnee": "travelEmpty",
+          "dominantBottleneckShare": 0.4
+        }
+      ],
+      "narrative": {
+        "summary": "In the 20 s Autonomous opening burst from the Alliance Depot, fast floor intake is the decisive lever (+11.5 pts from 0.45 to 0.10 s/piece, reaching 19.0 pts), whereas hopper capacity saturates early at 12 FUEL (+2.0 pts, flat at 14.0 pts from 12 to 24 pieces) because the 20 s clock limits how many pieces can be gathered and shot.",
+        "diminishingReturns": [
+          {
+            "curveId": "intake-cadence",
+            "pointer": "/inputs/0/secondsPerPiece/value",
+            "thresholdValue": 0.1,
+            "unit": "s/piece",
+            "takeaway": "Speeding floor intake from 0.45 to 0.10 s/piece adds +11.5 pts (7.5 -> 19.0 pts) in the 20 s Auto window by cutting acquisition time from 3.6 s (18.0%) to 0.9 s (4.5%) and unlocking an extra Depot sweep. At 0.10 s/piece, empty transit (9.0 s, 45.0%) and shooting (5.3 s, 26.5%) bound Auto output."
+          },
+          {
+            "curveId": "hopper-capacity",
+            "pointer": "/storage/capacity/fuel/value",
+            "thresholdValue": 12,
+            "unit": "pieces",
+            "takeaway": "Growing capacity from 6 to 12 FUEL adds +2.0 pts (12.0 -> 14.0 pts) by trimming loaded transit from 6.6 s (33.0%) to 4.5 s (22.5%). Beyond 12 pieces, marginal gain is 0.0 pts (flat at 14.0 pts at 18 and 24 pieces) with travelEmpty locked at 40.0% inside the 20 s Auto clock."
+          }
+        ],
+        "archetypeImplications": "Any archetype targeting an Auto Depot opening sweep needs a crisp <=0.10-0.15 s/piece floor intake more than a huge hopper; a 12-18 FUEL hopper already captures 100% of the 20 s Depot burst, freeing volume and weight for fast Auto pathing or an Auto Level-1 climb."
+      }
+    },
+    {
+      "motionId": "feed-field-corral-neutral-zone-under-trench",
+      "title": "Robot banking: NEUTRAL ZONE <-> Under TRENCH <-> CORRAL",
+      "evidenceFiles": [
+        {
+          "file": "sweeps/cp2-corral-banking.json",
+          "sha256": "fd899872272c9ff0c5be2e3617ab16f90b3e1ee490be0bc3e1f67388db650401"
+        }
+      ],
+      "replayRunId": "cp2-combo-trench-bank-l1",
+      "curves": [
+        {
+          "id": "hopper-capacity",
+          "pointer": "/storage/capacity/fuel/value",
+          "label": "Hopper Fuel Capacity",
+          "unit": "pieces",
+          "betterDirection": "higher",
+          "points": [
+            {
+              "value": 8,
+              "meanPts": 104.5,
+              "sePts": 0,
+              "dominantBucket": "travelLoaded",
+              "dominantShare": 0.306
+            },
+            {
+              "value": 16,
+              "meanPts": 130.5,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.334
+            },
+            {
+              "value": 24,
+              "meanPts": 137.5,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.322
+            },
+            {
+              "value": 32,
+              "meanPts": 143,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.335
+            }
+          ],
+          "kneeValue": 24,
+          "kneeIndex": 2,
+          "gainToKneePts": 33,
+          "marginalGainBeyondKneePts": 5.5,
+          "dominantBottleneckAtKnee": "travelEmpty",
+          "dominantBottleneckShare": 0.322
+        }
+      ],
+      "narrative": {
+        "summary": "Banking Neutral Zone Fuel under the TRENCH into the Corral during inactive Hub shifts lifts solo output to 137.5-143.0 pts while holding windowWait near zero (1.5-3.0 s). Hopper capacity drives +33.0 pts up to 24 FUEL (104.5 -> 137.5 pts), after which empty transit (32.2%) and Neutral Zone acquisition (31.8-33.5%) cap marginal gains.",
+        "diminishingReturns": [
+          {
+            "curveId": "hopper-capacity",
+            "pointer": "/storage/capacity/fuel/value",
+            "thresholdValue": 24,
+            "unit": "pieces",
+            "takeaway": "Expanding under-TRENCH hopper capacity from 8 to 24 FUEL adds +33.0 pts (104.5 -> 137.5 pts) by slashing loaded return time from 48.5 s (30.6%) to 33.3 s (21.0%). Pushing to 32 pieces adds only +5.5 pts (143.0 pts) as travelEmpty (32.2%) and acquire (33.5%) dominate the match clock."
+          }
+        ],
+        "archetypeImplications": "A low-profile Outpost Banker (<=0.56 m TRENCH clearance) should target a 24-FUEL hopper to unlock closed-Hub Corral banking (~137.5 pts solo, outscoring a non-banking Trench cycler by ~25-30 pts) without compromising structural stiffness or low CG to chase 32+ pieces."
+      }
+    },
+    {
+      "motionId": "feed-field-corral-neutral-zone-over-bump",
+      "title": "Robot banking: NEUTRAL ZONE <-> Over BUMP <-> CORRAL",
+      "evidenceFiles": [
+        {
+          "file": "sweeps/cp2-corral-banking.json",
+          "sha256": "fd899872272c9ff0c5be2e3617ab16f90b3e1ee490be0bc3e1f67388db650401"
+        }
+      ],
+      "replayRunId": "cp2-combo-bump-bank-l1",
+      "curves": [
+        {
+          "id": "hopper-capacity",
+          "pointer": "/storage/capacity/fuel/value",
+          "label": "Hopper Fuel Capacity",
+          "unit": "pieces",
+          "betterDirection": "higher",
+          "points": [
+            {
+              "value": 12,
+              "meanPts": 118.5,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.413
+            },
+            {
+              "value": 24,
+              "meanPts": 144,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.445
+            },
+            {
+              "value": 38,
+              "meanPts": 137.5,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.443
+            },
+            {
+              "value": 55,
+              "meanPts": 147,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.463
+            }
+          ],
+          "kneeValue": 24,
+          "kneeIndex": 1,
+          "gainToKneePts": 25.5,
+          "marginalGainBeyondKneePts": 3,
+          "dominantBottleneckAtKnee": "acquire",
+          "dominantBottleneckShare": 0.445
+        }
+      ],
+      "narrative": {
+        "summary": "Over-BUMP closed-Hub Corral banking achieves the highest solo Fuel output among local banking motions (144.0-147.0 pts) while keeping windowWait to 1.8-2.1 s. Most of the capacity payoff arrives by 24 FUEL (+25.5 pts, 118.5 -> 144.0 pts), after which Neutral Zone floor acquisition (44.3-46.3% of active time) hard-caps throughput.",
+        "diminishingReturns": [
+          {
+            "curveId": "hopper-capacity",
+            "pointer": "/storage/capacity/fuel/value",
+            "thresholdValue": 24,
+            "unit": "pieces",
+            "takeaway": "Growing over-BUMP hopper capacity from 12 to 24 FUEL adds +25.5 pts (118.5 -> 144.0 pts) and cuts loaded return time from 33.0 s (21.6%) to 28.0 s (17.9%). Beyond 24 pieces, peak gain is only +3.0 pts (147.0 pts at 55, dipping to 137.5 at 38 on batch-timing alignment) because acquire time (44.3-46.3%) dominates."
+          }
+        ],
+        "archetypeImplications": "Even on a full-height (0.762 m) Bump Hopper running closed-Hub Corral banking, a 24-30 FUEL hopper captures nearly all solo value unless intake cadence is simultaneously accelerated; oversized 40-55 FUEL bins only justify their mass if the robot pairs banking with a faster intake or multi-shift hoarding."
+      }
+    },
+    {
+      "motionId": "endgame-each-robot-at-level-1",
+      "title": "Each ROBOT at LEVEL 1",
+      "evidenceFiles": [
+        {
+          "file": "sweeps/cp2-tower-climbs.json",
+          "sha256": "764acce0daef1c8fdab32df70849353165f038566bd6bd0f360675e8e19927c0"
+        }
+      ],
+      "replayRunId": "cp2-combo-trench-autol1-l3",
+      "curves": [
+        {
+          "id": "climb-time",
+          "pointer": "/endgame/climbTime/value",
+          "label": "Tower Climb Time",
+          "unit": "s",
+          "betterDirection": "lower",
+          "points": [
+            {
+              "value": 10,
+              "meanPts": 150.5,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.301
+            },
+            {
+              "value": 7,
+              "meanPts": 160.5,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.301
+            },
+            {
+              "value": 4.5,
+              "meanPts": 160.5,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.301
+            },
+            {
+              "value": 2,
+              "meanPts": 160.5,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.301
+            }
+          ],
+          "kneeValue": 7,
+          "kneeIndex": 1,
+          "gainToKneePts": 10,
+          "marginalGainBeyondKneePts": 0,
+          "dominantBottleneckAtKnee": "acquire",
+          "dominantBottleneckShare": 0.301
+        }
+      ],
+      "narrative": {
+        "summary": "For the Level 1 Tower climb under the fixed 12.9 s endgame reservation, climb duration exhibits a sharp step threshold at 7.0 s: cutting climb time from 10.0 s to 7.0 s secures the 10-pt climb (+10.0 pts, 150.5 -> 160.5 pts), while faster climbs down to 2.0 s add 0.0 pts because the robot still breaks off at the same match clock.",
+        "diminishingReturns": [
+          {
+            "curveId": "climb-time",
+            "pointer": "/endgame/climbTime/value",
+            "thresholdValue": 7,
+            "unit": "s",
+            "takeaway": "Reducing L1 climb time from 10.0 to 7.0 s adds +10.0 pts (150.5 -> 160.5 pts) by completing the climb inside the 12.9 s endgame window (approach + climb). Below 7.0 s (4.5 s and 2.0 s), marginal gain is 0.0 pts under the fixed break-off policy while full-match scoring remains acquisition-bound (30.1%)."
+          }
+        ],
+        "archetypeImplications": "A simple, reliable <=7.0 s L1 climber captures the full 10-pt Endgame bonus (and enables the 15-pt Auto L1 climb); engineering a sub-3 s L1 mechanism only pays off if the driver or behavior explicitly delays Endgame break-off to squeeze in an extra Fuel cycle."
+      }
+    },
+    {
+      "motionId": "endgame-each-robot-at-level-2",
+      "title": "Each ROBOT at LEVEL 2",
+      "evidenceFiles": [
+        {
+          "file": "sweeps/cp2-tower-climbs.json",
+          "sha256": "764acce0daef1c8fdab32df70849353165f038566bd6bd0f360675e8e19927c0"
+        }
+      ],
+      "replayRunId": "cp2-combo-bump-hoard-l2",
+      "curves": [
+        {
+          "id": "climb-time",
+          "pointer": "/endgame/climbTime/value",
+          "label": "Tower Climb Time",
+          "unit": "s",
+          "betterDirection": "lower",
+          "points": [
+            {
+              "value": 10,
+              "meanPts": 158,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.498
+            },
+            {
+              "value": 7,
+              "meanPts": 158,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.498
+            },
+            {
+              "value": 4.5,
+              "meanPts": 158,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.498
+            },
+            {
+              "value": 2,
+              "meanPts": 158,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.498
+            }
+          ],
+          "kneeValue": 10,
+          "kneeIndex": 0,
+          "gainToKneePts": 0,
+          "marginalGainBeyondKneePts": 0,
+          "dominantBottleneckAtKnee": "acquire",
+          "dominantBottleneckShare": 0.498
+        }
+      ],
+      "narrative": {
+        "summary": "Under the Level 2 climb behavior (14.9 s endgame window), total solo score is completely flat at 158.0 pts across climb times from 10.0 s down to 2.0 s (knee at 10.0 s, 0.0 pts gain). Every tested climb duration finishes inside the allocated endgame window while Neutral Zone acquisition (49.8% of active time) dominates full-match output.",
+        "diminishingReturns": [
+          {
+            "curveId": "climb-time",
+            "pointer": "/endgame/climbTime/value",
+            "thresholdValue": 10,
+            "unit": "s",
+            "takeaway": "At 10.0 s climb time, the L2 climb already completes within the 14.9 s endgame allocation (158.0 pts). Faster climbs at 7.0, 4.5, and 2.0 s yield 0.0 pts additional score because break-off timing is unchanged and acquire (79.5 s, 49.8%) dominates the match."
+          }
+        ],
+        "archetypeImplications": "For a Bump Hopper L2 archetype, reliability and repeatability of a <=10.0 s climb matter far more than raw climb speed; only pair a faster (<5 s) L2 mechanism with a later break-off policy so saved endgame seconds convert into extra Fuel scoring."
+      }
+    },
+    {
+      "motionId": "endgame-each-robot-at-level-3",
+      "title": "Each ROBOT at LEVEL 3",
+      "evidenceFiles": [
+        {
+          "file": "sweeps/cp2-tower-climbs.json",
+          "sha256": "764acce0daef1c8fdab32df70849353165f038566bd6bd0f360675e8e19927c0"
+        }
+      ],
+      "replayRunId": "cp2-combo-trench-autol1-l3",
+      "curves": [
+        {
+          "id": "climb-time",
+          "pointer": "/endgame/climbTime/value",
+          "label": "Tower Climb Time",
+          "unit": "s",
+          "betterDirection": "lower",
+          "points": [
+            {
+              "value": 10,
+              "meanPts": 160.5,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.299
+            },
+            {
+              "value": 7,
+              "meanPts": 160.5,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.299
+            },
+            {
+              "value": 4.5,
+              "meanPts": 160.5,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.299
+            },
+            {
+              "value": 2,
+              "meanPts": 160.5,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.299
+            }
+          ],
+          "kneeValue": 10,
+          "kneeIndex": 0,
+          "gainToKneePts": 0,
+          "marginalGainBeyondKneePts": 0,
+          "dominantBottleneckAtKnee": "acquire",
+          "dominantBottleneckShare": 0.299
+        }
+      ],
+      "narrative": {
+        "summary": "Under the Level 3 climb behavior (15.0 s endgame window), solo score holds flat at 160.5 pts from 10.0 s down to 2.0 s (knee at 10.0 s, 0.0 pts gain), locking in the 30-pt L3 endgame reward on every tested point while full-match throughput remains bounded by floor acquisition (29.9%) and empty transit (26.3%).",
+        "diminishingReturns": [
+          {
+            "curveId": "climb-time",
+            "pointer": "/endgame/climbTime/value",
+            "thresholdValue": 10,
+            "unit": "s",
+            "takeaway": "A 10.0 s L3 climb already finishes cleanly inside the 15.0 s endgame window (160.5 pts). Shortening climb time to 7.0, 4.5, or 2.0 s adds 0.0 pts unless the behavior delays break-off to trade saved climb seconds for an additional Hub cycle; acquire (29.9%) remains the dominant match bottleneck."
+          }
+        ],
+        "archetypeImplications": "A Trench Climber L3 should prioritize packaging a sturdy, reliable <=10.0 s L3 mechanism inside the 0.56 m TRENCH height ceiling over chasing sub-4 s winch speed; speed only creates extra points when coupled with dynamic late break-off."
+      }
+    }
+  ],
+  "routineCombinations": [
+    {
+      "id": "cp2-combo-trench-wait",
+      "title": "CP2 Combo A: Trench Turret + Active-Hub Wait (No Climb)",
+      "bot": {
+        "file": "concepts/trench-turret.json",
+        "sha256": "6310556945cd608d39dc272f8729ddcc182be53d26c41322e7893445163ed3a7"
+      },
+      "behavior": {
+        "file": "behaviors/cycler-no-climb.json",
+        "sha256": "1740415c93cf0eb415cc115b9e5a2bd65d5dd39867696f9ebaa94c368bc8609b"
+      },
+      "routineSchedule": {
+        "auto": "Depot sweep + Neutral Zone under-Trench Hub cycle (14 pts)",
+        "openWindow": "Neutral Zone under-Trench Hub cycling, 20-FUEL hopper, 5 FUEL/s shoot-on-the-move",
+        "closedWindow": "Defer scoring + ferry 44 Fuel toward Alliance side (4.2 s window wait)",
+        "endgame": "Continue Hub scoring, no Tower climb (0 pts)"
+      },
+      "totalSoloPts": 105,
+      "cyclePts": 105,
+      "endgamePts": 0,
+      "bankedOrFerriedCount": 44,
+      "timeBuckets": {
+        "travelEmptyS": 54.5,
+        "travelLoadedS": 39,
+        "acquireS": 21,
+        "deliverS": 37,
+        "windowWaitS": 4.2,
+        "endgameS": 0,
+        "idleOrDisabledS": 10.4
+      },
+      "bottleneckHint": "Loaded-return bound (39s): test low-clearance corridor envelope or shoot-on-the-move",
+      "replayRunId": "cp2-combo-trench-wait"
+    },
+    {
+      "id": "cp2-combo-trench-bank-l1",
+      "title": "CP2 Combo B: Outpost Banker + Closed-Hub Corral/Ferry Loop",
+      "bot": {
+        "file": "concepts/outpost-banker.json",
+        "sha256": "ac6921ea1665dc03fb1a76a14e1a0ae0935a229ff5af7c3e9f144d3a37db7388"
+      },
+      "behavior": {
+        "file": "behaviors/banker-corral.json",
+        "sha256": "f59f62b9d33f556ca641e9290854610e4898b1ecafb865bb95483d12f3e05bfa"
+      },
+      "routineSchedule": {
+        "auto": "Depot sweep + Neutral Zone under-Trench Hub burst (26 pts)",
+        "openWindow": "Fast 4.9 m/s under-Trench 24-FUEL Hub cycling at 10 FUEL/s",
+        "closedWindow": "Corral bank / Alliance-side ferry (24 ferried; solo-scenario omits bankingTargets, 1.5 s window wait)",
+        "endgame": "Continue Hub scoring, no Tower climb (0 pts)"
+      },
+      "totalSoloPts": 132,
+      "cyclePts": 132,
+      "endgamePts": 0,
+      "bankedOrFerriedCount": 24,
+      "timeBuckets": {
+        "travelEmptyS": 50.7,
+        "travelLoadedS": 36.3,
+        "acquireS": 48.9,
+        "deliverS": 20.6,
+        "windowWaitS": 1.5,
+        "endgameS": 0,
+        "idleOrDisabledS": 8.1
+      },
+      "bottleneckHint": "Loaded-return bound (36s): test low-clearance corridor envelope or shoot-on-the-move",
+      "replayRunId": "cp2-combo-trench-bank-l1"
+    },
+    {
+      "id": "cp2-combo-trench-autol1-l3",
+      "title": "CP2 Combo C: Trench Climber L3 + Auto L1 Unlatch + Endgame L3",
+      "bot": {
+        "file": "concepts/trench-climber-l3.json",
+        "sha256": "b402d2f6316b9f6a584e7ded55c3b1b4beb100b3a5f4ce601bd97a8e069480bf"
+      },
+      "behavior": {
+        "file": "behaviors/cycler-auto-l1-teleop-l3.json",
+        "sha256": "a0e3b947f000bb779b39f832bc65118f408e437d7df96ef6675009e6394da430"
+      },
+      "routineSchedule": {
+        "auto": "Auto Depot + Neutral Zone Hub burst (31 pts; arbiter stayed on Fuel over +15 Auto L1)",
+        "openWindow": "Under-Trench 17-FUEL Hub cycling at 10 FUEL/s (4.6 m/s swerve)",
+        "closedWindow": "Defer scoring + ferry 34 Fuel toward Alliance side (1.8 s window wait)",
+        "endgame": "3-stage telescoping Tower L3 climb (+30 pts, latched at 155.5 s)"
+      },
+      "totalSoloPts": 162,
+      "cyclePts": 132,
+      "endgamePts": 30,
+      "bankedOrFerriedCount": 34,
+      "timeBuckets": {
+        "travelEmptyS": 37.2,
+        "travelLoadedS": 31.4,
+        "acquireS": 53.1,
+        "deliverS": 20.1,
+        "windowWaitS": 1.8,
+        "endgameS": 15,
+        "idleOrDisabledS": 7.5
+      },
+      "bottleneckHint": "Acquisition bound (53s): test wider intake or faster secondsPerPiece",
+      "replayRunId": "cp2-combo-trench-autol1-l3"
+    },
+    {
+      "id": "cp2-combo-bump-hoard-l2",
+      "title": "CP2 Combo D: Bump Hopper L2 + Closed-Hub Hoard + Endgame L2",
+      "bot": {
+        "file": "concepts/bump-hopper-l2.json",
+        "sha256": "b83d7512e1c250896c0c18ce403abecac38de8ca0a2b204ccd01493e019ea144"
+      },
+      "behavior": {
+        "file": "behaviors/cycler-l2-climb.json",
+        "sha256": "b1d1b735d3f8cf66a218fa4fbce15a5b2ba8d399e6dcfcf9942e6674dce4cbc5"
+      },
+      "routineSchedule": {
+        "auto": "Depot sweep + over-Bump Hub burst (26 pts)",
+        "openWindow": "Over-Bump 38-FUEL bulk bursts at 8.3 FUEL/s (106 pts in Shifts 2 & 4)",
+        "closedWindow": "Fill/hoard 38-FUEL hopper in Neutral Zone and stage for Hub open (0.9 s window wait)",
+        "endgame": "2-stage Tower L2 climb (+20 pts, latched at 154.5 s)"
+      },
+      "totalSoloPts": 187,
+      "cyclePts": 167,
+      "endgamePts": 20,
+      "bankedOrFerriedCount": 0,
+      "timeBuckets": {
+        "travelEmptyS": 21.9,
+        "travelLoadedS": 19.8,
+        "acquireS": 78.3,
+        "deliverS": 24,
+        "windowWaitS": 0.9,
+        "endgameS": 14.9,
+        "idleOrDisabledS": 6.3
+      },
+      "bottleneckHint": "Corridor refused (under-trench-arm-blue-1: height_blocked, 0.700 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM",
+      "replayRunId": "cp2-combo-bump-hoard-l2"
+    },
+    {
+      "id": "cp2-combo-bump-bank-l1",
+      "title": "CP2 Combo E: Bump Hopper 40 + Closed-Hub Corral Banking",
+      "bot": {
+        "file": "concepts/bump-hopper.json",
+        "sha256": "c4b2964ad90af8d359890708145474b290082c9f7575651544f4df995b3b7f31"
+      },
+      "behavior": {
+        "file": "behaviors/banker-corral.json",
+        "sha256": "f59f62b9d33f556ca641e9290854610e4898b1ecafb865bb95483d12f3e05bfa"
+      },
+      "routineSchedule": {
+        "auto": "Depot sweep + Hub burst (26 pts)",
+        "openWindow": "Alliance-biased + over-Bump 40-FUEL Hub bursts at 8.3 FUEL/s",
+        "closedWindow": "Corral bank / Alliance-side ferry (40 ferried; 2.1 s window wait)",
+        "endgame": "Continue Hub scoring, no Tower climb (0 pts)"
+      },
+      "totalSoloPts": 135,
+      "cyclePts": 135,
+      "endgamePts": 0,
+      "bankedOrFerriedCount": 40,
+      "timeBuckets": {
+        "travelEmptyS": 30.2,
+        "travelLoadedS": 27.3,
+        "acquireS": 72.1,
+        "deliverS": 24.9,
+        "windowWaitS": 2.1,
+        "endgameS": 0,
+        "idleOrDisabledS": 9.5
+      },
+      "bottleneckHint": "Corridor refused (under-trench-arm-blue-1: height_blocked, 0.700 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM",
+      "replayRunId": "cp2-combo-bump-bank-l1"
+    },
+    {
+      "id": "cp2-combo-chute-local-l2",
+      "title": "CP2 Combo F: Trench Turret + Alliance-Zone Outpost Chute Local Loop",
+      "bot": {
+        "file": "concepts/trench-turret.json",
+        "sha256": "6310556945cd608d39dc272f8729ddcc182be53d26c41322e7893445163ed3a7"
+      },
+      "behavior": {
+        "file": "behaviors/cycler-human-route.json",
+        "sha256": "a817b3a9f878eb6698e76360eb9dcfb7267f8ab28981ce32d9257862b7cf552f"
+      },
+      "routineSchedule": {
+        "auto": "Alliance Depot sweep + local Hub scoring (20 pts)",
+        "openWindow": "Alliance-Zone Outpost Chute local loop (8-FUEL min batch, 5 FUEL/s)",
+        "closedWindow": "Collect incoming Chute drops locally in Alliance Zone (0.9 s window wait)",
+        "endgame": "Continue local Chute Hub scoring, no Tower climb (0 pts)"
+      },
+      "totalSoloPts": 95,
+      "cyclePts": 95,
+      "endgamePts": 0,
+      "bankedOrFerriedCount": 0,
+      "timeBuckets": {
+        "travelEmptyS": 67.3,
+        "travelLoadedS": 24.7,
+        "acquireS": 38.2,
+        "deliverS": 27.2,
+        "windowWaitS": 0.9,
+        "endgameS": 0,
+        "idleOrDisabledS": 7.8
+      },
+      "bottleneckHint": "Empty-travel bound (67s): test dual-face intake or higher drive.topSpeed",
+      "replayRunId": "cp2-combo-chute-local-l2"
+    }
+  ]
+}

@@ -1,0 +1,814 @@
+{
+  "schema": "agent-frc/kickoff-sweep-bundle@1",
+  "motions": [
+    {
+      "motionId": "score-fuel-scored-in-an-active-hub-chute",
+      "title": "FUEL scored in an active HUB (CHUTE <-> HUB)",
+      "scenario": "kickoff/field/scenario-route-chute-feed.json",
+      "bot": "kickoff/concepts/trench-turret.json",
+      "behavior": "kickoff/behaviors/cycler-human-route.json",
+      "seeds": 2,
+      "sweeps": [
+        {
+          "id": "unload-cadence",
+          "axis": "B1:outputs.0.secondsPerPiece",
+          "pointer": "/outputs/0/secondsPerPiece/value",
+          "label": "Unload Cadence",
+          "unit": "s/piece",
+          "betterDirection": "lower",
+          "seeds": 2,
+          "points": [
+            {
+              "value": 0.45,
+              "meanPts": 79,
+              "sePts": 0,
+              "dominantBucket": "deliver",
+              "dominantShare": 0.302
+            },
+            {
+              "value": 0.25,
+              "meanPts": 86.5,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.293
+            },
+            {
+              "value": 0.15,
+              "meanPts": 95.5,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.304
+            },
+            {
+              "value": 0.08,
+              "meanPts": 112,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.392
+            }
+          ],
+          "rawResults": [
+            {
+              "axis": "B1:outputs.0.secondsPerPiece",
+              "value": 0.45,
+              "meanBluePoints": 79,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 39.9,
+                  "acquireS": 37.8,
+                  "travelLoadedS": 16.2,
+                  "windowWaitS": 17.4,
+                  "deliverS": 48.1,
+                  "defendS": 0,
+                  "endgameS": 0,
+                  "idleOrDisabledS": 6.7,
+                  "travelEmptyPct": 25,
+                  "acquirePct": 23.7,
+                  "travelLoadedPct": 10.2,
+                  "windowWaitPct": 10.9,
+                  "deliverPct": 30.2,
+                  "defendPct": 0,
+                  "endgamePct": 0,
+                  "trafficEscapes": 13,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 0,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 1.55,
+                  "bottleneckHint": "Empty-travel bound (40s): test dual-face intake or higher drive.topSpeed"
+                }
+              }
+            },
+            {
+              "axis": "B1:outputs.0.secondsPerPiece",
+              "value": 0.25,
+              "meanBluePoints": 86.5,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 46.4,
+                  "acquireS": 41.4,
+                  "travelLoadedS": 17.7,
+                  "windowWaitS": 24.3,
+                  "deliverS": 28.8,
+                  "defendS": 0,
+                  "endgameS": 0,
+                  "idleOrDisabledS": 7.5,
+                  "travelEmptyPct": 29.3,
+                  "acquirePct": 26.1,
+                  "travelLoadedPct": 11.2,
+                  "windowWaitPct": 15.3,
+                  "deliverPct": 18.2,
+                  "defendPct": 0,
+                  "endgamePct": 0,
+                  "trafficEscapes": 9,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 1,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 1.47,
+                  "bottleneckHint": "Window-wait bound (24s sitting full): test larger capacity or ferry_stock"
+                }
+              }
+            },
+            {
+              "axis": "B1:outputs.0.secondsPerPiece",
+              "value": 0.15,
+              "meanBluePoints": 95.5,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 48,
+                  "acquireS": 38.7,
+                  "travelLoadedS": 23.1,
+                  "windowWaitS": 27.3,
+                  "deliverS": 21,
+                  "defendS": 0,
+                  "endgameS": 0,
+                  "idleOrDisabledS": 8,
+                  "travelEmptyPct": 30.4,
+                  "acquirePct": 24.5,
+                  "travelLoadedPct": 14.6,
+                  "windowWaitPct": 17.3,
+                  "deliverPct": 13.3,
+                  "defendPct": 0,
+                  "endgamePct": 0,
+                  "trafficEscapes": 2,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 1,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 1.23,
+                  "bottleneckHint": "Window-wait bound (27s sitting full): test larger capacity or ferry_stock"
+                }
+              }
+            },
+            {
+              "axis": "B1:outputs.0.secondsPerPiece",
+              "value": 0.08,
+              "meanBluePoints": 112,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 61.3,
+                  "acquireS": 38.1,
+                  "travelLoadedS": 25.5,
+                  "windowWaitS": 16.2,
+                  "deliverS": 15.4,
+                  "defendS": 0,
+                  "endgameS": 0,
+                  "idleOrDisabledS": 9.6,
+                  "travelEmptyPct": 39.2,
+                  "acquirePct": 24.3,
+                  "travelLoadedPct": 16.3,
+                  "windowWaitPct": 10.4,
+                  "deliverPct": 9.8,
+                  "defendPct": 0,
+                  "endgamePct": 0,
+                  "trafficEscapes": 2,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 0,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 1.08,
+                  "bottleneckHint": "Empty-travel bound (61s): test dual-face intake or higher drive.topSpeed"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "hopper-capacity",
+          "axis": "B1:storage.capacity.fuel",
+          "pointer": "/storage/capacity/fuel/value",
+          "label": "Hopper Fuel Capacity",
+          "unit": "pieces",
+          "betterDirection": "higher",
+          "seeds": 2,
+          "points": [
+            {
+              "value": 6,
+              "meanPts": 75.5,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.269
+            },
+            {
+              "value": 14,
+              "meanPts": 81.5,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.314
+            },
+            {
+              "value": 22,
+              "meanPts": 97.5,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.402
+            },
+            {
+              "value": 30,
+              "meanPts": 99.5,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.404
+            }
+          ],
+          "rawResults": [
+            {
+              "axis": "B1:storage.capacity.fuel",
+              "value": 6,
+              "meanBluePoints": 75.5,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 39.3,
+                  "acquireS": 41.7,
+                  "travelLoadedS": 19.5,
+                  "windowWaitS": 34.8,
+                  "deliverS": 20,
+                  "defendS": 0,
+                  "endgameS": 0,
+                  "idleOrDisabledS": 10.8,
+                  "travelEmptyPct": 25.3,
+                  "acquirePct": 26.9,
+                  "travelLoadedPct": 12.6,
+                  "windowWaitPct": 22.4,
+                  "deliverPct": 12.9,
+                  "defendPct": 0,
+                  "endgamePct": 0,
+                  "trafficEscapes": 0,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 1,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 1.62,
+                  "bottleneckHint": "Window-wait bound (35s sitting full): test larger capacity or ferry_stock"
+                }
+              }
+            },
+            {
+              "axis": "B1:storage.capacity.fuel",
+              "value": 14,
+              "meanBluePoints": 81.5,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 48.7,
+                  "acquireS": 38.6,
+                  "travelLoadedS": 20.1,
+                  "windowWaitS": 24,
+                  "deliverS": 23.6,
+                  "defendS": 0,
+                  "endgameS": 0,
+                  "idleOrDisabledS": 11.1,
+                  "travelEmptyPct": 31.4,
+                  "acquirePct": 24.9,
+                  "travelLoadedPct": 13,
+                  "windowWaitPct": 15.5,
+                  "deliverPct": 15.2,
+                  "defendPct": 0,
+                  "endgamePct": 0,
+                  "trafficEscapes": 5,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 1,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 1.42,
+                  "bottleneckHint": "Window-wait bound (24s sitting full): test larger capacity or ferry_stock"
+                }
+              }
+            },
+            {
+              "axis": "B1:storage.capacity.fuel",
+              "value": 22,
+              "meanBluePoints": 97.5,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 63.3,
+                  "acquireS": 36,
+                  "travelLoadedS": 19.2,
+                  "windowWaitS": 10.8,
+                  "deliverS": 28.1,
+                  "defendS": 0,
+                  "endgameS": 0,
+                  "idleOrDisabledS": 8.7,
+                  "travelEmptyPct": 40.2,
+                  "acquirePct": 22.9,
+                  "travelLoadedPct": 12.2,
+                  "windowWaitPct": 6.9,
+                  "deliverPct": 17.9,
+                  "defendPct": 0,
+                  "endgamePct": 0,
+                  "trafficEscapes": 7,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 1,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 1.22,
+                  "bottleneckHint": "Empty-travel bound (63s): test dual-face intake or higher drive.topSpeed"
+                }
+              }
+            },
+            {
+              "axis": "B1:storage.capacity.fuel",
+              "value": 30,
+              "meanBluePoints": 99.5,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 64.3,
+                  "acquireS": 38.7,
+                  "travelLoadedS": 19.2,
+                  "windowWaitS": 8.7,
+                  "deliverS": 28.1,
+                  "defendS": 0,
+                  "endgameS": 0,
+                  "idleOrDisabledS": 7.1,
+                  "travelEmptyPct": 40.4,
+                  "acquirePct": 24.3,
+                  "travelLoadedPct": 12.1,
+                  "windowWaitPct": 5.5,
+                  "deliverPct": 17.7,
+                  "defendPct": 0,
+                  "endgamePct": 0,
+                  "trafficEscapes": 10,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 0,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 1.2,
+                  "bottleneckHint": "Empty-travel bound (64s): test dual-face intake or higher drive.topSpeed"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "motionId": "score-fuel-scored-in-an-active-hub-depot",
+      "title": "FUEL scored in an active HUB (DEPOT <-> HUB)",
+      "scenario": "kickoff/field/solo-scenario.json",
+      "bot": "kickoff/concepts/trench-turret.json",
+      "behavior": "kickoff/behaviors/cycler-no-climb.json",
+      "seconds": 20,
+      "seeds": 2,
+      "sweeps": [
+        {
+          "id": "intake-cadence",
+          "axis": "B1:inputs.0.secondsPerPiece",
+          "pointer": "/inputs/0/secondsPerPiece/value",
+          "label": "Intake Cadence",
+          "unit": "s/piece",
+          "betterDirection": "lower",
+          "seeds": 2,
+          "points": [
+            {
+              "value": 0.45,
+              "meanPts": 7.5,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.345
+            },
+            {
+              "value": 0.25,
+              "meanPts": 13,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.355
+            },
+            {
+              "value": 0.15,
+              "meanPts": 14,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.38
+            },
+            {
+              "value": 0.1,
+              "meanPts": 19,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.45
+            }
+          ],
+          "rawResults": [
+            {
+              "axis": "B1:inputs.0.secondsPerPiece",
+              "value": 0.45,
+              "meanBluePoints": 7.5,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 6.9,
+                  "acquireS": 3.6,
+                  "travelLoadedS": 6.3,
+                  "windowWaitS": 0,
+                  "deliverS": 3.2,
+                  "defendS": 0,
+                  "endgameS": 0,
+                  "idleOrDisabledS": 0.1,
+                  "travelEmptyPct": 34.5,
+                  "acquirePct": 18,
+                  "travelLoadedPct": 31.5,
+                  "windowWaitPct": 0,
+                  "deliverPct": 16,
+                  "defendPct": 0,
+                  "endgamePct": 0,
+                  "trafficEscapes": 1,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 0,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 1.25,
+                  "bottleneckHint": "Balanced loop (3s scoring, 13s travel, 0s window-wait)"
+                }
+              }
+            },
+            {
+              "axis": "B1:inputs.0.secondsPerPiece",
+              "value": 0.25,
+              "meanBluePoints": 13,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 7.1,
+                  "acquireS": 3.3,
+                  "travelLoadedS": 4.8,
+                  "windowWaitS": 0,
+                  "deliverS": 4.8,
+                  "defendS": 0,
+                  "endgameS": 0,
+                  "idleOrDisabledS": 0.1,
+                  "travelEmptyPct": 35.5,
+                  "acquirePct": 16.5,
+                  "travelLoadedPct": 24,
+                  "windowWaitPct": 0,
+                  "deliverPct": 24,
+                  "defendPct": 0,
+                  "endgamePct": 0,
+                  "trafficEscapes": 2,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 0,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 0.91,
+                  "bottleneckHint": "Balanced loop (5s scoring, 12s travel, 0s window-wait)"
+                }
+              }
+            },
+            {
+              "axis": "B1:inputs.0.secondsPerPiece",
+              "value": 0.15,
+              "meanBluePoints": 14,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 7.6,
+                  "acquireS": 2.1,
+                  "travelLoadedS": 5.7,
+                  "windowWaitS": 0,
+                  "deliverS": 4.6,
+                  "defendS": 0,
+                  "endgameS": 0,
+                  "idleOrDisabledS": 0.1,
+                  "travelEmptyPct": 38,
+                  "acquirePct": 10.5,
+                  "travelLoadedPct": 28.5,
+                  "windowWaitPct": 0,
+                  "deliverPct": 23,
+                  "defendPct": 0,
+                  "endgamePct": 0,
+                  "trafficEscapes": 2,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 0,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 0.87,
+                  "bottleneckHint": "Balanced loop (5s scoring, 13s travel, 0s window-wait)"
+                }
+              }
+            },
+            {
+              "axis": "B1:inputs.0.secondsPerPiece",
+              "value": 0.1,
+              "meanBluePoints": 19,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 9,
+                  "acquireS": 0.9,
+                  "travelLoadedS": 4.8,
+                  "windowWaitS": 0,
+                  "deliverS": 5.3,
+                  "defendS": 0,
+                  "endgameS": 0,
+                  "idleOrDisabledS": 0.1,
+                  "travelEmptyPct": 45,
+                  "acquirePct": 4.5,
+                  "travelLoadedPct": 24,
+                  "windowWaitPct": 0,
+                  "deliverPct": 26.5,
+                  "defendPct": 0,
+                  "endgamePct": 0,
+                  "trafficEscapes": 2,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 0,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 0.8,
+                  "bottleneckHint": "Balanced loop (5s scoring, 14s travel, 0s window-wait)"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "hopper-capacity",
+          "axis": "B1:storage.capacity.fuel",
+          "pointer": "/storage/capacity/fuel/value",
+          "label": "Hopper Fuel Capacity",
+          "unit": "pieces",
+          "betterDirection": "higher",
+          "seeds": 2,
+          "points": [
+            {
+              "value": 6,
+              "meanPts": 12,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.4
+            },
+            {
+              "value": 12,
+              "meanPts": 14,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.4
+            },
+            {
+              "value": 18,
+              "meanPts": 14,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.4
+            },
+            {
+              "value": 24,
+              "meanPts": 14,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.4
+            }
+          ],
+          "rawResults": [
+            {
+              "axis": "B1:storage.capacity.fuel",
+              "value": 6,
+              "meanBluePoints": 12,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 8,
+                  "acquireS": 1.8,
+                  "travelLoadedS": 6.6,
+                  "windowWaitS": 0,
+                  "deliverS": 3.6,
+                  "defendS": 0,
+                  "endgameS": 0,
+                  "idleOrDisabledS": 0.1,
+                  "travelEmptyPct": 40,
+                  "acquirePct": 9,
+                  "travelLoadedPct": 33,
+                  "windowWaitPct": 0,
+                  "deliverPct": 18,
+                  "defendPct": 0,
+                  "endgamePct": 0,
+                  "trafficEscapes": 0,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 0,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 1.11,
+                  "bottleneckHint": "Balanced loop (4s scoring, 15s travel, 0s window-wait)"
+                }
+              }
+            },
+            {
+              "axis": "B1:storage.capacity.fuel",
+              "value": 12,
+              "meanBluePoints": 14,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 8,
+                  "acquireS": 2.7,
+                  "travelLoadedS": 4.5,
+                  "windowWaitS": 0,
+                  "deliverS": 4.8,
+                  "defendS": 0,
+                  "endgameS": 0,
+                  "idleOrDisabledS": 0.1,
+                  "travelEmptyPct": 40,
+                  "acquirePct": 13.5,
+                  "travelLoadedPct": 22.5,
+                  "windowWaitPct": 0,
+                  "deliverPct": 24,
+                  "defendPct": 0,
+                  "endgamePct": 0,
+                  "trafficEscapes": 2,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 0,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 0.87,
+                  "bottleneckHint": "Balanced loop (5s scoring, 12s travel, 0s window-wait)"
+                }
+              }
+            },
+            {
+              "axis": "B1:storage.capacity.fuel",
+              "value": 18,
+              "meanBluePoints": 14,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 8,
+                  "acquireS": 2.7,
+                  "travelLoadedS": 4.5,
+                  "windowWaitS": 0,
+                  "deliverS": 4.8,
+                  "defendS": 0,
+                  "endgameS": 0,
+                  "idleOrDisabledS": 0.1,
+                  "travelEmptyPct": 40,
+                  "acquirePct": 13.5,
+                  "travelLoadedPct": 22.5,
+                  "windowWaitPct": 0,
+                  "deliverPct": 24,
+                  "defendPct": 0,
+                  "endgamePct": 0,
+                  "trafficEscapes": 2,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 0,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 0.87,
+                  "bottleneckHint": "Balanced loop (5s scoring, 12s travel, 0s window-wait)"
+                }
+              }
+            },
+            {
+              "axis": "B1:storage.capacity.fuel",
+              "value": 24,
+              "meanBluePoints": 14,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 8,
+                  "acquireS": 2.7,
+                  "travelLoadedS": 4.5,
+                  "windowWaitS": 0,
+                  "deliverS": 4.8,
+                  "defendS": 0,
+                  "endgameS": 0,
+                  "idleOrDisabledS": 0.1,
+                  "travelEmptyPct": 40,
+                  "acquirePct": 13.5,
+                  "travelLoadedPct": 22.5,
+                  "windowWaitPct": 0,
+                  "deliverPct": 24,
+                  "defendPct": 0,
+                  "endgamePct": 0,
+                  "trafficEscapes": 2,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 0,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 0.87,
+                  "bottleneckHint": "Balanced loop (5s scoring, 12s travel, 0s window-wait)"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

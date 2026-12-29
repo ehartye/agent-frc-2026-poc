@@ -1,0 +1,30 @@
+{
+  "schema": "agent-frc/role-selection@1",
+  "role": "outpost-banker",
+  "title": "TRENCH-Legal Outpost Banker & Active-HUB Turret Cycler",
+  "status": "selected",
+  "recordedAt": "2026-12-29T12:30:57.415Z",
+  "recordedBy": "Strategy Subteam",
+  "actor": {
+    "kind": "students",
+    "who": "Strategy Subteam"
+  },
+  "upstreamArchetypeApproval": {
+    "file": "archetype-approval.json",
+    "sha256": "fd25109411f3a0a226bfa791116bd3bb331650db347eecfe738543b882918903"
+  },
+  "fallbackRole": "bump-hoard-l2",
+  "patternNarrative": "Closed-Hub banking + lane-split offense dominate across both driver pressures while pure corridor defense finishes -85.8 to -113.6 pts. Under Regional Veteran execution, double-bump-banker takes #1 (+63.8+/-6.4, 8-0-0, 100% Nash); under Week-1 Qualification Rookie pressure, bump-trench-banker flips to #1 (+60.1+/-3.3, 8-0-0, 100% Nash). outpost-banker is present in BOTH #1 alliances.",
+  "season": "2026",
+  "rationale": "Strategy Subteam selected outpost-banker (0.50 m TRENCH-legal frame, 24-FUEL unobstructed hopper, trimmed active-HUB turret shooter at 0.10 s/FUEL, and front low-release Outpost Corral banking for closed-HUB windows) because it anchors both #1 meta alliances across Veteran and Rookie driver pressures while preserving TRENCH agility and a lighter 43-48 kg budget. Tall BUMP-only L2 hoarding (bump-hoard-l2) is kept as the fallback role.",
+  "evidence": [
+    {
+      "file": "meta-matrix.json",
+      "sha256": "571a444ffcee5b1b9771ee825b481b8b2199064b68474de60059420aaa9fee37"
+    },
+    {
+      "file": "results/roles.json",
+      "sha256": "711b251b92f988c9af7ac5ed21c293be1e6b84d160af5a504f31f252f3b88efc"
+    }
+  ]
+}
