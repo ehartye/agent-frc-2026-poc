@@ -714,6 +714,2115 @@
         "failureCodes": [],
         "explanation": "PASS: actual 95.0 pts vs expected 90.3 [63.2, 117.4] (ramp 0% (0/22))."
       }
+    },
+    {
+      "id": "solo-trench-drum-solo-s2",
+      "title": "#2 trench-drum [solo] (seed 2, 128-0)",
+      "mode": "physics3d",
+      "trace": "solo-trench-drum-solo-s2.trace.json",
+      "native": "solo-trench-drum-solo-s2.native.json",
+      "score": {
+        "blue": 128,
+        "red": 0
+      },
+      "candidates": [
+        {
+          "id": "trench-drum",
+          "name": "Trench Drum",
+          "slots": [
+            "B1"
+          ]
+        }
+      ],
+      "why": "Solo 3D MuJoCo baseline (trench-drum, seed 2).",
+      "roleId": "trench-drum",
+      "contextId": "solo",
+      "studyId": "solo-scoring",
+      "focalSlot": "B1",
+      "solo": true,
+      "qcPassed": true,
+      "peakPitchDeg": 18.24,
+      "missedShots": {
+        "B1": {
+          "total": 10,
+          "accuracyRollMiss": 10,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 4,
+        "red": 0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp"
+        ],
+        "RED": []
+      },
+      "climbs": {
+        "B1": []
+      },
+      "bankedCounts": {
+        "B1": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {
+          "route.g425-a-chute": 11
+        },
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      },
+      "soloAudit": {
+        "runId": "solo-trench-drum-solo-s2",
+        "studyId": "solo-scoring",
+        "contextId": "solo",
+        "candidateId": "trench-drum",
+        "botId": "B1",
+        "expectedTotalPts": 125.6,
+        "expectedRangePts": [
+          87.9,
+          163.3
+        ],
+        "actualTotalPts": 128,
+        "deltaPts": 2.4,
+        "autoPts": 83,
+        "teleopPts": 45,
+        "climbPts": 0,
+        "humanPts": 0,
+        "captured": 165,
+        "shots": 138,
+        "placed": 0,
+        "banked": 0,
+        "primaryLane": "under-trench-arm-blue-2",
+        "laneSummary": "under-trench-arm-blue-2 93% (13/14)",
+        "sharpReversals": 4,
+        "uncommandedReversals": 1,
+        "minInwardFacingDot": 0.647,
+        "mannequinAlliances": [
+          "BLUE"
+        ],
+        "serialIntakeOk": true,
+        "pathSmoothnessOk": true,
+        "laneFidelityOk": true,
+        "climbDockingOk": true,
+        "routeExercisedOk": true,
+        "humanPlayersOk": true,
+        "expectedVsActualExplainedOk": true,
+        "allChecksPassed": true,
+        "failureCodes": [],
+        "explanation": "PASS: actual 128.0 pts vs expected 125.6 [87.9, 163.3] (under-trench-arm-blue-2 93% (13/14))."
+      }
+    },
+    {
+      "id": "solo-trench-climber-l3-solo-s1",
+      "title": "#3 trench-climber-l3 [solo] (seed 1, 123-0)",
+      "mode": "physics3d",
+      "trace": "solo-trench-climber-l3-solo-s1.trace.json",
+      "native": "solo-trench-climber-l3-solo-s1.native.json",
+      "score": {
+        "blue": 123,
+        "red": 0
+      },
+      "candidates": [
+        {
+          "id": "trench-climber-l3",
+          "name": "Trench Climber L3",
+          "slots": [
+            "B1"
+          ]
+        }
+      ],
+      "why": "Solo 3D MuJoCo baseline (trench-climber-l3, seed 1).",
+      "roleId": "trench-climber-l3",
+      "contextId": "solo",
+      "studyId": "solo-scoring",
+      "focalSlot": "B1",
+      "solo": true,
+      "qcPassed": true,
+      "peakPitchDeg": 18.35,
+      "missedShots": {
+        "B1": {
+          "total": 10,
+          "accuracyRollMiss": 10,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 3,
+        "red": 0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [],
+        "RED": []
+      },
+      "climbs": {
+        "B1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-high blue 1",
+            "levelRank": 3,
+            "latchedAtS": 156,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-3"
+          }
+        ]
+      },
+      "bankedCounts": {
+        "B1": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {
+          "route.g425-a-chute": 14
+        },
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      },
+      "soloAudit": {
+        "runId": "solo-trench-climber-l3-solo-s1",
+        "studyId": "solo-scoring",
+        "contextId": "solo",
+        "candidateId": "trench-climber-l3",
+        "botId": "B1",
+        "expectedTotalPts": 128.2,
+        "expectedRangePts": [
+          89.7,
+          166.7
+        ],
+        "actualTotalPts": 123,
+        "deltaPts": -5.2,
+        "autoPts": 67,
+        "teleopPts": 56,
+        "climbPts": 30,
+        "humanPts": 0,
+        "captured": 119,
+        "shots": 107,
+        "placed": 0,
+        "banked": 0,
+        "primaryLane": "under-trench-arm-blue-2",
+        "laneSummary": "under-trench-arm-blue-2 77% (10/13)",
+        "sharpReversals": 1,
+        "uncommandedReversals": 0,
+        "minInwardFacingDot": 0.647,
+        "mannequinAlliances": [
+          "BLUE"
+        ],
+        "serialIntakeOk": true,
+        "pathSmoothnessOk": true,
+        "laneFidelityOk": true,
+        "climbDockingOk": true,
+        "routeExercisedOk": true,
+        "humanPlayersOk": true,
+        "expectedVsActualExplainedOk": true,
+        "allChecksPassed": true,
+        "failureCodes": [],
+        "explanation": "PASS: actual 123.0 pts vs expected 128.2 [89.7, 166.7] (under-trench-arm-blue-2 77% (10/13))."
+      }
+    },
+    {
+      "id": "solo-bump-hopper-l2-solo-s2",
+      "title": "#1 bump-hopper-l2 [solo] (seed 2, 134-0)",
+      "mode": "physics3d",
+      "trace": "solo-bump-hopper-l2-solo-s2.trace.json",
+      "native": "solo-bump-hopper-l2-solo-s2.native.json",
+      "score": {
+        "blue": 134,
+        "red": 0
+      },
+      "candidates": [
+        {
+          "id": "bump-hopper-l2",
+          "name": "Bump Hopper L2",
+          "slots": [
+            "B1"
+          ]
+        }
+      ],
+      "why": "Solo 3D MuJoCo baseline (bump-hopper-l2, seed 2).",
+      "roleId": "bump-hopper-l2",
+      "contextId": "solo",
+      "studyId": "solo-scoring",
+      "focalSlot": "B1",
+      "solo": true,
+      "qcPassed": true,
+      "peakPitchDeg": 19.53,
+      "missedShots": {
+        "B1": {
+          "total": 9,
+          "accuracyRollMiss": 9,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 4,
+        "red": 0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp"
+        ],
+        "RED": []
+      },
+      "climbs": {
+        "B1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-mid blue 1",
+            "levelRank": 2,
+            "latchedAtS": 156.9,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-2"
+          }
+        ]
+      },
+      "bankedCounts": {
+        "B1": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {
+          "route.g425-a-chute": 11
+        },
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      },
+      "soloAudit": {
+        "runId": "solo-bump-hopper-l2-solo-s2",
+        "studyId": "solo-scoring",
+        "contextId": "solo",
+        "candidateId": "bump-hopper-l2",
+        "botId": "B1",
+        "expectedTotalPts": 125.3,
+        "expectedRangePts": [
+          87.7,
+          162.9
+        ],
+        "actualTotalPts": 134,
+        "deltaPts": 8.7,
+        "autoPts": 100,
+        "teleopPts": 34,
+        "climbPts": 20,
+        "humanPts": 0,
+        "captured": 118,
+        "shots": 123,
+        "placed": 0,
+        "banked": 0,
+        "primaryLane": "bump",
+        "laneSummary": "ramp 100% (11/11)",
+        "sharpReversals": 4,
+        "uncommandedReversals": 0,
+        "minInwardFacingDot": 0.647,
+        "mannequinAlliances": [
+          "BLUE"
+        ],
+        "serialIntakeOk": true,
+        "pathSmoothnessOk": true,
+        "laneFidelityOk": true,
+        "climbDockingOk": true,
+        "routeExercisedOk": true,
+        "humanPlayersOk": true,
+        "expectedVsActualExplainedOk": true,
+        "allChecksPassed": true,
+        "failureCodes": [],
+        "explanation": "PASS: actual 134.0 pts vs expected 125.3 [87.7, 162.9] (ramp 100% (11/11))."
+      }
+    },
+    {
+      "id": "solo-trench-turret-solo-s2",
+      "title": "#5 trench-turret [solo] (seed 2, 95-0)",
+      "mode": "physics3d",
+      "trace": "solo-trench-turret-solo-s2.trace.json",
+      "native": "solo-trench-turret-solo-s2.native.json",
+      "score": {
+        "blue": 95,
+        "red": 0
+      },
+      "candidates": [
+        {
+          "id": "trench-turret",
+          "name": "Trench Turret",
+          "slots": [
+            "B1"
+          ]
+        }
+      ],
+      "why": "Solo 3D MuJoCo baseline (trench-turret, seed 2).",
+      "roleId": "trench-turret",
+      "contextId": "solo",
+      "studyId": "solo-scoring",
+      "focalSlot": "B1",
+      "solo": true,
+      "qcPassed": true,
+      "peakPitchDeg": 9.88,
+      "missedShots": {
+        "B1": {
+          "total": 5,
+          "accuracyRollMiss": 5,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 3,
+        "red": 0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [],
+        "RED": []
+      },
+      "climbs": {
+        "B1": []
+      },
+      "bankedCounts": {
+        "B1": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {
+          "route.g425-a-chute": 24
+        },
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      },
+      "soloAudit": {
+        "runId": "solo-trench-turret-solo-s2",
+        "studyId": "solo-scoring",
+        "contextId": "solo",
+        "candidateId": "trench-turret",
+        "botId": "B1",
+        "expectedTotalPts": 103.4,
+        "expectedRangePts": [
+          72.4,
+          134.4
+        ],
+        "actualTotalPts": 95,
+        "deltaPts": -8.4,
+        "autoPts": 67,
+        "teleopPts": 28,
+        "climbPts": 0,
+        "humanPts": 0,
+        "captured": 113,
+        "shots": 101,
+        "placed": 0,
+        "banked": 0,
+        "primaryLane": "under-trench-arm-blue-1",
+        "laneSummary": "under-trench-arm-blue-1 100% (10/10)",
+        "sharpReversals": 2,
+        "uncommandedReversals": 0,
+        "minInwardFacingDot": 0.647,
+        "mannequinAlliances": [
+          "BLUE"
+        ],
+        "serialIntakeOk": true,
+        "pathSmoothnessOk": true,
+        "laneFidelityOk": true,
+        "climbDockingOk": true,
+        "routeExercisedOk": true,
+        "humanPlayersOk": true,
+        "expectedVsActualExplainedOk": true,
+        "allChecksPassed": true,
+        "failureCodes": [],
+        "explanation": "PASS: actual 95.0 pts vs expected 103.4 [72.4, 134.4] (under-trench-arm-blue-1 100% (10/10))."
+      }
+    },
+    {
+      "id": "solo-outpost-banker-solo-s2",
+      "title": "#4 outpost-banker [solo] (seed 2, 118-0)",
+      "mode": "physics3d",
+      "trace": "solo-outpost-banker-solo-s2.trace.json",
+      "native": "solo-outpost-banker-solo-s2.native.json",
+      "score": {
+        "blue": 118,
+        "red": 0
+      },
+      "candidates": [
+        {
+          "id": "outpost-banker",
+          "name": "Outpost Banker",
+          "slots": [
+            "B1"
+          ]
+        }
+      ],
+      "why": "Solo 3D MuJoCo baseline (outpost-banker, seed 2).",
+      "roleId": "outpost-banker",
+      "contextId": "solo",
+      "studyId": "solo-scoring",
+      "focalSlot": "B1",
+      "solo": true,
+      "qcPassed": true,
+      "peakPitchDeg": 18.42,
+      "missedShots": {
+        "B1": {
+          "total": 14,
+          "accuracyRollMiss": 14,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 4,
+        "red": 0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp"
+        ],
+        "RED": []
+      },
+      "climbs": {
+        "B1": []
+      },
+      "bankedCounts": {
+        "B1": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {
+          "route.g425-a-chute": 12
+        },
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      },
+      "soloAudit": {
+        "runId": "solo-outpost-banker-solo-s2",
+        "studyId": "solo-scoring",
+        "contextId": "solo",
+        "candidateId": "outpost-banker",
+        "botId": "B1",
+        "expectedTotalPts": 124.6,
+        "expectedRangePts": [
+          87.2,
+          162
+        ],
+        "actualTotalPts": 118,
+        "deltaPts": -6.6,
+        "autoPts": 72,
+        "teleopPts": 46,
+        "climbPts": 0,
+        "humanPts": 0,
+        "captured": 129,
+        "shots": 132,
+        "placed": 0,
+        "banked": 0,
+        "primaryLane": "under-trench-arm-blue-2",
+        "laneSummary": "under-trench-arm-blue-2 93% (14/15)",
+        "sharpReversals": 5,
+        "uncommandedReversals": 0,
+        "minInwardFacingDot": 0.647,
+        "mannequinAlliances": [
+          "BLUE"
+        ],
+        "serialIntakeOk": true,
+        "pathSmoothnessOk": true,
+        "laneFidelityOk": true,
+        "climbDockingOk": true,
+        "routeExercisedOk": true,
+        "humanPlayersOk": true,
+        "expectedVsActualExplainedOk": true,
+        "allChecksPassed": true,
+        "failureCodes": [],
+        "explanation": "PASS: actual 118.0 pts vs expected 124.6 [87.2, 162.0] (under-trench-arm-blue-2 93% (14/15))."
+      }
+    },
+    {
+      "id": "solo-median-reference-solo-s1",
+      "title": "#6 median-reference [solo] (seed 1, 84-0)",
+      "mode": "physics3d",
+      "trace": "solo-median-reference-solo-s1.trace.json",
+      "native": "solo-median-reference-solo-s1.native.json",
+      "score": {
+        "blue": 84,
+        "red": 0
+      },
+      "candidates": [
+        {
+          "id": "median-cycler",
+          "name": "Median Regional Cycler (Seeded Reference)",
+          "slots": [
+            "B1"
+          ]
+        }
+      ],
+      "why": "Solo 3D MuJoCo baseline (median-reference, seed 1).",
+      "roleId": "median-reference",
+      "contextId": "solo",
+      "studyId": "solo-scoring",
+      "focalSlot": "B1",
+      "solo": true,
+      "qcPassed": true,
+      "peakPitchDeg": 14.96,
+      "missedShots": {
+        "B1": {
+          "total": 3,
+          "accuracyRollMiss": 3,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 3,
+        "red": 0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [],
+        "RED": []
+      },
+      "climbs": {
+        "B1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-low blue 1",
+            "levelRank": 1,
+            "latchedAtS": 155.2,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-1-teleop"
+          }
+        ]
+      },
+      "bankedCounts": {
+        "B1": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {
+          "route.g425-a-chute": 21
+        },
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      },
+      "soloAudit": {
+        "runId": "solo-median-reference-solo-s1",
+        "studyId": "solo-scoring",
+        "contextId": "solo",
+        "candidateId": "median-reference",
+        "botId": "B1",
+        "expectedTotalPts": 92.5,
+        "expectedRangePts": [
+          64.7,
+          120.3
+        ],
+        "actualTotalPts": 84,
+        "deltaPts": -8.5,
+        "autoPts": 54,
+        "teleopPts": 30,
+        "climbPts": 10,
+        "humanPts": 0,
+        "captured": 81,
+        "shots": 77,
+        "placed": 0,
+        "banked": 0,
+        "primaryLane": "under-trench-arm-blue-2",
+        "laneSummary": "under-trench-arm-blue-2 100% (9/9)",
+        "sharpReversals": 4,
+        "uncommandedReversals": 1,
+        "minInwardFacingDot": 0.647,
+        "mannequinAlliances": [
+          "BLUE"
+        ],
+        "serialIntakeOk": true,
+        "pathSmoothnessOk": true,
+        "laneFidelityOk": true,
+        "climbDockingOk": true,
+        "routeExercisedOk": true,
+        "humanPlayersOk": true,
+        "expectedVsActualExplainedOk": true,
+        "allChecksPassed": true,
+        "failureCodes": [],
+        "explanation": "PASS: actual 84.0 pts vs expected 92.5 [64.7, 120.3] (under-trench-arm-blue-2 100% (9/9))."
+      }
+    },
+    {
+      "id": "trench-drum-regional-s2",
+      "title": "#1 trench-drum [regional] (seed 2, 263-200)",
+      "mode": "physics3d",
+      "trace": "trench-drum-regional-s2.trace.json",
+      "native": "trench-drum-regional-s2.native.json",
+      "score": {
+        "blue": 263,
+        "red": 200
+      },
+      "candidates": [
+        {
+          "id": "trench-drum",
+          "name": "Trench Drum",
+          "slots": [
+            "B1"
+          ]
+        },
+        {
+          "id": "median-cycler",
+          "name": "Median Regional Cycler (Seeded Reference)",
+          "slots": [
+            "B2",
+            "B3",
+            "R1",
+            "R2",
+            "R3"
+          ]
+        }
+      ],
+      "why": "Consequential 6-robot 3D MuJoCo match in regional median field (ranking mean margin +76.5 pts, seed 2).",
+      "roleId": "trench-drum",
+      "contextId": "regional",
+      "studyId": "ranking",
+      "focalSlot": "B1",
+      "qcPassed": true,
+      "peakPitchDeg": 20.68,
+      "missedShots": {
+        "B1": {
+          "total": 3,
+          "accuracyRollMiss": 3,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 17,
+          "accuracyRollMiss": 17,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 15,
+          "accuracyRollMiss": 15,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 8,
+          "accuracyRollMiss": 8,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 12,
+          "accuracyRollMiss": 12,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 19,
+          "accuracyRollMiss": 19,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 4,
+        "red": 1
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp"
+        ],
+        "RED": [
+          "award.energized-rp"
+        ]
+      },
+      "climbs": {
+        "B1": [],
+        "B2": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-low blue 1",
+            "levelRank": 1,
+            "latchedAtS": 154.7,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-1-teleop"
+          }
+        ],
+        "B3": [],
+        "R1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-low red 1",
+            "levelRank": 1,
+            "latchedAtS": 155.5,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-1-teleop"
+          }
+        ],
+        "R2": [],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {
+          "route.g425-a-chute": 24
+        },
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
+    },
+    {
+      "id": "trench-drum-strong-opponents-s1",
+      "title": "#1 trench-drum [strong-opponents] (seed 1, 279-212)",
+      "mode": "physics3d",
+      "trace": "trench-drum-strong-opponents-s1.trace.json",
+      "native": "trench-drum-strong-opponents-s1.native.json",
+      "score": {
+        "blue": 279,
+        "red": 212
+      },
+      "candidates": [
+        {
+          "id": "trench-drum",
+          "name": "Trench Drum",
+          "slots": [
+            "B1"
+          ]
+        },
+        {
+          "id": "median-cycler",
+          "name": "Median Regional Cycler (Seeded Reference)",
+          "slots": [
+            "B2",
+            "B3"
+          ]
+        },
+        {
+          "id": "strong-cycler",
+          "name": "Strong Championship Cycler (Seeded Reference)",
+          "slots": [
+            "R1",
+            "R2",
+            "R3"
+          ]
+        }
+      ],
+      "why": "Consequential 6-robot 3D MuJoCo match in strong-red opponents (ranking mean margin +23.7 pts, seed 1).",
+      "roleId": "trench-drum",
+      "contextId": "strong-opponents",
+      "studyId": "ranking",
+      "focalSlot": "B1",
+      "qcPassed": true,
+      "peakPitchDeg": 32.9,
+      "missedShots": {
+        "B1": {
+          "total": 7,
+          "accuracyRollMiss": 7,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 8,
+          "accuracyRollMiss": 8,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 18,
+          "accuracyRollMiss": 18,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 13,
+          "accuracyRollMiss": 13,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 14,
+          "accuracyRollMiss": 14,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 8,
+          "accuracyRollMiss": 8,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 4,
+        "red": 1
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp"
+        ],
+        "RED": [
+          "award.energized-rp"
+        ]
+      },
+      "climbs": {
+        "B1": [],
+        "B2": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-low blue 1",
+            "levelRank": 1,
+            "latchedAtS": 159.5,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-1-teleop"
+          }
+        ],
+        "B3": [],
+        "R1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-low red 1",
+            "levelRank": 1,
+            "latchedAtS": 152.4,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-1-teleop"
+          }
+        ],
+        "R2": [],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {
+          "route.g425-a-chute": 12
+        },
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
+    },
+    {
+      "id": "trench-climber-l3-regional-s1",
+      "title": "#2 trench-climber-l3 [regional] (seed 1, 267-213)",
+      "mode": "physics3d",
+      "trace": "trench-climber-l3-regional-s1.trace.json",
+      "native": "trench-climber-l3-regional-s1.native.json",
+      "score": {
+        "blue": 267,
+        "red": 213
+      },
+      "candidates": [
+        {
+          "id": "trench-climber-l3",
+          "name": "Trench Climber L3",
+          "slots": [
+            "B1"
+          ]
+        },
+        {
+          "id": "median-cycler",
+          "name": "Median Regional Cycler (Seeded Reference)",
+          "slots": [
+            "B2",
+            "B3",
+            "R1",
+            "R2",
+            "R3"
+          ]
+        }
+      ],
+      "why": "Consequential 6-robot 3D MuJoCo match in regional median field (ranking mean margin +71.3 pts, seed 1).",
+      "roleId": "trench-climber-l3",
+      "contextId": "regional",
+      "studyId": "ranking",
+      "focalSlot": "B1",
+      "qcPassed": true,
+      "peakPitchDeg": 20.76,
+      "missedShots": {
+        "B1": {
+          "total": 7,
+          "accuracyRollMiss": 7,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 13,
+          "accuracyRollMiss": 13,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 18,
+          "accuracyRollMiss": 18,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 9,
+          "accuracyRollMiss": 9,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 4,
+          "accuracyRollMiss": 4,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 11,
+          "accuracyRollMiss": 11,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 4,
+        "red": 1
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp"
+        ],
+        "RED": [
+          "award.energized-rp"
+        ]
+      },
+      "climbs": {
+        "B1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-high blue 1",
+            "levelRank": 3,
+            "latchedAtS": 154.4,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-3"
+          }
+        ],
+        "B2": [],
+        "B3": [],
+        "R1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-low red 1",
+            "levelRank": 1,
+            "latchedAtS": 156,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-1-teleop"
+          }
+        ],
+        "R2": [],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {
+          "route.g425-a-chute": 2
+        },
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
+    },
+    {
+      "id": "trench-climber-l3-strong-opponents-s1",
+      "title": "#2 trench-climber-l3 [strong-opponents] (seed 1, 265-206)",
+      "mode": "physics3d",
+      "trace": "trench-climber-l3-strong-opponents-s1.trace.json",
+      "native": "trench-climber-l3-strong-opponents-s1.native.json",
+      "score": {
+        "blue": 265,
+        "red": 206
+      },
+      "candidates": [
+        {
+          "id": "trench-climber-l3",
+          "name": "Trench Climber L3",
+          "slots": [
+            "B1"
+          ]
+        },
+        {
+          "id": "median-cycler",
+          "name": "Median Regional Cycler (Seeded Reference)",
+          "slots": [
+            "B2",
+            "B3"
+          ]
+        },
+        {
+          "id": "strong-cycler",
+          "name": "Strong Championship Cycler (Seeded Reference)",
+          "slots": [
+            "R1",
+            "R2",
+            "R3"
+          ]
+        }
+      ],
+      "why": "Consequential 6-robot 3D MuJoCo match in strong-red opponents (ranking mean margin +22.7 pts, seed 1).",
+      "roleId": "trench-climber-l3",
+      "contextId": "strong-opponents",
+      "studyId": "ranking",
+      "focalSlot": "B1",
+      "qcPassed": true,
+      "peakPitchDeg": 19.32,
+      "missedShots": {
+        "B1": {
+          "total": 3,
+          "accuracyRollMiss": 3,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 7,
+          "accuracyRollMiss": 7,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 14,
+          "accuracyRollMiss": 14,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 6,
+          "accuracyRollMiss": 6,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 12,
+          "accuracyRollMiss": 12,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 18,
+          "accuracyRollMiss": 18,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 4,
+        "red": 1
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp"
+        ],
+        "RED": [
+          "award.energized-rp"
+        ]
+      },
+      "climbs": {
+        "B1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-high blue 1",
+            "levelRank": 3,
+            "latchedAtS": 158.1,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-3"
+          }
+        ],
+        "B2": [],
+        "B3": [],
+        "R1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-low red 1",
+            "levelRank": 1,
+            "latchedAtS": 151.4,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-1-teleop"
+          }
+        ],
+        "R2": [],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {
+          "route.g425-a-chute": 18
+        },
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
+    },
+    {
+      "id": "outpost-banker-regional-s2",
+      "title": "#3 outpost-banker [regional] (seed 2, 241-215)",
+      "mode": "physics3d",
+      "trace": "outpost-banker-regional-s2.trace.json",
+      "native": "outpost-banker-regional-s2.native.json",
+      "score": {
+        "blue": 241,
+        "red": 215
+      },
+      "candidates": [
+        {
+          "id": "outpost-banker",
+          "name": "Outpost Banker",
+          "slots": [
+            "B1"
+          ]
+        },
+        {
+          "id": "median-cycler",
+          "name": "Median Regional Cycler (Seeded Reference)",
+          "slots": [
+            "B2",
+            "B3",
+            "R1",
+            "R2",
+            "R3"
+          ]
+        }
+      ],
+      "why": "Consequential 6-robot 3D MuJoCo match in regional median field (ranking mean margin +66.2 pts, seed 2).",
+      "roleId": "outpost-banker",
+      "contextId": "regional",
+      "studyId": "ranking",
+      "focalSlot": "B1",
+      "qcPassed": true,
+      "peakPitchDeg": 19.58,
+      "missedShots": {
+        "B1": {
+          "total": 5,
+          "accuracyRollMiss": 5,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 8,
+          "accuracyRollMiss": 8,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 13,
+          "accuracyRollMiss": 13,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 9,
+          "accuracyRollMiss": 9,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 6,
+          "accuracyRollMiss": 6,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 17,
+          "accuracyRollMiss": 17,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 4,
+        "red": 1
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp"
+        ],
+        "RED": [
+          "award.energized-rp"
+        ]
+      },
+      "climbs": {
+        "B1": [],
+        "B2": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-low blue 1",
+            "levelRank": 1,
+            "latchedAtS": 158.2,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-1-teleop"
+          }
+        ],
+        "B3": [],
+        "R1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-low red 1",
+            "levelRank": 1,
+            "latchedAtS": 155.5,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-1-teleop"
+          }
+        ],
+        "R2": [],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {
+          "route.g425-a-chute": 19
+        },
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
+    },
+    {
+      "id": "outpost-banker-strong-opponents-s1",
+      "title": "#3 outpost-banker [strong-opponents] (seed 1, 243-211)",
+      "mode": "physics3d",
+      "trace": "outpost-banker-strong-opponents-s1.trace.json",
+      "native": "outpost-banker-strong-opponents-s1.native.json",
+      "score": {
+        "blue": 243,
+        "red": 211
+      },
+      "candidates": [
+        {
+          "id": "outpost-banker",
+          "name": "Outpost Banker",
+          "slots": [
+            "B1"
+          ]
+        },
+        {
+          "id": "median-cycler",
+          "name": "Median Regional Cycler (Seeded Reference)",
+          "slots": [
+            "B2",
+            "B3"
+          ]
+        },
+        {
+          "id": "strong-cycler",
+          "name": "Strong Championship Cycler (Seeded Reference)",
+          "slots": [
+            "R1",
+            "R2",
+            "R3"
+          ]
+        }
+      ],
+      "why": "Consequential 6-robot 3D MuJoCo match in strong-red opponents (ranking mean margin +13.5 pts, seed 1).",
+      "roleId": "outpost-banker",
+      "contextId": "strong-opponents",
+      "studyId": "ranking",
+      "focalSlot": "B1",
+      "qcPassed": true,
+      "peakPitchDeg": 19.54,
+      "missedShots": {
+        "B1": {
+          "total": 11,
+          "accuracyRollMiss": 11,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 5,
+          "accuracyRollMiss": 5,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 16,
+          "accuracyRollMiss": 16,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 13,
+          "accuracyRollMiss": 13,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 15,
+          "accuracyRollMiss": 15,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 9,
+          "accuracyRollMiss": 9,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 4,
+        "red": 1
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp"
+        ],
+        "RED": [
+          "award.energized-rp"
+        ]
+      },
+      "climbs": {
+        "B1": [],
+        "B2": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-low blue 1",
+            "levelRank": 1,
+            "latchedAtS": 162.3,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-1-teleop"
+          }
+        ],
+        "B3": [],
+        "R1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-low red 1",
+            "levelRank": 1,
+            "latchedAtS": 153.5,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-1-teleop"
+          }
+        ],
+        "R2": [],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {
+          "route.g425-a-chute": 15
+        },
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
+    },
+    {
+      "id": "bump-hopper-l2-regional-s1",
+      "title": "#4 bump-hopper-l2 [regional] (seed 1, 273-198)",
+      "mode": "physics3d",
+      "trace": "bump-hopper-l2-regional-s1.trace.json",
+      "native": "bump-hopper-l2-regional-s1.native.json",
+      "score": {
+        "blue": 273,
+        "red": 198
+      },
+      "candidates": [
+        {
+          "id": "bump-hopper-l2",
+          "name": "Bump Hopper L2",
+          "slots": [
+            "B1"
+          ]
+        },
+        {
+          "id": "median-cycler",
+          "name": "Median Regional Cycler (Seeded Reference)",
+          "slots": [
+            "B2",
+            "B3",
+            "R1",
+            "R2",
+            "R3"
+          ]
+        }
+      ],
+      "why": "Consequential 6-robot 3D MuJoCo match in regional median field (ranking mean margin +54.2 pts, seed 1).",
+      "roleId": "bump-hopper-l2",
+      "contextId": "regional",
+      "studyId": "ranking",
+      "focalSlot": "B1",
+      "qcPassed": true,
+      "peakPitchDeg": 19.62,
+      "missedShots": {
+        "B1": {
+          "total": 5,
+          "accuracyRollMiss": 5,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 8,
+          "accuracyRollMiss": 8,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 19,
+          "accuracyRollMiss": 19,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 7,
+          "accuracyRollMiss": 7,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 11,
+          "accuracyRollMiss": 11,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 13,
+          "accuracyRollMiss": 13,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 4,
+        "red": 1
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp"
+        ],
+        "RED": [
+          "award.energized-rp"
+        ]
+      },
+      "climbs": {
+        "B1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-mid blue 1",
+            "levelRank": 2,
+            "latchedAtS": 153.7,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-2"
+          }
+        ],
+        "B2": [],
+        "B3": [],
+        "R1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-low red 1",
+            "levelRank": 1,
+            "latchedAtS": 156.5,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-1-teleop"
+          }
+        ],
+        "R2": [],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {
+          "route.g425-a-chute": 24
+        },
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
+    },
+    {
+      "id": "bump-hopper-l2-strong-opponents-s1",
+      "title": "#4 bump-hopper-l2 [strong-opponents] (seed 1, 261-228)",
+      "mode": "physics3d",
+      "trace": "bump-hopper-l2-strong-opponents-s1.trace.json",
+      "native": "bump-hopper-l2-strong-opponents-s1.native.json",
+      "score": {
+        "blue": 261,
+        "red": 228
+      },
+      "candidates": [
+        {
+          "id": "bump-hopper-l2",
+          "name": "Bump Hopper L2",
+          "slots": [
+            "B1"
+          ]
+        },
+        {
+          "id": "median-cycler",
+          "name": "Median Regional Cycler (Seeded Reference)",
+          "slots": [
+            "B2",
+            "B3"
+          ]
+        },
+        {
+          "id": "strong-cycler",
+          "name": "Strong Championship Cycler (Seeded Reference)",
+          "slots": [
+            "R1",
+            "R2",
+            "R3"
+          ]
+        }
+      ],
+      "why": "Consequential 6-robot 3D MuJoCo match in strong-red opponents (ranking mean margin +5.2 pts, seed 1).",
+      "roleId": "bump-hopper-l2",
+      "contextId": "strong-opponents",
+      "studyId": "ranking",
+      "focalSlot": "B1",
+      "qcPassed": true,
+      "peakPitchDeg": 19.61,
+      "missedShots": {
+        "B1": {
+          "total": 7,
+          "accuracyRollMiss": 7,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 6,
+          "accuracyRollMiss": 6,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 14,
+          "accuracyRollMiss": 14,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 11,
+          "accuracyRollMiss": 11,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 8,
+          "accuracyRollMiss": 8,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 14,
+          "accuracyRollMiss": 14,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 4,
+        "red": 1
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp"
+        ],
+        "RED": [
+          "award.energized-rp"
+        ]
+      },
+      "climbs": {
+        "B1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-mid blue 1",
+            "levelRank": 2,
+            "latchedAtS": 154.6,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-2"
+          }
+        ],
+        "B2": [],
+        "B3": [],
+        "R1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-low red 1",
+            "levelRank": 1,
+            "latchedAtS": 160.1,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-1-teleop"
+          }
+        ],
+        "R2": [],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {
+          "route.g425-a-chute": 25
+        },
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
+    },
+    {
+      "id": "trench-turret-regional-s2",
+      "title": "#5 trench-turret [regional] (seed 2, 249-229)",
+      "mode": "physics3d",
+      "trace": "trench-turret-regional-s2.trace.json",
+      "native": "trench-turret-regional-s2.native.json",
+      "score": {
+        "blue": 249,
+        "red": 229
+      },
+      "candidates": [
+        {
+          "id": "trench-turret",
+          "name": "Trench Turret",
+          "slots": [
+            "B1"
+          ]
+        },
+        {
+          "id": "median-cycler",
+          "name": "Median Regional Cycler (Seeded Reference)",
+          "slots": [
+            "B2",
+            "B3",
+            "R1",
+            "R2",
+            "R3"
+          ]
+        }
+      ],
+      "why": "Consequential 6-robot 3D MuJoCo match in regional median field (ranking mean margin +47.2 pts, seed 2).",
+      "roleId": "trench-turret",
+      "contextId": "regional",
+      "studyId": "ranking",
+      "focalSlot": "B1",
+      "qcPassed": true,
+      "peakPitchDeg": 20.58,
+      "missedShots": {
+        "B1": {
+          "total": 8,
+          "accuracyRollMiss": 8,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 13,
+          "accuracyRollMiss": 13,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 12,
+          "accuracyRollMiss": 12,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 5,
+          "accuracyRollMiss": 5,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 8,
+          "accuracyRollMiss": 8,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 14,
+          "accuracyRollMiss": 14,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 4,
+        "red": 1
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp"
+        ],
+        "RED": [
+          "award.energized-rp"
+        ]
+      },
+      "climbs": {
+        "B1": [],
+        "B2": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-low blue 1",
+            "levelRank": 1,
+            "latchedAtS": 156.3,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-1-teleop"
+          }
+        ],
+        "B3": [],
+        "R1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-low red 1",
+            "levelRank": 1,
+            "latchedAtS": 154.3,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-1-teleop"
+          }
+        ],
+        "R2": [],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {
+          "route.g425-a-chute": 10
+        },
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
+    },
+    {
+      "id": "trench-turret-strong-opponents-s1",
+      "title": "#5 trench-turret [strong-opponents] (seed 1, 257-214)",
+      "mode": "physics3d",
+      "trace": "trench-turret-strong-opponents-s1.trace.json",
+      "native": "trench-turret-strong-opponents-s1.native.json",
+      "score": {
+        "blue": 257,
+        "red": 214
+      },
+      "candidates": [
+        {
+          "id": "trench-turret",
+          "name": "Trench Turret",
+          "slots": [
+            "B1"
+          ]
+        },
+        {
+          "id": "median-cycler",
+          "name": "Median Regional Cycler (Seeded Reference)",
+          "slots": [
+            "B2",
+            "B3"
+          ]
+        },
+        {
+          "id": "strong-cycler",
+          "name": "Strong Championship Cycler (Seeded Reference)",
+          "slots": [
+            "R1",
+            "R2",
+            "R3"
+          ]
+        }
+      ],
+      "why": "Consequential 6-robot 3D MuJoCo match in strong-red opponents (ranking mean margin +2.8 pts, seed 1).",
+      "roleId": "trench-turret",
+      "contextId": "strong-opponents",
+      "studyId": "ranking",
+      "focalSlot": "B1",
+      "qcPassed": true,
+      "peakPitchDeg": 19.69,
+      "missedShots": {
+        "B1": {
+          "total": 10,
+          "accuracyRollMiss": 10,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 13,
+          "accuracyRollMiss": 13,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 15,
+          "accuracyRollMiss": 15,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 10,
+          "accuracyRollMiss": 10,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 13,
+          "accuracyRollMiss": 13,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 9,
+          "accuracyRollMiss": 9,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 4,
+        "red": 1
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp"
+        ],
+        "RED": [
+          "award.energized-rp"
+        ]
+      },
+      "climbs": {
+        "B1": [],
+        "B2": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-low blue 1",
+            "levelRank": 1,
+            "latchedAtS": 158.3,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-1-teleop"
+          }
+        ],
+        "B3": [],
+        "R1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-low red 1",
+            "levelRank": 1,
+            "latchedAtS": 153.8,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-1-teleop"
+          }
+        ],
+        "R2": [],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {
+          "route.g425-a-chute": 3
+        },
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
+    },
+    {
+      "id": "median-reference-regional-s1",
+      "title": "#6 median-reference [regional] (seed 1, 220-216)",
+      "mode": "physics3d",
+      "trace": "median-reference-regional-s1.trace.json",
+      "native": "median-reference-regional-s1.native.json",
+      "score": {
+        "blue": 220,
+        "red": 216
+      },
+      "candidates": [
+        {
+          "id": "median-cycler",
+          "name": "Median Regional Cycler (Seeded Reference)",
+          "slots": [
+            "B1",
+            "B2",
+            "B3",
+            "R1",
+            "R2",
+            "R3"
+          ]
+        }
+      ],
+      "why": "Consequential 6-robot 3D MuJoCo match in regional median field (ranking mean margin +13.0 pts, seed 1).",
+      "roleId": "median-reference",
+      "contextId": "regional",
+      "studyId": "ranking",
+      "focalSlot": "B1",
+      "qcPassed": true,
+      "peakPitchDeg": 20.41,
+      "missedShots": {
+        "B1": {
+          "total": 8,
+          "accuracyRollMiss": 8,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 6,
+          "accuracyRollMiss": 6,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 13,
+          "accuracyRollMiss": 13,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 5,
+          "accuracyRollMiss": 5,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 15,
+          "accuracyRollMiss": 15,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 11,
+          "accuracyRollMiss": 11,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 4,
+        "red": 1
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp"
+        ],
+        "RED": [
+          "award.energized-rp"
+        ]
+      },
+      "climbs": {
+        "B1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-low blue 1",
+            "levelRank": 1,
+            "latchedAtS": 160,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-1-teleop"
+          }
+        ],
+        "B2": [],
+        "B3": [],
+        "R1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-low red 1",
+            "levelRank": 1,
+            "latchedAtS": 152.4,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-1-teleop"
+          }
+        ],
+        "R2": [],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {
+          "route.g425-a-chute": 6
+        },
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
+    },
+    {
+      "id": "median-reference-strong-opponents-s1",
+      "title": "#6 median-reference [strong-opponents] (seed 1, 237-198)",
+      "mode": "physics3d",
+      "trace": "median-reference-strong-opponents-s1.trace.json",
+      "native": "median-reference-strong-opponents-s1.native.json",
+      "score": {
+        "blue": 237,
+        "red": 198
+      },
+      "candidates": [
+        {
+          "id": "median-cycler",
+          "name": "Median Regional Cycler (Seeded Reference)",
+          "slots": [
+            "B1",
+            "B2",
+            "B3"
+          ]
+        },
+        {
+          "id": "strong-cycler",
+          "name": "Strong Championship Cycler (Seeded Reference)",
+          "slots": [
+            "R1",
+            "R2",
+            "R3"
+          ]
+        }
+      ],
+      "why": "Consequential 6-robot 3D MuJoCo match in strong-red opponents (ranking mean margin -50.3 pts, seed 1).",
+      "roleId": "median-reference",
+      "contextId": "strong-opponents",
+      "studyId": "ranking",
+      "focalSlot": "B1",
+      "qcPassed": true,
+      "peakPitchDeg": 19.65,
+      "missedShots": {
+        "B1": {
+          "total": 5,
+          "accuracyRollMiss": 5,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 10,
+          "accuracyRollMiss": 10,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 7,
+          "accuracyRollMiss": 7,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 7,
+          "accuracyRollMiss": 7,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 13,
+          "accuracyRollMiss": 13,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 8,
+          "accuracyRollMiss": 8,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 4,
+        "red": 1
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp"
+        ],
+        "RED": [
+          "award.energized-rp"
+        ]
+      },
+      "climbs": {
+        "B1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-low blue 1",
+            "levelRank": 1,
+            "latchedAtS": 152.1,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-1-teleop"
+          }
+        ],
+        "B2": [],
+        "B3": [],
+        "R1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-low red 1",
+            "levelRank": 1,
+            "latchedAtS": 153.2,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-1-teleop"
+          }
+        ],
+        "R2": [],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {
+          "route.g425-a-chute": 16
+        },
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
     }
   ],
   "fieldCadSha256": "2ad90e42f2c2db0fab5b22bb65aa0851089e414d568d4ebd127624fa230c7671"
