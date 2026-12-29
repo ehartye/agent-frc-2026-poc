@@ -1,0 +1,183 @@
+{
+  "schema": "agent-frc/cp2-routine-combinations@1",
+  "mode": "kinematic",
+  "seed": 1,
+  "durationS": 166.0,
+  "replayDir": "kickoff/sweeps/combo-replays",
+  "combinations": [
+    {
+      "id": "cp2-combo-trench-wait",
+      "title": "CP2 Combo A: Trench Turret + Active-Hub Wait (No Climb)",
+      "bot": "kickoff/concepts/trench-turret.json",
+      "behavior": "kickoff/behaviors/cycler-no-climb.json",
+      "scenario": "kickoff/field/solo-scenario.json",
+      "replayRunId": "cp2-combo-trench-wait",
+      "routineSchedule": {
+        "auto": "Depot sweep + Neutral Zone under-Trench Hub cycle (14 pts)",
+        "openWindow": "Neutral Zone under-Trench Hub cycling, 20-FUEL hopper, 5 FUEL/s shoot-on-the-move",
+        "closedWindow": "Defer scoring + ferry 44 Fuel toward Alliance side (4.2 s window wait)",
+        "endgame": "Continue Hub scoring, no Tower climb (0 pts)"
+      },
+      "totalSoloPts": 105,
+      "fuelPts": 105,
+      "climbPts": 0,
+      "bankedCount": 0,
+      "ferryCount": 44,
+      "timeBuckets": {
+        "travelEmptyS": 54.5,
+        "travelLoadedS": 39.0,
+        "acquireS": 21.0,
+        "deliverS": 37.0,
+        "windowWaitS": 4.2,
+        "endgameS": 0.0,
+        "idleOrDisabledS": 10.4
+      },
+      "bottleneckHint": "Loaded-return bound (39s): test low-clearance corridor envelope or shoot-on-the-move"
+    },
+    {
+      "id": "cp2-combo-trench-bank-l1",
+      "title": "CP2 Combo B: Outpost Banker + Closed-Hub Corral/Ferry Loop",
+      "bot": "kickoff/concepts/outpost-banker.json",
+      "behavior": "kickoff/behaviors/banker-corral.json",
+      "scenario": "kickoff/field/solo-scenario.json",
+      "replayRunId": "cp2-combo-trench-bank-l1",
+      "routineSchedule": {
+        "auto": "Depot sweep + Neutral Zone under-Trench Hub burst (26 pts)",
+        "openWindow": "Fast 4.9 m/s under-Trench 24-FUEL Hub cycling at 10 FUEL/s",
+        "closedWindow": "Corral bank / Alliance-side ferry (24 ferried; solo-scenario omits bankingTargets, 1.5 s window wait)",
+        "endgame": "Continue Hub scoring, no Tower climb (0 pts)"
+      },
+      "totalSoloPts": 132,
+      "fuelPts": 132,
+      "climbPts": 0,
+      "bankedCount": 0,
+      "ferryCount": 24,
+      "timeBuckets": {
+        "travelEmptyS": 50.7,
+        "travelLoadedS": 36.3,
+        "acquireS": 48.9,
+        "deliverS": 20.6,
+        "windowWaitS": 1.5,
+        "endgameS": 0.0,
+        "idleOrDisabledS": 8.1
+      },
+      "bottleneckHint": "Loaded-return bound (36s): test low-clearance corridor envelope or shoot-on-the-move"
+    },
+    {
+      "id": "cp2-combo-trench-autol1-l3",
+      "title": "CP2 Combo C: Trench Climber L3 + Auto L1 Unlatch + Endgame L3",
+      "bot": "kickoff/concepts/trench-climber-l3.json",
+      "behavior": "kickoff/behaviors/cycler-auto-l1-teleop-l3.json",
+      "scenario": "kickoff/field/solo-scenario.json",
+      "replayRunId": "cp2-combo-trench-autol1-l3",
+      "routineSchedule": {
+        "auto": "Auto Depot + Neutral Zone Hub burst (31 pts; arbiter stayed on Fuel over +15 Auto L1)",
+        "openWindow": "Under-Trench 17-FUEL Hub cycling at 10 FUEL/s (4.6 m/s swerve)",
+        "closedWindow": "Defer scoring + ferry 34 Fuel toward Alliance side (1.8 s window wait)",
+        "endgame": "3-stage telescoping Tower L3 climb (+30 pts, latched at 155.5 s)"
+      },
+      "totalSoloPts": 162,
+      "fuelPts": 132,
+      "climbPts": 30,
+      "bankedCount": 0,
+      "ferryCount": 34,
+      "timeBuckets": {
+        "travelEmptyS": 37.2,
+        "travelLoadedS": 31.4,
+        "acquireS": 53.1,
+        "deliverS": 20.1,
+        "windowWaitS": 1.8,
+        "endgameS": 15.0,
+        "idleOrDisabledS": 7.5
+      },
+      "bottleneckHint": "Acquisition bound (53s): test wider intake or faster secondsPerPiece"
+    },
+    {
+      "id": "cp2-combo-bump-hoard-l2",
+      "title": "CP2 Combo D: Bump Hopper L2 + Closed-Hub Hoard + Endgame L2",
+      "bot": "kickoff/concepts/bump-hopper-l2.json",
+      "behavior": "kickoff/behaviors/cycler-l2-climb.json",
+      "scenario": "kickoff/field/solo-scenario.json",
+      "replayRunId": "cp2-combo-bump-hoard-l2",
+      "routineSchedule": {
+        "auto": "Depot sweep + over-Bump Hub burst (26 pts)",
+        "openWindow": "Over-Bump 38-FUEL bulk bursts at 8.3 FUEL/s (106 pts in Shifts 2 & 4)",
+        "closedWindow": "Fill/hoard 38-FUEL hopper in Neutral Zone and stage for Hub open (0.9 s window wait)",
+        "endgame": "2-stage Tower L2 climb (+20 pts, latched at 154.5 s)"
+      },
+      "totalSoloPts": 187,
+      "fuelPts": 167,
+      "climbPts": 20,
+      "bankedCount": 0,
+      "ferryCount": 0,
+      "timeBuckets": {
+        "travelEmptyS": 21.9,
+        "travelLoadedS": 19.8,
+        "acquireS": 78.3,
+        "deliverS": 24.0,
+        "windowWaitS": 0.9,
+        "endgameS": 14.9,
+        "idleOrDisabledS": 6.3
+      },
+      "bottleneckHint": "Corridor refused (under-trench-arm-blue-1: height_blocked, 0.700 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    {
+      "id": "cp2-combo-bump-bank-l1",
+      "title": "CP2 Combo E: Bump Hopper 40 + Closed-Hub Corral Banking",
+      "bot": "kickoff/concepts/bump-hopper.json",
+      "behavior": "kickoff/behaviors/banker-corral.json",
+      "scenario": "kickoff/field/solo-scenario.json",
+      "replayRunId": "cp2-combo-bump-bank-l1",
+      "routineSchedule": {
+        "auto": "Depot sweep + Hub burst (26 pts)",
+        "openWindow": "Alliance-biased + over-Bump 40-FUEL Hub bursts at 8.3 FUEL/s",
+        "closedWindow": "Corral bank / Alliance-side ferry (40 ferried; 2.1 s window wait)",
+        "endgame": "Continue Hub scoring, no Tower climb (0 pts)"
+      },
+      "totalSoloPts": 135,
+      "fuelPts": 135,
+      "climbPts": 0,
+      "bankedCount": 0,
+      "ferryCount": 40,
+      "timeBuckets": {
+        "travelEmptyS": 30.2,
+        "travelLoadedS": 27.3,
+        "acquireS": 72.1,
+        "deliverS": 24.9,
+        "windowWaitS": 2.1,
+        "endgameS": 0.0,
+        "idleOrDisabledS": 9.5
+      },
+      "bottleneckHint": "Corridor refused (under-trench-arm-blue-1: height_blocked, 0.700 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+    },
+    {
+      "id": "cp2-combo-chute-local-l2",
+      "title": "CP2 Combo F: Trench Turret + Alliance-Zone Outpost Chute Local Loop",
+      "bot": "kickoff/concepts/trench-turret.json",
+      "behavior": "kickoff/behaviors/cycler-human-route.json",
+      "scenario": "kickoff/field/scenario-route-chute-feed.json",
+      "replayRunId": "cp2-combo-chute-local-l2",
+      "routineSchedule": {
+        "auto": "Alliance Depot sweep + local Hub scoring (20 pts)",
+        "openWindow": "Alliance-Zone Outpost Chute local loop (8-FUEL min batch, 5 FUEL/s)",
+        "closedWindow": "Collect incoming Chute drops locally in Alliance Zone (0.9 s window wait)",
+        "endgame": "Continue local Chute Hub scoring, no Tower climb (0 pts)"
+      },
+      "totalSoloPts": 95,
+      "fuelPts": 95,
+      "climbPts": 0,
+      "bankedCount": 0,
+      "ferryCount": 0,
+      "timeBuckets": {
+        "travelEmptyS": 67.3,
+        "travelLoadedS": 24.7,
+        "acquireS": 38.2,
+        "deliverS": 27.2,
+        "windowWaitS": 0.9,
+        "endgameS": 0.0,
+        "idleOrDisabledS": 7.8
+      },
+      "bottleneckHint": "Empty-travel bound (67s): test dual-face intake or higher drive.topSpeed"
+    }
+  ]
+}

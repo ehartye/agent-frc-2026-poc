@@ -1,0 +1,71 @@
+{
+  "schema": "agent-frc/kickoff-motion-scope@1",
+  "status": "approved",
+  "recordedAt": "2026-12-29T05:42:18.608Z",
+  "actor": {
+    "kind": "students",
+    "who": "Strategy Subteam"
+  },
+  "catalog": {
+    "file": "motions-catalog.json",
+    "sha256": "665640ba9996899234d5f8063ce045a493b447dd7677d5bd472e59db1fab44e5"
+  },
+  "rationale": "Analyze the four distinct Hub scoring circuits (Midfield Trench, Midfield Bump, Outpost Chute human feed, and Alliance Depot burst), both Corral closed-Hub banking circuits (Under Trench and Over Bump), and all three Tower climb levels (L1 Auto/Endgame, L2, L3); exclude the two co-located Outpost human-feed duplicate variants.",
+  "decisions": [
+    {
+      "motionId": "score-fuel-scored-in-an-active-hub-neutral-zone-under-trench",
+      "disposition": "analyze",
+      "reason": "Primary flat high-speed midfield cycle (<=0.56 m ceiling) drawing from 360+ recirculated Neutral Zone Fuel."
+    },
+    {
+      "motionId": "score-fuel-scored-in-an-active-hub-neutral-zone-over-bump",
+      "disposition": "analyze",
+      "reason": "Tests whether a full-height (0.762 m) bulk hopper crossing the Bump beats the flat Trench shortcut."
+    },
+    {
+      "motionId": "score-fuel-scored-in-an-active-hub-chute",
+      "disposition": "analyze",
+      "reason": "Short local Alliance-Zone loop; tests where Human Player Outpost feed cadence caps robot throughput."
+    },
+    {
+      "motionId": "score-fuel-scored-in-an-active-hub-depot",
+      "disposition": "analyze",
+      "reason": "Key Auto / opening-burst routine sweeping the 24 staged Alliance Depot Fuel before crossing midfield."
+    },
+    {
+      "motionId": "feed-field-corral-neutral-zone-under-trench",
+      "disposition": "analyze",
+      "reason": "Needed to test closed-Hub Corral banking vs. holding full on a low-profile Trench robot in CP2 combinations."
+    },
+    {
+      "motionId": "feed-field-corral-neutral-zone-over-bump",
+      "disposition": "analyze",
+      "reason": "Needed to test closed-Hub Corral banking on a full-height Bump robot in CP2 combinations."
+    },
+    {
+      "motionId": "endgame-each-robot-at-level-1",
+      "disposition": "analyze",
+      "reason": "High-leverage 15 pt Auto climb + fast low-cost 10 pt Endgame climb option."
+    },
+    {
+      "motionId": "endgame-each-robot-at-level-2",
+      "disposition": "analyze",
+      "reason": "Mid-tier 20 pt Endgame climb trade-off against 1-2 extra Fuel cycles."
+    },
+    {
+      "motionId": "endgame-each-robot-at-level-3",
+      "disposition": "analyze",
+      "reason": "High-reward 30 pt Endgame climb; tests break-off time and mechanism packaging inside 0.56 m vs. 0.762 m envelopes."
+    },
+    {
+      "motionId": "score-fuel-scored-in-an-active-hub-corral",
+      "disposition": "exclude",
+      "reason": "Co-located at the same Outpost corner (8.27, 3.37) as the Outpost Chute human-feed circuit."
+    },
+    {
+      "motionId": "score-fuel-scored-in-an-active-hub-outpost-area",
+      "disposition": "exclude",
+      "reason": "Co-located at the same Outpost corner (8.27, 3.37) as the Outpost Chute human-feed circuit."
+    }
+  ]
+}

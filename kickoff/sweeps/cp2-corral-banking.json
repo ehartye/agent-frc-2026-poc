@@ -1,0 +1,419 @@
+{
+  "schema": "agent-frc/kickoff-sweep-bundle@1",
+  "motions": [
+    {
+      "motionId": "feed-field-corral-neutral-zone-under-trench",
+      "title": "Robot banking: NEUTRAL ZONE <-> Under TRENCH <-> CORRAL",
+      "scenario": "kickoff/field/solo-scenario.json",
+      "bot": "kickoff/concepts/outpost-banker.json",
+      "behavior": "kickoff/behaviors/banker-corral.json",
+      "seeds": 2,
+      "sweeps": [
+        {
+          "id": "hopper-capacity",
+          "axis": "B1:storage.capacity.fuel",
+          "pointer": "/storage/capacity/fuel/value",
+          "label": "Hopper Fuel Capacity",
+          "unit": "pieces",
+          "betterDirection": "higher",
+          "seeds": 2,
+          "points": [
+            {
+              "value": 8,
+              "meanPts": 104.5,
+              "sePts": 0,
+              "dominantBucket": "travelLoaded",
+              "dominantShare": 0.306
+            },
+            {
+              "value": 16,
+              "meanPts": 130.5,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.334
+            },
+            {
+              "value": 24,
+              "meanPts": 137.5,
+              "sePts": 0,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.322
+            },
+            {
+              "value": 32,
+              "meanPts": 143,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.335
+            }
+          ],
+          "rawResults": [
+            {
+              "axis": "B1:storage.capacity.fuel",
+              "value": 8,
+              "meanBluePoints": 104.5,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 48.3,
+                  "acquireS": 42.6,
+                  "travelLoadedS": 48.5,
+                  "windowWaitS": 1.8,
+                  "deliverS": 17.1,
+                  "defendS": 0,
+                  "endgameS": 0,
+                  "idleOrDisabledS": 7.8,
+                  "travelEmptyPct": 30.5,
+                  "acquirePct": 26.9,
+                  "travelLoadedPct": 30.6,
+                  "windowWaitPct": 1.1,
+                  "deliverPct": 10.8,
+                  "defendPct": 0,
+                  "endgamePct": 0,
+                  "trafficEscapes": 0,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 2,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 1.06,
+                  "bottleneckHint": "Loaded-return bound (48s): test low-clearance corridor envelope or shoot-on-the-move"
+                }
+              }
+            },
+            {
+              "axis": "B1:storage.capacity.fuel",
+              "value": 16,
+              "meanBluePoints": 130.5,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 43.2,
+                  "acquireS": 53.4,
+                  "travelLoadedS": 37.5,
+                  "windowWaitS": 2.7,
+                  "deliverS": 23,
+                  "defendS": 0,
+                  "endgameS": 0,
+                  "idleOrDisabledS": 6.3,
+                  "travelEmptyPct": 27,
+                  "acquirePct": 33.4,
+                  "travelLoadedPct": 23.5,
+                  "windowWaitPct": 1.7,
+                  "deliverPct": 14.4,
+                  "defendPct": 0,
+                  "endgamePct": 0,
+                  "trafficEscapes": 0,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 0,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 0.77,
+                  "bottleneckHint": "Loaded-return bound (38s): test low-clearance corridor envelope or shoot-on-the-move"
+                }
+              }
+            },
+            {
+              "axis": "B1:storage.capacity.fuel",
+              "value": 24,
+              "meanBluePoints": 137.5,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 51,
+                  "acquireS": 50.4,
+                  "travelLoadedS": 33.3,
+                  "windowWaitS": 3,
+                  "deliverS": 20.9,
+                  "defendS": 0,
+                  "endgameS": 0,
+                  "idleOrDisabledS": 7.5,
+                  "travelEmptyPct": 32.2,
+                  "acquirePct": 31.8,
+                  "travelLoadedPct": 21,
+                  "windowWaitPct": 1.9,
+                  "deliverPct": 13.2,
+                  "defendPct": 0,
+                  "endgamePct": 0,
+                  "trafficEscapes": 0,
+                  "confirmTimeouts": 3,
+                  "doubleCommits": 0,
+                  "hesitations": 1,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 0.84,
+                  "bottleneckHint": "Loaded-return bound (33s): test low-clearance corridor envelope or shoot-on-the-move"
+                }
+              }
+            },
+            {
+              "axis": "B1:storage.capacity.fuel",
+              "value": 32,
+              "meanBluePoints": 143,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 51.3,
+                  "acquireS": 53.4,
+                  "travelLoadedS": 30.6,
+                  "windowWaitS": 1.5,
+                  "deliverS": 22.4,
+                  "defendS": 0,
+                  "endgameS": 0,
+                  "idleOrDisabledS": 6.9,
+                  "travelEmptyPct": 32.2,
+                  "acquirePct": 33.5,
+                  "travelLoadedPct": 19.2,
+                  "windowWaitPct": 0.9,
+                  "deliverPct": 14.1,
+                  "defendPct": 0,
+                  "endgamePct": 0,
+                  "trafficEscapes": 0,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 0,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 0.78,
+                  "bottleneckHint": "Empty-travel bound (51s): test dual-face intake or higher drive.topSpeed"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "motionId": "feed-field-corral-neutral-zone-over-bump",
+      "title": "Robot banking: NEUTRAL ZONE <-> Over BUMP <-> CORRAL",
+      "scenario": "kickoff/field/solo-scenario.json",
+      "bot": "kickoff/concepts/bump-hopper.json",
+      "behavior": "kickoff/behaviors/banker-corral.json",
+      "seeds": 2,
+      "sweeps": [
+        {
+          "id": "hopper-capacity",
+          "axis": "B1:storage.capacity.fuel",
+          "pointer": "/storage/capacity/fuel/value",
+          "label": "Hopper Fuel Capacity",
+          "unit": "pieces",
+          "betterDirection": "higher",
+          "seeds": 2,
+          "points": [
+            {
+              "value": 12,
+              "meanPts": 118.5,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.413
+            },
+            {
+              "value": 24,
+              "meanPts": 144,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.445
+            },
+            {
+              "value": 38,
+              "meanPts": 137.5,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.443
+            },
+            {
+              "value": 55,
+              "meanPts": 147,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.463
+            }
+          ],
+          "rawResults": [
+            {
+              "axis": "B1:storage.capacity.fuel",
+              "value": 12,
+              "meanBluePoints": 118.5,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 32.9,
+                  "acquireS": 63.2,
+                  "travelLoadedS": 33,
+                  "windowWaitS": 1.8,
+                  "deliverS": 22.2,
+                  "defendS": 0,
+                  "endgameS": 0,
+                  "idleOrDisabledS": 13,
+                  "travelEmptyPct": 21.5,
+                  "acquirePct": 41.3,
+                  "travelLoadedPct": 21.6,
+                  "windowWaitPct": 1.2,
+                  "deliverPct": 14.5,
+                  "defendPct": 0,
+                  "endgamePct": 0,
+                  "trafficEscapes": 2,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 2,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 0.88,
+                  "bottleneckHint": "Corridor refused (under-trench-arm-blue-1: height_blocked, 0.700 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+                }
+              }
+            },
+            {
+              "axis": "B1:storage.capacity.fuel",
+              "value": 24,
+              "meanBluePoints": 144,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 32.3,
+                  "acquireS": 69.6,
+                  "travelLoadedS": 28,
+                  "windowWaitS": 2.1,
+                  "deliverS": 24.3,
+                  "defendS": 0,
+                  "endgameS": 0,
+                  "idleOrDisabledS": 9.8,
+                  "travelEmptyPct": 20.7,
+                  "acquirePct": 44.5,
+                  "travelLoadedPct": 17.9,
+                  "windowWaitPct": 1.3,
+                  "deliverPct": 15.5,
+                  "defendPct": 0,
+                  "endgamePct": 0,
+                  "trafficEscapes": 1,
+                  "confirmTimeouts": 3,
+                  "doubleCommits": 0,
+                  "hesitations": 1,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 0.82,
+                  "bottleneckHint": "Corridor refused (under-trench-arm-blue-1: height_blocked, 0.700 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+                }
+              }
+            },
+            {
+              "axis": "B1:storage.capacity.fuel",
+              "value": 38,
+              "meanBluePoints": 137.5,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 32,
+                  "acquireS": 69.3,
+                  "travelLoadedS": 29.1,
+                  "windowWaitS": 1.8,
+                  "deliverS": 24.3,
+                  "defendS": 0,
+                  "endgameS": 0,
+                  "idleOrDisabledS": 9.6,
+                  "travelEmptyPct": 20.4,
+                  "acquirePct": 44.3,
+                  "travelLoadedPct": 18.6,
+                  "windowWaitPct": 1.2,
+                  "deliverPct": 15.5,
+                  "defendPct": 0,
+                  "endgamePct": 0,
+                  "trafficEscapes": 3,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 1,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 0.83,
+                  "bottleneckHint": "Corridor refused (under-trench-arm-blue-1: height_blocked, 0.700 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+                }
+              }
+            },
+            {
+              "axis": "B1:storage.capacity.fuel",
+              "value": 55,
+              "meanBluePoints": 147,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 29.9,
+                  "acquireS": 72,
+                  "travelLoadedS": 26.1,
+                  "windowWaitS": 2.1,
+                  "deliverS": 25.5,
+                  "defendS": 0,
+                  "endgameS": 0,
+                  "idleOrDisabledS": 10.5,
+                  "travelEmptyPct": 19.2,
+                  "acquirePct": 46.3,
+                  "travelLoadedPct": 16.8,
+                  "windowWaitPct": 1.3,
+                  "deliverPct": 16.4,
+                  "defendPct": 0,
+                  "endgamePct": 0,
+                  "trafficEscapes": 3,
+                  "confirmTimeouts": 3,
+                  "doubleCommits": 0,
+                  "hesitations": 0,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 0.78,
+                  "bottleneckHint": "Corridor refused (under-trench-arm-blue-1: height_blocked, 0.700 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

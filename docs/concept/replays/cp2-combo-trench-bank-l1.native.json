@@ -1,0 +1,5752 @@
+{
+  "nativeOutcome": {
+    "format": "game_model referee",
+    "model_version": 33,
+    "level": "QUALIFICATION",
+    "events": [
+      "event.regional-district"
+    ],
+    "disputed": [],
+    "readings": [
+      {
+        "reading": null,
+        "log": {
+          "level": "QUALIFICATION",
+          "events": [
+            "event.regional-district"
+          ],
+          "alliances": [
+            {
+              "alliance": "RED",
+              "happened": [],
+              "penalties": []
+            },
+            {
+              "alliance": "BLUE",
+              "happened": [
+                {
+                  "achievement": "ach.auto-fuel-leader",
+                  "period": "period.teleop",
+                  "robot": null,
+                  "count": 1
+                },
+                {
+                  "achievement": "ach.fuel-scored",
+                  "period": "period.auto",
+                  "robot": null,
+                  "count": 26
+                },
+                {
+                  "achievement": "ach.fuel-scored",
+                  "period": "period.end-game",
+                  "robot": null,
+                  "count": 41
+                },
+                {
+                  "achievement": "ach.fuel-scored",
+                  "period": "period.transition-shift",
+                  "robot": null,
+                  "count": 4
+                },
+                {
+                  "achievement": "ach.fuel-scored-auto-leader",
+                  "period": "period.shift-2",
+                  "robot": null,
+                  "count": 20
+                },
+                {
+                  "achievement": "ach.fuel-scored-auto-leader",
+                  "period": "period.shift-4",
+                  "robot": null,
+                  "count": 41
+                }
+              ],
+              "penalties": []
+            }
+          ]
+        },
+        "score": {
+          "season": "2026",
+          "level": "QUALIFICATION",
+          "complete": true,
+          "incomplete": [],
+          "untold": [],
+          "alliances": {
+            "RED": {
+              "match_points": {
+                "q": "Points",
+                "si": 0.0,
+                "num": 0,
+                "den": 1,
+                "base": "match points",
+                "shown": "match points"
+              },
+              "ranking_points": {
+                "q": "RankingPoints",
+                "si": 0.0,
+                "num": 0,
+                "den": 1,
+                "base": "ranking points",
+                "shown": "ranking points"
+              },
+              "team_ranking_points": {
+                "1": {
+                  "q": "RankingPoints",
+                  "si": 0.0,
+                  "num": 0,
+                  "den": 1,
+                  "base": "ranking points",
+                  "shown": "ranking points"
+                },
+                "2": {
+                  "q": "RankingPoints",
+                  "si": 0.0,
+                  "num": 0,
+                  "den": 1,
+                  "base": "ranking points",
+                  "shown": "ranking points"
+                },
+                "3": {
+                  "q": "RankingPoints",
+                  "si": 0.0,
+                  "num": 0,
+                  "den": 1,
+                  "base": "ranking points",
+                  "shown": "ranking points"
+                }
+              },
+              "other_credit": {
+                "q": "OtherCredit",
+                "si": 0.0,
+                "num": 0,
+                "den": 1,
+                "base": "credits",
+                "shown": "credits"
+              },
+              "result": "LOSS",
+              "lines": [],
+              "reached": [],
+              "notes": []
+            },
+            "BLUE": {
+              "match_points": {
+                "q": "Points",
+                "si": 132.0,
+                "num": 132,
+                "den": 1,
+                "base": "match points",
+                "shown": "match points"
+              },
+              "ranking_points": {
+                "q": "RankingPoints",
+                "si": 4.0,
+                "num": 4,
+                "den": 1,
+                "base": "ranking points",
+                "shown": "ranking points"
+              },
+              "team_ranking_points": {
+                "1": {
+                  "q": "RankingPoints",
+                  "si": 4.0,
+                  "num": 4,
+                  "den": 1,
+                  "base": "ranking points",
+                  "shown": "ranking points"
+                },
+                "2": {
+                  "q": "RankingPoints",
+                  "si": 4.0,
+                  "num": 4,
+                  "den": 1,
+                  "base": "ranking points",
+                  "shown": "ranking points"
+                },
+                "3": {
+                  "q": "RankingPoints",
+                  "si": 4.0,
+                  "num": 4,
+                  "den": 1,
+                  "base": "ranking points",
+                  "shown": "ranking points"
+                }
+              },
+              "other_credit": {
+                "q": "OtherCredit",
+                "si": 0.0,
+                "num": 0,
+                "den": 1,
+                "base": "credits",
+                "shown": "credits"
+              },
+              "result": "WIN",
+              "lines": [
+                {
+                  "row": "award.fuel-auto",
+                  "term": "FUEL scored in an active HUB",
+                  "label": "FUEL scored in an active HUB (AUTO)",
+                  "amount": {
+                    "q": "Points",
+                    "si": 26.0,
+                    "num": 26,
+                    "den": 1,
+                    "base": "match points",
+                    "shown": "match points"
+                  }
+                },
+                {
+                  "row": "award.fuel-teleop-both-active",
+                  "term": "FUEL scored in an active HUB",
+                  "label": "FUEL scored in an active HUB (TRANSITION SHIFT, END GAME)",
+                  "amount": {
+                    "q": "Points",
+                    "si": 45.0,
+                    "num": 45,
+                    "den": 1,
+                    "base": "match points",
+                    "shown": "match points"
+                  }
+                },
+                {
+                  "row": "award.fuel-teleop-auto-leader",
+                  "term": "FUEL scored in an active HUB",
+                  "label": "FUEL scored in an active HUB (SHIFTS 2 and 4)",
+                  "amount": {
+                    "q": "Points",
+                    "si": 61.0,
+                    "num": 61,
+                    "den": 1,
+                    "base": "match points",
+                    "shown": "match points"
+                  }
+                },
+                {
+                  "row": "award.energized-rp",
+                  "term": "ENERGIZED RP",
+                  "label": "ENERGIZED RP",
+                  "amount": {
+                    "q": "RankingPoints",
+                    "si": 1.0,
+                    "num": 1,
+                    "den": 1,
+                    "base": "ranking points",
+                    "shown": "ranking points"
+                  }
+                },
+                {
+                  "row": "award.win",
+                  "term": "Win",
+                  "label": "Win",
+                  "amount": {
+                    "q": "RankingPoints",
+                    "si": 3.0,
+                    "num": 3,
+                    "den": 1,
+                    "base": "ranking points",
+                    "shown": "ranking points"
+                  }
+                }
+              ],
+              "reached": [
+                "ach.energized-rp",
+                "ach.win"
+              ],
+              "notes": []
+            }
+          }
+        },
+        "credits": [
+          {
+            "achievement": "ach.auto-fuel-leader",
+            "alliance": "BLUE",
+            "robot": null,
+            "period": "period.teleop",
+            "count": 1,
+            "asserted": false,
+            "officials_call": false
+          },
+          {
+            "achievement": "ach.fuel-scored",
+            "alliance": "BLUE",
+            "robot": null,
+            "period": "period.auto",
+            "count": 26,
+            "asserted": true,
+            "officials_call": false
+          },
+          {
+            "achievement": "ach.fuel-scored",
+            "alliance": "BLUE",
+            "robot": null,
+            "period": "period.end-game",
+            "count": 41,
+            "asserted": true,
+            "officials_call": false
+          },
+          {
+            "achievement": "ach.fuel-scored",
+            "alliance": "BLUE",
+            "robot": null,
+            "period": "period.transition-shift",
+            "count": 4,
+            "asserted": true,
+            "officials_call": false
+          },
+          {
+            "achievement": "ach.fuel-scored-auto-leader",
+            "alliance": "BLUE",
+            "robot": null,
+            "period": "period.shift-2",
+            "count": 20,
+            "asserted": true,
+            "officials_call": false
+          },
+          {
+            "achievement": "ach.fuel-scored-auto-leader",
+            "alliance": "BLUE",
+            "robot": null,
+            "period": "period.shift-4",
+            "count": 41,
+            "asserted": true,
+            "officials_call": false
+          }
+        ],
+        "timeline": [
+          {
+            "state": "ach.auto-fuel-leader",
+            "holder": "BLUE",
+            "change": "BEGIN",
+            "at": 23.0
+          }
+        ],
+        "violations": [],
+        "undecided": [
+          {
+            "test": "ach.fuel-scored-auto-leader",
+            "holder": "BLUE",
+            "fact": "conditions",
+            "missing": "ach.auto-fuel-leader: the credit-lead state has no decision at this time",
+            "first": 3.7,
+            "last": 21.0,
+            "ticks": 26
+          },
+          {
+            "test": "ach.fuel-scored-not-auto-leader",
+            "holder": "BLUE",
+            "fact": "conditions",
+            "missing": "ach.auto-fuel-leader: the credit-lead state has no decision at this time",
+            "first": 3.7,
+            "last": 21.0,
+            "ticks": 26
+          },
+          {
+            "test": "ach.robot-controlling-released-fuel",
+            "holder": "B1",
+            "fact": "conditions.1",
+            "missing": "ach.fuel-released-by-hub: a piece state with a history (officials see it)",
+            "first": 0.0,
+            "last": 156.8,
+            "ticks": 279
+          },
+          {
+            "test": "ach.robot-tethered-on-field",
+            "holder": "B1",
+            "fact": "conditions.1",
+            "missing": "ach.robot-external-power-or-control: its definition holds no typed condition (its judge decides; the engine may assert it for the field system or the officials: `explain StateFact`)",
+            "first": 0.0,
+            "last": 166.0,
+            "ticks": 406
+          },
+          {
+            "test": "ach.robot-tethered-without-permission",
+            "holder": "B1",
+            "fact": "conditions.1",
+            "missing": "ach.robot-external-power-or-control: its definition holds no typed condition (its judge decides; the engine may assert it for the field system or the officials: `explain StateFact`)",
+            "first": 0.0,
+            "last": 166.0,
+            "ticks": 406
+          },
+          {
+            "test": "ach.robot-tethered-without-permission",
+            "holder": "B1",
+            "fact": "conditions.2",
+            "missing": "ach.robot-tether-permitted: its definition holds no typed condition (its judge decides; the engine may assert it for the field system or the officials: `explain StateFact`)",
+            "first": 0.0,
+            "last": 166.0,
+            "ticks": 406
+          },
+          {
+            "test": "limit.drive-coach-count",
+            "holder": "B1",
+            "fact": "measure",
+            "missing": "the COUNT of thing.drive-coach as measured, per EACH_TEAM",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 404
+          },
+          {
+            "test": "limit.drive-team-size",
+            "holder": "B1",
+            "fact": "measure",
+            "missing": "the COUNT of thing.drive-team as measured, per EACH_TEAM",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 404
+          },
+          {
+            "test": "limit.drivers-human-players-count",
+            "holder": "B1",
+            "fact": "measure",
+            "missing": "the COUNT of thing.drivers-and-human-players as measured, per EACH_TEAM",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 404
+          },
+          {
+            "test": "limit.g302-b",
+            "holder": "B1",
+            "fact": "measure",
+            "missing": "the TOP_ABOVE of thing.match-items leaving out ach.apparel-worn-by-tall-individual",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 395
+          },
+          {
+            "test": "limit.g303-f",
+            "holder": "B1",
+            "fact": "measure",
+            "missing": "the COUNT of ach.team-item-on-field as measured, per EACH_TEAM",
+            "first": 0.0,
+            "last": 0.0,
+            "ticks": 1
+          },
+          {
+            "test": "limit.g409-b",
+            "holder": "B1",
+            "fact": "measure",
+            "missing": "a count of ach.bumper-segment-detached",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 395
+          },
+          {
+            "test": "limit.g409-c",
+            "holder": "B1",
+            "fact": "measure",
+            "missing": "a count of ach.perimeter-corner-exposed",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 395
+          },
+          {
+            "test": "limit.g409-e-bottom",
+            "holder": "B1",
+            "fact": "measure",
+            "missing": "the BOTTOM_ABOVE of thing.bumper-padding from FLAT_FLOOR",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 395
+          },
+          {
+            "test": "limit.g409-e-top",
+            "holder": "B1",
+            "fact": "measure",
+            "missing": "the TOP_ABOVE of thing.bumper-padding from FLAT_FLOOR",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 395
+          },
+          {
+            "test": "limit.g410-bottom",
+            "holder": "B1",
+            "fact": "conditions.1",
+            "missing": "the BOTTOM_ABOVE of thing.bumper-padding from FLAT_FLOOR",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 395
+          },
+          {
+            "test": "limit.g410-bottom",
+            "holder": "B1",
+            "fact": "conditions.1",
+            "missing": "which part touches: thing.robot-extension plays no part role a snapshot names",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 395
+          },
+          {
+            "test": "limit.g410-top",
+            "holder": "B1",
+            "fact": "conditions.1",
+            "missing": "the TOP_ABOVE of thing.bumper-padding from FLAT_FLOOR",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 395
+          },
+          {
+            "test": "limit.g410-top",
+            "holder": "B1",
+            "fact": "conditions.1",
+            "missing": "which part touches: thing.robot-extension plays no part role a snapshot names",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 395
+          },
+          {
+            "test": "limit.g413-r105",
+            "holder": "B1",
+            "fact": "measure",
+            "missing": "the EXTENSION of thing.robot",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 395
+          },
+          {
+            "test": "limit.g413-r106",
+            "holder": "B1",
+            "fact": "measure",
+            "missing": "the COUNT of thing.beyond-perimeter-side leaving out thing.flex-within-1-5in",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 395
+          },
+          {
+            "test": "limit.g413-r106-projection",
+            "holder": "B1",
+            "fact": "measure",
+            "missing": "the EXTENSION of thing.beyond-perimeter-side leaving out thing.flex-within-1-5in",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 395
+          },
+          {
+            "test": "limit.g423-a",
+            "holder": "B1",
+            "fact": "conditions.1",
+            "missing": "ach.chute-door-open: its definition holds no typed condition (its judge decides; the engine may assert it for the field system or the officials: `explain StateFact`)",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 404
+          },
+          {
+            "test": "limit.g423-a",
+            "holder": "B1",
+            "fact": "conditions.1",
+            "missing": "the EXTENSION of thing.drive-team",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 404
+          },
+          {
+            "test": "limit.g423-b",
+            "holder": "B1",
+            "fact": "measure",
+            "missing": "the EXTENSION of thing.drive-team",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 404
+          },
+          {
+            "test": "limit.g427",
+            "holder": "B1",
+            "fact": "measure",
+            "missing": "the COUNT of ach.off-field-fuel-outside-storage leaving out ach.fuel-held-by-human-player, ach.fuel-being-entered",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 404
+          },
+          {
+            "test": "limit.r108-bottom",
+            "holder": "B1",
+            "fact": "conditions.1",
+            "missing": "the BOTTOM_ABOVE of thing.bumper-padding from FLAT_FLOOR",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 395
+          },
+          {
+            "test": "limit.r108-bottom",
+            "holder": "B1",
+            "fact": "conditions.1",
+            "missing": "which part touches: thing.robot-extension plays no part role a snapshot names",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 395
+          },
+          {
+            "test": "limit.r108-top",
+            "holder": "B1",
+            "fact": "conditions.1",
+            "missing": "the TOP_ABOVE of thing.bumper-padding from FLAT_FLOOR",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 395
+          },
+          {
+            "test": "limit.r108-top",
+            "holder": "B1",
+            "fact": "conditions.1",
+            "missing": "which part touches: thing.robot-extension plays no part role a snapshot names",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 395
+          },
+          {
+            "test": "limit.technician-count",
+            "holder": "B1",
+            "fact": "measure",
+            "missing": "the COUNT of thing.technician as measured, per EACH_TEAM",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 404
+          },
+          {
+            "test": "req.g101",
+            "holder": "thing.drive-team",
+            "fact": "actor",
+            "missing": "facts about thing.drive-team (a snapshot holds facts about robots and pieces)",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 404
+          },
+          {
+            "test": "req.g103-b",
+            "holder": "thing.drive-team",
+            "fact": "actor",
+            "missing": "facts about thing.drive-team (a snapshot holds facts about robots and pieces)",
+            "first": 0.0,
+            "last": 166.0,
+            "ticks": 406
+          },
+          {
+            "test": "req.g303-g-suspended",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "whether B1 hangs from what it touches (a support from above)",
+            "first": 0.0,
+            "last": 0.0,
+            "ticks": 1
+          },
+          {
+            "test": "req.g401-human-starting-line",
+            "holder": "thing.drive-team",
+            "fact": "actor",
+            "missing": "facts about thing.drive-team (a snapshot holds facts about robots and pieces)",
+            "first": 0.0,
+            "last": 19.9,
+            "ticks": 56
+          },
+          {
+            "test": "req.g401-outpost-area",
+            "holder": "thing.drive-team",
+            "fact": "actor",
+            "missing": "facts about thing.drive-team (a snapshot holds facts about robots and pieces)",
+            "first": 0.0,
+            "last": 19.9,
+            "ticks": 56
+          },
+          {
+            "test": "req.g401-technician-area",
+            "holder": "thing.drive-team",
+            "fact": "actor",
+            "missing": "facts about thing.drive-team (a snapshot holds facts about robots and pieces)",
+            "first": 0.0,
+            "last": 19.9,
+            "ticks": 56
+          },
+          {
+            "test": "req.g402",
+            "holder": "thing.drive-team",
+            "fact": "actor",
+            "missing": "facts about thing.drive-team (a snapshot holds facts about robots and pieces)",
+            "first": 0.0,
+            "last": 19.9,
+            "ticks": 56
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-1 is made",
+            "first": 71.4,
+            "last": 75.3,
+            "ticks": 7
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-10 is made",
+            "first": 44.1,
+            "last": 156.8,
+            "ticks": 16
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-11 is made",
+            "first": 42.4,
+            "last": 156.8,
+            "ticks": 22
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-12 is made",
+            "first": 41.9,
+            "last": 51.9,
+            "ticks": 18
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-13 is made",
+            "first": 36.8,
+            "last": 51.9,
+            "ticks": 25
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-14 is made",
+            "first": 35.1,
+            "last": 51.9,
+            "ticks": 29
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-15 is made",
+            "first": 33.4,
+            "last": 51.9,
+            "ticks": 33
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-16 is made",
+            "first": 32.9,
+            "last": 111.9,
+            "ticks": 46
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-17 is made",
+            "first": 29.9,
+            "last": 30.9,
+            "ticks": 4
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-18 is made",
+            "first": 28.2,
+            "last": 111.9,
+            "ticks": 24
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-19 is made",
+            "first": 26.5,
+            "last": 147.3,
+            "ticks": 36
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-2 is made",
+            "first": 70.9,
+            "last": 75.3,
+            "ticks": 8
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-20 is made",
+            "first": 24.8,
+            "last": 111.9,
+            "ticks": 33
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-21 is made",
+            "first": 16.7,
+            "last": 16.7,
+            "ticks": 1
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-22 is made",
+            "first": 15.0,
+            "last": 137.7,
+            "ticks": 11
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-23 is made",
+            "first": 13.3,
+            "last": 103.7,
+            "ticks": 42
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-24 is made",
+            "first": 11.6,
+            "last": 16.7,
+            "ticks": 13
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-3 is made",
+            "first": 65.3,
+            "last": 111.9,
+            "ticks": 25
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-4 is made",
+            "first": 63.6,
+            "last": 152.1,
+            "ticks": 36
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-5 is made",
+            "first": 61.9,
+            "last": 118.8,
+            "ticks": 54
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-6 is made",
+            "first": 60.2,
+            "last": 75.3,
+            "ticks": 27
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-7 is made",
+            "first": 51.9,
+            "last": 118.8,
+            "ticks": 3
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-8 is made",
+            "first": 51.4,
+            "last": 118.8,
+            "ticks": 33
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-9 is made",
+            "first": 45.8,
+            "last": 118.8,
+            "ticks": 51
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and preload-b1-1 is made",
+            "first": 0.0,
+            "last": 1.7,
+            "ticks": 6
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and preload-b1-2 is made",
+            "first": 0.0,
+            "last": 103.7,
+            "ticks": 36
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and preload-b1-3 is made",
+            "first": 0.0,
+            "last": 1.7,
+            "ticks": 6
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and preload-b1-4 is made",
+            "first": 0.0,
+            "last": 1.7,
+            "ticks": 6
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and preload-b1-5 is made",
+            "first": 0.0,
+            "last": 137.7,
+            "ticks": 58
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and preload-b1-6 is made",
+            "first": 0.0,
+            "last": 75.3,
+            "ticks": 12
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and preload-b1-7 is made",
+            "first": 0.0,
+            "last": 111.9,
+            "ticks": 18
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and preload-b1-8 is made",
+            "first": 0.0,
+            "last": 75.3,
+            "ticks": 9
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-1 is made",
+            "first": 3.9,
+            "last": 156.8,
+            "ticks": 54
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-10 is made",
+            "first": 4.3,
+            "last": 118.8,
+            "ticks": 48
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-11 is made",
+            "first": 4.7,
+            "last": 5.6,
+            "ticks": 8
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-12 is made",
+            "first": 8.3,
+            "last": 16.7,
+            "ticks": 23
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-13 is made",
+            "first": 1.3,
+            "last": 1.7,
+            "ticks": 4
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-14 is made",
+            "first": 1.7,
+            "last": 1.7,
+            "ticks": 1
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-15 is made",
+            "first": 5.0,
+            "last": 147.3,
+            "ticks": 25
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-16 is made",
+            "first": 8.0,
+            "last": 118.8,
+            "ticks": 42
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-17 is made",
+            "first": 1.1,
+            "last": 156.8,
+            "ticks": 15
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-18 is made",
+            "first": 4.8,
+            "last": 156.8,
+            "ticks": 13
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-19 is made",
+            "first": 5.3,
+            "last": 111.9,
+            "ticks": 34
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-2 is made",
+            "first": 4.2,
+            "last": 111.9,
+            "ticks": 40
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-20 is made",
+            "first": 8.2,
+            "last": 156.8,
+            "ticks": 67
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-21 is made",
+            "first": 1.4,
+            "last": 111.9,
+            "ticks": 41
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-22 is made",
+            "first": 5.1,
+            "last": 5.6,
+            "ticks": 4
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-23 is made",
+            "first": 5.5,
+            "last": 5.6,
+            "ticks": 2
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-24 is made",
+            "first": 5.6,
+            "last": 156.8,
+            "ticks": 20
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-3 is made",
+            "first": 8.6,
+            "last": 111.9,
+            "ticks": 53
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-4 is made",
+            "first": 8.8,
+            "last": 147.3,
+            "ticks": 39
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-5 is made",
+            "first": 3.7,
+            "last": 75.3,
+            "ticks": 22
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-6 is made",
+            "first": 4.0,
+            "last": 147.3,
+            "ticks": 29
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-7 is made",
+            "first": 4.5,
+            "last": 156.8,
+            "ticks": 26
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-8 is made",
+            "first": 8.5,
+            "last": 103.7,
+            "ticks": 53
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-9 is made",
+            "first": 1.6,
+            "last": 75.3,
+            "ticks": 4
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-275 is made",
+            "first": 103.4,
+            "last": 147.3,
+            "ticks": 46
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-276 is made",
+            "first": 103.7,
+            "last": 109.7,
+            "ticks": 14
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-286 is made",
+            "first": 103.5,
+            "last": 109.6,
+            "ticks": 14
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-287 is made",
+            "first": 103.0,
+            "last": 147.3,
+            "ticks": 24
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-288 is made",
+            "first": 102.9,
+            "last": 156.8,
+            "ticks": 36
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-297 is made",
+            "first": 127.8,
+            "last": 132.9,
+            "ticks": 2
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-298 is made",
+            "first": 103.2,
+            "last": 147.3,
+            "ticks": 22
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-299 is made",
+            "first": 102.6,
+            "last": 109.0,
+            "ticks": 14
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-300 is made",
+            "first": 102.7,
+            "last": 156.8,
+            "ticks": 18
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-308 is made",
+            "first": 127.5,
+            "last": 127.8,
+            "ticks": 3
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-309 is made",
+            "first": 127.3,
+            "last": 127.8,
+            "ticks": 4
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-310 is made",
+            "first": 127.7,
+            "last": 127.8,
+            "ticks": 2
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-311 is made",
+            "first": 102.2,
+            "last": 147.3,
+            "ticks": 21
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-312 is made",
+            "first": 102.4,
+            "last": 108.9,
+            "ticks": 14
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-320 is made",
+            "first": 127.2,
+            "last": 137.7,
+            "ticks": 8
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-321 is made",
+            "first": 127.0,
+            "last": 156.8,
+            "ticks": 21
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-322 is made",
+            "first": 102.1,
+            "last": 108.7,
+            "ticks": 14
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-323 is made",
+            "first": 101.8,
+            "last": 147.3,
+            "ticks": 17
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-324 is made",
+            "first": 101.4,
+            "last": 108.0,
+            "ticks": 16
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-332 is made",
+            "first": 126.9,
+            "last": 127.8,
+            "ticks": 7
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-333 is made",
+            "first": 126.7,
+            "last": 127.8,
+            "ticks": 8
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-334 is made",
+            "first": 101.9,
+            "last": 108.6,
+            "ticks": 14
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-335 is made",
+            "first": 101.6,
+            "last": 108.0,
+            "ticks": 15
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-336 is made",
+            "first": 101.3,
+            "last": 108.0,
+            "ticks": 17
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-344 is made",
+            "first": 126.4,
+            "last": 142.5,
+            "ticks": 12
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-345 is made",
+            "first": 126.5,
+            "last": 156.8,
+            "ticks": 23
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-347 is made",
+            "first": 101.1,
+            "last": 137.7,
+            "ticks": 27
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-348 is made",
+            "first": 101.0,
+            "last": 108.0,
+            "ticks": 19
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-356 is made",
+            "first": 126.2,
+            "last": 127.8,
+            "ticks": 11
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-357 is made",
+            "first": 126.1,
+            "last": 127.8,
+            "ticks": 12
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-359 is made",
+            "first": 125.9,
+            "last": 137.7,
+            "ticks": 24
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-360 is made",
+            "first": 100.8,
+            "last": 103.7,
+            "ticks": 19
+          },
+          {
+            "test": "req.g409-a",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and thing.carpet none 1 is made",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 395
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-1 is made",
+            "first": 71.4,
+            "last": 75.3,
+            "ticks": 7
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-10 is made",
+            "first": 44.1,
+            "last": 156.8,
+            "ticks": 16
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-11 is made",
+            "first": 42.4,
+            "last": 156.8,
+            "ticks": 22
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-12 is made",
+            "first": 41.9,
+            "last": 51.9,
+            "ticks": 18
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-13 is made",
+            "first": 36.8,
+            "last": 51.9,
+            "ticks": 25
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-14 is made",
+            "first": 35.1,
+            "last": 51.9,
+            "ticks": 29
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-15 is made",
+            "first": 33.4,
+            "last": 51.9,
+            "ticks": 33
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-16 is made",
+            "first": 32.9,
+            "last": 111.9,
+            "ticks": 46
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-17 is made",
+            "first": 29.9,
+            "last": 30.9,
+            "ticks": 4
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-18 is made",
+            "first": 28.2,
+            "last": 111.9,
+            "ticks": 24
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-19 is made",
+            "first": 26.5,
+            "last": 147.3,
+            "ticks": 36
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-2 is made",
+            "first": 70.9,
+            "last": 75.3,
+            "ticks": 8
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-20 is made",
+            "first": 24.8,
+            "last": 111.9,
+            "ticks": 33
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-21 is made",
+            "first": 16.7,
+            "last": 16.7,
+            "ticks": 1
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-22 is made",
+            "first": 15.0,
+            "last": 137.7,
+            "ticks": 11
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-23 is made",
+            "first": 13.3,
+            "last": 103.7,
+            "ticks": 42
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-24 is made",
+            "first": 11.6,
+            "last": 16.7,
+            "ticks": 13
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-3 is made",
+            "first": 65.3,
+            "last": 111.9,
+            "ticks": 25
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-4 is made",
+            "first": 63.6,
+            "last": 152.1,
+            "ticks": 36
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-5 is made",
+            "first": 61.9,
+            "last": 118.8,
+            "ticks": 54
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-6 is made",
+            "first": 60.2,
+            "last": 75.3,
+            "ticks": 27
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-7 is made",
+            "first": 51.9,
+            "last": 118.8,
+            "ticks": 3
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-8 is made",
+            "first": 51.4,
+            "last": 118.8,
+            "ticks": 33
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and chute-blue-9 is made",
+            "first": 45.8,
+            "last": 118.8,
+            "ticks": 51
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and preload-b1-1 is made",
+            "first": 0.0,
+            "last": 1.7,
+            "ticks": 6
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and preload-b1-2 is made",
+            "first": 0.0,
+            "last": 103.7,
+            "ticks": 36
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and preload-b1-3 is made",
+            "first": 0.0,
+            "last": 1.7,
+            "ticks": 6
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and preload-b1-4 is made",
+            "first": 0.0,
+            "last": 1.7,
+            "ticks": 6
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and preload-b1-5 is made",
+            "first": 0.0,
+            "last": 137.7,
+            "ticks": 58
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and preload-b1-6 is made",
+            "first": 0.0,
+            "last": 75.3,
+            "ticks": 12
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and preload-b1-7 is made",
+            "first": 0.0,
+            "last": 111.9,
+            "ticks": 18
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and preload-b1-8 is made",
+            "first": 0.0,
+            "last": 75.3,
+            "ticks": 9
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-1 is made",
+            "first": 3.9,
+            "last": 156.8,
+            "ticks": 54
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-10 is made",
+            "first": 4.3,
+            "last": 118.8,
+            "ticks": 48
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-11 is made",
+            "first": 4.7,
+            "last": 5.6,
+            "ticks": 8
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-12 is made",
+            "first": 8.3,
+            "last": 16.7,
+            "ticks": 23
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-13 is made",
+            "first": 1.3,
+            "last": 1.7,
+            "ticks": 4
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-14 is made",
+            "first": 1.7,
+            "last": 1.7,
+            "ticks": 1
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-15 is made",
+            "first": 5.0,
+            "last": 147.3,
+            "ticks": 25
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-16 is made",
+            "first": 8.0,
+            "last": 118.8,
+            "ticks": 42
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-17 is made",
+            "first": 1.1,
+            "last": 156.8,
+            "ticks": 15
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-18 is made",
+            "first": 4.8,
+            "last": 156.8,
+            "ticks": 13
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-19 is made",
+            "first": 5.3,
+            "last": 111.9,
+            "ticks": 34
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-2 is made",
+            "first": 4.2,
+            "last": 111.9,
+            "ticks": 40
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-20 is made",
+            "first": 8.2,
+            "last": 156.8,
+            "ticks": 67
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-21 is made",
+            "first": 1.4,
+            "last": 111.9,
+            "ticks": 41
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-22 is made",
+            "first": 5.1,
+            "last": 5.6,
+            "ticks": 4
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-23 is made",
+            "first": 5.5,
+            "last": 5.6,
+            "ticks": 2
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-24 is made",
+            "first": 5.6,
+            "last": 156.8,
+            "ticks": 20
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-3 is made",
+            "first": 8.6,
+            "last": 111.9,
+            "ticks": 53
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-4 is made",
+            "first": 8.8,
+            "last": 147.3,
+            "ticks": 39
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-5 is made",
+            "first": 3.7,
+            "last": 75.3,
+            "ticks": 22
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-6 is made",
+            "first": 4.0,
+            "last": 147.3,
+            "ticks": 29
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-7 is made",
+            "first": 4.5,
+            "last": 156.8,
+            "ticks": 26
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-8 is made",
+            "first": 8.5,
+            "last": 103.7,
+            "ticks": 53
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-depot-blue-9 is made",
+            "first": 1.6,
+            "last": 75.3,
+            "ticks": 4
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-275 is made",
+            "first": 103.4,
+            "last": 147.3,
+            "ticks": 46
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-276 is made",
+            "first": 103.7,
+            "last": 109.7,
+            "ticks": 14
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-286 is made",
+            "first": 103.5,
+            "last": 109.6,
+            "ticks": 14
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-287 is made",
+            "first": 103.0,
+            "last": 147.3,
+            "ticks": 24
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-288 is made",
+            "first": 102.9,
+            "last": 156.8,
+            "ticks": 36
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-297 is made",
+            "first": 127.8,
+            "last": 132.9,
+            "ticks": 2
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-298 is made",
+            "first": 103.2,
+            "last": 147.3,
+            "ticks": 22
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-299 is made",
+            "first": 102.6,
+            "last": 109.0,
+            "ticks": 14
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-300 is made",
+            "first": 102.7,
+            "last": 156.8,
+            "ticks": 18
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-308 is made",
+            "first": 127.5,
+            "last": 127.8,
+            "ticks": 3
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-309 is made",
+            "first": 127.3,
+            "last": 127.8,
+            "ticks": 4
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-310 is made",
+            "first": 127.7,
+            "last": 127.8,
+            "ticks": 2
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-311 is made",
+            "first": 102.2,
+            "last": 147.3,
+            "ticks": 21
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-312 is made",
+            "first": 102.4,
+            "last": 108.9,
+            "ticks": 14
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-320 is made",
+            "first": 127.2,
+            "last": 137.7,
+            "ticks": 8
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-321 is made",
+            "first": 127.0,
+            "last": 156.8,
+            "ticks": 21
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-322 is made",
+            "first": 102.1,
+            "last": 108.7,
+            "ticks": 14
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-323 is made",
+            "first": 101.8,
+            "last": 147.3,
+            "ticks": 17
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-324 is made",
+            "first": 101.4,
+            "last": 108.0,
+            "ticks": 16
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-332 is made",
+            "first": 126.9,
+            "last": 127.8,
+            "ticks": 7
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-333 is made",
+            "first": 126.7,
+            "last": 127.8,
+            "ticks": 8
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-334 is made",
+            "first": 101.9,
+            "last": 108.6,
+            "ticks": 14
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-335 is made",
+            "first": 101.6,
+            "last": 108.0,
+            "ticks": 15
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-336 is made",
+            "first": 101.3,
+            "last": 108.0,
+            "ticks": 17
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-344 is made",
+            "first": 126.4,
+            "last": 142.5,
+            "ticks": 12
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-345 is made",
+            "first": 126.5,
+            "last": 156.8,
+            "ticks": 23
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-347 is made",
+            "first": 101.1,
+            "last": 137.7,
+            "ticks": 27
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-348 is made",
+            "first": 101.0,
+            "last": 108.0,
+            "ticks": 19
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-356 is made",
+            "first": 126.2,
+            "last": 127.8,
+            "ticks": 11
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-357 is made",
+            "first": 126.1,
+            "last": 127.8,
+            "ticks": 12
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-359 is made",
+            "first": 125.9,
+            "last": 137.7,
+            "ticks": 24
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and st-neutral-zone-shared-360 is made",
+            "first": 100.8,
+            "last": 103.7,
+            "ticks": 19
+          },
+          {
+            "test": "req.g409-a-chute",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "where the touch of B1 and thing.carpet none 1 is made",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 395
+          },
+          {
+            "test": "req.g409-d",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "ach.robot-identity-indeterminate: its definition holds no typed condition (its judge decides; the engine may assert it for the field system or the officials: `explain StateFact`)",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 395
+          },
+          {
+            "test": "req.g412-e",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "whether B1 hangs from what it touches (a support from above)",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 404
+          },
+          {
+            "test": "req.g414",
+            "holder": "B1",
+            "fact": "conditions.1",
+            "missing": "the other robot of a state or rule between two robots (OTHER_ROBOT is not refereed in version 1)",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 404
+          },
+          {
+            "test": "req.g421-a",
+            "holder": "thing.drivers-and-drive-coaches",
+            "fact": "actor",
+            "missing": "facts about thing.drivers-and-drive-coaches (a snapshot holds facts about robots and pieces)",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 404
+          },
+          {
+            "test": "req.g421-c",
+            "holder": "thing.human-player",
+            "fact": "actor",
+            "missing": "facts about thing.human-player (a snapshot holds facts about robots and pieces)",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 404
+          },
+          {
+            "test": "req.g421-d",
+            "holder": "thing.technician",
+            "fact": "actor",
+            "missing": "facts about thing.technician (a snapshot holds facts about robots and pieces)",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 404
+          },
+          {
+            "test": "req.g426",
+            "holder": "thing.drive-coach",
+            "fact": "actor",
+            "missing": "facts about thing.drive-coach (a snapshot holds facts about robots and pieces)",
+            "first": 0.0,
+            "last": 162.9,
+            "ticks": 404
+          }
+        ],
+        "events": [
+          {
+            "at": 3.4834,
+            "key": "thing.hub-opening blue 1",
+            "piece": "preload-b1-1",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 3.5779,
+            "key": "thing.hub-opening blue 1",
+            "piece": "preload-b1-2",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 3.6334,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "preload-b1-1",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 3.4834
+            }
+          },
+          {
+            "at": 3.6779,
+            "key": "thing.hub-opening blue 1",
+            "piece": "preload-b1-3",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 3.7279,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "preload-b1-2",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 3.5779
+            }
+          },
+          {
+            "at": 3.7779,
+            "key": "thing.hub-opening blue 1",
+            "piece": "preload-b1-4",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 3.8279,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "preload-b1-3",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 3.6779
+            }
+          },
+          {
+            "at": 3.8779,
+            "key": "thing.hub-opening blue 1",
+            "piece": "preload-b1-5",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 3.9279,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "preload-b1-4",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 3.7779
+            }
+          },
+          {
+            "at": 3.9779,
+            "key": "thing.hub-opening blue 1",
+            "piece": "preload-b1-6",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 4.0279,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "preload-b1-5",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 3.8779
+            }
+          },
+          {
+            "at": 4.0779,
+            "key": "thing.hub-opening blue 1",
+            "piece": "preload-b1-7",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 4.1279,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "preload-b1-6",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 3.9779
+            }
+          },
+          {
+            "at": 4.1779,
+            "key": "thing.hub-opening blue 1",
+            "piece": "preload-b1-8",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 4.2279,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "preload-b1-7",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 4.0779
+            }
+          },
+          {
+            "at": 4.2779,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-17",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 4.3279,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "preload-b1-8",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 4.1779
+            }
+          },
+          {
+            "at": 4.4279,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-17",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 4.2779
+            }
+          },
+          {
+            "at": 4.4779,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-21",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 4.5779,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-9",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 4.6279,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-21",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 4.4779
+            }
+          },
+          {
+            "at": 4.6779,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-14",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 4.7279,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-9",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 4.5779
+            }
+          },
+          {
+            "at": 4.8279,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-14",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 4.6779
+            }
+          },
+          {
+            "at": 7.6543,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-5",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 7.7533,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-1",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 7.8043,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-5",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 7.6543
+            }
+          },
+          {
+            "at": 7.8533,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-6",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 7.9033,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-1",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 7.7533
+            }
+          },
+          {
+            "at": 7.9533,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-2",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 8.0033,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-6",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 7.8533
+            }
+          },
+          {
+            "at": 8.1033,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-2",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 7.9533
+            }
+          },
+          {
+            "at": 8.2533,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-11",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 8.4033,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-11",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 8.2533
+            }
+          },
+          {
+            "at": 8.4533,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-15",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 8.6033,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-15",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 8.4533
+            }
+          },
+          {
+            "at": 8.6533,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-19",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 8.7533,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-23",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 8.8033,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-19",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 8.6533
+            }
+          },
+          {
+            "at": 8.9033,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-23",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 8.7533
+            }
+          },
+          {
+            "at": 10.74,
+            "key": "thing.chute-opening blue 1",
+            "piece": "chute-blue-24",
+            "robot": null,
+            "credited": [],
+            "person": "hp-blue-1",
+            "direction": "FORWARD"
+          },
+          {
+            "at": 12.44,
+            "key": "thing.chute-opening blue 1",
+            "piece": "chute-blue-23",
+            "robot": null,
+            "credited": [],
+            "person": "hp-blue-1",
+            "direction": "FORWARD"
+          },
+          {
+            "at": 14.14,
+            "key": "thing.chute-opening blue 1",
+            "piece": "chute-blue-22",
+            "robot": null,
+            "credited": [],
+            "person": "hp-blue-1",
+            "direction": "FORWARD"
+          },
+          {
+            "at": 15.84,
+            "key": "thing.chute-opening blue 1",
+            "piece": "chute-blue-21",
+            "robot": null,
+            "credited": [],
+            "person": "hp-blue-1",
+            "direction": "FORWARD"
+          },
+          {
+            "at": 19.8758,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-16",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 20.0258,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-16",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 19.8758
+            }
+          },
+          {
+            "at": 20.0847,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-12",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 20.1847,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-8",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 20.2347,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-12",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 20.0847
+            }
+          },
+          {
+            "at": 20.2847,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-3",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 20.3347,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-8",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 20.1847
+            }
+          },
+          {
+            "at": 20.3847,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-4",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 20.4347,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-3",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 20.2847
+            }
+          },
+          {
+            "at": 20.5347,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-4",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 20.3847
+            }
+          },
+          {
+            "at": 20.7847,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-21",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 20.9347,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-21",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 20.7847
+            }
+          },
+          {
+            "at": 23.94,
+            "key": "thing.chute-opening blue 1",
+            "piece": "chute-blue-20",
+            "robot": null,
+            "credited": [],
+            "person": "hp-blue-1",
+            "direction": "FORWARD"
+          },
+          {
+            "at": 25.64,
+            "key": "thing.chute-opening blue 1",
+            "piece": "chute-blue-19",
+            "robot": null,
+            "credited": [],
+            "person": "hp-blue-1",
+            "direction": "FORWARD"
+          },
+          {
+            "at": 27.34,
+            "key": "thing.chute-opening blue 1",
+            "piece": "chute-blue-18",
+            "robot": null,
+            "credited": [],
+            "person": "hp-blue-1",
+            "direction": "FORWARD"
+          },
+          {
+            "at": 29.04,
+            "key": "thing.chute-opening blue 1",
+            "piece": "chute-blue-17",
+            "robot": null,
+            "credited": [],
+            "person": "hp-blue-1",
+            "direction": "FORWARD"
+          },
+          {
+            "at": 30.74,
+            "key": "thing.chute-opening blue 1",
+            "piece": "chute-blue-16",
+            "robot": null,
+            "credited": [],
+            "person": "hp-blue-1",
+            "direction": "FORWARD"
+          },
+          {
+            "at": 32.4107,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-20",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 32.4867,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-19",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 32.54,
+            "key": "thing.chute-opening blue 1",
+            "piece": "chute-blue-15",
+            "robot": null,
+            "credited": [],
+            "person": "hp-blue-1",
+            "direction": "FORWARD"
+          },
+          {
+            "at": 32.5607,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-20",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 32.4107
+            }
+          },
+          {
+            "at": 32.572,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-18",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 32.6367,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-19",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 32.4867
+            }
+          },
+          {
+            "at": 32.6665,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-17",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 32.722,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-18",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 32.572
+            }
+          },
+          {
+            "at": 32.8165,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-17",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 32.6665
+            }
+          },
+          {
+            "at": 34.24,
+            "key": "thing.chute-opening blue 1",
+            "piece": "chute-blue-14",
+            "robot": null,
+            "credited": [],
+            "person": "hp-blue-1",
+            "direction": "FORWARD"
+          },
+          {
+            "at": 35.94,
+            "key": "thing.chute-opening blue 1",
+            "piece": "chute-blue-13",
+            "robot": null,
+            "credited": [],
+            "person": "hp-blue-1",
+            "direction": "FORWARD"
+          },
+          {
+            "at": 37.64,
+            "key": "thing.chute-opening blue 1",
+            "piece": "chute-blue-12",
+            "robot": null,
+            "credited": [],
+            "person": "hp-blue-1",
+            "direction": "FORWARD"
+          },
+          {
+            "at": 41.54,
+            "key": "thing.chute-opening blue 1",
+            "piece": "chute-blue-11",
+            "robot": null,
+            "credited": [],
+            "person": "hp-blue-1",
+            "direction": "FORWARD"
+          },
+          {
+            "at": 43.24,
+            "key": "thing.chute-opening blue 1",
+            "piece": "chute-blue-10",
+            "robot": null,
+            "credited": [],
+            "person": "hp-blue-1",
+            "direction": "FORWARD"
+          },
+          {
+            "at": 44.94,
+            "key": "thing.chute-opening blue 1",
+            "piece": "chute-blue-9",
+            "robot": null,
+            "credited": [],
+            "person": "hp-blue-1",
+            "direction": "FORWARD"
+          },
+          {
+            "at": 46.64,
+            "key": "thing.chute-opening blue 1",
+            "piece": "chute-blue-8",
+            "robot": null,
+            "credited": [],
+            "person": "hp-blue-1",
+            "direction": "FORWARD"
+          },
+          {
+            "at": 51.04,
+            "key": "thing.chute-opening blue 1",
+            "piece": "chute-blue-7",
+            "robot": null,
+            "credited": [],
+            "person": "hp-blue-1",
+            "direction": "FORWARD"
+          },
+          {
+            "at": 58.4805,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-16",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 58.5805,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-15",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 58.6305,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-16",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 58.4805
+            }
+          },
+          {
+            "at": 58.7305,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-15",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 58.5805
+            }
+          },
+          {
+            "at": 58.7805,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-13",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 58.8805,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-12",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 58.9305,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-13",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 58.7805
+            }
+          },
+          {
+            "at": 58.9805,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-11",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 59.0305,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-12",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 58.8805
+            }
+          },
+          {
+            "at": 59.0805,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-10",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 59.1305,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-11",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 58.9805
+            }
+          },
+          {
+            "at": 59.1805,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-9",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 59.2305,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-10",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 59.0805
+            }
+          },
+          {
+            "at": 59.2805,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-8",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 59.3305,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-9",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 59.1805
+            }
+          },
+          {
+            "at": 59.34,
+            "key": "thing.chute-opening blue 1",
+            "piece": "chute-blue-6",
+            "robot": null,
+            "credited": [],
+            "person": "hp-blue-1",
+            "direction": "FORWARD"
+          },
+          {
+            "at": 59.3805,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-7",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 59.4305,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-8",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 59.2805
+            }
+          },
+          {
+            "at": 59.5305,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-7",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 59.3805
+            }
+          },
+          {
+            "at": 61.04,
+            "key": "thing.chute-opening blue 1",
+            "piece": "chute-blue-5",
+            "robot": null,
+            "credited": [],
+            "person": "hp-blue-1",
+            "direction": "FORWARD"
+          },
+          {
+            "at": 62.74,
+            "key": "thing.chute-opening blue 1",
+            "piece": "chute-blue-4",
+            "robot": null,
+            "credited": [],
+            "person": "hp-blue-1",
+            "direction": "FORWARD"
+          },
+          {
+            "at": 64.44,
+            "key": "thing.chute-opening blue 1",
+            "piece": "chute-blue-3",
+            "robot": null,
+            "credited": [],
+            "person": "hp-blue-1",
+            "direction": "FORWARD"
+          },
+          {
+            "at": 66.14,
+            "key": "thing.chute-opening blue 1",
+            "piece": "chute-blue-2",
+            "robot": null,
+            "credited": [],
+            "person": "hp-blue-1",
+            "direction": "FORWARD"
+          },
+          {
+            "at": 70.54,
+            "key": "thing.chute-opening blue 1",
+            "piece": "chute-blue-1",
+            "robot": null,
+            "credited": [],
+            "person": "hp-blue-1",
+            "direction": "FORWARD"
+          },
+          {
+            "at": 79.4786,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-6",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 79.5712,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-5",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 79.6286,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-6",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 79.4786
+            }
+          },
+          {
+            "at": 79.6712,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-4",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 79.7212,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-5",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 79.5712
+            }
+          },
+          {
+            "at": 79.7712,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-3",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 79.8212,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-4",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 79.6712
+            }
+          },
+          {
+            "at": 79.8712,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-2",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 79.9212,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-3",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 79.7712
+            }
+          },
+          {
+            "at": 79.9712,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-1",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 80.0212,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-2",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 79.8712
+            }
+          },
+          {
+            "at": 80.1212,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-1",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 79.9712
+            }
+          },
+          {
+            "at": 80.1712,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-8",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 80.2712,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-5",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 80.3212,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-8",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 80.1712
+            }
+          },
+          {
+            "at": 80.3712,
+            "key": "thing.hub-opening blue 1",
+            "piece": "preload-b1-8",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 80.4212,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-5",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 80.2712
+            }
+          },
+          {
+            "at": 80.4712,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-9",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 80.5212,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "preload-b1-8",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 80.3712
+            }
+          },
+          {
+            "at": 80.5712,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-20",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 80.6212,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-9",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 80.4712
+            }
+          },
+          {
+            "at": 80.7212,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-20",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 80.5712
+            }
+          },
+          {
+            "at": 86.3861,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-16",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 86.4838,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-9",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 86.5361,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-16",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 86.3861
+            }
+          },
+          {
+            "at": 86.6338,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-9",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 86.4838
+            }
+          },
+          {
+            "at": 108.5818,
+            "key": "thing.hub-opening blue 1",
+            "piece": "preload-b1-5",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 108.6818,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-23",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 108.7318,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "preload-b1-5",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 108.5818
+            }
+          },
+          {
+            "at": 108.7818,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-8",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 108.8318,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-23",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 108.6818
+            }
+          },
+          {
+            "at": 108.8818,
+            "key": "thing.hub-opening blue 1",
+            "piece": "preload-b1-2",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 108.9318,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-8",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 108.7818
+            }
+          },
+          {
+            "at": 108.9818,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-10",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 109.0318,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "preload-b1-2",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 108.8818
+            }
+          },
+          {
+            "at": 109.0818,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-360",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 109.1318,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-10",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 108.9818
+            }
+          },
+          {
+            "at": 109.2318,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-360",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 109.0818
+            }
+          },
+          {
+            "at": 109.3818,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-336",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 109.4818,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-324",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 109.5318,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-336",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 109.3818
+            }
+          },
+          {
+            "at": 109.5818,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-335",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 109.6318,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-324",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 109.4818
+            }
+          },
+          {
+            "at": 109.6818,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-323",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 109.7318,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-335",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 109.5818
+            }
+          },
+          {
+            "at": 109.7818,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-334",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 109.8318,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-323",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 109.6818
+            }
+          },
+          {
+            "at": 109.8818,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-322",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 109.9318,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-334",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 109.7818
+            }
+          },
+          {
+            "at": 109.9818,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-311",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 110.0318,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-322",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 109.8818
+            }
+          },
+          {
+            "at": 110.1318,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-311",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 109.9818
+            }
+          },
+          {
+            "at": 110.1818,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-299",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 110.2818,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-300",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 110.3318,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-299",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 110.1818
+            }
+          },
+          {
+            "at": 110.3818,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-288",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 110.4318,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-300",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 110.2818
+            }
+          },
+          {
+            "at": 110.4818,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-287",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 110.5318,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-288",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 110.3818
+            }
+          },
+          {
+            "at": 110.6318,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-287",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 110.4818
+            }
+          },
+          {
+            "at": 110.6818,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-275",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 110.7818,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-286",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 110.8318,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-275",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 110.6818
+            }
+          },
+          {
+            "at": 110.8818,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-276",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 110.9318,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-286",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 110.7818
+            }
+          },
+          {
+            "at": 111.0318,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-276",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 110.8818
+            }
+          },
+          {
+            "at": 113.7819,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-21",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 113.8819,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-20",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 113.9319,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-21",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 113.7819
+            }
+          },
+          {
+            "at": 113.9819,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-19",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 114.0319,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-20",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 113.8819
+            }
+          },
+          {
+            "at": 114.0819,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-20",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 114.1319,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-19",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 113.9819
+            }
+          },
+          {
+            "at": 114.1819,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-16",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 114.2319,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-20",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 114.0819
+            }
+          },
+          {
+            "at": 114.2819,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-24",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 114.3319,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-16",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 114.1819
+            }
+          },
+          {
+            "at": 114.3819,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-2",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 114.4319,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-24",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 114.2819
+            }
+          },
+          {
+            "at": 114.4819,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-4",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 114.5319,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-2",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 114.3819
+            }
+          },
+          {
+            "at": 114.5819,
+            "key": "thing.hub-opening blue 1",
+            "piece": "preload-b1-7",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 114.6319,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-4",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 114.4819
+            }
+          },
+          {
+            "at": 114.6819,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-3",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 114.7319,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "preload-b1-7",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 114.5819
+            }
+          },
+          {
+            "at": 114.7819,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-18",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 114.8319,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-3",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 114.6819
+            }
+          },
+          {
+            "at": 114.9319,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-18",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 114.7819
+            }
+          },
+          {
+            "at": 123.5775,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-9",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 123.67,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-8",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 123.7275,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-9",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 123.5775
+            }
+          },
+          {
+            "at": 123.77,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-16",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 123.82,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-8",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 123.67
+            }
+          },
+          {
+            "at": 123.92,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-16",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 123.77
+            }
+          },
+          {
+            "at": 123.97,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-5",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 124.12,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-5",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 123.97
+            }
+          },
+          {
+            "at": 124.17,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-275",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 124.27,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-15",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 124.32,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-275",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 124.17
+            }
+          },
+          {
+            "at": 124.37,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-4",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 124.42,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-15",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 124.27
+            }
+          },
+          {
+            "at": 124.47,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-10",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 124.52,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-4",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 124.37
+            }
+          },
+          {
+            "at": 124.57,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-311",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 124.62,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-10",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 124.47
+            }
+          },
+          {
+            "at": 124.67,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-7",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 124.72,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-311",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 124.57
+            }
+          },
+          {
+            "at": 124.82,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-7",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored-auto-leader"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 124.67
+            }
+          },
+          {
+            "at": 132.8822,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-359",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 132.98,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-357",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 133.0322,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-359",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 132.8822
+            }
+          },
+          {
+            "at": 133.08,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-356",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 133.13,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-357",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 132.98
+            }
+          },
+          {
+            "at": 133.18,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-344",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 133.23,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-356",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 133.08
+            }
+          },
+          {
+            "at": 133.28,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-345",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 133.33,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-344",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 133.18
+            }
+          },
+          {
+            "at": 133.43,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-345",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 133.28
+            }
+          },
+          {
+            "at": 133.58,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-321",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 133.73,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-321",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 133.58
+            }
+          },
+          {
+            "at": 133.78,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-309",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 133.88,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-308",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 133.93,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-309",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 133.78
+            }
+          },
+          {
+            "at": 133.98,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-310",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 134.03,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-308",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 133.88
+            }
+          },
+          {
+            "at": 134.08,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-297",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 134.13,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-310",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 133.98
+            }
+          },
+          {
+            "at": 134.23,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-297",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 134.08
+            }
+          },
+          {
+            "at": 142.4818,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-275",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 142.5797,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-345",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 142.6318,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-275",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 142.4818
+            }
+          },
+          {
+            "at": 142.6797,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-359",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 142.7297,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-345",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 142.5797
+            }
+          },
+          {
+            "at": 142.7797,
+            "key": "thing.hub-opening blue 1",
+            "piece": "preload-b1-5",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 142.8297,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-359",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 142.6797
+            }
+          },
+          {
+            "at": 142.9297,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "preload-b1-5",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 142.7797
+            }
+          },
+          {
+            "at": 143.0797,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-6",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 143.1797,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-22",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 143.2297,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-6",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 143.0797
+            }
+          },
+          {
+            "at": 143.2797,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-20",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 143.3297,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-22",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 143.1797
+            }
+          },
+          {
+            "at": 143.3797,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-287",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 143.4297,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-20",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 143.2797
+            }
+          },
+          {
+            "at": 143.4797,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-320",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 143.5297,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-287",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 143.3797
+            }
+          },
+          {
+            "at": 143.6297,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-320",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 143.4797
+            }
+          },
+          {
+            "at": 143.6797,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-344",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 143.8297,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-344",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 143.6797
+            }
+          },
+          {
+            "at": 152.0825,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-275",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 152.2325,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-275",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 152.0825
+            }
+          },
+          {
+            "at": 152.2802,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-15",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 152.3802,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-288",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 152.4302,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-15",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 152.2802
+            }
+          },
+          {
+            "at": 152.4802,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-7",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 152.5302,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-288",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 152.3802
+            }
+          },
+          {
+            "at": 152.5802,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-298",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 152.6302,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-7",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 152.4802
+            }
+          },
+          {
+            "at": 152.6802,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-6",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 152.7302,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-298",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 152.5802
+            }
+          },
+          {
+            "at": 152.8302,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-6",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 152.6802
+            }
+          },
+          {
+            "at": 152.8802,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-311",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 152.9802,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-321",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 153.0302,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-311",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 152.8802
+            }
+          },
+          {
+            "at": 153.1302,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-321",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 152.9802
+            }
+          },
+          {
+            "at": 153.1802,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-19",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 153.2802,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-4",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 153.3302,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-19",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 153.1802
+            }
+          },
+          {
+            "at": 153.4302,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-4",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 153.2802
+            }
+          },
+          {
+            "at": 161.6819,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-288",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 161.7798,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-321",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 161.8319,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-288",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 161.6819
+            }
+          },
+          {
+            "at": 161.9298,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-321",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 161.7798
+            }
+          },
+          {
+            "at": 161.9798,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-1",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 162.0798,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-20",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 162.1298,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-1",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 161.9798
+            }
+          },
+          {
+            "at": 162.1798,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-7",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 162.2298,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-20",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 162.0798
+            }
+          },
+          {
+            "at": 162.2798,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-18",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 162.3298,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-7",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 162.1798
+            }
+          },
+          {
+            "at": 162.3798,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-11",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 162.4298,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-18",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 162.2798
+            }
+          },
+          {
+            "at": 162.4798,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-300",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 162.5298,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-11",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 162.3798
+            }
+          },
+          {
+            "at": 162.5798,
+            "key": "thing.hub-opening blue 1",
+            "piece": "chute-blue-10",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 162.6298,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-300",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 162.4798
+            }
+          },
+          {
+            "at": 162.6798,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-neutral-zone-shared-345",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 162.7298,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "chute-blue-10",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 162.5798
+            }
+          },
+          {
+            "at": 162.7798,
+            "key": "thing.hub-opening blue 1",
+            "piece": "st-depot-blue-24",
+            "robot": "B1",
+            "credited": [],
+            "direction": "FORWARD"
+          },
+          {
+            "at": 162.8298,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-neutral-zone-shared-345",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 162.6798
+            }
+          },
+          {
+            "at": 162.9298,
+            "key": "thing.hub-sensor-array blue 1",
+            "piece": "st-depot-blue-24",
+            "robot": "B1",
+            "credited": [
+              "ach.fuel-scored"
+            ],
+            "direction": "FORWARD",
+            "entry": {
+              "key": "thing.hub-opening blue 1",
+              "at": 162.7798
+            }
+          }
+        ],
+        "delivery_verdicts": [
+          {
+            "rule": "req.g425",
+            "piece": "chute-blue-24",
+            "person": "hp-blue-1",
+            "at": 10.74,
+            "route": "route.g425-a-chute",
+            "status": "ALLOWED",
+            "reasons": []
+          },
+          {
+            "rule": "req.g425",
+            "piece": "chute-blue-23",
+            "person": "hp-blue-1",
+            "at": 12.44,
+            "route": "route.g425-a-chute",
+            "status": "ALLOWED",
+            "reasons": []
+          },
+          {
+            "rule": "req.g425",
+            "piece": "chute-blue-22",
+            "person": "hp-blue-1",
+            "at": 14.14,
+            "route": "route.g425-a-chute",
+            "status": "ALLOWED",
+            "reasons": []
+          },
+          {
+            "rule": "req.g425",
+            "piece": "chute-blue-21",
+            "person": "hp-blue-1",
+            "at": 15.84,
+            "route": "route.g425-a-chute",
+            "status": "ALLOWED",
+            "reasons": []
+          },
+          {
+            "rule": "req.g425",
+            "piece": "chute-blue-20",
+            "person": "hp-blue-1",
+            "at": 23.94,
+            "route": "route.g425-a-chute",
+            "status": "ALLOWED",
+            "reasons": []
+          },
+          {
+            "rule": "req.g425",
+            "piece": "chute-blue-19",
+            "person": "hp-blue-1",
+            "at": 25.64,
+            "route": "route.g425-a-chute",
+            "status": "ALLOWED",
+            "reasons": []
+          },
+          {
+            "rule": "req.g425",
+            "piece": "chute-blue-18",
+            "person": "hp-blue-1",
+            "at": 27.34,
+            "route": "route.g425-a-chute",
+            "status": "ALLOWED",
+            "reasons": []
+          },
+          {
+            "rule": "req.g425",
+            "piece": "chute-blue-17",
+            "person": "hp-blue-1",
+            "at": 29.04,
+            "route": "route.g425-a-chute",
+            "status": "ALLOWED",
+            "reasons": []
+          },
+          {
+            "rule": "req.g425",
+            "piece": "chute-blue-16",
+            "person": "hp-blue-1",
+            "at": 30.74,
+            "route": "route.g425-a-chute",
+            "status": "ALLOWED",
+            "reasons": []
+          },
+          {
+            "rule": "req.g425",
+            "piece": "chute-blue-15",
+            "person": "hp-blue-1",
+            "at": 32.54,
+            "route": "route.g425-a-chute",
+            "status": "ALLOWED",
+            "reasons": []
+          },
+          {
+            "rule": "req.g425",
+            "piece": "chute-blue-14",
+            "person": "hp-blue-1",
+            "at": 34.24,
+            "route": "route.g425-a-chute",
+            "status": "ALLOWED",
+            "reasons": []
+          },
+          {
+            "rule": "req.g425",
+            "piece": "chute-blue-13",
+            "person": "hp-blue-1",
+            "at": 35.94,
+            "route": "route.g425-a-chute",
+            "status": "ALLOWED",
+            "reasons": []
+          },
+          {
+            "rule": "req.g425",
+            "piece": "chute-blue-12",
+            "person": "hp-blue-1",
+            "at": 37.64,
+            "route": "route.g425-a-chute",
+            "status": "ALLOWED",
+            "reasons": []
+          },
+          {
+            "rule": "req.g425",
+            "piece": "chute-blue-11",
+            "person": "hp-blue-1",
+            "at": 41.54,
+            "route": "route.g425-a-chute",
+            "status": "ALLOWED",
+            "reasons": []
+          },
+          {
+            "rule": "req.g425",
+            "piece": "chute-blue-10",
+            "person": "hp-blue-1",
+            "at": 43.24,
+            "route": "route.g425-a-chute",
+            "status": "ALLOWED",
+            "reasons": []
+          },
+          {
+            "rule": "req.g425",
+            "piece": "chute-blue-9",
+            "person": "hp-blue-1",
+            "at": 44.94,
+            "route": "route.g425-a-chute",
+            "status": "ALLOWED",
+            "reasons": []
+          },
+          {
+            "rule": "req.g425",
+            "piece": "chute-blue-8",
+            "person": "hp-blue-1",
+            "at": 46.64,
+            "route": "route.g425-a-chute",
+            "status": "ALLOWED",
+            "reasons": []
+          },
+          {
+            "rule": "req.g425",
+            "piece": "chute-blue-7",
+            "person": "hp-blue-1",
+            "at": 51.04,
+            "route": "route.g425-a-chute",
+            "status": "ALLOWED",
+            "reasons": []
+          },
+          {
+            "rule": "req.g425",
+            "piece": "chute-blue-6",
+            "person": "hp-blue-1",
+            "at": 59.34,
+            "route": "route.g425-a-chute",
+            "status": "ALLOWED",
+            "reasons": []
+          },
+          {
+            "rule": "req.g425",
+            "piece": "chute-blue-5",
+            "person": "hp-blue-1",
+            "at": 61.04,
+            "route": "route.g425-a-chute",
+            "status": "ALLOWED",
+            "reasons": []
+          },
+          {
+            "rule": "req.g425",
+            "piece": "chute-blue-4",
+            "person": "hp-blue-1",
+            "at": 62.74,
+            "route": "route.g425-a-chute",
+            "status": "ALLOWED",
+            "reasons": []
+          },
+          {
+            "rule": "req.g425",
+            "piece": "chute-blue-3",
+            "person": "hp-blue-1",
+            "at": 64.44,
+            "route": "route.g425-a-chute",
+            "status": "ALLOWED",
+            "reasons": []
+          },
+          {
+            "rule": "req.g425",
+            "piece": "chute-blue-2",
+            "person": "hp-blue-1",
+            "at": 66.14,
+            "route": "route.g425-a-chute",
+            "status": "ALLOWED",
+            "reasons": []
+          },
+          {
+            "rule": "req.g425",
+            "piece": "chute-blue-1",
+            "person": "hp-blue-1",
+            "at": 70.54,
+            "route": "route.g425-a-chute",
+            "status": "ALLOWED",
+            "reasons": []
+          }
+        ],
+        "rest_checks": [
+          {
+            "award": "award.tower-level-1-teleop",
+            "at": 166.0,
+            "basis": "DEADLINE"
+          },
+          {
+            "award": "award.tower-level-2",
+            "at": 166.0,
+            "basis": "DEADLINE"
+          },
+          {
+            "award": "award.tower-level-3",
+            "at": 166.0,
+            "basis": "DEADLINE"
+          }
+        ],
+        "credit_leads": [
+          {
+            "state": "ach.auto-fuel-leader",
+            "at": 23.0,
+            "achievement": "ach.fuel-scored",
+            "period": "period.auto",
+            "counts": {
+              "BLUE": 26,
+              "RED": 0
+            },
+            "alliance": "BLUE",
+            "basis": "CREDIT"
+          }
+        ]
+      }
+    ],
+    "rehearsal": {
+      "alliance": "BLUE",
+      "slot": 1,
+      "robot": "B1",
+      "full_match_robot_count": 6
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "agent-frc/concept-ecosystem@1",
+  "id": "emergent-best-counter",
+  "name": "Emergent Best Counter (bump-trench-banker vs double-bump-banker)",
+  "basis": "Tests B1 inside bump-trench-banker's partner structure against its strongest empirical counter (double-bump-banker).",
+  "slots": {
+    "B2": {
+      "bot": "../concepts/trench-climber-l3.json",
+      "behavior": "../behaviors/cycler-auto-l1-teleop-l3.json",
+      "driver": "veteran"
+    },
+    "B3": {
+      "bot": "../concepts/outpost-banker.json",
+      "behavior": "../behaviors/banker-corral.json",
+      "driver": "veteran"
+    },
+    "R1": {
+      "bot": "../concepts/bump-hopper-l2.json",
+      "behavior": "../behaviors/cycler-l2-climb.json",
+      "driver": "veteran"
+    },
+    "R2": {
+      "bot": "../concepts/bump-hopper-l2.json",
+      "behavior": "../behaviors/cycler-l2-climb.json",
+      "driver": "veteran"
+    },
+    "R3": {
+      "bot": "../concepts/outpost-banker.json",
+      "behavior": "../behaviors/banker-corral.json",
+      "driver": "veteran"
+    }
+  }
+}

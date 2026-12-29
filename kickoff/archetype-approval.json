@@ -1,0 +1,168 @@
+{
+  "schema": "agent-frc/kickoff-archetype-approval@1",
+  "status": "approved",
+  "recordedAt": "2026-12-29T08:19:06.568Z",
+  "actor": {
+    "kind": "students",
+    "who": "Strategy Subteam"
+  },
+  "upstreamMotionScope": {
+    "file": "motion-scope.json",
+    "sha256": "ebdc6f10a3949395719332824c7fd678e15f496fa9c4bfdaf9ae0fca86dff0fc"
+  },
+  "motionNarratives": {
+    "file": "motion-narratives.json",
+    "sha256": "88f5b42b1921d93b6f74dde53b438e07435c2118d1ea05e07151b9eaf59c33f5"
+  },
+  "rationale": "Approved all 5 CP2 archetypes grounded in the 9 circuit knee studies and 6 whole-match 1-robot routine combinations (Bump Bulk Hoarder + L2, Trench Scorer + L3, Trench Outpost Banker, Trench Shoot-on-the-Move Turret, and Alliance-Zone Chute Specialist).",
+  "archetypes": [
+    {
+      "id": "bump-hoard-l2",
+      "name": "Bump Bulk Hoarder + L2 Climb",
+      "roleSummary": "Tall (0.70 m) Bump-crossing 38-FUEL hopper that hoards large batches during closed Hub shifts, bursts at 8.3 FUEL/s when the Hub opens (106 pts in Shifts 2 & 4), and finishes with a +20 Endgame L2 climb. Highest solo ceiling (187 pts) with minimal transit overhead (41.7 s total travel), trading Trench clearance and intake cadence (78.3 s acquiring).",
+      "bot": {
+        "file": "concepts/bump-hopper-l2.json",
+        "sha256": "b83d7512e1c250896c0c18ce403abecac38de8ca0a2b204ccd01493e019ea144"
+      },
+      "behavior": {
+        "file": "behaviors/cycler-l2-climb.json",
+        "sha256": "b1d1b735d3f8cf66a218fa4fbce15a5b2ba8d399e6dcfcf9942e6674dce4cbc5"
+      },
+      "driverTier": "veteran",
+      "headline": {
+        "stowedHeightM": 0.7,
+        "fuelCapacity": 38,
+        "intakeSecPerPiece": 0.25,
+        "fireSecPerPiece": 0.12,
+        "driveTopSpeedMps": 4.4,
+        "climbLevel": "L2",
+        "climbTimeS": 4
+      },
+      "kneeCitations": [
+        "score-fuel-scored-in-an-active-hub-neutral-zone-over-bump: 38-FUEL tall hopper cuts empty+loaded travel to 41.7 s and unlocks 106-pt active-shift bursts; intake speed (78.3 s acquireS) is the primary remaining bottleneck",
+        "endgame-each-robot-at-level-2: 4.0 s staged L2 climb (+20 pts, latched at 154.5 s) outscores one extra Fuel cycle while preserving 38-FUEL hopper volume"
+      ],
+      "soloScorePts": 187,
+      "replayRunId": "cp2-combo-bump-hoard-l2"
+    },
+    {
+      "id": "trench-climber-l3",
+      "name": "Trench Scorer + L3 Telescoping Climber",
+      "roleSummary": "Low-profile (0.50 m stowed) 17-FUEL Trench-legal scorer carrying an R107-compliant 3-stage telescoping climber (0.74 m per stage) for +30 Endgame L3 (and optional +15 Auto L1 unlatch). Strongest all-around Trench architecture (162 pts: 132 Fuel + 30 Climb), balancing flat-lane speed with reliable Tower points.",
+      "bot": {
+        "file": "concepts/trench-climber-l3.json",
+        "sha256": "b402d2f6316b9f6a584e7ded55c3b1b4beb100b3a5f4ce601bd97a8e069480bf"
+      },
+      "behavior": {
+        "file": "behaviors/cycler-auto-l1-teleop-l3.json",
+        "sha256": "a0e3b947f000bb779b39f832bc65118f408e437d7df96ef6675009e6394da430"
+      },
+      "driverTier": "veteran",
+      "headline": {
+        "stowedHeightM": 0.5,
+        "fuelCapacity": 17,
+        "intakeSecPerPiece": 0.2,
+        "fireSecPerPiece": 0.1,
+        "driveTopSpeedMps": 4.6,
+        "climbLevel": "L3",
+        "climbTimeS": 4.5
+      },
+      "kneeCitations": [
+        "score-fuel-scored-in-an-active-hub-neutral-zone-under-trench: 0.50 m stowed height clears the 0.565 m Trench arm with margin; 10 FUEL/s shooter keeps deliverS at 20.1 s while 53.1 s acquireS is the main bottleneck",
+        "endgame-each-robot-at-level-3: 4.5 s 3-stage L3 climb (+30 pts, latched at 155.5 s) offsets the smaller 17-FUEL hopper without hurting Auto Depot output (31 Auto pts)",
+        "endgame-each-robot-at-level-1: Auto L1 unlatch option (+15 pts) provides a reliable fallback when Depot fuel is contested by alliance partners"
+      ],
+      "soloScorePts": 162,
+      "replayRunId": "cp2-combo-trench-autol1-l3"
+    },
+    {
+      "id": "outpost-banker",
+      "name": "Trench Outpost Banker / Closed-Hub Feeder",
+      "roleSummary": "Fast (4.9 m/s) Trench-capable 24-FUEL collector/shooter with a dedicated low-release Corral banking port (0.08-0.22 m). Stays productive during closed Hub windows (1.5 s windowWaitS, ferrying/banking 24 Fuel) and fires at 10 FUEL/s when the Hub opens (132 Fuel pts solo, no climb). Strong alliance feeder/support paired with a bulk scorer.",
+      "bot": {
+        "file": "concepts/outpost-banker.json",
+        "sha256": "ac6921ea1665dc03fb1a76a14e1a0ae0935a229ff5af7c3e9f144d3a37db7388"
+      },
+      "behavior": {
+        "file": "behaviors/banker-corral.json",
+        "sha256": "f59f62b9d33f556ca641e9290854610e4898b1ecafb865bb95483d12f3e05bfa"
+      },
+      "driverTier": "veteran",
+      "headline": {
+        "stowedHeightM": 0.5,
+        "fuelCapacity": 24,
+        "intakeSecPerPiece": 0.16,
+        "fireSecPerPiece": 0.1,
+        "driveTopSpeedMps": 4.9,
+        "climbLevel": "none",
+        "bankPort": true
+      },
+      "kneeCitations": [
+        "feed-field-corral-neutral-zone-under-trench: closed-Hub banking/ferrying trims windowWaitS to 1.5 s and moves 24 Fuel to the Alliance side during inactive shifts",
+        "score-fuel-scored-in-an-active-hub-depot: fast 0.16 s/piece intake and 24-FUEL hopper sweep the Alliance Depot burst for 26 Auto pts",
+        "score-fuel-scored-in-an-active-hub-neutral-zone-under-trench: 4.9 m/s drive + 24-FUEL hopper adds +27 solo Fuel pts over the 20-FUEL Trench Turret baseline (132 vs 105)"
+      ],
+      "soloScorePts": 132,
+      "replayRunId": "cp2-combo-trench-bank-l1"
+    },
+    {
+      "id": "trench-turret-cycler",
+      "name": "Trench Shoot-on-the-Move Turret Cycler",
+      "roleSummary": "Low-profile (0.50 m) 360-deg turret cycler with shoot-on-the-move capability (up to 3.0 m/s) and 20-FUEL unobstructed hopper, no climb. Pure baseline for testing whether full-turret agility and zero-stop aiming pay off under traffic/defense despite lower solo score (105 pts, 37.0 s deliverS at 5 FUEL/s, 44 ferried).",
+      "bot": {
+        "file": "concepts/trench-turret.json",
+        "sha256": "6310556945cd608d39dc272f8729ddcc182be53d26c41322e7893445163ed3a7"
+      },
+      "behavior": {
+        "file": "behaviors/cycler-no-climb.json",
+        "sha256": "1740415c93cf0eb415cc115b9e5a2bd65d5dd39867696f9ebaa94c368bc8609b"
+      },
+      "driverTier": "veteran",
+      "headline": {
+        "stowedHeightM": 0.5,
+        "fuelCapacity": 20,
+        "intakeSecPerPiece": 0.2,
+        "fireSecPerPiece": 0.2,
+        "driveTopSpeedMps": 4.4,
+        "climbLevel": "none",
+        "turretDeg": 360,
+        "firesWhileMoving": true
+      },
+      "kneeCitations": [
+        "score-fuel-scored-in-an-active-hub-neutral-zone-under-trench: 0.20 s/piece fire rate (5 FUEL/s) stretches deliverS to 37.0 s and caps solo Fuel at 105 pts; raising fire cadence toward 0.10-0.12 s/piece is the highest-leverage tweak",
+        "score-fuel-scored-in-an-active-hub-depot: Auto Depot + Trench loop yields 14 Auto pts when prioritizing quick midfield transit over stationary bursts"
+      ],
+      "soloScorePts": 105,
+      "replayRunId": "cp2-combo-trench-wait"
+    },
+    {
+      "id": "chute-local-specialist",
+      "name": "Alliance-Zone Outpost Chute Local Loop",
+      "roleSummary": "Zero-midfield-crossing Alliance-Zone local scorer looping between Auto Depot and Human Player Outpost Chute drops (8-FUEL min batch, 95 pts solo, 0.9 s windowWaitS). Low collision risk and immune to midfield defense, but empty-travel bound (67.3 s) and capped below the 100-Fuel Energized RP mark without a Neutral Zone feeder partner or Endgame climb.",
+      "bot": {
+        "file": "concepts/trench-turret.json",
+        "sha256": "6310556945cd608d39dc272f8729ddcc182be53d26c41322e7893445163ed3a7"
+      },
+      "behavior": {
+        "file": "behaviors/cycler-human-route.json",
+        "sha256": "a817b3a9f878eb6698e76360eb9dcfb7267f8ab28981ce32d9257862b7cf552f"
+      },
+      "driverTier": "veteran",
+      "headline": {
+        "stowedHeightM": 0.5,
+        "fuelCapacity": 20,
+        "intakeSecPerPiece": 0.2,
+        "fireSecPerPiece": 0.2,
+        "driveTopSpeedMps": 4.4,
+        "climbLevel": "none",
+        "localZoneOnly": true
+      },
+      "kneeCitations": [
+        "score-fuel-scored-in-an-active-hub-chute: Human Player Outpost Chute cadence limits solo capture to 119 pieces (95 pts) with 67.3 s empty travel; hopper capacity beyond ~12-18 Fuel has diminishing returns on the local loop",
+        "score-fuel-scored-in-an-active-hub-depot: sweeps Alliance Depot cleanly for 20 Auto pts before transitioning to Chute drops"
+      ],
+      "soloScorePts": 95,
+      "replayRunId": "cp2-combo-chute-local-l2"
+    }
+  ]
+}

@@ -4,7 +4,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 STUDIES = ROOT / "kickoff" / "studies"
-KERNEL = "5443e51ab7e3de0139ca82e448b64767a8a016c3"
+KERNEL = "972af0a4a0eeb21f1cde0302032cf483f664017f"
 SECONDS = 166
 
 
@@ -55,13 +55,13 @@ def roles():
 
 CANDIDATES = [
     ("trench-drum", "../concepts/trench-drum.json", "../behaviors/cycler-full.json",
-     "Low 0.50 m TRENCH-capable drum scorer, 27 FUEL at ~12.5 FUEL/s, fixed hood, no turret, no climb."),
+     "Low 0.50 m TRENCH-capable drum scorer, 26 FUEL at ~12.5 FUEL/s, fixed hood, no turret, no climb."),
     ("trench-climber-l3", "../concepts/trench-climber-l3.json", "../behaviors/cycler-l3-climb.json",
-     "Low 0.50 m TRENCH-capable 22-FUEL scorer (0.60 m narrow frame) with R107 3-stage telescoping climber (TELEOP L3)."),
+     "Low 0.50 m TRENCH-capable 17-FUEL scorer (0.60 m narrow frame) with R107 3-stage telescoping climber (TELEOP L3)."),
     ("bump-hopper-l2", "../concepts/bump-hopper-l2.json", "../behaviors/cycler-l2-climb.json",
      "Tall 0.70 m BUMP-only 38-FUEL hopper, 0.12 s/FUEL adjustable hood, R107 2-stage TELEOP L2 climb (20 pts)."),
     ("trench-turret", "../concepts/trench-turret.json", "../behaviors/cycler-full.json",
-     "Low 0.50 m TRENCH-capable 24-FUEL full turret (+/-180 deg) firing while moving (<= 3.0 m/s), no climb."),
+     "Low 0.50 m TRENCH-capable 20-FUEL full turret (+/-180 deg) firing while moving (<= 3.0 m/s), no climb."),
     ("outpost-banker", "../concepts/outpost-banker.json", "../behaviors/cycler-full.json",
      "Fast 4.9 m/s TRENCH-capable 24-FUEL cycler with trimmed turret (0.10 s/FUEL) and front CORRAL banking port."),
 ]

@@ -1,0 +1,12 @@
+{
+  "schema": "agent-frc/concept-alliance@1",
+  "id": "trench-warden-defense",
+  "name": "Bump Hoarder + Trench L3 + Corridor Warden",
+  "authors": ["Strategy Subteam"],
+  "basis": "Tests counter-defense pressure: dedicates slot 3 to blocking the narrow Trench corridor while Bump L2 and Trench L3 score.",
+  "members": [
+    {"slot": 1, "bot": "../concepts/bump-hopper-l2.json", "behavior": "../behaviors/cycler-l2-climb.json", "driver": "veteran"},
+    {"slot": 2, "bot": "../concepts/trench-climber-l3.json", "behavior": "../behaviors/cycler-auto-l1-teleop-l3.json", "driver": "veteran"},
+    {"slot": 3, "bot": "../seeded-cast/bots/kit-workhorse.json", "behavior": "../seeded-cast/behaviors/corridor-warden.json", "driver": "veteran"}
+  ]
+}

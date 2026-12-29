@@ -1,0 +1,121 @@
+{
+  "schema": "agent-frc/kickoff-candidate-pool@1",
+  "status": "approved",
+  "recordedAt": "2026-12-29T14:07:50.185Z",
+  "actor": {
+    "kind": "students",
+    "who": "Strategy Subteam"
+  },
+  "upstreamRoleSelection": {
+    "file": "role-selection.json",
+    "sha256": "eba208351eca1faa62dddca61e74e3bfe9bce0d687f06f025b568828fcd6e1b5"
+  },
+  "rationale": "Approved the 6 right-sized post-PR #51 ranking concepts (including median-reference baseline) plus bump-hopper L1 baseline. All 7 concepts pass concept-check.mjs (valid, feasible, launcherClearance ok) under kernel 972af0a4a0eeb21f1cde0302032cf483f664017f.",
+  "candidates": [
+    {
+      "id": "outpost-banker",
+      "name": "Outpost Banker",
+      "concept": {
+        "file": "concepts/outpost-banker.json",
+        "sha256": "ac6921ea1665dc03fb1a76a14e1a0ae0935a229ff5af7c3e9f144d3a37db7388"
+      },
+      "checkReceipt": {
+        "file": "concepts/checks/outpost-banker.json",
+        "sha256": "c574f291c1c8fc691f5e108f803e47f561478c4be4162faab2e6a6f75ceb45ab",
+        "feasible": true
+      },
+      "betsOn": "0.50 m TRENCH-legal fast cycler (4.9 m/s) with 24-FUEL unobstructed hopper, trimmed active-HUB turret shooter (0.10 s/FUEL), and front low-release Outpost Corral banking for closed-HUB windows.",
+      "givesUp": "No Tower climb mechanism and smaller hopper than tall 0.70 m BUMP hoarders."
+    },
+    {
+      "id": "trench-drum",
+      "name": "Trench Drum",
+      "concept": {
+        "file": "concepts/trench-drum.json",
+        "sha256": "8d7fef040d6dab90ccff4ff1b5e19b42a8c16c00e4c26198f22cf41c1a630595"
+      },
+      "checkReceipt": {
+        "file": "concepts/checks/trench-drum.json",
+        "sha256": "974a8e328f8c060138f361da1cdfd596d1627f58896686b096b2732c586aa522",
+        "feasible": true
+      },
+      "betsOn": "0.50 m TRENCH-legal fixed-hood drum shooter emptying a 26-FUEL unobstructed low hopper at ~12.5 FUEL/s.",
+      "givesUp": "No turret aiming, no climb, and no dedicated Corral banking port."
+    },
+    {
+      "id": "trench-climber-l3",
+      "name": "Trench Climber L3",
+      "concept": {
+        "file": "concepts/trench-climber-l3.json",
+        "sha256": "b402d2f6316b9f6a584e7ded55c3b1b4beb100b3a5f4ce601bd97a8e069480bf"
+      },
+      "checkReceipt": {
+        "file": "concepts/checks/trench-climber-l3.json",
+        "sha256": "1cf0f900833d4a94ec54b9a2ff7e861b4c5733bc3ddbdc1e8b97a0034813e9d7",
+        "feasible": true
+      },
+      "betsOn": "0.50 m TRENCH-legal narrow 0.60 m frame pairing a 17-FUEL unobstructed hopper with an R107 3-stage telescoping L3 climber (15 pt Auto L1 + 30 pt Teleop L3).",
+      "givesUp": "Smallest hopper capacity (17 FUEL) due to climber mast and firing-sector clearance."
+    },
+    {
+      "id": "bump-hopper-l2",
+      "name": "Bump Hopper L2",
+      "concept": {
+        "file": "concepts/bump-hopper-l2.json",
+        "sha256": "b83d7512e1c250896c0c18ce403abecac38de8ca0a2b204ccd01493e019ea144"
+      },
+      "checkReceipt": {
+        "file": "concepts/checks/bump-hopper-l2.json",
+        "sha256": "b88744c90406a1e486c2e50f0e03dbb2556184bfd844741109a51488d55ab32a",
+        "feasible": true
+      },
+      "betsOn": "Tall 0.70 m BUMP-only 38-FUEL bulk hopper with adjustable hood (0.12 s/FUEL) and R107 2-stage Teleop L2 climb (20 pts).",
+      "givesUp": "Cannot fit under the 0.56 m TRENCH ceiling; heavier mass budget."
+    },
+    {
+      "id": "trench-turret",
+      "name": "Trench Turret",
+      "concept": {
+        "file": "concepts/trench-turret.json",
+        "sha256": "6310556945cd608d39dc272f8729ddcc182be53d26c41322e7893445163ed3a7"
+      },
+      "checkReceipt": {
+        "file": "concepts/checks/trench-turret.json",
+        "sha256": "1b9061719851aa997dea7137494c48990dc0facf94aeb94671aa882726a93906",
+        "feasible": true
+      },
+      "betsOn": "0.50 m TRENCH-legal 20-FUEL unobstructed hopper with full +/-180 deg turret shooting on the move (<= 3.0 m/s).",
+      "givesUp": "No climb and lower unobstructed FUEL capacity than fixed-hood drum/banker."
+    },
+    {
+      "id": "median-reference",
+      "name": "Median Cycler (Reference)",
+      "concept": {
+        "file": "seeded-cast/bots/median-cycler.json",
+        "sha256": "11bc5df38f4630a306cf2213318e04a8ef0708b5503651b966eb64818c14c20a"
+      },
+      "checkReceipt": {
+        "file": "concepts/checks/median-cycler.json",
+        "sha256": "f0d9387d0bf34bae6fc7671832f0ce26be6202f0a9333bf78f7c3912db8c3250",
+        "feasible": true
+      },
+      "betsOn": "Seeded median reference cycler (17 FUEL, +/-85 deg turret clear of rear mast/wall, L1 climb).",
+      "givesUp": "Baseline seeded capability; not a custom competition concept."
+    },
+    {
+      "id": "bump-hopper",
+      "name": "Bump Hopper L1",
+      "concept": {
+        "file": "concepts/bump-hopper.json",
+        "sha256": "c4b2964ad90af8d359890708145474b290082c9f7575651544f4df995b3b7f31"
+      },
+      "checkReceipt": {
+        "file": "concepts/checks/bump-hopper.json",
+        "sha256": "f63eed4361f96272864cc75018d45d5567816d254c76bf20e69f642d57474bb5",
+        "feasible": true
+      },
+      "betsOn": "Tall BUMP-crossing bulk hopper with Teleop L1 climb used in CP2 banking/tower studies.",
+      "givesUp": "Cannot cross under the TRENCH; L1 climb only."
+    }
+  ]
+}

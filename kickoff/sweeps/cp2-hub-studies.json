@@ -1,0 +1,374 @@
+[
+  {
+    "motionId": "score-fuel-scored-in-an-active-hub-neutral-zone-under-trench",
+    "title": "FUEL scored in an active HUB (NEUTRAL ZONE <-> Under TRENCH)",
+    "evidenceFiles": [
+      "kickoff/sweeps/cp2-trench-hub.json"
+    ],
+    "curves": [
+      {
+        "id": "drive-speed",
+        "pointer": "/drive/topSpeed/value",
+        "label": "Drive Top Speed",
+        "unit": "m/s",
+        "betterDirection": "higher",
+        "points": [
+          {
+            "value": 3,
+            "meanPts": 103.67,
+            "sePts": 0,
+            "dominantBucket": "travelEmpty",
+            "dominantShare": 0.328
+          },
+          {
+            "value": 3.8,
+            "meanPts": 108,
+            "sePts": 0,
+            "dominantBucket": "travelEmpty",
+            "dominantShare": 0.302
+          },
+          {
+            "value": 4.4,
+            "meanPts": 107,
+            "sePts": 0,
+            "dominantBucket": "travelEmpty",
+            "dominantShare": 0.33
+          },
+          {
+            "value": 5,
+            "meanPts": 115.33,
+            "sePts": 0,
+            "dominantBucket": "travelEmpty",
+            "dominantShare": 0.31
+          },
+          {
+            "value": 5.6,
+            "meanPts": 112,
+            "sePts": 0,
+            "dominantBucket": "travelEmpty",
+            "dominantShare": 0.33
+          }
+        ],
+        "kneeValue": 3.8,
+        "kneeIndex": 1,
+        "gainToKneePts": 4.33,
+        "marginalGainBeyondKneePts": 7.33,
+        "dominantBottleneckAtKnee": "travelEmpty",
+        "dominantBottleneckShare": 0.302
+      },
+      {
+        "id": "hopper-capacity",
+        "pointer": "/storage/capacity/fuel/value",
+        "label": "Hopper Fuel Capacity",
+        "unit": "pieces",
+        "betterDirection": "higher",
+        "points": [
+          {
+            "value": 6,
+            "meanPts": 69.67,
+            "sePts": 0,
+            "dominantBucket": "travelLoaded",
+            "dominantShare": 0.365
+          },
+          {
+            "value": 12,
+            "meanPts": 94.33,
+            "sePts": 0,
+            "dominantBucket": "travelEmpty",
+            "dominantShare": 0.332
+          },
+          {
+            "value": 18,
+            "meanPts": 104.67,
+            "sePts": 0,
+            "dominantBucket": "travelEmpty",
+            "dominantShare": 0.335
+          },
+          {
+            "value": 24,
+            "meanPts": 107,
+            "sePts": 0,
+            "dominantBucket": "travelEmpty",
+            "dominantShare": 0.33
+          },
+          {
+            "value": 30,
+            "meanPts": 107,
+            "sePts": 0,
+            "dominantBucket": "travelEmpty",
+            "dominantShare": 0.33
+          }
+        ],
+        "kneeValue": 18,
+        "kneeIndex": 2,
+        "gainToKneePts": 35,
+        "marginalGainBeyondKneePts": 2.33,
+        "dominantBottleneckAtKnee": "travelEmpty",
+        "dominantBottleneckShare": 0.335
+      },
+      {
+        "id": "intake-cadence",
+        "pointer": "/inputs/0/secondsPerPiece/value",
+        "label": "Intake Cadence",
+        "unit": "s/piece",
+        "betterDirection": "lower",
+        "points": [
+          {
+            "value": 0.45,
+            "meanPts": 73.33,
+            "sePts": 0,
+            "dominantBucket": "travelEmpty",
+            "dominantShare": 0.293
+          },
+          {
+            "value": 0.3,
+            "meanPts": 98.67,
+            "sePts": 0,
+            "dominantBucket": "travelEmpty",
+            "dominantShare": 0.301
+          },
+          {
+            "value": 0.2,
+            "meanPts": 107,
+            "sePts": 0,
+            "dominantBucket": "travelEmpty",
+            "dominantShare": 0.33
+          },
+          {
+            "value": 0.14,
+            "meanPts": 115,
+            "sePts": 0,
+            "dominantBucket": "travelEmpty",
+            "dominantShare": 0.335
+          },
+          {
+            "value": 0.1,
+            "meanPts": 121,
+            "sePts": 0,
+            "dominantBucket": "travelEmpty",
+            "dominantShare": 0.343
+          }
+        ],
+        "kneeValue": 0.14,
+        "kneeIndex": 3,
+        "gainToKneePts": 41.67,
+        "marginalGainBeyondKneePts": 6,
+        "dominantBottleneckAtKnee": "travelEmpty",
+        "dominantBottleneckShare": 0.335
+      }
+    ],
+    "narrative": {
+      "summary": "On the 19.0 m flat under-TRENCH circuit (0.565 m clearance), solo score is driven far more by floor-intake speed (+41.67 pts to knee) and reaching an 18-piece hopper (+35.0 pts to knee) than by raw top speed (+4.33 pts to knee). Once intake reaches 0.14 s/piece and capacity reaches 18 FUEL, empty transit back to the Neutral Zone (~33.5% of active time) and loaded return (~26%) dominate the 160 s clock, capping solo output around 107-121 pts.",
+      "diminishingReturns": [
+        {
+          "curveId": "drive-speed",
+          "pointer": "/drive/topSpeed/value",
+          "thresholdValue": 3.8,
+          "unit": "m/s",
+          "takeaway": "Increasing top speed from 3.0 to 3.8 m/s adds +4.33 pts (103.67 -> 108.0 pts). Above 3.8 m/s, gains become noisy and modest (+7.33 pts peak at 5.0 m/s, dipping to 112.0 pts at 5.6 m/s) because acceleration (4.5 m/s2), TRENCH-lane maneuvering, and the 3.0 m/s shoot-on-the-move cap keep travelEmpty at 30-33%."
+        },
+        {
+          "curveId": "hopper-capacity",
+          "pointer": "/storage/capacity/fuel/value",
+          "thresholdValue": 18,
+          "unit": "pieces",
+          "takeaway": "Growing hopper capacity from 6 to 18 FUEL adds +35.0 pts (69.67 -> 104.67 pts) by cutting loaded return time from 57.3 s to 40.8 s. Beyond 18 pieces, only +2.33 pts remain (flat at 107.0 pts from 24 to 30 pieces) because the cycler fill target is 17 FUEL and travelEmpty (33.5%) becomes the bottleneck."
+        },
+        {
+          "curveId": "intake-cadence",
+          "pointer": "/inputs/0/secondsPerPiece/value",
+          "thresholdValue": 0.14,
+          "unit": "s/piece",
+          "takeaway": "Speeding floor acquisition from 0.45 to 0.14 s/piece is the largest single lever (+41.67 pts, 73.33 -> 115.0 pts), cutting acquire time from 42.0 s (26.9%) to 16.2 s (10.2%). Pushing further to 0.10 s/piece yields only +6.0 pts (121.0 pts) as travelEmpty (33.5-34.3%) and deliver (27.2-30.3%) dominate."
+        }
+      ],
+      "archetypeImplications": "A low-profile TRENCH archetype should prioritize a fast, full-width floor intake (~0.14 s/piece) and an unobstructed 18-20 FUEL hopper over chasing >4.4 m/s drivetrain gearing. Because the 19.0 m under-TRENCH detour caps solo Hub scoring below the shorter over-BUMP route (107-121 pts vs. ~137 pts), a Trench Turret earns its keep through low-profile clearance, shoot-on-the-move flexibility, or pairing with high-value Endgame climbing and closed-Hub banking."
+    }
+  },
+  {
+    "motionId": "score-fuel-scored-in-an-active-hub-neutral-zone-over-bump",
+    "title": "FUEL scored in an active HUB (NEUTRAL ZONE <-> Over BUMP)",
+    "evidenceFiles": [
+      "kickoff/sweeps/cp2-bump-hub.json"
+    ],
+    "curves": [
+      {
+        "id": "hopper-capacity",
+        "pointer": "/storage/capacity/fuel/value",
+        "label": "Hopper Fuel Capacity",
+        "unit": "pieces",
+        "betterDirection": "higher",
+        "points": [
+          {
+            "value": 10,
+            "meanPts": 117,
+            "sePts": 0,
+            "dominantBucket": "travelLoaded",
+            "dominantShare": 0.358
+          },
+          {
+            "value": 20,
+            "meanPts": 137.33,
+            "sePts": 0,
+            "dominantBucket": "travelLoaded",
+            "dominantShare": 0.326
+          },
+          {
+            "value": 30,
+            "meanPts": 137.33,
+            "sePts": 0,
+            "dominantBucket": "travelLoaded",
+            "dominantShare": 0.326
+          },
+          {
+            "value": 40,
+            "meanPts": 137.33,
+            "sePts": 0,
+            "dominantBucket": "travelLoaded",
+            "dominantShare": 0.326
+          },
+          {
+            "value": 55,
+            "meanPts": 137.33,
+            "sePts": 0,
+            "dominantBucket": "travelLoaded",
+            "dominantShare": 0.326
+          }
+        ],
+        "kneeValue": 20,
+        "kneeIndex": 1,
+        "gainToKneePts": 20.33,
+        "marginalGainBeyondKneePts": 0,
+        "dominantBottleneckAtKnee": "travelLoaded",
+        "dominantBottleneckShare": 0.326
+      },
+      {
+        "id": "unload-cadence",
+        "pointer": "/outputs/0/secondsPerPiece/value",
+        "label": "Unload Cadence",
+        "unit": "s/piece",
+        "betterDirection": "lower",
+        "points": [
+          {
+            "value": 0.4,
+            "meanPts": 99,
+            "sePts": 0,
+            "dominantBucket": "deliver",
+            "dominantShare": 0.378
+          },
+          {
+            "value": 0.25,
+            "meanPts": 128.67,
+            "sePts": 0,
+            "dominantBucket": "deliver",
+            "dominantShare": 0.307
+          },
+          {
+            "value": 0.15,
+            "meanPts": 130.67,
+            "sePts": 0,
+            "dominantBucket": "travelLoaded",
+            "dominantShare": 0.335
+          },
+          {
+            "value": 0.1,
+            "meanPts": 127.67,
+            "sePts": 0,
+            "dominantBucket": "travelLoaded",
+            "dominantShare": 0.343
+          },
+          {
+            "value": 0.07,
+            "meanPts": 129.33,
+            "sePts": 0,
+            "dominantBucket": "travelLoaded",
+            "dominantShare": 0.342
+          }
+        ],
+        "kneeValue": 0.25,
+        "kneeIndex": 1,
+        "gainToKneePts": 29.67,
+        "marginalGainBeyondKneePts": 2,
+        "dominantBottleneckAtKnee": "deliver",
+        "dominantBottleneckShare": 0.307
+      },
+      {
+        "id": "drive-speed",
+        "pointer": "/drive/topSpeed/value",
+        "label": "Drive Top Speed",
+        "unit": "m/s",
+        "betterDirection": "higher",
+        "points": [
+          {
+            "value": 3,
+            "meanPts": 120.67,
+            "sePts": 0,
+            "dominantBucket": "travelLoaded",
+            "dominantShare": 0.344
+          },
+          {
+            "value": 3.6,
+            "meanPts": 124.33,
+            "sePts": 0,
+            "dominantBucket": "travelLoaded",
+            "dominantShare": 0.337
+          },
+          {
+            "value": 4.2,
+            "meanPts": 137.67,
+            "sePts": 0,
+            "dominantBucket": "travelLoaded",
+            "dominantShare": 0.312
+          },
+          {
+            "value": 4.8,
+            "meanPts": 134.67,
+            "sePts": 0,
+            "dominantBucket": "travelLoaded",
+            "dominantShare": 0.334
+          },
+          {
+            "value": 5.4,
+            "meanPts": 135.67,
+            "sePts": 0,
+            "dominantBucket": "travelLoaded",
+            "dominantShare": 0.334
+          }
+        ],
+        "kneeValue": 4.2,
+        "kneeIndex": 2,
+        "gainToKneePts": 17,
+        "marginalGainBeyondKneePts": 0,
+        "dominantBottleneckAtKnee": "travelLoaded",
+        "dominantBottleneckShare": 0.312
+      }
+    ],
+    "narrative": {
+      "summary": "On the shorter 12.1 m over-BUMP circuit, a tall Bump Hopper scores ~137 pts solo (outscoring the baseline Trench Turret by ~30 pts despite being height-blocked from the TRENCH). Performance climbs sharply until hopper capacity reaches 20 FUEL (+20.33 pts), unload cadence reaches 0.25 s/piece (+29.67 pts), and drive speed reaches 4.2 m/s (+17.0 pts), after which loaded transit over the BUMP (31-34% of active time) hard-caps solo throughput.",
+      "diminishingReturns": [
+        {
+          "curveId": "hopper-capacity",
+          "pointer": "/storage/capacity/fuel/value",
+          "thresholdValue": 20,
+          "unit": "pieces",
+          "takeaway": "Expanding capacity from 10 to 20 FUEL adds +20.33 pts (117.0 -> 137.33 pts) and trims loaded transit from 56.4 s to 50.3 s. Beyond 20 pieces, marginal gain is 0.0 pts under the standard cycler policy (fill_target = 17), with travelLoaded fixed at 32.6%; larger 40-55 FUEL hoppers only pay off when paired with a higher-batch hoarding or closed-Hub banking routine."
+        },
+        {
+          "curveId": "unload-cadence",
+          "pointer": "/outputs/0/secondsPerPiece/value",
+          "thresholdValue": 0.25,
+          "unit": "s/piece",
+          "takeaway": "Speeding stationary Hub discharge from 0.40 to 0.25 s/piece captures +29.67 pts (99.0 -> 128.67 pts) and reduces deliver share from 37.8% to 30.7%. Faster fire rates down to 0.07 s/piece add at most +2.0 pts (peaking at 130.67 pts at 0.15 s/piece) as the bottleneck shifts immediately from deliver to travelLoaded (33.5-34.3%)."
+        },
+        {
+          "curveId": "drive-speed",
+          "pointer": "/drive/topSpeed/value",
+          "thresholdValue": 4.2,
+          "unit": "m/s",
+          "takeaway": "Raising drive speed from 3.0 to 4.2 m/s adds +17.0 pts (120.67 -> 137.67 pts) and lowers loaded return time from 52.7 s to 48.8 s. Above 4.2 m/s, marginal gain is 0.0 pts (134.67-135.67 pts at 4.8-5.4 m/s) because BUMP ramp traversal and short-leg acceleration cap usable speed while travelLoaded holds at 31.2-33.4%."
+        }
+      ],
+      "archetypeImplications": "An over-BUMP archetype does not need an ultra-fast 14+ FUEL/s shooter or >4.4 m/s drivetrain: a reliable 4-7 FUEL/s (0.15-0.25 s/piece) hood shooter and 4.2 m/s swerve capture essentially all solo cycling value. If a team invests the height envelope in a 35-55 FUEL hopper, its behavior must explicitly raise batch fill targets or bank during inactive Hub shifts rather than running a 17-piece cycler loop."
+    }
+  }
+]

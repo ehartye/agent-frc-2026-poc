@@ -1,0 +1,626 @@
+{
+  "schema": "agent-frc/kickoff-sweep-bundle@1",
+  "motions": [
+    {
+      "motionId": "endgame-each-robot-at-level-1",
+      "title": "Each ROBOT at LEVEL 1",
+      "scenario": "kickoff/field/solo-scenario.json",
+      "bot": "kickoff/concepts/trench-climber-l3.json",
+      "behavior": "kickoff/behaviors/cycler-l1-climb.json",
+      "seeds": 2,
+      "sweeps": [
+        {
+          "id": "climb-time",
+          "axis": "B1:endgame.climbTime",
+          "pointer": "/endgame/climbTime/value",
+          "label": "Tower Climb Time",
+          "unit": "s",
+          "betterDirection": "lower",
+          "seeds": 2,
+          "points": [
+            {
+              "value": 10,
+              "meanPts": 150.5,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.301
+            },
+            {
+              "value": 7,
+              "meanPts": 160.5,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.301
+            },
+            {
+              "value": 4.5,
+              "meanPts": 160.5,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.301
+            },
+            {
+              "value": 2,
+              "meanPts": 160.5,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.301
+            }
+          ],
+          "rawResults": [
+            {
+              "axis": "B1:endgame.climbTime",
+              "value": 10,
+              "meanBluePoints": 150.5,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 43.5,
+                  "acquireS": 47.7,
+                  "travelLoadedS": 33.8,
+                  "windowWaitS": 1.2,
+                  "deliverS": 19.5,
+                  "defendS": 0,
+                  "endgameS": 12.9,
+                  "idleOrDisabledS": 7.5,
+                  "travelEmptyPct": 27.4,
+                  "acquirePct": 30.1,
+                  "travelLoadedPct": 21.3,
+                  "windowWaitPct": 0.8,
+                  "deliverPct": 12.3,
+                  "defendPct": 0,
+                  "endgamePct": 8.1,
+                  "trafficEscapes": 0,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 2,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 0.88,
+                  "bottleneckHint": "Loaded-return bound (34s): test low-clearance corridor envelope or shoot-on-the-move"
+                }
+              }
+            },
+            {
+              "axis": "B1:endgame.climbTime",
+              "value": 7,
+              "meanBluePoints": 160.5,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 43.5,
+                  "acquireS": 47.7,
+                  "travelLoadedS": 33.8,
+                  "windowWaitS": 1.2,
+                  "deliverS": 19.5,
+                  "defendS": 0,
+                  "endgameS": 12.9,
+                  "idleOrDisabledS": 7.5,
+                  "travelEmptyPct": 27.4,
+                  "acquirePct": 30.1,
+                  "travelLoadedPct": 21.3,
+                  "windowWaitPct": 0.8,
+                  "deliverPct": 12.3,
+                  "defendPct": 0,
+                  "endgamePct": 8.1,
+                  "trafficEscapes": 0,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 2,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 0.88,
+                  "bottleneckHint": "Loaded-return bound (34s): test low-clearance corridor envelope or shoot-on-the-move"
+                }
+              }
+            },
+            {
+              "axis": "B1:endgame.climbTime",
+              "value": 4.5,
+              "meanBluePoints": 160.5,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 43.5,
+                  "acquireS": 47.7,
+                  "travelLoadedS": 33.8,
+                  "windowWaitS": 1.2,
+                  "deliverS": 19.5,
+                  "defendS": 0,
+                  "endgameS": 12.9,
+                  "idleOrDisabledS": 7.5,
+                  "travelEmptyPct": 27.4,
+                  "acquirePct": 30.1,
+                  "travelLoadedPct": 21.3,
+                  "windowWaitPct": 0.8,
+                  "deliverPct": 12.3,
+                  "defendPct": 0,
+                  "endgamePct": 8.1,
+                  "trafficEscapes": 0,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 2,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 0.88,
+                  "bottleneckHint": "Loaded-return bound (34s): test low-clearance corridor envelope or shoot-on-the-move"
+                }
+              }
+            },
+            {
+              "axis": "B1:endgame.climbTime",
+              "value": 2,
+              "meanBluePoints": 160.5,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 43.5,
+                  "acquireS": 47.7,
+                  "travelLoadedS": 33.8,
+                  "windowWaitS": 1.2,
+                  "deliverS": 19.5,
+                  "defendS": 0,
+                  "endgameS": 12.9,
+                  "idleOrDisabledS": 7.5,
+                  "travelEmptyPct": 27.4,
+                  "acquirePct": 30.1,
+                  "travelLoadedPct": 21.3,
+                  "windowWaitPct": 0.8,
+                  "deliverPct": 12.3,
+                  "defendPct": 0,
+                  "endgamePct": 8.1,
+                  "trafficEscapes": 0,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 2,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 0.88,
+                  "bottleneckHint": "Loaded-return bound (34s): test low-clearance corridor envelope or shoot-on-the-move"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "motionId": "endgame-each-robot-at-level-2",
+      "title": "Each ROBOT at LEVEL 2",
+      "scenario": "kickoff/field/solo-scenario.json",
+      "bot": "kickoff/concepts/bump-hopper-l2.json",
+      "behavior": "kickoff/behaviors/cycler-l2-climb.json",
+      "seeds": 2,
+      "sweeps": [
+        {
+          "id": "climb-time",
+          "axis": "B1:endgame.climbTime",
+          "pointer": "/endgame/climbTime/value",
+          "label": "Tower Climb Time",
+          "unit": "s",
+          "betterDirection": "lower",
+          "seeds": 2,
+          "points": [
+            {
+              "value": 10,
+              "meanPts": 158,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.498
+            },
+            {
+              "value": 7,
+              "meanPts": 158,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.498
+            },
+            {
+              "value": 4.5,
+              "meanPts": 158,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.498
+            },
+            {
+              "value": 2,
+              "meanPts": 158,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.498
+            }
+          ],
+          "rawResults": [
+            {
+              "axis": "B1:endgame.climbTime",
+              "value": 10,
+              "meanBluePoints": 158,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 20.7,
+                  "acquireS": 79.5,
+                  "travelLoadedS": 16.8,
+                  "windowWaitS": 1.8,
+                  "deliverS": 25.8,
+                  "defendS": 0,
+                  "endgameS": 14.9,
+                  "idleOrDisabledS": 6.6,
+                  "travelEmptyPct": 13,
+                  "acquirePct": 49.8,
+                  "travelLoadedPct": 10.5,
+                  "windowWaitPct": 1.1,
+                  "deliverPct": 16.2,
+                  "defendPct": 0,
+                  "endgamePct": 9.3,
+                  "trafficEscapes": 7,
+                  "confirmTimeouts": 3,
+                  "doubleCommits": 0,
+                  "hesitations": 0,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 0.79,
+                  "bottleneckHint": "Corridor refused (under-trench-arm-blue-1: height_blocked, 0.700 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+                }
+              }
+            },
+            {
+              "axis": "B1:endgame.climbTime",
+              "value": 7,
+              "meanBluePoints": 158,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 20.7,
+                  "acquireS": 79.5,
+                  "travelLoadedS": 16.8,
+                  "windowWaitS": 1.8,
+                  "deliverS": 25.8,
+                  "defendS": 0,
+                  "endgameS": 14.9,
+                  "idleOrDisabledS": 6.6,
+                  "travelEmptyPct": 13,
+                  "acquirePct": 49.8,
+                  "travelLoadedPct": 10.5,
+                  "windowWaitPct": 1.1,
+                  "deliverPct": 16.2,
+                  "defendPct": 0,
+                  "endgamePct": 9.3,
+                  "trafficEscapes": 7,
+                  "confirmTimeouts": 3,
+                  "doubleCommits": 0,
+                  "hesitations": 0,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 0.79,
+                  "bottleneckHint": "Corridor refused (under-trench-arm-blue-1: height_blocked, 0.700 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+                }
+              }
+            },
+            {
+              "axis": "B1:endgame.climbTime",
+              "value": 4.5,
+              "meanBluePoints": 158,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 20.7,
+                  "acquireS": 79.5,
+                  "travelLoadedS": 16.8,
+                  "windowWaitS": 1.8,
+                  "deliverS": 25.8,
+                  "defendS": 0,
+                  "endgameS": 14.9,
+                  "idleOrDisabledS": 6.6,
+                  "travelEmptyPct": 13,
+                  "acquirePct": 49.8,
+                  "travelLoadedPct": 10.5,
+                  "windowWaitPct": 1.1,
+                  "deliverPct": 16.2,
+                  "defendPct": 0,
+                  "endgamePct": 9.3,
+                  "trafficEscapes": 7,
+                  "confirmTimeouts": 3,
+                  "doubleCommits": 0,
+                  "hesitations": 0,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 0.79,
+                  "bottleneckHint": "Corridor refused (under-trench-arm-blue-1: height_blocked, 0.700 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+                }
+              }
+            },
+            {
+              "axis": "B1:endgame.climbTime",
+              "value": 2,
+              "meanBluePoints": 158,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 20.7,
+                  "acquireS": 79.5,
+                  "travelLoadedS": 16.8,
+                  "windowWaitS": 1.8,
+                  "deliverS": 25.8,
+                  "defendS": 0,
+                  "endgameS": 14.9,
+                  "idleOrDisabledS": 6.6,
+                  "travelEmptyPct": 13,
+                  "acquirePct": 49.8,
+                  "travelLoadedPct": 10.5,
+                  "windowWaitPct": 1.1,
+                  "deliverPct": 16.2,
+                  "defendPct": 0,
+                  "endgamePct": 9.3,
+                  "trafficEscapes": 7,
+                  "confirmTimeouts": 3,
+                  "doubleCommits": 0,
+                  "hesitations": 0,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 0.79,
+                  "bottleneckHint": "Corridor refused (under-trench-arm-blue-1: height_blocked, 0.700 + 0.020 > 0.565 m): lower stowed envelope or review clearanceMarginM"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "motionId": "endgame-each-robot-at-level-3",
+      "title": "Each ROBOT at LEVEL 3",
+      "scenario": "kickoff/field/solo-scenario.json",
+      "bot": "kickoff/concepts/trench-climber-l3.json",
+      "behavior": "kickoff/behaviors/cycler-l3-climb.json",
+      "seeds": 2,
+      "sweeps": [
+        {
+          "id": "climb-time",
+          "axis": "B1:endgame.climbTime",
+          "pointer": "/endgame/climbTime/value",
+          "label": "Tower Climb Time",
+          "unit": "s",
+          "betterDirection": "lower",
+          "seeds": 2,
+          "points": [
+            {
+              "value": 10,
+              "meanPts": 160.5,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.299
+            },
+            {
+              "value": 7,
+              "meanPts": 160.5,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.299
+            },
+            {
+              "value": 4.5,
+              "meanPts": 160.5,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.299
+            },
+            {
+              "value": 2,
+              "meanPts": 160.5,
+              "sePts": 0,
+              "dominantBucket": "acquire",
+              "dominantShare": 0.299
+            }
+          ],
+          "rawResults": [
+            {
+              "axis": "B1:endgame.climbTime",
+              "value": 10,
+              "meanBluePoints": 160.5,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 41.7,
+                  "acquireS": 47.4,
+                  "travelLoadedS": 33.8,
+                  "windowWaitS": 1.2,
+                  "deliverS": 19.5,
+                  "defendS": 0,
+                  "endgameS": 15,
+                  "idleOrDisabledS": 7.5,
+                  "travelEmptyPct": 26.3,
+                  "acquirePct": 29.9,
+                  "travelLoadedPct": 21.3,
+                  "windowWaitPct": 0.8,
+                  "deliverPct": 12.3,
+                  "defendPct": 0,
+                  "endgamePct": 9.5,
+                  "trafficEscapes": 0,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 2,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 0.88,
+                  "bottleneckHint": "Loaded-return bound (34s): test low-clearance corridor envelope or shoot-on-the-move"
+                }
+              }
+            },
+            {
+              "axis": "B1:endgame.climbTime",
+              "value": 7,
+              "meanBluePoints": 160.5,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 41.7,
+                  "acquireS": 47.4,
+                  "travelLoadedS": 33.8,
+                  "windowWaitS": 1.2,
+                  "deliverS": 19.5,
+                  "defendS": 0,
+                  "endgameS": 15,
+                  "idleOrDisabledS": 7.5,
+                  "travelEmptyPct": 26.3,
+                  "acquirePct": 29.9,
+                  "travelLoadedPct": 21.3,
+                  "windowWaitPct": 0.8,
+                  "deliverPct": 12.3,
+                  "defendPct": 0,
+                  "endgamePct": 9.5,
+                  "trafficEscapes": 0,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 2,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 0.88,
+                  "bottleneckHint": "Loaded-return bound (34s): test low-clearance corridor envelope or shoot-on-the-move"
+                }
+              }
+            },
+            {
+              "axis": "B1:endgame.climbTime",
+              "value": 4.5,
+              "meanBluePoints": 160.5,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 41.7,
+                  "acquireS": 47.4,
+                  "travelLoadedS": 33.8,
+                  "windowWaitS": 1.2,
+                  "deliverS": 19.5,
+                  "defendS": 0,
+                  "endgameS": 15,
+                  "idleOrDisabledS": 7.5,
+                  "travelEmptyPct": 26.3,
+                  "acquirePct": 29.9,
+                  "travelLoadedPct": 21.3,
+                  "windowWaitPct": 0.8,
+                  "deliverPct": 12.3,
+                  "defendPct": 0,
+                  "endgamePct": 9.5,
+                  "trafficEscapes": 0,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 2,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 0.88,
+                  "bottleneckHint": "Loaded-return bound (34s): test low-clearance corridor envelope or shoot-on-the-move"
+                }
+              }
+            },
+            {
+              "axis": "B1:endgame.climbTime",
+              "value": 2,
+              "meanBluePoints": 160.5,
+              "violationCount": 0,
+              "timeDiagnostics": {
+                "B1": {
+                  "travelEmptyS": 41.7,
+                  "acquireS": 47.4,
+                  "travelLoadedS": 33.8,
+                  "windowWaitS": 1.2,
+                  "deliverS": 19.5,
+                  "defendS": 0,
+                  "endgameS": 15,
+                  "idleOrDisabledS": 7.5,
+                  "travelEmptyPct": 26.3,
+                  "acquirePct": 29.9,
+                  "travelLoadedPct": 21.3,
+                  "windowWaitPct": 0.8,
+                  "deliverPct": 12.3,
+                  "defendPct": 0,
+                  "endgamePct": 9.5,
+                  "trafficEscapes": 0,
+                  "confirmTimeouts": 0,
+                  "doubleCommits": 0,
+                  "hesitations": 2,
+                  "pinResets": 0,
+                  "corridorBlocks": 0,
+                  "noSolutions": 0,
+                  "launchZoneRefusals": 0,
+                  "obstacleOverlapFrames": 0,
+                  "robotOverlapFrames": 0,
+                  "ceilingEscapes": 0,
+                  "routeLimitBlocks": 0,
+                  "avgSecPerDeliveredPiece": 0.88,
+                  "bottleneckHint": "Loaded-return bound (34s): test low-clearance corridor envelope or shoot-on-the-move"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

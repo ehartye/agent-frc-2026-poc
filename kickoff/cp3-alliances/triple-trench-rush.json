@@ -1,0 +1,12 @@
+{
+  "schema": "agent-frc/concept-alliance@1",
+  "id": "triple-trench-rush",
+  "name": "Triple Trench Rush (2x L3 + Turret)",
+  "authors": ["Strategy Subteam"],
+  "basis": "All three robots clear the 0.565 m Trench arm flat for maximum midfield lane agility, pairing two L3 climbers with a 360-deg turret cycler.",
+  "members": [
+    {"slot": 1, "bot": "../concepts/trench-climber-l3.json", "behavior": "../behaviors/cycler-auto-l1-teleop-l3.json", "driver": "veteran"},
+    {"slot": 2, "bot": "../concepts/trench-climber-l3.json", "behavior": "../behaviors/cycler-auto-l1-teleop-l3.json", "driver": "veteran"},
+    {"slot": 3, "bot": "../concepts/trench-turret.json", "behavior": "../behaviors/cycler-no-climb.json", "driver": "veteran"}
+  ]
+}
