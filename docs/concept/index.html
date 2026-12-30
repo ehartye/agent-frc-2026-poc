@@ -475,7 +475,7 @@ a.cp-step:hover{border-color:var(--blue)}
           <p style="margin:.4rem 0 0"><strong>Selected:</strong> outpost-banker</p>
           
         </div>
-        <div class="cta-row" style="margin-top:0"><a class="cta secondary" href="replays/index.html?run=cp2-combo-bump-hoard-l2&amp;bot=B1">Watch #1 Solo Baseline</a><a class="cta" href="replays/index.html">Open 3D Match Simulator</a><a class="cta secondary" id="preliminary-review-cta" href="../preliminary-design/index.html">Preliminary Design Review</a></div>
+        <div class="cta-row" style="margin-top:0"><a class="cta secondary" href="replays/index.html?run=cp2-combo-bump-hoard-l2&amp;bot=B1">Watch #1 Solo Baseline</a><a class="cta" href="replays/index.html">Open 3D Match Simulator</a></div>
       </section>
     <div id="cp-workbench-bar" class="cp-wb-only" data-wb-only="true" hidden></div>
 <script>(function kickoffWorkbenchClientMain() {
@@ -490,7 +490,7 @@ a.cp-step:hover{border-color:var(--blue)}
     ['stowedHeightM', 'Stowed height (m)', '0.02'],
     ['massMaxKg', 'Max mass (kg)', '0.5'],
   ];
-  var DRIVER_TIERS = ['novice', 'standard', 'experienced', 'veteran'];
+  var DRIVER_TIERS = ['erratic', 'rookie', 'veteran', 'elite'];
   var live = null;
   var actorDraft = {kind: 'students', who: ''};
   var toastState = {msg: 'Ready — changes write directly to kickoff/*.json', tone: ''};
@@ -1061,6 +1061,9 @@ a.cp-step:hover{border-color:var(--blue)}
 
   function leafParamKey(pointer) {
     var parts = String(pointer || '').split(/[./]/).filter(Boolean);
+    while (parts.length > 1 && (parts[parts.length - 1] === 'value' || parts[parts.length - 1] === 'min' || parts[parts.length - 1] === 'max')) {
+      parts.pop();
+    }
     return parts.length ? parts[parts.length - 1] : String(pointer || '');
   }
 
@@ -1079,7 +1082,7 @@ a.cp-step:hover{border-color:var(--blue)}
         id: a.id,
         name: a.name || a.id,
         roleSummary: a.roleSummary || '',
-        driverTier: a.driverTier || 'standard',
+        driverTier: a.driverTier || 'veteran',
         headline: Object.assign({}, a.headline || {}),
         origHeadline: Object.assign({}, a.headline || {}),
         studentTweaks: Array.isArray(a.studentTweaks) ? a.studentTweaks.slice() : [],
@@ -1126,20 +1129,28 @@ a.cp-step:hover{border-color:var(--blue)}
 
       var kneeCitations = Array.isArray(base.kneeCitations) ? base.kneeCitations : [];
       var snapChips = kneeCitations.filter(function (kc) {
-        return kc && typeof kc === 'object' && Number.isFinite(Number(kc.value));
+        if (!kc || typeof kc !== 'object') return false;
+        var rawKv = kc.value != null ? kc.value : kc.thresholdValue;
+        return rawKv != null && rawKv !== '' && Number.isFinite(Number(rawKv));
       }).map(function (kc) {
+        var rawKv = kc.value != null ? kc.value : kc.thresholdValue;
+        var snapVal = Number(rawKv);
         var leaf = leafParamKey(kc.pointer || kc.curveId);
+        var leafLow = leaf.toLowerCase();
         var matchKey = Object.keys(draft.headline).find(function (hk) {
-          return hk.toLowerCase() === leaf.toLowerCase() || (kc.pointer && kc.pointer.toLowerCase().indexOf(hk.toLowerCase()) >= 0);
+          var hkLow = hk.toLowerCase();
+          return hkLow === leafLow
+            || (leafLow.length >= 4 && hkLow.indexOf(leafLow) >= 0)
+            || (kc.pointer && kc.pointer.toLowerCase().indexOf(hkLow) >= 0);
         }) || leaf;
         return el('button', {
           type: 'button',
           className: 'cp-wb-snap-btn',
-          textContent: 'Snap to Knee: ' + matchKey + '=' + fmt(kc.value, 2),
+          textContent: 'Snap to Knee: ' + matchKey + '=' + fmt(snapVal, 2),
           onclick: function () {
-            draft.headline[matchKey] = Number(kc.value);
+            draft.headline[matchKey] = snapVal;
             renderHeadlineInputs();
-            setToast('Snapped ' + id + '.' + matchKey + ' to ' + fmt(kc.value, 2) + ' (save CP2 to commit)', '');
+            setToast('Snapped ' + id + '.' + matchKey + ' to ' + fmt(snapVal, 2) + ' (save CP2 to commit)', '');
           },
         });
       });
@@ -1193,6 +1204,7 @@ a.cp-step:hover{border-color:var(--blue)}
           rationaleEl.focus();
           return;
         }
+        var cp2Tweaks = [];
         var payloadArchs = baseList.map(function (a) {
           var d = drafts[a.id];
           var tweaks = d.studentTweaks.slice();
@@ -1200,8 +1212,12 @@ a.cp-step:hover{border-color:var(--blue)}
             if (String(d.headline[k]) !== String(d.origHeadline[k])) {
               var stamp = k + '=' + d.headline[k];
               if (tweaks.indexOf(stamp) === -1) tweaks.push(stamp);
+              cp2Tweaks.push(d.id + ':' + stamp);
             }
           });
+          if (d.driverTier !== (a.driverTier || 'veteran')) {
+            cp2Tweaks.push(d.id + ':driverTier=' + d.driverTier);
+          }
           return {
             id: d.id,
             name: d.name,
@@ -1216,6 +1232,7 @@ a.cp-step:hover{border-color:var(--blue)}
           who: actor.who,
           rationale: rationale,
           archetypes: payloadArchs,
+          tweaks: cp2Tweaks,
         }, saveBtn);
       },
     });
@@ -1520,7 +1537,7 @@ a.cp-step:hover{border-color:var(--blue)}
 <a class="cp-step" href="#cp3-role-candidates" data-checkpoint="cp3" data-status="approved">
       <div class="cp-step-head">
         <span class="cp-step-num">Checkpoint 3</span>
-        <span class="cp-hash">3a:eba20835</span><span class="cp-hash">3b:0bbed435</span>
+        <span class="cp-hash">3a:0bb6e651</span><span class="cp-hash">3b:e04455f7</span>
       </div>
       <div class="cp-step-title">3. Meta, Role &amp; Candidate Pool</div>
       <div class="cp-step-meta">
@@ -1531,7 +1548,7 @@ a.cp-step:hover{border-color:var(--blue)}
 <a class="cp-step" href="#candidates" data-checkpoint="cp4" data-status="approved">
       <div class="cp-step-head">
         <span class="cp-step-num">Checkpoint 4</span>
-        <span class="cp-hash">58b5bbea</span>
+        <span class="cp-hash">21448c39</span>
       </div>
       <div class="cp-step-title">4. Tournament &amp; Selection</div>
       <div class="cp-step-meta">
@@ -1540,7 +1557,7 @@ a.cp-step:hover{border-color:var(--blue)}
       
     </a>
   </nav><!--/agent-frc:cp-stepper-->
-    <nav class="cta-row" aria-label="Page sections" style="margin:0 0 1.2rem"><a class="cta secondary" href="#cp1-motions">CP1 Motions</a><a class="cta secondary" href="#cp2-archetypes">CP2 Curves &amp; Archetypes</a><a class="cta secondary" href="#cp3-role-candidates">CP3 Meta &amp; Pool</a><a class="cta secondary" href="#solo-scoring-study">Solo Bot Baseline (6)</a><a class="cta secondary" href="#candidates">Alliance Candidate Pool (6)</a><a class="cta secondary" href="#scoring-opportunity-studies">Opportunity Studies (3)</a><a class="cta secondary" href="#match-reel">Saved Matches (12)</a><a class="cta secondary" href="../preliminary-design/index.html">Preliminary Review</a></nav>
+    <nav class="cta-row" aria-label="Page sections" style="margin:0 0 1.2rem"><a class="cta secondary" href="#cp1-motions">CP1 Motions</a><a class="cta secondary" href="#cp2-archetypes">CP2 Curves &amp; Archetypes</a><a class="cta secondary" href="#cp3-role-candidates">CP3 Meta &amp; Pool</a><a class="cta secondary" href="#solo-scoring-study">Solo Bot Baseline (6)</a><a class="cta secondary" href="#candidates">Alliance Candidate Pool (17)</a><a class="cta secondary" href="#match-reel">Saved Matches (12)</a></nav>
     <!--agent-frc:cp-sections--><section class="cp-section" id="cp1-motions" data-checkpoint="cp1">
     <div class="cp-section-head">
       <div>
@@ -2663,42 +2680,42 @@ a.cp-step:hover{border-color:var(--blue)}
       </div>
     </div>
     <div class="cp-meta-grid"><article class="cp-meta-card" data-checkpoint="cp3a" data-param="driver=veteran">
-      <h3 style="margin-bottom:6px">Regional Veteran Execution (driver=veteran · 6-Robot Full Field)</h3>
+      <h3 style="margin-bottom:6px">driver=veteran</h3>
       <div style="overflow-x:auto">
         <table class="opp-table">
           <thead><tr><th>Rank</th><th>Archetype</th><th class="n">Mean (±SE)</th><th>Status</th><th>Class</th></tr></thead>
           <tbody><tr>
         <td>#1</td>
         <td><strong>Double Bump Hoarder + Banker</strong></td>
-        <td class="n">63.8 ± 6.4</td>
-        <td><span class="cp-pill cp-pill--approved">SETTLED</span></td>
-        <td><span class="cp-tag">meta-staple</span></td>
+        <td class="n">72.5 ± 9.8</td>
+        <td><span class="cp-pill cp-pill--exploratory">UNSETTLED</span></td>
+        <td><span class="cp-tag">unsettled-leader</span></td>
       </tr>
 <tr>
         <td>#2</td>
-        <td><strong>Bump Hoarder + Trench L3 + Banker</strong></td>
-        <td class="n">34.4 ± 6.6</td>
-        <td><span class="cp-pill cp-pill--approved">SETTLED</span></td>
-        <td><span class="cp-tag">dominated</span></td>
+        <td><strong>Triple Trench Rush (2x L3 + Turret)</strong></td>
+        <td class="n">40.3 ± 11.1</td>
+        <td><span class="cp-pill cp-pill--exploratory">UNSETTLED</span></td>
+        <td><span class="cp-tag">unsettled</span></td>
       </tr>
 <tr>
         <td>#3</td>
-        <td><strong>Triple Trench Rush (2x L3 + Turret)</strong></td>
-        <td class="n">28.6 ± 9.6</td>
+        <td><strong>Bump Hoarder + Trench L3 + Banker</strong></td>
+        <td class="n">1.4 ± 9.1</td>
         <td><span class="cp-pill cp-pill--exploratory">UNSETTLED</span></td>
         <td><span class="cp-tag">unsettled</span></td>
       </tr>
 <tr>
         <td>#4</td>
         <td><strong>Bump Hoarder + Banker + Chute Local</strong></td>
-        <td class="n">-13.3 ± 7.8</td>
+        <td class="n">-13.7 ± 10.4</td>
         <td><span class="cp-pill cp-pill--exploratory">UNSETTLED</span></td>
         <td><span class="cp-tag">unsettled</span></td>
       </tr>
 <tr>
         <td>#5</td>
         <td><strong>Bump Hoarder + Trench L3 + Corridor Warden</strong></td>
-        <td class="n">-113.6 ± 6.3</td>
+        <td class="n">-100.5 ± 11.4</td>
         <td><span class="cp-pill cp-pill--approved">SETTLED</span></td>
         <td><span class="cp-tag">dominated</span></td>
       </tr></tbody>
@@ -2706,42 +2723,42 @@ a.cp-step:hover{border-color:var(--blue)}
       </div>
     </article>
 <article class="cp-meta-card" data-checkpoint="cp3a" data-param="driver=rookie">
-      <h3 style="margin-bottom:6px">Week-1 Qualification Chaos (driver=rookie · Double-Commits &amp; Hesitations)</h3>
+      <h3 style="margin-bottom:6px">driver=rookie</h3>
       <div style="overflow-x:auto">
         <table class="opp-table">
           <thead><tr><th>Rank</th><th>Archetype</th><th class="n">Mean (±SE)</th><th>Status</th><th>Class</th></tr></thead>
           <tbody><tr>
         <td>#1</td>
-        <td><strong>Bump Hoarder + Trench L3 + Banker</strong></td>
-        <td class="n">60.1 ± 3.3</td>
+        <td><strong>Double Bump Hoarder + Banker</strong></td>
+        <td class="n">66.9 ± 10.9</td>
         <td><span class="cp-pill cp-pill--approved">SETTLED</span></td>
         <td><span class="cp-tag">meta-staple</span></td>
       </tr>
 <tr>
         <td>#2</td>
-        <td><strong>Double Bump Hoarder + Banker</strong></td>
-        <td class="n">38.7 ± 6.3</td>
+        <td><strong>Triple Trench Rush (2x L3 + Turret)</strong></td>
+        <td class="n">34.1 ± 8</td>
         <td><span class="cp-pill cp-pill--approved">SETTLED</span></td>
         <td><span class="cp-tag">dominated</span></td>
       </tr>
 <tr>
         <td>#3</td>
-        <td><strong>Triple Trench Rush (2x L3 + Turret)</strong></td>
-        <td class="n">11.2 ± 4</td>
+        <td><strong>Bump Hoarder + Trench L3 + Banker</strong></td>
+        <td class="n">7.3 ± 8</td>
         <td><span class="cp-pill cp-pill--approved">SETTLED</span></td>
         <td><span class="cp-tag">dominated</span></td>
       </tr>
 <tr>
         <td>#4</td>
         <td><strong>Bump Hoarder + Banker + Chute Local</strong></td>
-        <td class="n">-24.2 ± 7.2</td>
-        <td><span class="cp-pill cp-pill--approved">SETTLED</span></td>
-        <td><span class="cp-tag">dominated</span></td>
+        <td class="n">3.6 ± 10.8</td>
+        <td><span class="cp-pill cp-pill--exploratory">UNSETTLED</span></td>
+        <td><span class="cp-tag">unsettled</span></td>
       </tr>
 <tr>
         <td>#5</td>
         <td><strong>Bump Hoarder + Trench L3 + Corridor Warden</strong></td>
-        <td class="n">-85.8 ± 3.1</td>
+        <td class="n">-111.8 ± 9.4</td>
         <td><span class="cp-pill cp-pill--approved">SETTLED</span></td>
         <td><span class="cp-tag">dominated</span></td>
       </tr></tbody>
@@ -2756,12 +2773,12 @@ a.cp-step:hover{border-color:var(--blue)}
           </div>
           <div class="cp-tags" style="align-items:center">
             <span class="cp-pill cp-pill--approved">APPROVED · Strategy Subteam</span>
-            <span class="cp-hash">sha256:eba20835</span>
+            <span class="cp-hash">sha256:0bb6e651</span>
           </div>
         </div>
         
         <p style="margin:.45rem 0 0"><strong>Fallback role:</strong> <code>bump-hoard-l2</code></p>
-        <p style="margin:.45rem 0 0"><strong>Meta pattern narrative:</strong> Closed-Hub banking + lane-split offense dominate across both driver pressures while pure corridor defense finishes -85.8 to -113.6 pts. Under Regional Veteran execution, double-bump-banker takes #1 (+63.8+/-6.4, 8-0-0, 100% Nash); under Week-1 Qualification Rookie pressure, bump-trench-banker flips to #1 (+60.1+/-3.3, 8-0-0, 100% Nash). outpost-banker is present in BOTH #1 alliances.</p>
+        <p style="margin:.45rem 0 0"><strong>Meta pattern narrative:</strong> Closed-Hub banking + lane-split offense dominate across both driver pressures while pure corridor defense finishes -100.5 to -111.8 pts (0-8-0). With floor_feed banking enabled on kernel d21d849, double-bump-banker takes #1 under BOTH Regional Veteran execution (+72.5+/-9.78, 7-1-0, 99.9% Nash) and Week-1 Qualification Rookie pressure (+66.88+/-10.87, 8-0-0, 99.9% Nash, meta-staple), with triple-trench-rush #2 in both (+40.25 and +34.06). outpost-banker anchors #1 in BOTH pressures.</p>
         <p style="margin:.45rem 0 0"><strong>Rationale:</strong> Strategy Subteam selected outpost-banker (0.50 m TRENCH-legal frame, 24-FUEL unobstructed hopper, trimmed active-HUB turret shooter at 0.10 s/FUEL, and front low-release Outpost Corral banking for closed-HUB windows) because it anchors both #1 meta alliances across Veteran and Rookie driver pressures while preserving TRENCH agility and a lighter 43-48 kg budget. Tall BUMP-only L2 hoarding (bump-hoard-l2) is kept as the fallback role.</p>
       </article>
     <div data-checkpoint="cp3b" style="margin-top:1.2rem">
@@ -2772,11 +2789,11 @@ a.cp-step:hover{border-color:var(--blue)}
           </div>
           <div class="cp-tags" style="align-items:center">
             <span class="cp-pill cp-pill--approved">APPROVED · Strategy Subteam</span>
-            <span class="cp-hash">sha256:0bbed435</span>
+            <span class="cp-hash">sha256:e04455f7</span>
           </div>
         </div>
         
-        <div class="cp-rationale"><strong>Candidate pool rationale:</strong> Approved the 6 right-sized post-PR #51 ranking concepts (including median-reference baseline) plus bump-hopper L1 baseline. All 7 concepts pass concept-check.mjs (valid, feasible, launcherClearance ok) under kernel 972af0a4a0eeb21f1cde0302032cf483f664017f.</div>
+        <div class="cp-rationale"><strong>Candidate pool rationale:</strong> Approved the 6 right-sized post-PR #51 ranking concepts (including median-reference baselineControl) plus bump-hopper L1 baseline, with behavior pins aligned to studies/ranking.json (banker-corral.json on outpost-banker, allowedBehaviors cycler-auto-l1-teleop-l3.json on trench-climber-l3). All 7 concepts pass concept-check.mjs under kernel d21d849997b21cbc4c5d8d1eb9e70ba7f335753c.</div>
         <div class="cp-pool-grid"><article class="cp-pool-card" data-checkpoint="cp3b" data-param="outpost-banker">
       <div class="cp-card-top">
         <div>
@@ -3235,8 +3252,8 @@ a.cp-step:hover{border-color:var(--blue)}
         <span class="rank-badge">SOLO #1</span>
       </div>
       <dl class="metrics">
-        <div><dt>Mean solo pts</dt><dd>136.7</dd></div>
-        <div><dt>Worst seed</dt><dd>136.7</dd></div>
+        <div><dt>Mean solo pts</dt><dd>149.7</dd></div>
+        <div><dt>Worst seed</dt><dd>149.7</dd></div>
         <div><dt>Hopper</dt><dd>38 pcs</dd></div>
         <div><dt>Peak pitch</dt><dd>15.0°</dd></div>
       </dl>
@@ -3251,41 +3268,17 @@ a.cp-step:hover{border-color:var(--blue)}
 <li><a class="match-link" href="replays/index.html?run=solo-bump-hopper-l2-solo-s2&amp;bot=B1"><strong>Watch 3D solo: #1 bump-hopper-l2 [solo] (seed 2, 134-0)</strong><small>Solo 3D MuJoCo baseline (bump-hopper-l2, seed 2).</small></a></li></ul>
       </div>
     </article>
-<article class="cand-card" data-solo-candidate="trench-drum">
-      <div class="cand-head">
-        <div>
-          <h3>Trench Drum</h3>
-          <p class="muted" style="margin:2px 0 0"><code>trench-drum</code></p>
-        </div>
-        <span class="rank-badge">SOLO #2</span>
-      </div>
-      <dl class="metrics">
-        <div><dt>Mean solo pts</dt><dd>127.7</dd></div>
-        <div><dt>Worst seed</dt><dd>127.7</dd></div>
-        <div><dt>Hopper</dt><dd>26 pcs</dd></div>
-        <div><dt>Peak pitch</dt><dd>18.2°</dd></div>
-      </dl>
-      <div class="opp-pills" style="margin-top:2px">
-            <span class="opp-pill">Exp 87.9–163.3 · Act 128 (+2.4)</span>
-            <span class="opp-pill">under-trench-arm-blue-2 93% (13/14)</span>
-            <span class="opp-pill">Path PASS (1 rev)</span>
-          </div><p class="muted" style="margin:2px 0 0;font-size:.82rem">PASS: actual 128.0 pts vs expected 125.6 [87.9, 163.3] (under-trench-arm-blue-2 93% (13/14)).</p>
-      <div>
-        <p class="eyebrow" style="margin-bottom:6px">3D Solo Replays (1)</p>
-        <ul class="match-links"><li><a class="match-link" href="replays/index.html?run=solo-trench-drum-solo-s2&amp;bot=B1"><strong>Watch 3D solo: #2 trench-drum [solo] (seed 2, 128-0)</strong><small>Solo 3D MuJoCo baseline (trench-drum, seed 2).</small></a></li></ul>
-      </div>
-    </article>
 <article class="cand-card" data-solo-candidate="trench-climber-l3">
       <div class="cand-head">
         <div>
           <h3>Trench Climber L3</h3>
           <p class="muted" style="margin:2px 0 0"><code>trench-climber-l3</code></p>
         </div>
-        <span class="rank-badge">SOLO #3</span>
+        <span class="rank-badge">SOLO #2</span>
       </div>
       <dl class="metrics">
-        <div><dt>Mean solo pts</dt><dd>123.7</dd></div>
-        <div><dt>Worst seed</dt><dd>123.7</dd></div>
+        <div><dt>Mean solo pts</dt><dd>134.3</dd></div>
+        <div><dt>Worst seed</dt><dd>134.3</dd></div>
         <div><dt>Hopper</dt><dd>17 pcs</dd></div>
         <div><dt>Peak pitch</dt><dd>15.0°</dd></div>
       </dl>
@@ -3300,29 +3293,28 @@ a.cp-step:hover{border-color:var(--blue)}
 <li><a class="match-link" href="replays/index.html?run=solo-trench-climber-l3-solo-s1&amp;bot=B1"><strong>Watch 3D solo: #3 trench-climber-l3 [solo] (seed 1, 123-0)</strong><small>Solo 3D MuJoCo baseline (trench-climber-l3, seed 1).</small></a></li></ul>
       </div>
     </article>
-<article class="cand-card" data-solo-candidate="outpost-banker">
+<article class="cand-card" data-solo-candidate="trench-drum">
       <div class="cand-head">
         <div>
-          <h3>Outpost Banker</h3>
-          <p class="muted" style="margin:2px 0 0"><code>outpost-banker</code></p>
+          <h3>Trench Drum</h3>
+          <p class="muted" style="margin:2px 0 0"><code>trench-drum</code></p>
         </div>
-        <span class="rank-badge">SOLO #4</span>
+        <span class="rank-badge">SOLO #3</span>
       </div>
       <dl class="metrics">
-        <div><dt>Mean solo pts</dt><dd>120</dd></div>
-        <div><dt>Worst seed</dt><dd>120</dd></div>
-        <div><dt>Hopper</dt><dd>24 pcs</dd></div>
-        <div><dt>Peak pitch</dt><dd>15.0°</dd></div>
+        <div><dt>Mean solo pts</dt><dd>123.3</dd></div>
+        <div><dt>Worst seed</dt><dd>123.3</dd></div>
+        <div><dt>Hopper</dt><dd>26 pcs</dd></div>
+        <div><dt>Peak pitch</dt><dd>18.2°</dd></div>
       </dl>
       <div class="opp-pills" style="margin-top:2px">
-            <span class="opp-pill">Exp 87.2–162 · Act 118 (-6.6)</span>
-            <span class="opp-pill">under-trench-arm-blue-2 93% (14/15)</span>
-            <span class="opp-pill">Path PASS (0 rev)</span>
-          </div><p class="muted" style="margin:2px 0 0;font-size:.82rem">PASS: actual 118.0 pts vs expected 124.6 [87.2, 162.0] (under-trench-arm-blue-2 93% (14/15)).</p>
+            <span class="opp-pill">Exp 87.9–163.3 · Act 128 (+2.4)</span>
+            <span class="opp-pill">under-trench-arm-blue-2 93% (13/14)</span>
+            <span class="opp-pill">Path PASS (1 rev)</span>
+          </div><p class="muted" style="margin:2px 0 0;font-size:.82rem">PASS: actual 128.0 pts vs expected 125.6 [87.9, 163.3] (under-trench-arm-blue-2 93% (13/14)).</p>
       <div>
-        <p class="eyebrow" style="margin-bottom:6px">3D Solo Replays (2)</p>
-        <ul class="match-links"><li><a class="match-link" href="replays/index.html?run=cp2-combo-trench-bank-l1&amp;bot=B1"><strong>Watch 3D solo: CP2 Combo B: Outpost Banker + Closed-Hub Corral/Ferry Loop (132–0)</strong><small>Fast Trench-capable 24-FUEL Outpost Banker (4.9 m/s, 10 FUEL/s shooter + low-release corral bank port) pairing Auto Depot and active-Hub Trench cycles with closed-Hub banking/ferrying.</small></a></li>
-<li><a class="match-link" href="replays/index.html?run=solo-outpost-banker-solo-s2&amp;bot=B1"><strong>Watch 3D solo: #4 outpost-banker [solo] (seed 2, 118-0)</strong><small>Solo 3D MuJoCo baseline (outpost-banker, seed 2).</small></a></li></ul>
+        <p class="eyebrow" style="margin-bottom:6px">3D Solo Replays (1)</p>
+        <ul class="match-links"><li><a class="match-link" href="replays/index.html?run=solo-trench-drum-solo-s2&amp;bot=B1"><strong>Watch 3D solo: #2 trench-drum [solo] (seed 2, 128-0)</strong><small>Solo 3D MuJoCo baseline (trench-drum, seed 2).</small></a></li></ul>
       </div>
     </article>
 <article class="cand-card" data-solo-candidate="trench-turret">
@@ -3331,11 +3323,11 @@ a.cp-step:hover{border-color:var(--blue)}
           <h3>Trench Turret</h3>
           <p class="muted" style="margin:2px 0 0"><code>trench-turret</code></p>
         </div>
-        <span class="rank-badge">SOLO #5</span>
+        <span class="rank-badge">SOLO #4</span>
       </div>
       <dl class="metrics">
-        <div><dt>Mean solo pts</dt><dd>91.3</dd></div>
-        <div><dt>Worst seed</dt><dd>91.3</dd></div>
+        <div><dt>Mean solo pts</dt><dd>100.7</dd></div>
+        <div><dt>Worst seed</dt><dd>100.7</dd></div>
         <div><dt>Hopper</dt><dd>20 pcs</dd></div>
         <div><dt>Peak pitch</dt><dd>15.0°</dd></div>
       </dl>
@@ -3351,6 +3343,31 @@ a.cp-step:hover{border-color:var(--blue)}
 <li><a class="match-link" href="replays/index.html?run=solo-trench-turret-solo-s2&amp;bot=B1"><strong>Watch 3D solo: #5 trench-turret [solo] (seed 2, 95-0)</strong><small>Solo 3D MuJoCo baseline (trench-turret, seed 2).</small></a></li></ul>
       </div>
     </article>
+<article class="cand-card" data-solo-candidate="outpost-banker">
+      <div class="cand-head">
+        <div>
+          <h3>Outpost Banker</h3>
+          <p class="muted" style="margin:2px 0 0"><code>outpost-banker</code></p>
+        </div>
+        <span class="rank-badge">SOLO #5</span>
+      </div>
+      <dl class="metrics">
+        <div><dt>Mean solo pts</dt><dd>92.3</dd></div>
+        <div><dt>Worst seed</dt><dd>92.3</dd></div>
+        <div><dt>Hopper</dt><dd>24 pcs</dd></div>
+        <div><dt>Peak pitch</dt><dd>15.0°</dd></div>
+      </dl>
+      <div class="opp-pills" style="margin-top:2px">
+            <span class="opp-pill">Exp 87.2–162 · Act 118 (-6.6)</span>
+            <span class="opp-pill">under-trench-arm-blue-2 93% (14/15)</span>
+            <span class="opp-pill">Path PASS (0 rev)</span>
+          </div><p class="muted" style="margin:2px 0 0;font-size:.82rem">PASS: actual 118.0 pts vs expected 124.6 [87.2, 162.0] (under-trench-arm-blue-2 93% (14/15)).</p>
+      <div>
+        <p class="eyebrow" style="margin-bottom:6px">3D Solo Replays (2)</p>
+        <ul class="match-links"><li><a class="match-link" href="replays/index.html?run=cp2-combo-trench-bank-l1&amp;bot=B1"><strong>Watch 3D solo: CP2 Combo B: Outpost Banker + Closed-Hub Corral/Ferry Loop (132–0)</strong><small>Fast Trench-capable 24-FUEL Outpost Banker (4.9 m/s, 10 FUEL/s shooter + low-release corral bank port) pairing Auto Depot and active-Hub Trench cycles with closed-Hub banking/ferrying.</small></a></li>
+<li><a class="match-link" href="replays/index.html?run=solo-outpost-banker-solo-s2&amp;bot=B1"><strong>Watch 3D solo: #4 outpost-banker [solo] (seed 2, 118-0)</strong><small>Solo 3D MuJoCo baseline (outpost-banker, seed 2).</small></a></li></ul>
+      </div>
+    </article>
 <article class="cand-card" data-solo-candidate="median-reference">
       <div class="cand-head">
         <div>
@@ -3360,8 +3377,8 @@ a.cp-step:hover{border-color:var(--blue)}
         <span class="rank-badge">SOLO #6</span>
       </div>
       <dl class="metrics">
-        <div><dt>Mean solo pts</dt><dd>84.7</dd></div>
-        <div><dt>Worst seed</dt><dd>84.7</dd></div>
+        <div><dt>Mean solo pts</dt><dd>84</dd></div>
+        <div><dt>Worst seed</dt><dd>84</dd></div>
         <div><dt>Hopper</dt><dd>—</dd></div>
         <div><dt>Peak pitch</dt><dd>15.0°</dd></div>
       </dl>
@@ -3378,10 +3395,10 @@ a.cp-step:hover{border-color:var(--blue)}
         <div class="opp-card" id="solo-expectation-audit" style="margin-top:16px">
           <div class="cand-head">
             <div>
-              <h3>Expected vs. Actual Solo Study Audit (20/24 PASS)</h3>
+              <h3>Expected vs. Actual Solo Study Audit (13/17 PASS)</h3>
               <p class="muted" style="margin:2px 0 0">First-principles cycle expectation compared against 3D physics across all solo runs (serial intake, path smoothness, lane fidelity, climb docking, and route exercise).</p>
             </div>
-            <span class="opp-pill warn">20/24 ALL CHECKS</span>
+            <span class="opp-pill warn">13/17 ALL CHECKS</span>
           </div>
           <div style="overflow-x:auto">
             <table class="opp-table">
@@ -3495,112 +3512,49 @@ a.cp-step:hover{border-color:var(--blue)}
             <td><a href="replays/index.html?run=solo-median-reference-solo-s1&amp;bot=B1">Watch 3D</a></td>
           </tr>
 <tr>
-            <td><strong>bump-hopper-climb</strong><br><small class="muted"><code>tower-climb-levels/solo</code></small></td>
-            <td class="n">132 (92.4–171.6)</td>
-            <td class="n"><strong>153</strong> <small class="muted">(+21)</small></td>
-            <td>A:127 / T:26 / C:10</td>
-            <td>ramp 100% (10/10) · Path PASS (0 rev)</td>
-            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 153.0 pts vs expected 132.0 [92.4, 171.6] (ramp 100% (10/10)).</small></td>
-            <td><a href="replays/index.html?run=bump-hopper-climb-solo-s2&amp;bot=B1">Watch 3D</a></td>
+            <td><strong>trench-drum</strong><br><small class="muted"><code>solo-scoring/solo</code></small></td>
+            <td class="n">132.5 (92.7–172.3)</td>
+            <td class="n"><strong>123</strong> <small class="muted">(-9.5)</small></td>
+            <td>A:79 / T:44</td>
+            <td>under-trench-arm-blue-1 77% (10/13) · Path PASS (2 rev)</td>
+            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 123.0 pts vs expected 132.5 [92.7, 172.3] (under-trench-arm-blue-1 77% (10/13)).</small></td>
+            <td><a href="replays/index.html?run=solo-trench-drum-solo-s1&amp;bot=B1">Watch 3D</a></td>
           </tr>
 <tr>
-            <td><strong>bump-hopper-l2</strong><br><small class="muted"><code>tower-climb-levels/solo</code></small></td>
-            <td class="n">138.9 (97.2–180.6)</td>
-            <td class="n"><strong>141</strong> <small class="muted">(+2.1)</small></td>
-            <td>A:97 / T:44 / C:20</td>
-            <td>ramp 100% (8/8) · Path PASS (0 rev)</td>
-            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 141.0 pts vs expected 138.9 [97.2, 180.6] (ramp 100% (8/8)).</small></td>
-            <td><a href="replays/index.html?run=bump-hopper-l2-solo-s2&amp;bot=B1">Watch 3D</a></td>
+            <td><strong>trench-climber-l3</strong><br><small class="muted"><code>solo-scoring/solo</code></small></td>
+            <td class="n">135.9 (95.1–176.7)</td>
+            <td class="n"><strong>135</strong> <small class="muted">(-0.9)</small></td>
+            <td>A:78 / T:57 / C:30</td>
+            <td>under-trench-arm-blue-2 69% (9/13) · Path PASS (1 rev)</td>
+            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 135.0 pts vs expected 135.9 [95.1, 176.7] (under-trench-arm-blue-2 69% (9/13)).</small></td>
+            <td><a href="replays/index.html?run=solo-trench-climber-l3-solo-s2&amp;bot=B1">Watch 3D</a></td>
           </tr>
 <tr>
-            <td><strong>trench-climber-l3-teleop</strong><br><small class="muted"><code>tower-climb-levels/solo</code></small></td>
-            <td class="n">149.8 (104.9–194.7)</td>
-            <td class="n"><strong>163</strong> <small class="muted">(+13.2)</small></td>
-            <td>A:106 / T:57 / C:30</td>
-            <td>under-trench-arm-blue-1 100% (8/8) · Path PASS (1 rev)</td>
-            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 163.0 pts vs expected 149.8 [104.9, 194.7] (under-trench-arm-blue-1 100% (8/8)).</small></td>
-            <td><a href="replays/index.html?run=trench-climber-l3-teleop-solo-s2&amp;bot=B1">Watch 3D</a></td>
+            <td><strong>bump-hopper-l2</strong><br><small class="muted"><code>solo-scoring/solo</code></small></td>
+            <td class="n">130.9 (91.6–170.2)</td>
+            <td class="n"><strong>142</strong> <small class="muted">(+11.1)</small></td>
+            <td>A:92 / T:50 / C:20</td>
+            <td>ramp 100% (12/12) · Path PASS (1 rev)</td>
+            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 142.0 pts vs expected 130.9 [91.6, 170.2] (ramp 100% (12/12)).</small></td>
+            <td><a href="replays/index.html?run=solo-bump-hopper-l2-solo-s3&amp;bot=B1">Watch 3D</a></td>
           </tr>
 <tr>
-            <td><strong>trench-climber-l3-auto-and-l3</strong><br><small class="muted"><code>tower-climb-levels/solo</code></small></td>
-            <td class="n">161.9 (113.3–210.5)</td>
-            <td class="n"><strong>162</strong> <small class="muted">(+0.1)</small></td>
-            <td>A:99 / T:63 / C:45</td>
-            <td>under-trench-arm-blue-2 100% (9/9) · Path PASS (0 rev)</td>
-            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 162.0 pts vs expected 161.9 [113.3, 210.5] (under-trench-arm-blue-2 100% (9/9)).</small></td>
-            <td><a href="replays/index.html?run=trench-climber-l3-auto-and-l3-solo-s1&amp;bot=B1">Watch 3D</a></td>
+            <td><strong>outpost-banker</strong><br><small class="muted"><code>solo-scoring/solo</code></small></td>
+            <td class="n">93.5 (65.4–121.6)</td>
+            <td class="n"><strong>89</strong> <small class="muted">(-4.5)</small></td>
+            <td>A:67 / T:22</td>
+            <td>under-trench-arm-blue-1 88% (15/17) · Path PASS (0 rev)</td>
+            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 89.0 pts vs expected 93.5 [65.4, 121.6] (under-trench-arm-blue-1 88% (15/17)).</small></td>
+            <td><a href="replays/index.html?run=solo-outpost-banker-solo-s3&amp;bot=B1">Watch 3D</a></td>
           </tr>
 <tr>
-            <td><strong>outpost-banker-corral</strong><br><small class="muted"><code>human-routes/chute-feed</code></small></td>
-            <td class="n">127 (88.9–165.1)</td>
-            <td class="n"><strong>105</strong> <small class="muted">(-22)</small></td>
-            <td>A:75 / T:30</td>
-            <td>ramp 0% (0/16) · Path PASS (1 rev)</td>
-            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 105.0 pts vs expected 127.0 [88.9, 165.1] (ramp 0% (0/16)).</small></td>
-            <td><a href="replays/index.html?run=outpost-banker-corral-chute-feed-s2&amp;bot=B1">Watch 3D</a></td>
-          </tr>
-<tr>
-            <td><strong>trench-drum-cycler</strong><br><small class="muted"><code>human-routes/chute-feed</code></small></td>
-            <td class="n">107.4 (75.2–139.6)</td>
-            <td class="n"><strong>85</strong> <small class="muted">(-22.4)</small></td>
-            <td>A:59 / T:26</td>
-            <td>ramp 0% (0/20) · Path PASS (3 rev)</td>
-            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 85.0 pts vs expected 107.4 [75.2, 139.6] (ramp 0% (0/20)).</small></td>
-            <td><a href="replays/index.html?run=trench-drum-cycler-chute-feed-s2&amp;bot=B1">Watch 3D</a></td>
-          </tr>
-<tr>
-            <td><strong>outpost-banker-corral</strong><br><small class="muted"><code>human-routes/corral-floor-feed</code></small></td>
-            <td class="n">58.7 (41.1–76.3)</td>
-            <td class="n"><strong>75</strong> <small class="muted">(+16.3)</small></td>
-            <td>A:48 / T:27</td>
-            <td>under-trench-arm-blue-1 100% (20/20) · Path PASS (2 rev)</td>
-            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 75.0 pts vs expected 58.7 [41.1, 76.3] (under-trench-arm-blue-1 100% (20/20)).</small></td>
-            <td><a href="replays/index.html?run=outpost-banker-corral-corral-floor-feed-s1&amp;bot=B1">Watch 3D</a></td>
-          </tr>
-<tr>
-            <td><strong>trench-drum-cycler</strong><br><small class="muted"><code>human-routes/corral-floor-feed</code></small></td>
-            <td class="n">77.8 (54.5–101.1)</td>
-            <td class="n"><strong>83</strong> <small class="muted">(+5.2)</small></td>
-            <td>A:57 / T:26</td>
-            <td>under-trench-arm-blue-1 100% (23/23) · Path PASS (2 rev)</td>
-            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 83.0 pts vs expected 77.8 [54.5, 101.1] (under-trench-arm-blue-1 100% (23/23)).</small></td>
-            <td><a href="replays/index.html?run=trench-drum-cycler-corral-floor-feed-s2&amp;bot=B1">Watch 3D</a></td>
-          </tr>
-<tr>
-            <td><strong>outpost-banker-corral</strong><br><small class="muted"><code>human-routes/wall-throw-field</code></small></td>
-            <td class="n">83.9 (58.7–109.1)</td>
-            <td class="n"><strong>83</strong> <small class="muted">(-0.9)</small></td>
-            <td>A:52 / T:31</td>
-            <td>ramp 4% (1/23) · Path PASS (0 rev)</td>
-            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 83.0 pts vs expected 83.9 [58.7, 109.1] (ramp 4% (1/23)).</small></td>
-            <td><a href="replays/index.html?run=outpost-banker-corral-wall-throw-field-s2&amp;bot=B1">Watch 3D</a></td>
-          </tr>
-<tr>
-            <td><strong>trench-drum-cycler</strong><br><small class="muted"><code>human-routes/wall-throw-field</code></small></td>
-            <td class="n">107.4 (75.2–139.6)</td>
-            <td class="n"><strong>124</strong> <small class="muted">(+16.6)</small></td>
-            <td>A:101 / T:23</td>
-            <td>ramp 0% (0/19) · Path PASS (1 rev)</td>
-            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 124.0 pts vs expected 107.4 [75.2, 139.6] (ramp 0% (0/19)).</small></td>
-            <td><a href="replays/index.html?run=trench-drum-cycler-wall-throw-field-s2&amp;bot=B1">Watch 3D</a></td>
-          </tr>
-<tr>
-            <td><strong>outpost-banker-corral</strong><br><small class="muted"><code>human-routes/wall-throw-hub</code></small></td>
-            <td class="n">98.9 (69.2–128.6)</td>
-            <td class="n"><strong>90</strong> <small class="muted">(-8.9)</small></td>
-            <td>A:66 / T:24 / H:13</td>
-            <td>ramp 5% (1/20) · Path PASS (1 rev)</td>
-            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 90.0 pts vs expected 98.9 [69.2, 128.6] (ramp 5% (1/20)).</small></td>
-            <td><a href="replays/index.html?run=outpost-banker-corral-wall-throw-hub-s1&amp;bot=B1">Watch 3D</a></td>
-          </tr>
-<tr>
-            <td><strong>trench-drum-cycler</strong><br><small class="muted"><code>human-routes/wall-throw-hub</code></small></td>
-            <td class="n">122.4 (85.7–159.1)</td>
-            <td class="n"><strong>126</strong> <small class="muted">(+3.6)</small></td>
-            <td>A:95 / T:31 / H:15</td>
-            <td>ramp 5% (1/20) · Path PASS (0 rev)</td>
-            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 126.0 pts vs expected 122.4 [85.7, 159.1] (ramp 5% (1/20)).</small></td>
-            <td><a href="replays/index.html?run=trench-drum-cycler-wall-throw-hub-s2&amp;bot=B1">Watch 3D</a></td>
+            <td><strong>median-reference</strong><br><small class="muted"><code>solo-scoring/solo</code></small></td>
+            <td class="n">97.6 (68.3–126.9)</td>
+            <td class="n"><strong>83</strong> <small class="muted">(-14.6)</small></td>
+            <td>A:56 / T:27 / C:10</td>
+            <td>under-trench-arm-blue-1 67% (6/9) · Path PASS (2 rev)</td>
+            <td><span class="opp-pill">PASS</span>  <small class="muted">PASS: actual 83.0 pts vs expected 97.6 [68.3, 126.9] (under-trench-arm-blue-1 67% (6/9)).</small></td>
+            <td><a href="replays/index.html?run=solo-median-reference-solo-s3&amp;bot=B1">Watch 3D</a></td>
           </tr></tbody>
             </table>
           </div>
@@ -3617,8 +3571,8 @@ a.cp-step:hover{border-color:var(--blue)}
       </div>
       <div class="opp-pills"><span class="opp-pill">Solo foundation PASS</span></div>
       <dl class="metrics">
-        <div><dt>Mean margin</dt><dd>39.8</dd></div>
-        <div><dt>Worst margin</dt><dd>13.5</dd></div>
+        <div><dt>Mean margin</dt><dd>48.4</dd></div>
+        <div><dt>Worst margin</dt><dd>-127</dd></div>
         <div><dt>Hopper</dt><dd>24 pcs</dd></div>
         <div><dt>Mass max</dt><dd>105.8 lb</dd></div>
       </dl>
@@ -3628,18 +3582,139 @@ a.cp-step:hover{border-color:var(--blue)}
 <li><a class="match-link" href="replays/index.html?run=outpost-banker-strong-opponents-s1&amp;bot=B1"><strong>Watch: #3 outpost-banker [strong-opponents] (seed 1, 243-211)</strong><small>Consequential 6-robot 3D MuJoCo match in strong-red opponents (ranking mean margin +13.5 pts, seed 1).</small></a></li></ul>
       </div>
     </article>
+<article class="cand-card" data-candidate="trench-climber-l3-auto-and-l3">
+      <div class="cand-head">
+        <div>
+          <h3>trench-climber-l3-auto-and-l3</h3>
+          <p class="muted" style="margin:2px 0 0"><code>trench-climber-l3-auto-and-l3</code> · trench-climber-l3</p>
+        </div>
+        <span class="rank-badge">RANK #1</span>
+      </div>
+      
+      <dl class="metrics">
+        <div><dt>Mean margin</dt><dd>169.5</dd></div>
+        <div><dt>Worst margin</dt><dd>151.5</dd></div>
+        <div><dt>Hopper</dt><dd>17 pcs</dd></div>
+        <div><dt>Mass max</dt><dd>112.4 lb</dd></div>
+      </dl>
+      <div>
+        <p class="eyebrow" style="margin-bottom:6px">Consequential matches (0)</p>
+        <p class="muted">No saved replays linked to this candidate yet.</p>
+      </div>
+    </article>
+<article class="cand-card" data-candidate="trench-climber-l3-teleop">
+      <div class="cand-head">
+        <div>
+          <h3>trench-climber-l3-teleop</h3>
+          <p class="muted" style="margin:2px 0 0"><code>trench-climber-l3-teleop</code> · trench-climber-l3</p>
+        </div>
+        <span class="rank-badge">RANK #2</span>
+      </div>
+      
+      <dl class="metrics">
+        <div><dt>Mean margin</dt><dd>147.5</dd></div>
+        <div><dt>Worst margin</dt><dd>144.5</dd></div>
+        <div><dt>Hopper</dt><dd>17 pcs</dd></div>
+        <div><dt>Mass max</dt><dd>112.4 lb</dd></div>
+      </dl>
+      <div>
+        <p class="eyebrow" style="margin-bottom:6px">Consequential matches (0)</p>
+        <p class="muted">No saved replays linked to this candidate yet.</p>
+      </div>
+    </article>
+<article class="cand-card" data-candidate="bump-hopper-climb">
+      <div class="cand-head">
+        <div>
+          <h3>bump-hopper-climb</h3>
+          <p class="muted" style="margin:2px 0 0"><code>bump-hopper-climb</code> · bump-hopper</p>
+        </div>
+        <span class="rank-badge">RANK #3</span>
+      </div>
+      
+      <dl class="metrics">
+        <div><dt>Mean margin</dt><dd>146.3</dd></div>
+        <div><dt>Worst margin</dt><dd>145.5</dd></div>
+        <div><dt>Hopper</dt><dd>40 pcs</dd></div>
+        <div><dt>Mass max</dt><dd>114.6 lb</dd></div>
+      </dl>
+      <div>
+        <p class="eyebrow" style="margin-bottom:6px">Consequential matches (0)</p>
+        <p class="muted">No saved replays linked to this candidate yet.</p>
+      </div>
+    </article>
+<article class="cand-card" data-candidate="trench-drum-cycler">
+      <div class="cand-head">
+        <div>
+          <h3>trench-drum-cycler</h3>
+          <p class="muted" style="margin:2px 0 0"><code>trench-drum-cycler</code> · trench-drum</p>
+        </div>
+        <span class="rank-badge">RANK #4</span>
+      </div>
+      
+      <dl class="metrics">
+        <div><dt>Mean margin</dt><dd>98.5</dd></div>
+        <div><dt>Worst margin</dt><dd>80</dd></div>
+        <div><dt>Hopper</dt><dd>26 pcs</dd></div>
+        <div><dt>Mass max</dt><dd>103.6 lb</dd></div>
+      </dl>
+      <div>
+        <p class="eyebrow" style="margin-bottom:6px">Consequential matches (0)</p>
+        <p class="muted">No saved replays linked to this candidate yet.</p>
+      </div>
+    </article>
+<article class="cand-card" data-candidate="outpost-banker-corral">
+      <div class="cand-head">
+        <div>
+          <h3>outpost-banker-corral</h3>
+          <p class="muted" style="margin:2px 0 0"><code>outpost-banker-corral</code> · outpost-banker</p>
+        </div>
+        <span class="rank-badge">RANK #5</span>
+      </div>
+      
+      <dl class="metrics">
+        <div><dt>Mean margin</dt><dd>86.1</dd></div>
+        <div><dt>Worst margin</dt><dd>71.5</dd></div>
+        <div><dt>Hopper</dt><dd>24 pcs</dd></div>
+        <div><dt>Mass max</dt><dd>105.8 lb</dd></div>
+      </dl>
+      <div>
+        <p class="eyebrow" style="margin-bottom:6px">Consequential matches (0)</p>
+        <p class="muted">No saved replays linked to this candidate yet.</p>
+      </div>
+    </article>
+<article class="cand-card" data-candidate="bump-hopper-l2">
+      <div class="cand-head">
+        <div>
+          <h3>Bump Hopper L2</h3>
+          <p class="muted" style="margin:2px 0 0"><code>bump-hopper-l2</code></p>
+        </div>
+        <span class="rank-badge">RANK #6</span>
+      </div>
+      <div class="opp-pills"><span class="opp-pill">Solo foundation PASS</span></div>
+      <dl class="metrics">
+        <div><dt>Mean margin</dt><dd>83</dd></div>
+        <div><dt>Worst margin</dt><dd>-39.7</dd></div>
+        <div><dt>Hopper</dt><dd>38 pcs</dd></div>
+        <div><dt>Mass max</dt><dd>114.6 lb</dd></div>
+      </dl>
+      <div>
+        <p class="eyebrow" style="margin-bottom:6px">Consequential matches (2)</p>
+        <ul class="match-links"><li><a class="match-link" href="replays/index.html?run=bump-hopper-l2-regional-s1&amp;bot=B1"><strong>Watch: #4 bump-hopper-l2 [regional] (seed 1, 273-198)</strong><small>Consequential 6-robot 3D MuJoCo match in regional median field (ranking mean margin +54.2 pts, seed 1).</small></a></li>
+<li><a class="match-link" href="replays/index.html?run=bump-hopper-l2-strong-opponents-s1&amp;bot=B1"><strong>Watch: #4 bump-hopper-l2 [strong-opponents] (seed 1, 261-228)</strong><small>Consequential 6-robot 3D MuJoCo match in strong-red opponents (ranking mean margin +5.2 pts, seed 1).</small></a></li></ul>
+      </div>
+    </article>
 <article class="cand-card" data-candidate="trench-drum">
       <div class="cand-head">
         <div>
           <h3>Trench Drum</h3>
           <p class="muted" style="margin:2px 0 0"><code>trench-drum</code></p>
         </div>
-        <span class="rank-badge">RANK #1</span>
+        <span class="rank-badge">RANK #7</span>
       </div>
       <div class="opp-pills"><span class="opp-pill">Solo foundation PASS</span></div>
       <dl class="metrics">
-        <div><dt>Mean margin</dt><dd>50.1</dd></div>
-        <div><dt>Worst margin</dt><dd>23.7</dd></div>
+        <div><dt>Mean margin</dt><dd>77.1</dd></div>
+        <div><dt>Worst margin</dt><dd>-36.8</dd></div>
         <div><dt>Hopper</dt><dd>26 pcs</dd></div>
         <div><dt>Mass max</dt><dd>103.6 lb</dd></div>
       </dl>
@@ -3655,12 +3730,12 @@ a.cp-step:hover{border-color:var(--blue)}
           <h3>Trench Climber L3</h3>
           <p class="muted" style="margin:2px 0 0"><code>trench-climber-l3</code></p>
         </div>
-        <span class="rank-badge">RANK #2</span>
+        <span class="rank-badge">RANK #8</span>
       </div>
       <div class="opp-pills"><span class="opp-pill">Solo foundation PASS</span></div>
       <dl class="metrics">
-        <div><dt>Mean margin</dt><dd>47</dd></div>
-        <div><dt>Worst margin</dt><dd>22.7</dd></div>
+        <div><dt>Mean margin</dt><dd>61.6</dd></div>
+        <div><dt>Worst margin</dt><dd>-52.2</dd></div>
         <div><dt>Hopper</dt><dd>17 pcs</dd></div>
         <div><dt>Mass max</dt><dd>112.4 lb</dd></div>
       </dl>
@@ -3670,39 +3745,18 @@ a.cp-step:hover{border-color:var(--blue)}
 <li><a class="match-link" href="replays/index.html?run=trench-climber-l3-strong-opponents-s1&amp;bot=B1"><strong>Watch: #2 trench-climber-l3 [strong-opponents] (seed 1, 265-206)</strong><small>Consequential 6-robot 3D MuJoCo match in strong-red opponents (ranking mean margin +22.7 pts, seed 1).</small></a></li></ul>
       </div>
     </article>
-<article class="cand-card" data-candidate="bump-hopper-l2">
-      <div class="cand-head">
-        <div>
-          <h3>Bump Hopper L2</h3>
-          <p class="muted" style="margin:2px 0 0"><code>bump-hopper-l2</code></p>
-        </div>
-        <span class="rank-badge">RANK #4</span>
-      </div>
-      <div class="opp-pills"><span class="opp-pill">Solo foundation PASS</span></div>
-      <dl class="metrics">
-        <div><dt>Mean margin</dt><dd>29.7</dd></div>
-        <div><dt>Worst margin</dt><dd>5.2</dd></div>
-        <div><dt>Hopper</dt><dd>38 pcs</dd></div>
-        <div><dt>Mass max</dt><dd>114.6 lb</dd></div>
-      </dl>
-      <div>
-        <p class="eyebrow" style="margin-bottom:6px">Consequential matches (2)</p>
-        <ul class="match-links"><li><a class="match-link" href="replays/index.html?run=bump-hopper-l2-regional-s1&amp;bot=B1"><strong>Watch: #4 bump-hopper-l2 [regional] (seed 1, 273-198)</strong><small>Consequential 6-robot 3D MuJoCo match in regional median field (ranking mean margin +54.2 pts, seed 1).</small></a></li>
-<li><a class="match-link" href="replays/index.html?run=bump-hopper-l2-strong-opponents-s1&amp;bot=B1"><strong>Watch: #4 bump-hopper-l2 [strong-opponents] (seed 1, 261-228)</strong><small>Consequential 6-robot 3D MuJoCo match in strong-red opponents (ranking mean margin +5.2 pts, seed 1).</small></a></li></ul>
-      </div>
-    </article>
 <article class="cand-card" data-candidate="trench-turret">
       <div class="cand-head">
         <div>
           <h3>Trench Turret</h3>
           <p class="muted" style="margin:2px 0 0"><code>trench-turret</code></p>
         </div>
-        <span class="rank-badge">RANK #5</span>
+        <span class="rank-badge">RANK #10</span>
       </div>
       <div class="opp-pills"><span class="opp-pill">Solo foundation PASS</span></div>
       <dl class="metrics">
-        <div><dt>Mean margin</dt><dd>25</dd></div>
-        <div><dt>Worst margin</dt><dd>2.8</dd></div>
+        <div><dt>Mean margin</dt><dd>23.6</dd></div>
+        <div><dt>Worst margin</dt><dd>-127</dd></div>
         <div><dt>Hopper</dt><dd>20 pcs</dd></div>
         <div><dt>Mass max</dt><dd>112.4 lb</dd></div>
       </dl>
@@ -3718,12 +3772,12 @@ a.cp-step:hover{border-color:var(--blue)}
           <h3>median-reference</h3>
           <p class="muted" style="margin:2px 0 0"><code>median-reference</code> · median-cycler</p>
         </div>
-        <span class="rank-badge">RANK #6</span>
+        <span class="rank-badge">RANK #11</span>
       </div>
       <div class="opp-pills"><span class="opp-pill">Solo foundation PASS</span></div>
       <dl class="metrics">
-        <div><dt>Mean margin</dt><dd>-18.7</dd></div>
-        <div><dt>Worst margin</dt><dd>-50.3</dd></div>
+        <div><dt>Mean margin</dt><dd>-9</dd></div>
+        <div><dt>Worst margin</dt><dd>-101.8</dd></div>
         <div><dt>Hopper</dt><dd>—</dd></div>
         <div><dt>Mass max</dt><dd>105.8 lb</dd></div>
       </dl>
@@ -3732,254 +3786,128 @@ a.cp-step:hover{border-color:var(--blue)}
         <ul class="match-links"><li><a class="match-link" href="replays/index.html?run=median-reference-regional-s1&amp;bot=B1"><strong>Watch: #6 median-reference [regional] (seed 1, 220-216)</strong><small>Consequential 6-robot 3D MuJoCo match in regional median field (ranking mean margin +13.0 pts, seed 1).</small></a></li>
 <li><a class="match-link" href="replays/index.html?run=median-reference-strong-opponents-s1&amp;bot=B1"><strong>Watch: #6 median-reference [strong-opponents] (seed 1, 237-198)</strong><small>Consequential 6-robot 3D MuJoCo match in strong-red opponents (ranking mean margin -50.3 pts, seed 1).</small></a></li></ul>
       </div>
+    </article>
+<article class="cand-card" data-candidate="cycler-no-climb">
+      <div class="cand-head">
+        <div>
+          <h3>cycler-no-climb</h3>
+          <p class="muted" style="margin:2px 0 0"><code>cycler-no-climb</code> · median-cycler</p>
+        </div>
+        <span class="rank-badge">RANK #12</span>
+      </div>
+      
+      <dl class="metrics">
+        <div><dt>Mean margin</dt><dd>-20.5</dd></div>
+        <div><dt>Worst margin</dt><dd>-20.5</dd></div>
+        <div><dt>Hopper</dt><dd>—</dd></div>
+        <div><dt>Mass max</dt><dd>105.8 lb</dd></div>
+      </dl>
+      <div>
+        <p class="eyebrow" style="margin-bottom:6px">Consequential matches (0)</p>
+        <p class="muted">No saved replays linked to this candidate yet.</p>
+      </div>
+    </article>
+<article class="cand-card" data-candidate="independent-cycler">
+      <div class="cand-head">
+        <div>
+          <h3>independent-cycler</h3>
+          <p class="muted" style="margin:2px 0 0"><code>independent-cycler</code> · median-cycler</p>
+        </div>
+        <span class="rank-badge">RANK #13</span>
+      </div>
+      
+      <dl class="metrics">
+        <div><dt>Mean margin</dt><dd>-28</dd></div>
+        <div><dt>Worst margin</dt><dd>-28</dd></div>
+        <div><dt>Hopper</dt><dd>—</dd></div>
+        <div><dt>Mass max</dt><dd>105.8 lb</dd></div>
+      </dl>
+      <div>
+        <p class="eyebrow" style="margin-bottom:6px">Consequential matches (0)</p>
+        <p class="muted">No saved replays linked to this candidate yet.</p>
+      </div>
+    </article>
+<article class="cand-card" data-candidate="source-denier">
+      <div class="cand-head">
+        <div>
+          <h3>source-denier</h3>
+          <p class="muted" style="margin:2px 0 0"><code>source-denier</code> · median-cycler</p>
+        </div>
+        <span class="rank-badge">RANK #14</span>
+      </div>
+      
+      <dl class="metrics">
+        <div><dt>Mean margin</dt><dd>-67.5</dd></div>
+        <div><dt>Worst margin</dt><dd>-67.5</dd></div>
+        <div><dt>Hopper</dt><dd>—</dd></div>
+        <div><dt>Mass max</dt><dd>105.8 lb</dd></div>
+      </dl>
+      <div>
+        <p class="eyebrow" style="margin-bottom:6px">Consequential matches (0)</p>
+        <p class="muted">No saved replays linked to this candidate yet.</p>
+      </div>
+    </article>
+<article class="cand-card" data-candidate="pin-defender">
+      <div class="cand-head">
+        <div>
+          <h3>pin-defender</h3>
+          <p class="muted" style="margin:2px 0 0"><code>pin-defender</code> · median-cycler</p>
+        </div>
+        <span class="rank-badge">RANK #15</span>
+      </div>
+      
+      <dl class="metrics">
+        <div><dt>Mean margin</dt><dd>-74</dd></div>
+        <div><dt>Worst margin</dt><dd>-74</dd></div>
+        <div><dt>Hopper</dt><dd>—</dd></div>
+        <div><dt>Mass max</dt><dd>105.8 lb</dd></div>
+      </dl>
+      <div>
+        <p class="eyebrow" style="margin-bottom:6px">Consequential matches (0)</p>
+        <p class="muted">No saved replays linked to this candidate yet.</p>
+      </div>
+    </article>
+<article class="cand-card" data-candidate="corridor-warden">
+      <div class="cand-head">
+        <div>
+          <h3>corridor-warden</h3>
+          <p class="muted" style="margin:2px 0 0"><code>corridor-warden</code> · median-cycler</p>
+        </div>
+        <span class="rank-badge">RANK #16</span>
+      </div>
+      
+      <dl class="metrics">
+        <div><dt>Mean margin</dt><dd>-83.5</dd></div>
+        <div><dt>Worst margin</dt><dd>-83.5</dd></div>
+        <div><dt>Hopper</dt><dd>—</dd></div>
+        <div><dt>Mass max</dt><dd>105.8 lb</dd></div>
+      </dl>
+      <div>
+        <p class="eyebrow" style="margin-bottom:6px">Consequential matches (0)</p>
+        <p class="muted">No saved replays linked to this candidate yet.</p>
+      </div>
+    </article>
+<article class="cand-card" data-candidate="ferry-feeder">
+      <div class="cand-head">
+        <div>
+          <h3>ferry-feeder</h3>
+          <p class="muted" style="margin:2px 0 0"><code>ferry-feeder</code> · median-cycler</p>
+        </div>
+        <span class="rank-badge">RANK #17</span>
+      </div>
+      
+      <dl class="metrics">
+        <div><dt>Mean margin</dt><dd>-93</dd></div>
+        <div><dt>Worst margin</dt><dd>-93</dd></div>
+        <div><dt>Hopper</dt><dd>—</dd></div>
+        <div><dt>Mass max</dt><dd>105.8 lb</dd></div>
+      </dl>
+      <div>
+        <p class="eyebrow" style="margin-bottom:6px">Consequential matches (0)</p>
+        <p class="muted">No saved replays linked to this candidate yet.</p>
+      </div>
     </article></section>
-    <section id="scoring-opportunity-studies">
-        <h2>Scoring-Opportunity Studies (3)</h2>
-        <p class="muted" style="margin:0 0 12px">Targeted capability studies covering Ranking Point thresholds, staged climbs, and human/robot delivery routes.</p>
-        <div class="opp-grid"><article class="opp-card" data-opportunity-study="tower-climb-levels">
-      <div class="cand-head">
-        <div>
-          <h3>tower-climb-levels</h3>
-          <p class="muted" style="margin:2px 0 0"><code>tower-climb-levels</code> · physics3d</p>
-        </div>
-        <div class="opp-pills"><span class="opp-pill">QC PASS</span><a class="rank-badge" style="text-decoration:none" href="studies/tower-climb-levels.html">Full table</a></div>
-      </div>
-      <div style="overflow-x:auto">
-        <table class="opp-table">
-          <thead><tr><th>Candidate / Context</th><th>Score</th><th>Mean RP</th><th>Bonus RP</th><th>Awards</th><th>Delivery routes &amp; banking</th><th>Climbs</th><th>Replay</th></tr></thead>
-          <tbody><tr>
-        <td><strong>bump-hopper-climb</strong><br><small class="muted"><code>solo</code></small></td>
-        <td class="n">145.5</td>
-        <td class="n">4</td>
-        <td><div class="opp-pills"><span class="opp-pill">energized-rp 100%</span></div></td>
-        <td><code>energized-rp</code>: 1 · <code>fuel-auto</code>: 25 · <code>fuel-teleop-auto-leader</code>: 87 · <code>fuel-teleop-both-active</code>: 23.5 · <code>tower-level-1-teleop</code>: 10 · <code>win</code>: 3</td>
-        <td><div class="opp-pills"><span class="opp-pill">ALLOWED g425-a-chute (5.5)</span></div></td>
-        <td><code>TELEOP:L1</code> 100%</td>
-        <td><span class="muted">—</span></td>
-      </tr>
-<tr>
-        <td><strong>bump-hopper-l2</strong><br><small class="muted"><code>solo</code></small></td>
-        <td class="n">123</td>
-        <td class="n">3.5</td>
-        <td><div class="opp-pills"><span class="opp-pill">energized-rp 50%</span></div></td>
-        <td><code>energized-rp</code>: 0.5 · <code>fuel-auto</code>: 23 · <code>fuel-teleop-auto-leader</code>: 61 · <code>fuel-teleop-both-active</code>: 19 · <code>tower-level-2</code>: 20 · <code>win</code>: 3</td>
-        <td><div class="opp-pills"><span class="opp-pill">ALLOWED g425-a-chute (4.5)</span></div></td>
-        <td><code>TELEOP:L2</code> 100%</td>
-        <td><span class="muted">—</span></td>
-      </tr>
-<tr>
-        <td><strong>trench-climber-l3-teleop</strong><br><small class="muted"><code>solo</code></small></td>
-        <td class="n">144.5</td>
-        <td class="n">3.5</td>
-        <td><div class="opp-pills"><span class="opp-pill">energized-rp 50%</span></div></td>
-        <td><code>energized-rp</code>: 0.5 · <code>fuel-auto</code>: 20 · <code>fuel-teleop-auto-leader</code>: 72.5 · <code>fuel-teleop-both-active</code>: 22 · <code>tower-level-3</code>: 30 · <code>win</code>: 3</td>
-        <td><div class="opp-pills"><span class="opp-pill">ALLOWED g425-a-chute (16.5)</span></div></td>
-        <td><code>TELEOP:L3</code> 100%</td>
-        <td><span class="muted">—</span></td>
-      </tr>
-<tr>
-        <td><strong>trench-climber-l3-auto-and-l3</strong><br><small class="muted"><code>solo</code></small></td>
-        <td class="n">151.5</td>
-        <td class="n">3.5</td>
-        <td><div class="opp-pills"><span class="opp-pill">energized-rp 50%</span></div></td>
-        <td><code>energized-rp</code>: 0.5 · <code>fuel-auto</code>: 14 · <code>fuel-teleop-auto-leader</code>: 60.5 · <code>fuel-teleop-both-active</code>: 32 · <code>tower-level-1-auto</code>: 15 · <code>tower-level-3</code>: 30 · <code>win</code>: 3</td>
-        <td><div class="opp-pills"><span class="opp-pill">ALLOWED g425-a-chute (13.5)</span></div></td>
-        <td><code>AUTO:L1</code> 100% · <code>TELEOP:L3</code> 100%</td>
-        <td><span class="muted">—</span></td>
-      </tr>
-<tr>
-        <td><strong>bump-hopper-climb</strong><br><small class="muted"><code>alliance-traversal</code></small></td>
-        <td class="n">362</td>
-        <td class="n">4</td>
-        <td><div class="opp-pills"><span class="opp-pill">energized-rp 100%</span></div></td>
-        <td><code>energized-rp</code>: 1 · <code>fuel-auto</code>: 35 · <code>fuel-teleop-both-active</code>: 89.5 · <code>fuel-teleop-not-auto-leader</code>: 192.5 · <code>tower-level-1-auto</code>: 15 · <code>tower-level-3</code>: 30 · <code>win</code>: 3</td>
-        <td><div class="opp-pills"><span class="opp-pill">ALLOWED g425-a-chute (23.5)</span></div></td>
-        <td>—</td>
-        <td><span class="muted">—</span></td>
-      </tr>
-<tr>
-        <td><strong>bump-hopper-l2</strong><br><small class="muted"><code>alliance-traversal</code></small></td>
-        <td class="n">375.5</td>
-        <td class="n">4</td>
-        <td><div class="opp-pills"><span class="opp-pill">energized-rp 100%</span></div></td>
-        <td><code>energized-rp</code>: 1 · <code>fuel-auto</code>: 37.5 · <code>fuel-teleop-auto-leader</code>: 217.5 · <code>fuel-teleop-both-active</code>: 75.5 · <code>tower-level-1-auto</code>: 15 · <code>tower-level-3</code>: 30 · <code>win</code>: 3</td>
-        <td><div class="opp-pills"><span class="opp-pill">ALLOWED g425-a-chute (21)</span></div></td>
-        <td>—</td>
-        <td><span class="muted">—</span></td>
-      </tr>
-<tr>
-        <td><strong>trench-climber-l3-teleop</strong><br><small class="muted"><code>alliance-traversal</code></small></td>
-        <td class="n">363.5</td>
-        <td class="n">4</td>
-        <td><div class="opp-pills"><span class="opp-pill">energized-rp 100%</span></div></td>
-        <td><code>energized-rp</code>: 1 · <code>fuel-auto</code>: 28.5 · <code>fuel-teleop-auto-leader</code>: 95 · <code>fuel-teleop-both-active</code>: 96 · <code>fuel-teleop-not-auto-leader</code>: 99 · <code>tower-level-1-auto</code>: 15 · <code>tower-level-3</code>: 30 · <code>win</code>: 3</td>
-        <td><div class="opp-pills"><span class="opp-pill">ALLOWED g425-a-chute (24.5)</span></div></td>
-        <td>—</td>
-        <td><span class="muted">—</span></td>
-      </tr>
-<tr>
-        <td><strong>trench-climber-l3-auto-and-l3</strong><br><small class="muted"><code>alliance-traversal</code></small></td>
-        <td class="n">395.5</td>
-        <td class="n">4</td>
-        <td><div class="opp-pills"><span class="opp-pill">energized-rp 100%</span></div></td>
-        <td><code>energized-rp</code>: 1 · <code>fuel-auto</code>: 36.5 · <code>fuel-teleop-auto-leader</code>: 222.5 · <code>fuel-teleop-both-active</code>: 91.5 · <code>tower-level-1-auto</code>: 15 · <code>tower-level-3</code>: 30 · <code>win</code>: 3</td>
-        <td><div class="opp-pills"><span class="opp-pill">ALLOWED g425-a-chute (21)</span></div></td>
-        <td><code>AUTO:L1</code> 100%</td>
-        <td><span class="muted">—</span></td>
-      </tr></tbody>
-        </table>
-      </div>
-    </article>
-<article class="opp-card" data-opportunity-study="scoring-windows-rp">
-      <div class="cand-head">
-        <div>
-          <h3>scoring-windows-rp</h3>
-          <p class="muted" style="margin:2px 0 0"><code>scoring-windows-rp</code> · physics3d</p>
-        </div>
-        <div class="opp-pills"><span class="opp-pill">QC PASS</span><a class="rank-badge" style="text-decoration:none" href="studies/scoring-windows-rp.html">Full table</a></div>
-      </div>
-      <div style="overflow-x:auto">
-        <table class="opp-table">
-          <thead><tr><th>Candidate / Context</th><th>Score</th><th>Mean RP</th><th>Bonus RP</th><th>Awards</th><th>Delivery routes &amp; banking</th><th>Climbs</th><th>Replay</th></tr></thead>
-          <tbody><tr>
-        <td><strong>trench-turret</strong><br><small class="muted"><code>auto-leader</code></small></td>
-        <td class="n">273.5</td>
-        <td class="n">4</td>
-        <td><div class="opp-pills"><span class="opp-pill">energized-rp 100%</span></div></td>
-        <td><code>energized-rp</code>: 1 · <code>fuel-auto</code>: 49.5 · <code>fuel-teleop-auto-leader</code>: 137.5 · <code>fuel-teleop-both-active</code>: 76.5 · <code>tower-level-1-teleop</code>: 10 · <code>win</code>: 3</td>
-        <td><div class="opp-pills"><span class="opp-pill">ALLOWED g425-a-chute (10)</span></div></td>
-        <td>—</td>
-        <td><span class="muted">—</span></td>
-      </tr>
-<tr>
-        <td><strong>outpost-banker</strong><br><small class="muted"><code>auto-leader</code></small></td>
-        <td class="n">307.5</td>
-        <td class="n">4</td>
-        <td><div class="opp-pills"><span class="opp-pill">energized-rp 100%</span></div></td>
-        <td><code>energized-rp</code>: 1 · <code>fuel-auto</code>: 42.5 · <code>fuel-teleop-auto-leader</code>: 179.5 · <code>fuel-teleop-both-active</code>: 75.5 · <code>tower-level-1-teleop</code>: 10 · <code>win</code>: 3</td>
-        <td><div class="opp-pills"><span class="opp-pill">ALLOWED g425-a-chute (16)</span></div></td>
-        <td>—</td>
-        <td><span class="muted">—</span></td>
-      </tr>
-<tr>
-        <td><strong>trench-turret</strong><br><small class="muted"><code>not-auto-leader</code></small></td>
-        <td class="n">130.5</td>
-        <td class="n">1</td>
-        <td><div class="opp-pills"><span class="opp-pill">energized-rp 100%</span></div></td>
-        <td><code>energized-rp</code>: 1 · <code>fuel-auto</code>: 25 · <code>fuel-teleop-both-active</code>: 41 · <code>fuel-teleop-not-auto-leader</code>: 64.5</td>
-        <td><div class="opp-pills"><span class="opp-pill">ALLOWED g425-a-chute (22)</span></div></td>
-        <td>—</td>
-        <td><span class="muted">—</span></td>
-      </tr>
-<tr>
-        <td><strong>outpost-banker</strong><br><small class="muted"><code>not-auto-leader</code></small></td>
-        <td class="n">138.5</td>
-        <td class="n">1</td>
-        <td><div class="opp-pills"><span class="opp-pill">energized-rp 100%</span></div></td>
-        <td><code>energized-rp</code>: 1 · <code>fuel-auto</code>: 22 · <code>fuel-teleop-both-active</code>: 53.5 · <code>fuel-teleop-not-auto-leader</code>: 63</td>
-        <td><div class="opp-pills"><span class="opp-pill">ALLOWED g425-a-chute (30)</span></div></td>
-        <td>—</td>
-        <td><span class="muted">—</span></td>
-      </tr></tbody>
-        </table>
-      </div>
-    </article>
-<article class="opp-card" data-opportunity-study="human-routes">
-      <div class="cand-head">
-        <div>
-          <h3>human-routes</h3>
-          <p class="muted" style="margin:2px 0 0"><code>human-routes</code> · physics3d</p>
-        </div>
-        <div class="opp-pills"><span class="opp-pill">QC PASS</span><a class="rank-badge" style="text-decoration:none" href="studies/human-routes.html">Full table</a></div>
-      </div>
-      <div style="overflow-x:auto">
-        <table class="opp-table">
-          <thead><tr><th>Candidate / Context</th><th>Score</th><th>Mean RP</th><th>Bonus RP</th><th>Awards</th><th>Delivery routes &amp; banking</th><th>Climbs</th><th>Replay</th></tr></thead>
-          <tbody><tr>
-        <td><strong>outpost-banker-corral</strong><br><small class="muted"><code>chute-feed</code></small></td>
-        <td class="n">104.5</td>
-        <td class="n">4</td>
-        <td><div class="opp-pills"><span class="opp-pill">energized-rp 100%</span></div></td>
-        <td><code>energized-rp</code>: 1 · <code>fuel-auto</code>: 18.5 · <code>fuel-teleop-auto-leader</code>: 57.5 · <code>fuel-teleop-both-active</code>: 28.5 · <code>win</code>: 3</td>
-        <td><div class="opp-pills"><span class="opp-pill">ALLOWED g425-a-chute (20)</span></div></td>
-        <td>—</td>
-        <td><span class="muted">—</span></td>
-      </tr>
-<tr>
-        <td><strong>trench-drum-cycler</strong><br><small class="muted"><code>chute-feed</code></small></td>
-        <td class="n">83.5</td>
-        <td class="n">3</td>
-        <td><span class="muted">—</span></td>
-        <td><code>fuel-auto</code>: 23 · <code>fuel-teleop-auto-leader</code>: 36 · <code>fuel-teleop-both-active</code>: 24.5 · <code>win</code>: 3</td>
-        <td><div class="opp-pills"><span class="opp-pill">ALLOWED g425-a-chute (19)</span></div></td>
-        <td>—</td>
-        <td><span class="muted">—</span></td>
-      </tr>
-<tr>
-        <td><strong>outpost-banker-corral</strong><br><small class="muted"><code>corral-floor-feed</code></small></td>
-        <td class="n">71.5</td>
-        <td class="n">3</td>
-        <td><span class="muted">—</span></td>
-        <td><code>fuel-auto</code>: 24 · <code>fuel-teleop-auto-leader</code>: 26.5 · <code>fuel-teleop-both-active</code>: 21 · <code>win</code>: 3</td>
-        <td><div class="opp-pills"><span class="opp-pill">ALLOWED g425-b-bottom-opening (17.5)</span><span class="opp-pill">banked 17.5</span></div></td>
-        <td>—</td>
-        <td><span class="muted">—</span></td>
-      </tr>
-<tr>
-        <td><strong>trench-drum-cycler</strong><br><small class="muted"><code>corral-floor-feed</code></small></td>
-        <td class="n">80</td>
-        <td class="n">3</td>
-        <td><span class="muted">—</span></td>
-        <td><code>fuel-auto</code>: 25 · <code>fuel-teleop-auto-leader</code>: 34 · <code>fuel-teleop-both-active</code>: 21 · <code>win</code>: 3</td>
-        <td>—</td>
-        <td>—</td>
-        <td><span class="muted">—</span></td>
-      </tr>
-<tr>
-        <td><strong>outpost-banker-corral</strong><br><small class="muted"><code>wall-throw-field</code></small></td>
-        <td class="n">83</td>
-        <td class="n">3</td>
-        <td><span class="muted">—</span></td>
-        <td><code>fuel-auto</code>: 25 · <code>fuel-teleop-auto-leader</code>: 29 · <code>fuel-teleop-both-active</code>: 29 · <code>win</code>: 3</td>
-        <td><div class="opp-pills"><span class="opp-pill warn">UNRESOLVED g425-c-over-alliance-wall (20)</span><span class="opp-pill">banked 16.5</span></div></td>
-        <td>—</td>
-        <td><span class="muted">—</span></td>
-      </tr>
-<tr>
-        <td><strong>trench-drum-cycler</strong><br><small class="muted"><code>wall-throw-field</code></small></td>
-        <td class="n">108.5</td>
-        <td class="n">3.5</td>
-        <td><div class="opp-pills"><span class="opp-pill">energized-rp 50%</span></div></td>
-        <td><code>energized-rp</code>: 0.5 · <code>fuel-auto</code>: 23.5 · <code>fuel-teleop-auto-leader</code>: 65 · <code>fuel-teleop-both-active</code>: 20 · <code>win</code>: 3</td>
-        <td><div class="opp-pills"><span class="opp-pill warn">UNRESOLVED g425-c-over-alliance-wall (20)</span></div></td>
-        <td>—</td>
-        <td><span class="muted">—</span></td>
-      </tr>
-<tr>
-        <td><strong>outpost-banker-corral</strong><br><small class="muted"><code>wall-throw-hub</code></small></td>
-        <td class="n">85.5</td>
-        <td class="n">3</td>
-        <td><span class="muted">—</span></td>
-        <td><code>fuel-auto</code>: 31.5 · <code>fuel-teleop-auto-leader</code>: 28.5 · <code>fuel-teleop-both-active</code>: 25.5 · <code>win</code>: 3</td>
-        <td><div class="opp-pills"><span class="opp-pill warn">UNRESOLVED g425-c-over-alliance-wall (20)</span><span class="opp-pill">banked 19</span><span class="opp-pill">human 14/14</span></div></td>
-        <td>—</td>
-        <td><span class="muted">—</span></td>
-      </tr>
-<tr>
-        <td><strong>trench-drum-cycler</strong><br><small class="muted"><code>wall-throw-hub</code></small></td>
-        <td class="n">122</td>
-        <td class="n">4</td>
-        <td><div class="opp-pills"><span class="opp-pill">energized-rp 100%</span></div></td>
-        <td><code>energized-rp</code>: 1 · <code>fuel-auto</code>: 33.5 · <code>fuel-teleop-auto-leader</code>: 64 · <code>fuel-teleop-both-active</code>: 24.5 · <code>win</code>: 3</td>
-        <td><div class="opp-pills"><span class="opp-pill warn">UNRESOLVED g425-c-over-alliance-wall (20)</span><span class="opp-pill">human 14/14</span></div></td>
-        <td>—</td>
-        <td><span class="muted">—</span></td>
-      </tr></tbody>
-        </table>
-      </div>
-    </article></div>
-      </section>
-    <section><h2>Concept study reports</h2><div class="cta-row"><a class="cta secondary" href="studies/ranking.html">ranking</a><a class="cta secondary" href="studies/break-even.html">break-even</a><a class="cta secondary" href="studies/bump-speed.html">bump-speed</a><a class="cta secondary" href="studies/partners.html">partners</a><a class="cta secondary" href="studies/roles.html">roles</a><a class="cta secondary" href="studies/solo-scoring.html">solo-scoring</a><a class="cta secondary" href="studies/tower-climb-levels.html">tower-climb-levels</a><a class="cta secondary" href="studies/scoring-windows-rp.html">scoring-windows-rp</a><a class="cta secondary" href="studies/human-routes.html">human-routes</a></div></section>
+    <section><h2>Concept study reports</h2><div class="cta-row"><a class="cta secondary" href="studies/ranking.html">ranking</a><a class="cta secondary" href="studies/break-even.html">break-even</a><a class="cta secondary" href="studies/bump-speed.html">bump-speed</a><a class="cta secondary" href="studies/human-routes.html">human-routes</a><a class="cta secondary" href="studies/partners.html">partners</a><a class="cta secondary" href="studies/roles.html">roles</a><a class="cta secondary" href="studies/scoring-windows-rp.html">scoring-windows-rp</a><a class="cta secondary" href="studies/tower-climb-levels.html">tower-climb-levels</a><a class="cta secondary" href="studies/solo-scoring.html">solo-scoring</a></div></section>
     <h2>Saved consequential matches (12)</h2>
     <section class="reel" id="match-reel"><article class="reel-card">
       <a href="replays/index.html?run=trench-drum-regional-s2">#1 trench-drum [regional] (seed 2, 263-200)</a>

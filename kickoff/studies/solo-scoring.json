@@ -2,7 +2,7 @@
   "schema": "agent-frc/concept-study@2",
   "side": "blue",
   "mode": "physics3d",
-  "kernelRevision": "972af0a4a0eeb21f1cde0302032cf483f664017f",
+  "kernelRevision": "d21d849997b21cbc4c5d8d1eb9e70ba7f335753c",
   "seconds": 166,
   "id": "solo-scoring",
   "basis": "3D MuJoCo solo-robot scoring capability study (B1 only, no partners or opponents, seeds 1-3). Isolates transit, acquisition, closed-window fallback, ballistic aiming, delivery, and climb.",
@@ -68,8 +68,8 @@
         "sha256": "ac6921ea1665dc03fb1a76a14e1a0ae0935a229ff5af7c3e9f144d3a37db7388"
       },
       "behavior": {
-        "file": "../behaviors/cycler-full.json",
-        "sha256": "342f794518fdade30fffcacd59d0cf7c9c1ac42f355a75e5ede53cb585ec1a0d"
+        "file": "../behaviors/banker-corral.json",
+        "sha256": "f59f62b9d33f556ca641e9290854610e4898b1ecafb865bb95483d12f3e05bfa"
       }
     },
     {

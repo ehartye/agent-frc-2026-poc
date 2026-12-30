@@ -1,32 +1,37 @@
 {
   "schema": "agent-frc/concept-ecosystem@1",
   "id": "emergent-best-counter",
-  "name": "Emergent Best Counter (bump-trench-banker vs double-bump-banker)",
-  "basis": "Tests B1 inside bump-trench-banker's partner structure against its strongest empirical counter (double-bump-banker).",
+  "name": "Emergent Best Counter (double-bump-banker vs triple-trench-rush)",
+  "basis": "Tests B1 inside double-bump-banker's partner structure against its strongest empirical counter (triple-trench-rush).",
   "slots": {
     "B2": {
-      "bot": "../concepts/trench-climber-l3.json",
-      "behavior": "../behaviors/cycler-auto-l1-teleop-l3.json",
+      "bot": "../concepts/bump-hopper-l2.json",
+      "behavior": "../behaviors/cycler-l2-climb.json",
+      "archetypeId": "bump-hoard-l2",
       "driver": "veteran"
     },
     "B3": {
       "bot": "../concepts/outpost-banker.json",
       "behavior": "../behaviors/banker-corral.json",
+      "archetypeId": "outpost-banker",
       "driver": "veteran"
     },
     "R1": {
-      "bot": "../concepts/bump-hopper-l2.json",
-      "behavior": "../behaviors/cycler-l2-climb.json",
+      "bot": "../concepts/trench-climber-l3.json",
+      "behavior": "../behaviors/cycler-auto-l1-teleop-l3.json",
+      "archetypeId": "trench-climber-l3",
       "driver": "veteran"
     },
     "R2": {
-      "bot": "../concepts/bump-hopper-l2.json",
-      "behavior": "../behaviors/cycler-l2-climb.json",
+      "bot": "../concepts/trench-climber-l3.json",
+      "behavior": "../behaviors/cycler-auto-l1-teleop-l3.json",
+      "archetypeId": "trench-climber-l3",
       "driver": "veteran"
     },
     "R3": {
-      "bot": "../concepts/outpost-banker.json",
-      "behavior": "../behaviors/banker-corral.json",
+      "bot": "../concepts/trench-turret.json",
+      "behavior": "../behaviors/cycler-no-climb.json",
+      "archetypeId": "trench-turret-cycler",
       "driver": "veteran"
     }
   }

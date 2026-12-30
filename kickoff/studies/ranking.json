@@ -2,10 +2,10 @@
   "schema": "agent-frc/concept-study@2",
   "side": "blue",
   "mode": "kinematic",
-  "kernelRevision": "972af0a4a0eeb21f1cde0302032cf483f664017f",
+  "kernelRevision": "d21d849997b21cbc4c5d8d1eb9e70ba7f335753c",
   "seconds": 166,
   "id": "ranking",
-  "basis": "Rank the five discovered 2026 candidates against the median reference in two matched contexts over six seeds. Every robot runs its verified solo-scoring configuration.",
+  "basis": "Rank the five discovered 2026 candidates against the median reference in two baseline contexts plus two CP3a emergent archetype contexts over six seeds. Every robot runs its verified solo-scoring configuration.",
   "seeds": [
     1,
     2,
@@ -71,8 +71,8 @@
         "sha256": "ac6921ea1665dc03fb1a76a14e1a0ae0935a229ff5af7c3e9f144d3a37db7388"
       },
       "behavior": {
-        "file": "../behaviors/cycler-full.json",
-        "sha256": "342f794518fdade30fffcacd59d0cf7c9c1ac42f355a75e5ede53cb585ec1a0d"
+        "file": "../behaviors/banker-corral.json",
+        "sha256": "f59f62b9d33f556ca641e9290854610e4898b1ecafb865bb95483d12f3e05bfa"
       }
     },
     {
@@ -104,6 +104,26 @@
         "sha256": "63f614d3fc8b7796d813f36ee4d434943b0c6999064257196e97b1cc9ae93163"
       },
       "basis": "Same field and partners; RED is three seeded strong cyclers with elite drivers."
+    },
+    {
+      "id": "emergent-champion-mirror",
+      "scenario": "../field/scenario.json",
+      "slot": "B1",
+      "ecosystem": {
+        "file": "../cp3-ecosystems/emergent-champion-mirror.json",
+        "sha256": "1f6051856ea876e71ec222265662c815ba4e1bc3fd1817f6b315a5eaef13fb46"
+      },
+      "basis": "CP3a emergent champion mirror: B1 joins double-bump-banker against a mirror of double-bump-banker (all CP2-approved archetypes)."
+    },
+    {
+      "id": "emergent-best-counter",
+      "scenario": "../field/scenario.json",
+      "slot": "B1",
+      "ecosystem": {
+        "file": "../cp3-ecosystems/emergent-best-counter.json",
+        "sha256": "e148bd66dd5b17a56a332c022365cf73d632a6f9ec00e9e3a049223b71a9ab03"
+      },
+      "basis": "CP3a emergent best counter: B1 joins double-bump-banker against its strongest empirical counter triple-trench-rush (all CP2-approved archetypes)."
     }
   ],
   "conceptSweeps": {

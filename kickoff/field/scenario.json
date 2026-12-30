@@ -4545,5 +4545,9 @@
         ]
       }
     ]
-  }
+  },
+  "routeModes": [
+    "floor_feed"
+  ],
+  "bankingTargets": "season"
 }
