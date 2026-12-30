@@ -2,18 +2,18 @@ Empirical Meta & Alliance Tournament (kickoff\field\scenario.json, seeds=2)
 
 === Pressure: driver=veteran ===
 Rank | Alliance | Authors | W-L-T | Mean (±SE) | Worst | Nash% | Class | Best Counter
-  #1 | double-bump-banker | Strategy Subteam | 7-1-0 | +72.5±9.8 | +17.2 |  100% | unsettled-leader | triple-trench-rush (+17.2)
-  #2 | triple-trench-rush | Strategy Subteam | 6-2-0 | +40.2±11.1 | -17.2 |    0% | unsettled | double-bump-banker (-17.2)
-  #3 | bump-trench-banker | Strategy Subteam | 4-4-0 | +1.4±9.1 | -70.5 |    0% | unsettled | double-bump-banker (-70.5)
-  #4 | outpost-service-chain | Strategy Subteam | 3-5-0 | -13.7±10.4 | -73.5 |    0% | unsettled | double-bump-banker (-73.5)
-  #5 | trench-warden-defense | Strategy Subteam | 0-8-0 | -100.5±11.4 | -132.5 |    0% | dominated | triple-trench-rush (-132.5)
+  #1 | triple-trench-rush | Strategy Subteam | 7-1-0 | +56.9±7.0 | +4.0 |   99% | unsettled-leader | double-bump-banker (+4.0)
+  #2 | double-bump-banker | Strategy Subteam | 7-1-0 | +58.9±9.8 | -4.0 |    1% | unsettled | triple-trench-rush (-4.0)
+  #3 | bump-trench-banker | Strategy Subteam | 4-4-0 | +10.3±8.0 | -40.0 |    0% | unsettled | triple-trench-rush (-40.0)
+  #4 | outpost-service-chain | Strategy Subteam | 2-6-0 | -20.0±4.6 | -66.2 |    0% | unsettled | triple-trench-rush (-66.2)
+  #5 | trench-warden-defense | Strategy Subteam | 0-8-0 | -106.1±8.6 | -142.2 |    0% | dominated | double-bump-banker (-142.2)
 
 === Pressure: driver=rookie ===
 Rank | Alliance | Authors | W-L-T | Mean (±SE) | Worst | Nash% | Class | Best Counter
-  #1 | double-bump-banker | Strategy Subteam | 8-0-0 | +66.9±10.9 | +32.2 |  100% | meta-staple | triple-trench-rush (+32.2)
-  #2 | triple-trench-rush | Strategy Subteam | 6-2-0 | +34.1±8.0 | -32.2 |    0% | dominated | double-bump-banker (-32.2)
-  #3 | bump-trench-banker | Strategy Subteam | 3-5-0 | +7.3±8.0 | -46.5 |    0% | dominated | double-bump-banker (-46.5)
-  #4 | outpost-service-chain | Strategy Subteam | 3-5-0 | +3.6±10.8 | -46.5 |    0% | unsettled | triple-trench-rush (-46.5)
-  #5 | trench-warden-defense | Strategy Subteam | 0-8-0 | -111.8±9.4 | -146.5 |    0% | dominated | double-bump-banker (-146.5)
+  #1 | triple-trench-rush | Strategy Subteam | 8-0-0 | +38.3±8.3 | +15.5 |  100% | unsettled-leader | double-bump-banker (+15.5)
+  #2 | double-bump-banker | Strategy Subteam | 6-2-0 | +56.1±11.1 | -15.5 |    0% | unsettled | triple-trench-rush (-15.5)
+  #3 | bump-trench-banker | Strategy Subteam | 4-4-0 | +15.9±7.0 | -51.5 |    0% | dominated | double-bump-banker (-51.5)
+  #4 | outpost-service-chain | Strategy Subteam | 2-6-0 | -16.1±12.6 | -76.2 |    0% | dominated | double-bump-banker (-76.2)
+  #5 | trench-warden-defense | Strategy Subteam | 0-8-0 | -94.2±8.2 | -112.0 |    0% | dominated | double-bump-banker (-112.0)
 
 Exported balanced ecosystems: emergent-champion-mirror.json, emergent-best-counter.json, quals-rookie-pressure.json

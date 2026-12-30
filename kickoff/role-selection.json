@@ -1,9 +1,9 @@
 {
   "schema": "agent-frc/role-selection@1",
-  "role": "outpost-banker",
-  "title": "TRENCH-Legal Outpost Banker & Active-HUB Turret Cycler",
+  "role": "trench-turret-cycler",
+  "title": "TRENCH-Legal High-Volume Active-HUB Cycler",
   "status": "selected",
-  "recordedAt": "2026-12-30T08:34:48.884Z",
+  "recordedAt": "2026-12-30T22:36:44.492Z",
   "recordedBy": "Strategy Subteam",
   "actor": {
     "kind": "students",
@@ -14,13 +14,13 @@
     "sha256": "fd25109411f3a0a226bfa791116bd3bb331650db347eecfe738543b882918903"
   },
   "fallbackRole": "bump-hoard-l2",
-  "patternNarrative": "Closed-Hub banking + lane-split offense dominate across both driver pressures while pure corridor defense finishes -100.5 to -111.8 pts (0-8-0). With floor_feed banking enabled on kernel d21d849, double-bump-banker takes #1 under BOTH Regional Veteran execution (+72.5+/-9.78, 7-1-0, 99.9% Nash) and Week-1 Qualification Rookie pressure (+66.88+/-10.87, 8-0-0, 99.9% Nash, meta-staple), with triple-trench-rush #2 in both (+40.25 and +34.06). outpost-banker anchors #1 in BOTH pressures.",
+  "patternNarrative": "Across both Regional Veteran and Week-1 Qualification Rookie pressures, high-volume active-HUB offense + closed-shift hoarding (#1 triple-trench-rush: +56.94+/-6.96, 7-1-0, 99.3% Nash veteran; +38.31+/-8.33, 8-0-0, 99.7% Nash rookie; #2 double-bump-banker: +58.88+/-9.83 and +56.06+/-11.11) dominates pure corridor defense (trench-warden-defense: -106.12 / -94.19, 0-8-0). Low-profile 0.50 m TRENCH-legal cyclers anchor #1 triple-trench-rush without BUMP congestion while collecting through closed 25 s HUB shifts.",
   "season": "2026",
-  "rationale": "Strategy Subteam selected outpost-banker (0.50 m TRENCH-legal frame, 24-FUEL unobstructed hopper, trimmed active-HUB turret shooter at 0.10 s/FUEL, and front low-release Outpost Corral banking for closed-HUB windows) because it anchors both #1 meta alliances across Veteran and Rookie driver pressures while preserving TRENCH agility and a lighter 43-48 kg budget. Tall BUMP-only L2 hoarding (bump-hoard-l2) is kept as the fallback role.",
+  "rationale": "Strategy Subteam selected a 0.50 m TRENCH-legal high-volume active-HUB cycler as our primary match role (with tall BUMP L2 bulk hoarding as fallback) so we can cross freely under the 0.56 m TRENCH arm, hoard a full batch during closed HUB shifts, and unload rapidly during active windows — then co-designed five distinct candidate concepts in CP3b to test fixed-hood drum throughput, 360-deg turret shooting-on-the-move, L3 climbing, Outpost Corral banking, and tall BUMP L2 capacity head-to-head in 3D physics.",
   "evidence": [
     {
       "file": "meta-matrix.json",
-      "sha256": "f9a53af042e87bcad51936c94e0bfe752f48f8c70456ef05383b84d125d23fda"
+      "sha256": "b65be901c351a73f92cdba075d16206b812a563e89dded34a086649bf727423c"
     },
     {
       "file": "results/roles.json",

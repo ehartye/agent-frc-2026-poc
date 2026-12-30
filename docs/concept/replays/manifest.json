@@ -2823,6 +2823,278 @@
         "UNRESOLVED": {},
         "VIOLATION": {}
       }
+    },
+    {
+      "id": "cp3a-driver-veteran-triple-trench-rush-vs-double-bump-banker",
+      "title": "CP3a Meta (driver=veteran): triple-trench-rush (BLUE) vs double-bump-banker (RED)",
+      "mode": "physics3d",
+      "trace": "cp3a-driver-veteran-triple-trench-rush-vs-double-bump-banker.trace.json.gz",
+      "native": "cp3a-driver-veteran-triple-trench-rush-vs-double-bump-banker.native.json",
+      "score": {
+        "blue": 347.0,
+        "red": 354.0
+      },
+      "candidates": [
+        {
+          "id": "trench-climber-l3",
+          "name": "Trench Climber L3",
+          "slots": [
+            "B1",
+            "B2"
+          ]
+        },
+        {
+          "id": "trench-turret",
+          "name": "Trench Turret",
+          "slots": [
+            "B3"
+          ]
+        },
+        {
+          "id": "bump-hopper-l2",
+          "name": "Bump Hopper L2",
+          "slots": [
+            "R1",
+            "R2"
+          ]
+        },
+        {
+          "id": "outpost-banker",
+          "name": "Outpost Banker",
+          "slots": [
+            "R3"
+          ]
+        }
+      ],
+      "phase": "cp3a",
+      "qcPassed": false,
+      "violationCount": 0,
+      "focalViolationCount": 0,
+      "offFocalViolationCount": 0,
+      "focalQcPassed": true,
+      "fleetQcPassed": false,
+      "peakPitchDeg": 20.18,
+      "missedShots": {
+        "B1": {
+          "total": 14,
+          "accuracyRollMiss": 14,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 11,
+          "accuracyRollMiss": 11,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 22,
+          "accuracyRollMiss": 22,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 14,
+          "accuracyRollMiss": 14,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 9,
+          "accuracyRollMiss": 9,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 6,
+          "accuracyRollMiss": 6,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 1.0,
+        "red": 4.0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp"
+        ],
+        "RED": [
+          "award.energized-rp"
+        ]
+      },
+      "climbs": {
+        "B1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-high blue 1",
+            "levelRank": 3,
+            "latchedAtS": 156.0,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-3"
+          }
+        ],
+        "B2": [],
+        "B3": [],
+        "R1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-mid red 1",
+            "levelRank": 2,
+            "latchedAtS": 157.5,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-2"
+          }
+        ],
+        "R2": [],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 23
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {
+          "route.g425-b-bottom-opening": 23
+        },
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
+    },
+    {
+      "id": "cp3a-driver-rookie-triple-trench-rush-vs-double-bump-banker",
+      "title": "CP3a Meta (driver=rookie): triple-trench-rush (BLUE) vs double-bump-banker (RED)",
+      "mode": "physics3d",
+      "trace": "cp3a-driver-rookie-triple-trench-rush-vs-double-bump-banker.trace.json.gz",
+      "native": "cp3a-driver-rookie-triple-trench-rush-vs-double-bump-banker.native.json",
+      "score": {
+        "blue": 346.0,
+        "red": 317.0
+      },
+      "candidates": [
+        {
+          "id": "trench-climber-l3",
+          "name": "Trench Climber L3",
+          "slots": [
+            "B1",
+            "B2"
+          ]
+        },
+        {
+          "id": "trench-turret",
+          "name": "Trench Turret",
+          "slots": [
+            "B3"
+          ]
+        },
+        {
+          "id": "bump-hopper-l2",
+          "name": "Bump Hopper L2",
+          "slots": [
+            "R1",
+            "R2"
+          ]
+        },
+        {
+          "id": "outpost-banker",
+          "name": "Outpost Banker",
+          "slots": [
+            "R3"
+          ]
+        }
+      ],
+      "phase": "cp3a",
+      "qcPassed": false,
+      "violationCount": 0,
+      "focalViolationCount": 0,
+      "offFocalViolationCount": 0,
+      "focalQcPassed": true,
+      "fleetQcPassed": false,
+      "peakPitchDeg": 28.73,
+      "missedShots": {
+        "B1": {
+          "total": 6,
+          "accuracyRollMiss": 6,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 16,
+          "accuracyRollMiss": 16,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 23,
+          "accuracyRollMiss": 23,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 7,
+          "accuracyRollMiss": 7,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 9,
+          "accuracyRollMiss": 9,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 4,
+          "accuracyRollMiss": 4,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 4.0,
+        "red": 1.0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp"
+        ],
+        "RED": [
+          "award.energized-rp"
+        ]
+      },
+      "climbs": {
+        "B1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-high blue 1",
+            "levelRank": 3,
+            "latchedAtS": 158.5,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-3"
+          }
+        ],
+        "B2": [],
+        "B3": [],
+        "R1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-mid red 1",
+            "levelRank": 2,
+            "latchedAtS": 161.3,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-2"
+          }
+        ],
+        "R2": [],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 26
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {
+          "route.g425-b-bottom-opening": 21
+        },
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
     }
   ],
   "fieldCadSha256": "2ad90e42f2c2db0fab5b22bb65aa0851089e414d568d4ebd127624fa230c7671"

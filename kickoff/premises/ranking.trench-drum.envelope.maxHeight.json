@@ -1,13 +1,13 @@
 {
-  "id": "ranking.outpost-banker.envelope.maxHeight",
-  "scenario": "outpost-banker as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, emergent-best-counter.",
+  "id": "ranking.trench-drum.envelope.maxHeight",
+  "scenario": "trench-drum as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, emergent-best-counter.",
   "scenarioId": "ranking",
   "phase": "conceptual-design",
   "source": {
     "file": "kickoff/concept-selection.json"
   },
   "category": "geometry",
-  "basis": "Conceptual envelope max height 0.5 m (500 mm), labelled assumed: Nothing extends upward; TRENCH-legal all match.",
+  "basis": "Conceptual envelope max height 0.5 m (500 mm), labelled assumed: Nothing extends upward.",
   "unit": "mm",
   "interfaces": [
     "robot"

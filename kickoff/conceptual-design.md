@@ -1,6 +1,6 @@
 # 2026 REBUILT Conceptual Design: Candidate Pool & Evaluation
 
-Season `2026` REBUILT conceptual design review for team and student inspection. **Team selection recorded: `outpost-banker`** ([`concept-selection.json`](concept-selection.json)), promoted to effective Preliminary Design **`Outpost Banker 1.1`** ([review](../docs/preliminary-design/index.html), [handoff](../cad/preliminary-design/releases/1.1/HANDOFF.md)); [`Outpost Banker 1.0`](../cad/preliminary-design/releases/1.0/design.json) is retained untouched as the controlled failing regression baseline.
+Season `2026` REBUILT conceptual design review for team and student inspection. **Team selection recorded: `trench-drum`** (`+37.38` mean margin, `3.75` mean RP, `#1` Pareto leader across 4 matched 6-robot contexts; [`concept-selection.json`](concept-selection.json)). Historical Iteration 1 CAD baseline **`Outpost Banker 1.0–1.4`** is retained in [`cad/preliminary-design/releases/`](../cad/preliminary-design/releases/).
 
 ---
 

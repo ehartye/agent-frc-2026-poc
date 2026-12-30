@@ -1,16 +1,16 @@
 {
   "schema": "agent-frc/kickoff-candidate-pool@1",
-  "status": "exploratory",
+  "status": "approved",
   "recordedAt": "2026-12-30T08:34:58.690Z",
   "actor": {
-    "kind": "agent-exploratory",
-    "who": "agent-exploratory"
+    "kind": "students",
+    "who": "Mechanical & Strategy Subteams"
   },
   "upstreamRoleSelection": {
     "file": "role-selection.json",
-    "sha256": "0bb6e651ecf2bbe5f851bff7f503a45f255d7817703a44294f6fd68833688424"
+    "sha256": "33a257bdfdfbec0e83f3514dc7b5177ab354364dd39120eab2196cdf7eb607d0"
   },
-  "rationale": "Approved the 6 right-sized post-PR #51 ranking concepts (including median-reference baselineControl) plus bump-hopper L1 baseline, with behavior pins aligned to studies/ranking.json (banker-corral.json on outpost-banker, allowedBehaviors cycler-auto-l1-teleop-l3.json on trench-climber-l3). All 7 concepts pass concept-check.mjs under kernel d21d849997b21cbc4c5d8d1eb9e70ba7f335753c.",
+  "rationale": "Mechanical & Strategy Subteams approved 6 distinct feasible concept allocations (plus bump-hopper L1 baseline) spanning low-profile 0.50 m TRENCH fixed-hood drum throughput (trench-drum), 360-deg shoot-on-the-move turret (trench-turret), 3-stage Auto L1 + Teleop L3 climber (trench-climber-l3), closed-shift Outpost Corral banking (outpost-banker), tall 0.70 m BUMP 38-FUEL bulk hoarder + L2 climber (bump-hopper-l2), and the seeded median-reference control. All candidates pass concept:check volumetric and R107/R405 envelope screens.",
   "candidates": [
     {
       "id": "outpost-banker",
