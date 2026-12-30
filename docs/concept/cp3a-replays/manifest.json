@@ -6,7 +6,7 @@
       "id": "bump-trench-banker-vs-double-bump-banker",
       "title": "Featured Match: bump-trench-banker (BLUE) vs double-bump-banker (RED)",
       "mode": "kinematic",
-      "trace": "bump-trench-banker-vs-double-bump-banker.trace.json",
+      "trace": "bump-trench-banker-vs-double-bump-banker.trace.json.gz",
       "native": "bump-trench-banker-vs-double-bump-banker.native.json",
       "score": {
         "blue": 486,

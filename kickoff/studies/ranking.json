@@ -2,7 +2,7 @@
   "schema": "agent-frc/concept-study@2",
   "side": "blue",
   "mode": "kinematic",
-  "kernelRevision": "d21d849997b21cbc4c5d8d1eb9e70ba7f335753c",
+  "kernelRevision": "5988904c8f0471b20f40c36d0fcaa92b227654cb",
   "seconds": 166,
   "id": "ranking",
   "basis": "Rank the five discovered 2026 candidates against the median reference in two baseline contexts plus two CP3a emergent archetype contexts over six seeds. Every robot runs its verified solo-scoring configuration.",
