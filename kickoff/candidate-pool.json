@@ -1,10 +1,10 @@
 {
   "schema": "agent-frc/kickoff-candidate-pool@1",
-  "status": "approved",
+  "status": "exploratory",
   "recordedAt": "2026-12-30T08:34:58.690Z",
   "actor": {
-    "kind": "students",
-    "who": "Strategy Subteam"
+    "kind": "agent-exploratory",
+    "who": "agent-exploratory"
   },
   "upstreamRoleSelection": {
     "file": "role-selection.json",
