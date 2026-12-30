@@ -1,32 +1,37 @@
 {
   "schema": "agent-frc/concept-ecosystem@1",
   "id": "emergent-champion-mirror",
-  "name": "Emergent Champion Mirror (bump-trench-banker)",
-  "basis": "Places B1 into the #1 emergent alliance (bump-trench-banker) against a full mirror of bump-trench-banker to prevent 1-vs-5 roster imbalance.",
+  "name": "Emergent Champion Mirror (double-bump-banker)",
+  "basis": "Places B1 into the #1 emergent alliance (double-bump-banker) against a full mirror of double-bump-banker to prevent 1-vs-5 roster imbalance.",
   "slots": {
     "B2": {
-      "bot": "../concepts/trench-climber-l3.json",
-      "behavior": "../behaviors/cycler-auto-l1-teleop-l3.json",
+      "bot": "../concepts/bump-hopper-l2.json",
+      "behavior": "../behaviors/cycler-l2-climb.json",
+      "archetypeId": "bump-hoard-l2",
       "driver": "veteran"
     },
     "B3": {
       "bot": "../concepts/outpost-banker.json",
       "behavior": "../behaviors/banker-corral.json",
+      "archetypeId": "outpost-banker",
       "driver": "veteran"
     },
     "R1": {
       "bot": "../concepts/bump-hopper-l2.json",
       "behavior": "../behaviors/cycler-l2-climb.json",
+      "archetypeId": "bump-hoard-l2",
       "driver": "veteran"
     },
     "R2": {
-      "bot": "../concepts/trench-climber-l3.json",
-      "behavior": "../behaviors/cycler-auto-l1-teleop-l3.json",
+      "bot": "../concepts/bump-hopper-l2.json",
+      "behavior": "../behaviors/cycler-l2-climb.json",
+      "archetypeId": "bump-hoard-l2",
       "driver": "veteran"
     },
     "R3": {
       "bot": "../concepts/outpost-banker.json",
       "behavior": "../behaviors/banker-corral.json",
+      "archetypeId": "outpost-banker",
       "driver": "veteran"
     }
   }

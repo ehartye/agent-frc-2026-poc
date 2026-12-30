@@ -1,6 +1,6 @@
 {
   "id": "ranking.outpost-banker.envelope.frameWidth",
-  "scenario": "outpost-banker as the focal blue robot in concept study ranking, contexts regional, strong-opponents.",
+  "scenario": "outpost-banker as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, emergent-best-counter.",
   "scenarioId": "ranking",
   "phase": "conceptual-design",
   "source": {

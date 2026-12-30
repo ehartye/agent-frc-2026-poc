@@ -1,32 +1,37 @@
 {
   "schema": "agent-frc/concept-ecosystem@1",
   "id": "quals-rookie-pressure",
-  "name": "Week-1 Qualification Pressure (bump-trench-banker)",
+  "name": "Week-1 Qualification Pressure (double-bump-banker)",
   "basis": "Tests B1 with the emergent role structure under rookie/erratic human execution faults.",
   "slots": {
     "B2": {
-      "bot": "../concepts/trench-climber-l3.json",
-      "behavior": "../behaviors/cycler-auto-l1-teleop-l3.json",
+      "bot": "../concepts/bump-hopper-l2.json",
+      "behavior": "../behaviors/cycler-l2-climb.json",
+      "archetypeId": "bump-hoard-l2",
       "driver": "erratic"
     },
     "B3": {
       "bot": "../concepts/outpost-banker.json",
       "behavior": "../behaviors/banker-corral.json",
+      "archetypeId": "outpost-banker",
       "driver": "rookie"
     },
     "R1": {
-      "bot": "../concepts/bump-hopper-l2.json",
-      "behavior": "../behaviors/cycler-l2-climb.json",
+      "bot": "../concepts/trench-climber-l3.json",
+      "behavior": "../behaviors/cycler-auto-l1-teleop-l3.json",
+      "archetypeId": "trench-climber-l3",
       "driver": "rookie"
     },
     "R2": {
-      "bot": "../concepts/bump-hopper-l2.json",
-      "behavior": "../behaviors/cycler-l2-climb.json",
+      "bot": "../concepts/trench-climber-l3.json",
+      "behavior": "../behaviors/cycler-auto-l1-teleop-l3.json",
+      "archetypeId": "trench-climber-l3",
       "driver": "rookie"
     },
     "R3": {
-      "bot": "../concepts/outpost-banker.json",
-      "behavior": "../behaviors/banker-corral.json",
+      "bot": "../concepts/trench-turret.json",
+      "behavior": "../behaviors/cycler-no-climb.json",
+      "archetypeId": "trench-turret-cycler",
       "driver": "rookie"
     }
   }
