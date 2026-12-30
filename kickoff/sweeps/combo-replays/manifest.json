@@ -6,7 +6,7 @@
       "id": "cp2-combo-trench-wait",
       "title": "CP2 Combo A: Trench Turret + Active-Hub Wait (No Climb)",
       "mode": "kinematic",
-      "trace": "cp2-combo-trench-wait.trace.json",
+      "trace": "../../../docs/concept/replays/cp2-combo-trench-wait.trace.json.gz",
       "native": "cp2-combo-trench-wait.native.json",
       "score": {
         "blue": 105.0,
@@ -99,7 +99,7 @@
       "id": "cp2-combo-trench-bank-l1",
       "title": "CP2 Combo B: Outpost Banker + Closed-Hub Corral/Ferry Loop",
       "mode": "kinematic",
-      "trace": "cp2-combo-trench-bank-l1.trace.json",
+      "trace": "../../../docs/concept/replays/cp2-combo-trench-bank-l1.trace.json.gz",
       "native": "cp2-combo-trench-bank-l1.native.json",
       "score": {
         "blue": 132.0,
@@ -196,7 +196,7 @@
       "id": "cp2-combo-trench-autol1-l3",
       "title": "CP2 Combo C: Trench Climber L3 + Auto L1 Unlatch + Endgame L3",
       "mode": "kinematic",
-      "trace": "cp2-combo-trench-autol1-l3.trace.json",
+      "trace": "../../../docs/concept/replays/cp2-combo-trench-autol1-l3.trace.json.gz",
       "native": "cp2-combo-trench-autol1-l3.native.json",
       "score": {
         "blue": 162.0,
@@ -302,7 +302,7 @@
       "id": "cp2-combo-bump-hoard-l2",
       "title": "CP2 Combo D: Bump Hopper L2 + Closed-Hub Hoard + Endgame L2",
       "mode": "kinematic",
-      "trace": "cp2-combo-bump-hoard-l2.trace.json",
+      "trace": "../../../docs/concept/replays/cp2-combo-bump-hoard-l2.trace.json.gz",
       "native": "cp2-combo-bump-hoard-l2.native.json",
       "score": {
         "blue": 187.0,
@@ -408,7 +408,7 @@
       "id": "cp2-combo-bump-bank-l1",
       "title": "CP2 Combo E: Bump Hopper 40 + Closed-Hub Corral Banking",
       "mode": "kinematic",
-      "trace": "cp2-combo-bump-bank-l1.trace.json",
+      "trace": "../../../docs/concept/replays/cp2-combo-bump-bank-l1.trace.json.gz",
       "native": "cp2-combo-bump-bank-l1.native.json",
       "score": {
         "blue": 135.0,
@@ -505,7 +505,7 @@
       "id": "cp2-combo-chute-local-l2",
       "title": "CP2 Combo F: Trench Turret + Alliance-Zone Outpost Chute Local Loop",
       "mode": "kinematic",
-      "trace": "cp2-combo-chute-local-l2.trace.json",
+      "trace": "../../../docs/concept/replays/cp2-combo-chute-local-l2.trace.json.gz",
       "native": "cp2-combo-chute-local-l2.native.json",
       "score": {
         "blue": 95.0,

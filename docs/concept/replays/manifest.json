@@ -6,7 +6,7 @@
       "id": "cp1-score-fuel-scored-in-an-active-hub-chute",
       "title": "FUEL scored in an active HUB (CHUTE <-> HUB)",
       "mode": "sketch",
-      "trace": "cp1-score-fuel-scored-in-an-active-hub-chute.trace.json",
+      "trace": "cp1-score-fuel-scored-in-an-active-hub-chute.trace.json.gz",
       "solo": true,
       "score": {
         "blue": null,
@@ -17,7 +17,7 @@
       "id": "cp1-score-fuel-scored-in-an-active-hub-depot",
       "title": "FUEL scored in an active HUB (DEPOT <-> HUB)",
       "mode": "sketch",
-      "trace": "cp1-score-fuel-scored-in-an-active-hub-depot.trace.json",
+      "trace": "cp1-score-fuel-scored-in-an-active-hub-depot.trace.json.gz",
       "solo": true,
       "score": {
         "blue": null,
@@ -28,7 +28,7 @@
       "id": "cp1-score-fuel-scored-in-an-active-hub-neutral-zone-under-trench",
       "title": "FUEL scored in an active HUB (NEUTRAL ZONE <-> Under TRENCH)",
       "mode": "sketch",
-      "trace": "cp1-score-fuel-scored-in-an-active-hub-neutral-zone-under-trench.trace.json",
+      "trace": "cp1-score-fuel-scored-in-an-active-hub-neutral-zone-under-trench.trace.json.gz",
       "solo": true,
       "score": {
         "blue": null,
@@ -39,7 +39,7 @@
       "id": "cp1-score-fuel-scored-in-an-active-hub-neutral-zone-over-bump",
       "title": "FUEL scored in an active HUB (NEUTRAL ZONE <-> Over BUMP)",
       "mode": "sketch",
-      "trace": "cp1-score-fuel-scored-in-an-active-hub-neutral-zone-over-bump.trace.json",
+      "trace": "cp1-score-fuel-scored-in-an-active-hub-neutral-zone-over-bump.trace.json.gz",
       "solo": true,
       "score": {
         "blue": null,
@@ -50,7 +50,7 @@
       "id": "cp1-score-fuel-scored-in-an-active-hub-corral",
       "title": "FUEL scored in an active HUB (CORRAL <-> HUB)",
       "mode": "sketch",
-      "trace": "cp1-score-fuel-scored-in-an-active-hub-corral.trace.json",
+      "trace": "cp1-score-fuel-scored-in-an-active-hub-corral.trace.json.gz",
       "solo": true,
       "score": {
         "blue": null,
@@ -61,7 +61,7 @@
       "id": "cp1-score-fuel-scored-in-an-active-hub-outpost-area",
       "title": "FUEL scored in an active HUB (OUTPOST AREA <-> HUB)",
       "mode": "sketch",
-      "trace": "cp1-score-fuel-scored-in-an-active-hub-outpost-area.trace.json",
+      "trace": "cp1-score-fuel-scored-in-an-active-hub-outpost-area.trace.json.gz",
       "solo": true,
       "score": {
         "blue": null,
@@ -72,7 +72,7 @@
       "id": "cp1-endgame-each-robot-at-level-1",
       "title": "Each ROBOT at LEVEL 1",
       "mode": "sketch",
-      "trace": "cp1-endgame-each-robot-at-level-1.trace.json",
+      "trace": "cp1-endgame-each-robot-at-level-1.trace.json.gz",
       "solo": true,
       "score": {
         "blue": null,
@@ -83,7 +83,7 @@
       "id": "cp1-endgame-each-robot-at-level-2",
       "title": "Each ROBOT at LEVEL 2",
       "mode": "sketch",
-      "trace": "cp1-endgame-each-robot-at-level-2.trace.json",
+      "trace": "cp1-endgame-each-robot-at-level-2.trace.json.gz",
       "solo": true,
       "score": {
         "blue": null,
@@ -94,7 +94,7 @@
       "id": "cp1-endgame-each-robot-at-level-3",
       "title": "Each ROBOT at LEVEL 3",
       "mode": "sketch",
-      "trace": "cp1-endgame-each-robot-at-level-3.trace.json",
+      "trace": "cp1-endgame-each-robot-at-level-3.trace.json.gz",
       "solo": true,
       "score": {
         "blue": null,
@@ -105,7 +105,7 @@
       "id": "cp1-feed-field-corral-neutral-zone-under-trench",
       "title": "Robot banking: NEUTRAL ZONE <-> Under TRENCH <-> CORRAL",
       "mode": "sketch",
-      "trace": "cp1-feed-field-corral-neutral-zone-under-trench.trace.json",
+      "trace": "cp1-feed-field-corral-neutral-zone-under-trench.trace.json.gz",
       "solo": true,
       "score": {
         "blue": null,
@@ -116,7 +116,7 @@
       "id": "cp1-feed-field-corral-neutral-zone-over-bump",
       "title": "Robot banking: NEUTRAL ZONE <-> Over BUMP <-> CORRAL",
       "mode": "sketch",
-      "trace": "cp1-feed-field-corral-neutral-zone-over-bump.trace.json",
+      "trace": "cp1-feed-field-corral-neutral-zone-over-bump.trace.json.gz",
       "solo": true,
       "score": {
         "blue": null,
@@ -127,7 +127,7 @@
       "id": "cp2-combo-trench-wait",
       "title": "CP2 Combo A: Trench Turret + Active-Hub Wait (No Climb)",
       "mode": "kinematic",
-      "trace": "cp2-combo-trench-wait.trace.json",
+      "trace": "cp2-combo-trench-wait.trace.json.gz",
       "native": "cp2-combo-trench-wait.native.json",
       "score": {
         "blue": 105,
@@ -220,7 +220,7 @@
       "id": "cp2-combo-trench-bank-l1",
       "title": "CP2 Combo B: Outpost Banker + Closed-Hub Corral/Ferry Loop",
       "mode": "kinematic",
-      "trace": "cp2-combo-trench-bank-l1.trace.json",
+      "trace": "cp2-combo-trench-bank-l1.trace.json.gz",
       "native": "cp2-combo-trench-bank-l1.native.json",
       "score": {
         "blue": 132,
@@ -317,7 +317,7 @@
       "id": "cp2-combo-trench-autol1-l3",
       "title": "CP2 Combo C: Trench Climber L3 + Auto L1 Unlatch + Endgame L3",
       "mode": "kinematic",
-      "trace": "cp2-combo-trench-autol1-l3.trace.json",
+      "trace": "cp2-combo-trench-autol1-l3.trace.json.gz",
       "native": "cp2-combo-trench-autol1-l3.native.json",
       "score": {
         "blue": 162,
@@ -423,7 +423,7 @@
       "id": "cp2-combo-bump-hoard-l2",
       "title": "CP2 Combo D: Bump Hopper L2 + Closed-Hub Hoard + Endgame L2",
       "mode": "kinematic",
-      "trace": "cp2-combo-bump-hoard-l2.trace.json",
+      "trace": "cp2-combo-bump-hoard-l2.trace.json.gz",
       "native": "cp2-combo-bump-hoard-l2.native.json",
       "score": {
         "blue": 187,
@@ -529,7 +529,7 @@
       "id": "cp2-combo-bump-bank-l1",
       "title": "CP2 Combo E: Bump Hopper 40 + Closed-Hub Corral Banking",
       "mode": "kinematic",
-      "trace": "cp2-combo-bump-bank-l1.trace.json",
+      "trace": "cp2-combo-bump-bank-l1.trace.json.gz",
       "native": "cp2-combo-bump-bank-l1.native.json",
       "score": {
         "blue": 135,
@@ -626,7 +626,7 @@
       "id": "cp2-combo-chute-local-l2",
       "title": "CP2 Combo F: Trench Turret + Alliance-Zone Outpost Chute Local Loop",
       "mode": "kinematic",
-      "trace": "cp2-combo-chute-local-l2.trace.json",
+      "trace": "cp2-combo-chute-local-l2.trace.json.gz",
       "native": "cp2-combo-chute-local-l2.native.json",
       "score": {
         "blue": 95,
@@ -719,7 +719,7 @@
       "id": "solo-trench-drum-solo-s2",
       "title": "#2 trench-drum [solo] (seed 2, 128-0)",
       "mode": "physics3d",
-      "trace": "solo-trench-drum-solo-s2.trace.json",
+      "trace": "solo-trench-drum-solo-s2.trace.json.gz",
       "native": "solo-trench-drum-solo-s2.native.json",
       "score": {
         "blue": 128,
@@ -817,7 +817,7 @@
       "id": "solo-trench-climber-l3-solo-s1",
       "title": "#3 trench-climber-l3 [solo] (seed 1, 123-0)",
       "mode": "physics3d",
-      "trace": "solo-trench-climber-l3-solo-s1.trace.json",
+      "trace": "solo-trench-climber-l3-solo-s1.trace.json.gz",
       "native": "solo-trench-climber-l3-solo-s1.native.json",
       "score": {
         "blue": 123,
@@ -922,7 +922,7 @@
       "id": "solo-bump-hopper-l2-solo-s2",
       "title": "#1 bump-hopper-l2 [solo] (seed 2, 134-0)",
       "mode": "physics3d",
-      "trace": "solo-bump-hopper-l2-solo-s2.trace.json",
+      "trace": "solo-bump-hopper-l2-solo-s2.trace.json.gz",
       "native": "solo-bump-hopper-l2-solo-s2.native.json",
       "score": {
         "blue": 134,
@@ -1029,7 +1029,7 @@
       "id": "solo-trench-turret-solo-s2",
       "title": "#5 trench-turret [solo] (seed 2, 95-0)",
       "mode": "physics3d",
-      "trace": "solo-trench-turret-solo-s2.trace.json",
+      "trace": "solo-trench-turret-solo-s2.trace.json.gz",
       "native": "solo-trench-turret-solo-s2.native.json",
       "score": {
         "blue": 95,
@@ -1125,7 +1125,7 @@
       "id": "solo-outpost-banker-solo-s2",
       "title": "#4 outpost-banker [solo] (seed 2, 118-0)",
       "mode": "physics3d",
-      "trace": "solo-outpost-banker-solo-s2.trace.json",
+      "trace": "solo-outpost-banker-solo-s2.trace.json.gz",
       "native": "solo-outpost-banker-solo-s2.native.json",
       "score": {
         "blue": 118,
@@ -1223,7 +1223,7 @@
       "id": "solo-median-reference-solo-s1",
       "title": "#6 median-reference [solo] (seed 1, 84-0)",
       "mode": "physics3d",
-      "trace": "solo-median-reference-solo-s1.trace.json",
+      "trace": "solo-median-reference-solo-s1.trace.json.gz",
       "native": "solo-median-reference-solo-s1.native.json",
       "score": {
         "blue": 84,
@@ -1328,7 +1328,7 @@
       "id": "trench-drum-regional-s2",
       "title": "#1 trench-drum [regional] (seed 2, 263-200)",
       "mode": "physics3d",
-      "trace": "trench-drum-regional-s2.trace.json",
+      "trace": "trench-drum-regional-s2.trace.json.gz",
       "native": "trench-drum-regional-s2.native.json",
       "score": {
         "blue": 263,
@@ -1451,7 +1451,7 @@
       "id": "trench-drum-strong-opponents-s1",
       "title": "#1 trench-drum [strong-opponents] (seed 1, 279-212)",
       "mode": "physics3d",
-      "trace": "trench-drum-strong-opponents-s1.trace.json",
+      "trace": "trench-drum-strong-opponents-s1.trace.json.gz",
       "native": "trench-drum-strong-opponents-s1.native.json",
       "score": {
         "blue": 279,
@@ -1580,7 +1580,7 @@
       "id": "trench-climber-l3-regional-s1",
       "title": "#2 trench-climber-l3 [regional] (seed 1, 267-213)",
       "mode": "physics3d",
-      "trace": "trench-climber-l3-regional-s1.trace.json",
+      "trace": "trench-climber-l3-regional-s1.trace.json.gz",
       "native": "trench-climber-l3-regional-s1.native.json",
       "score": {
         "blue": 267,
@@ -1703,7 +1703,7 @@
       "id": "trench-climber-l3-strong-opponents-s1",
       "title": "#2 trench-climber-l3 [strong-opponents] (seed 1, 265-206)",
       "mode": "physics3d",
-      "trace": "trench-climber-l3-strong-opponents-s1.trace.json",
+      "trace": "trench-climber-l3-strong-opponents-s1.trace.json.gz",
       "native": "trench-climber-l3-strong-opponents-s1.native.json",
       "score": {
         "blue": 265,
@@ -1832,7 +1832,7 @@
       "id": "outpost-banker-regional-s2",
       "title": "#3 outpost-banker [regional] (seed 2, 241-215)",
       "mode": "physics3d",
-      "trace": "outpost-banker-regional-s2.trace.json",
+      "trace": "outpost-banker-regional-s2.trace.json.gz",
       "native": "outpost-banker-regional-s2.native.json",
       "score": {
         "blue": 241,
@@ -1955,7 +1955,7 @@
       "id": "outpost-banker-strong-opponents-s1",
       "title": "#3 outpost-banker [strong-opponents] (seed 1, 243-211)",
       "mode": "physics3d",
-      "trace": "outpost-banker-strong-opponents-s1.trace.json",
+      "trace": "outpost-banker-strong-opponents-s1.trace.json.gz",
       "native": "outpost-banker-strong-opponents-s1.native.json",
       "score": {
         "blue": 243,
@@ -2084,7 +2084,7 @@
       "id": "bump-hopper-l2-regional-s1",
       "title": "#4 bump-hopper-l2 [regional] (seed 1, 273-198)",
       "mode": "physics3d",
-      "trace": "bump-hopper-l2-regional-s1.trace.json",
+      "trace": "bump-hopper-l2-regional-s1.trace.json.gz",
       "native": "bump-hopper-l2-regional-s1.native.json",
       "score": {
         "blue": 273,
@@ -2207,7 +2207,7 @@
       "id": "bump-hopper-l2-strong-opponents-s1",
       "title": "#4 bump-hopper-l2 [strong-opponents] (seed 1, 261-228)",
       "mode": "physics3d",
-      "trace": "bump-hopper-l2-strong-opponents-s1.trace.json",
+      "trace": "bump-hopper-l2-strong-opponents-s1.trace.json.gz",
       "native": "bump-hopper-l2-strong-opponents-s1.native.json",
       "score": {
         "blue": 261,
@@ -2336,7 +2336,7 @@
       "id": "trench-turret-regional-s2",
       "title": "#5 trench-turret [regional] (seed 2, 249-229)",
       "mode": "physics3d",
-      "trace": "trench-turret-regional-s2.trace.json",
+      "trace": "trench-turret-regional-s2.trace.json.gz",
       "native": "trench-turret-regional-s2.native.json",
       "score": {
         "blue": 249,
@@ -2459,7 +2459,7 @@
       "id": "trench-turret-strong-opponents-s1",
       "title": "#5 trench-turret [strong-opponents] (seed 1, 257-214)",
       "mode": "physics3d",
-      "trace": "trench-turret-strong-opponents-s1.trace.json",
+      "trace": "trench-turret-strong-opponents-s1.trace.json.gz",
       "native": "trench-turret-strong-opponents-s1.native.json",
       "score": {
         "blue": 257,
@@ -2588,7 +2588,7 @@
       "id": "median-reference-regional-s1",
       "title": "#6 median-reference [regional] (seed 1, 220-216)",
       "mode": "physics3d",
-      "trace": "median-reference-regional-s1.trace.json",
+      "trace": "median-reference-regional-s1.trace.json.gz",
       "native": "median-reference-regional-s1.native.json",
       "score": {
         "blue": 220,
@@ -2705,7 +2705,7 @@
       "id": "median-reference-strong-opponents-s1",
       "title": "#6 median-reference [strong-opponents] (seed 1, 237-198)",
       "mode": "physics3d",
-      "trace": "median-reference-strong-opponents-s1.trace.json",
+      "trace": "median-reference-strong-opponents-s1.trace.json.gz",
       "native": "median-reference-strong-opponents-s1.native.json",
       "score": {
         "blue": 237,
