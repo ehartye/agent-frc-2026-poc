@@ -40763,5 +40763,6 @@
     }
   },
   "scope": "Paired native match points across matched kernel contexts and seeds. Evaluated with the design kernel match solver and native game_model referee across matched contexts and seeds. Official robot-limit findings accompany each base candidate and the team records its selection.",
-  "note": "The ranking is a recommendation from the modelled field; the student made this selection for the basis given."
+  "note": "The ranking is a recommendation from the modelled field; the student made this selection for the basis given.",
+  "status": "pending"
 }
