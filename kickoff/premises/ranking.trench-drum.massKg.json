@@ -1,0 +1,29 @@
+{
+  "id": "ranking.trench-drum.massKg",
+  "scenario": "trench-drum as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, emergent-best-counter.",
+  "scenarioId": "ranking",
+  "phase": "conceptual-design",
+  "source": {
+    "file": "kickoff/concept-selection.json"
+  },
+  "category": "mass",
+  "basis": "Mass range 42–47 kg (42–47 kg), labelled assumed, from the concept document: No turret, no climber, full-length low hopper; 81-90 % of the 52.16 kg limit. The drive and rate assumptions of trench-drum were made for a robot at most 47 kg.",
+  "unit": "kg",
+  "interfaces": [
+    "robot"
+  ],
+  "criterion": {
+    "range": [
+      0,
+      47
+    ]
+  },
+  "observes": "mass.rangeKg",
+  "betterDirection": "lower",
+  "base": 47,
+  "authored": {
+    "min": 42,
+    "max": 47,
+    "unit": "kg"
+  }
+}

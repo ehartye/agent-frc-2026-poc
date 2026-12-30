@@ -1,0 +1,29 @@
+{
+  "id": "ranking.trench-drum.storage.capacity.fuel",
+  "scenario": "trench-drum as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, emergent-best-counter.",
+  "scenarioId": "ranking",
+  "phase": "conceptual-design",
+  "source": {
+    "file": "kickoff/concept-selection.json"
+  },
+  "category": "storage",
+  "basis": "Conceptual storage capacity 26 pieces of fuel, labelled assumed: Unobstructed low hopper over the 0.671 m frame below 0.50 m after stepping down the front firing-sector wall to clear the 65 deg drum launch cone (26 FUEL packed inside unobstructed bay).",
+  "unit": "pieces",
+  "interfaces": [
+    "storage"
+  ],
+  "criterion": {
+    "range": [
+      26,
+      200
+    ]
+  },
+  "observes": "storage.capacity.fuel",
+  "pointer": "/storage/capacity/fuel/value",
+  "betterDirection": "higher",
+  "base": 26,
+  "authored": {
+    "value": 26,
+    "unit": "pieces"
+  }
+}

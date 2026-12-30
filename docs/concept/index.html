@@ -426,8 +426,15 @@ a.cp-step:focus-visible{outline:2px solid var(--accent,#ff8c42);outline-offset:-
 .cp-tbar-legend i{display:inline-block;width:9px;height:9px;border-radius:2px}
 .cp-archetype-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px;margin-top:.8rem}
 .cp-archetype-card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--blue);padding:14px 15px;display:flex;flex-direction:column;gap:9px}
-.cp-meta-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:14px;margin:.8rem 0 1.2rem}
-.cp-meta-card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--navy);padding:13px 15px}
+.cp-meta-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin:.8rem 0 1.2rem}
+.cp-meta-card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--navy);padding:13px 15px;min-width:0}
+.cp-diag-chips{display:flex;flex-wrap:wrap;gap:4px;font-variant-numeric:tabular-nums}
+.cp-diag-chips .cp-tag{font-size:.69rem;padding:1px 6px;white-space:nowrap}
+.cp-meta-replays{margin-top:10px;padding-top:10px;border-top:1px solid #d5e0e6;display:grid;gap:8px}
+.cp-meta-replay-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;padding:9px 11px;border:1px solid #c9d8e2;border-radius:4px;background:#f4f8fb;font-variant-numeric:tabular-nums}
+.cp-meta-replay-meta{display:flex;flex-direction:column;gap:4px;min-width:0;flex:1 1 260px}
+.cp-meta-replay-head{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
+.cp-meta-replay-note{font:600 .8rem var(--mono);color:var(--muted);font-variant-numeric:tabular-nums}
 .cp-role-card{background:#eef7f2;border:1px solid #96ccb4;border-left:5px solid var(--good);padding:14px 16px;margin:1rem 0 1.3rem}
 .cp-role-card.exploratory{background:#fdf3e9;border-color:#d79b68;border-left-color:#c96d27}
 .cp-role-card.stale{background:#fff5f4;border-color:#d98b7c;border-left-color:#b3261e}
@@ -524,7 +531,7 @@ a.cp-step:focus-visible{outline:2px solid var(--accent,#ff8c42);outline-offset:-
     <div class="site-bar">
       <span class="site-brand"><span class="site-mark" aria-hidden="true"><i></i><i></i><i></i></span>Agent FRC</span>
       <div class="site-bar-right">
-        <span class="site-context">Kickoff &amp; conceptual design · In progress</span>
+        <span class="site-context">Conceptual design · Selected concept showcase</span>
         
       </div>
     </div>
@@ -532,15 +539,15 @@ a.cp-step:focus-visible{outline:2px solid var(--accent,#ff8c42);outline-offset:-
   <main>
     <p class="eyebrow">CP4 Candidate Concept Tournament &amp; Break-Even Sensitivity</p>
     <h1>2026 REBUILT Kickoff &amp; Concept Workbench</h1>
-    <p class="lead">Candidate pool under evaluation, linked directly to the consequential 3D matches and capability studies.</p>
-    <section class="status-banner" id="selection-status">
-          <div>
-            <span class="status-pill">SELECTION STALE — NEEDS RE-CONFIRM</span>
-            <p style="margin:.4rem 0 0"><strong>Previous selection:</strong> outpost-banker — ranking.json changed (8f3fc52a -&gt; ac977fbe).</p>
-            
-          </div>
-          <div class="cta-row" style="margin-top:0"><a class="cta secondary" href="replays/index.html?run=cp2-combo-bump-hoard-l2&amp;bot=B1">Watch #1 Solo Baseline</a><a class="cta" href="replays/index.html">Open 3D Match Simulator</a></div>
-        </section>
+    <p class="lead">Selected conceptual design and candidate pool linked directly to the consequential 3D matches that decided the study.</p>
+    <section class="status-banner selected" id="selection-status">
+        <div>
+          <span class="status-pill">SELECTED FOR PRELIMINARY DESIGN</span>
+          <p style="margin:.4rem 0 0"><strong>Selected:</strong> trench-drum</p>
+          
+        </div>
+        <div class="cta-row" style="margin-top:0"><a class="cta secondary" href="replays/index.html?run=cp2-combo-bump-hoard-l2&amp;bot=B1">Watch #1 Solo Baseline</a><a class="cta" href="replays/index.html">Open 3D Match Simulator</a></div>
+      </section>
     <div id="cp-workbench-bar" class="cp-wb-only" data-wb-only="true" hidden></div>
 <script>(function kickoffWorkbenchClientMain() {
   if (typeof window === 'undefined' || window.location.protocol === 'file:') return;
@@ -1621,27 +1628,27 @@ a.cp-step:focus-visible{outline:2px solid var(--accent,#ff8c42);outline-offset:-
       </div>
       
     </a>
-<a class="cp-step" href="#cp3-role-candidates" role="tab" id="cp-tab-cp3" aria-controls="cp3-role-candidates" aria-selected="false" data-checkpoint="cp3" data-status="exploratory">
+<a class="cp-step" href="#cp3-role-candidates" role="tab" id="cp-tab-cp3" aria-controls="cp3-role-candidates" aria-selected="false" data-checkpoint="cp3" data-status="approved">
       <div class="cp-step-head">
         <span class="cp-step-num"><i class="cp-step-dot" aria-hidden="true"></i>CP3</span>
-        <span class="cp-step-hashes"><span class="cp-step-hash">3a:0bb6e651</span><span class="cp-step-hash">3b:7c4aa686</span></span>
+        <span class="cp-step-hashes"><span class="cp-step-hash">3a:33a257bd</span><span class="cp-step-hash">3b:58dd614b</span></span>
       </div>
       <div class="cp-step-title" title="3. Meta, Role &amp; Candidate Pool">3. Meta &amp; Pool</div>
       <div class="cp-step-meta">
-        <span class="cp-pill cp-pill--exploratory">3A APPROVED · 3B EXPLORATORY</span>
+        <span class="cp-pill cp-pill--approved">APPROVED · Mechanical &amp; Strategy Subteams</span>
       </div>
       
     </a>
-<a class="cp-step is-active" href="#candidates" role="tab" id="cp-tab-cp4" aria-controls="cp4-tournament" aria-selected="true" data-checkpoint="cp4" data-status="stale">
+<a class="cp-step is-active" href="#candidates" role="tab" id="cp-tab-cp4" aria-controls="cp4-tournament" aria-selected="true" data-checkpoint="cp4" data-status="approved">
       <div class="cp-step-head">
         <span class="cp-step-num"><i class="cp-step-dot" aria-hidden="true"></i>CP4</span>
-        <span class="cp-step-hashes"><span class="cp-step-hash">e4a6c3ea</span></span>
+        <span class="cp-step-hashes"><span class="cp-step-hash">6b44624b</span></span>
       </div>
       <div class="cp-step-title" title="4. Tournament &amp; Selection">4. Tournament</div>
       <div class="cp-step-meta">
-        <span class="cp-pill cp-pill--stale">STALE — NEEDS RE-CONFIRM</span>
+        <span class="cp-pill cp-pill--approved">APPROVED · Full Student Design Team</span>
       </div>
-      <span class="cp-step-stale-hint" title="ranking.json changed (8f3fc52a -&gt; ac977fbe)">ranking.json changed (8f3fc52a -&gt; ac977fbe)</span>
+      
     </a>
   </nav><!--/agent-frc:cp-stepper-->
       <nav class="cp-subnav-shelf" id="cp-subnav-shelf" aria-label="Active checkpoint sections">
@@ -2841,103 +2848,165 @@ a.cp-step:focus-visible{outline:2px solid var(--accent,#ff8c42);outline-offset:-
       <h3 style="margin-bottom:6px">driver=veteran</h3>
       <div style="overflow-x:auto">
         <table class="opp-table">
-          <thead><tr><th>Rank</th><th>Archetype</th><th class="n">Mean (±SE)</th><th>Status</th><th>Class</th></tr></thead>
+          <thead><tr><th>Rank</th><th>Alliance</th><th class="n">W-L-T</th><th class="n">Mean (±SE)</th><th class="n">Nash%</th><th>Best Counter</th><th>Bottlenecks</th><th>Status</th><th>Class</th></tr></thead>
           <tbody><tr>
         <td>#1</td>
-        <td><strong>Double Bump Hoarder + Banker</strong></td>
-        <td class="n">72.5 ± 9.8</td>
+        <td><strong>Triple Trench Rush (2x L3 + Turret)</strong><br><small class="muted"><code>triple-trench-rush</code></small></td>
+        <td class="n">7-1-0</td>
+        <td class="n">56.9 ± 7</td>
+        <td class="n">99%</td>
+        <td><code>double-bump-banker</code> (+4)</td>
+        <td><div class="cp-diag-chips"><span class="cp-tag">Wait 0.7s</span><span class="cp-tag">Def 2.4s</span><span class="cp-tag">Dbl 0.24</span><span class="cp-tag">Blk 0</span></div></td>
         <td><span class="cp-pill cp-pill--exploratory">UNSETTLED</span></td>
         <td><span class="cp-tag">unsettled-leader</span></td>
       </tr>
 <tr>
         <td>#2</td>
-        <td><strong>Triple Trench Rush (2x L3 + Turret)</strong></td>
-        <td class="n">40.3 ± 11.1</td>
+        <td><strong>Double Bump Hoarder + Banker</strong><br><small class="muted"><code>double-bump-banker</code></small></td>
+        <td class="n">7-1-0</td>
+        <td class="n">58.9 ± 9.8</td>
+        <td class="n">1%</td>
+        <td><code>triple-trench-rush</code> (-4)</td>
+        <td><div class="cp-diag-chips"><span class="cp-tag">Wait 1.8s</span><span class="cp-tag">Def 0.7s</span><span class="cp-tag">Dbl 0.47</span><span class="cp-tag">Blk 0</span></div></td>
         <td><span class="cp-pill cp-pill--exploratory">UNSETTLED</span></td>
         <td><span class="cp-tag">unsettled</span></td>
       </tr>
 <tr>
         <td>#3</td>
-        <td><strong>Bump Hoarder + Trench L3 + Banker</strong></td>
-        <td class="n">1.4 ± 9.1</td>
+        <td><strong>Bump Hoarder + Trench L3 + Banker</strong><br><small class="muted"><code>bump-trench-banker</code></small></td>
+        <td class="n">4-4-0</td>
+        <td class="n">10.3 ± 8</td>
+        <td class="n">0%</td>
+        <td><code>triple-trench-rush</code> (-40)</td>
+        <td><div class="cp-diag-chips"><span class="cp-tag">Wait 1.3s</span><span class="cp-tag">Def 1.1s</span><span class="cp-tag">Dbl 0.65</span><span class="cp-tag">Blk 0</span></div></td>
         <td><span class="cp-pill cp-pill--exploratory">UNSETTLED</span></td>
         <td><span class="cp-tag">unsettled</span></td>
       </tr>
 <tr>
         <td>#4</td>
-        <td><strong>Bump Hoarder + Banker + Chute Local</strong></td>
-        <td class="n">-13.7 ± 10.4</td>
+        <td><strong>Bump Hoarder + Banker + Chute Local</strong><br><small class="muted"><code>outpost-service-chain</code></small></td>
+        <td class="n">2-6-0</td>
+        <td class="n">-20 ± 4.6</td>
+        <td class="n">0%</td>
+        <td><code>triple-trench-rush</code> (-66.3)</td>
+        <td><div class="cp-diag-chips"><span class="cp-tag">Wait 8.5s</span><span class="cp-tag">Def 0.5s</span><span class="cp-tag">Dbl 0.94</span><span class="cp-tag">Blk 0</span></div></td>
         <td><span class="cp-pill cp-pill--exploratory">UNSETTLED</span></td>
         <td><span class="cp-tag">unsettled</span></td>
       </tr>
 <tr>
         <td>#5</td>
-        <td><strong>Bump Hoarder + Trench L3 + Corridor Warden</strong></td>
-        <td class="n">-100.5 ± 11.4</td>
+        <td><strong>Bump Hoarder + Trench L3 + Corridor Warden</strong><br><small class="muted"><code>trench-warden-defense</code></small></td>
+        <td class="n">0-8-0</td>
+        <td class="n">-106.1 ± 8.6</td>
+        <td class="n">0%</td>
+        <td><code>double-bump-banker</code> (-142.3)</td>
+        <td><div class="cp-diag-chips"><span class="cp-tag">Wait 1.1s</span><span class="cp-tag">Def 47.5s</span><span class="cp-tag">Dbl 0.24</span><span class="cp-tag">Blk 465.41</span></div></td>
         <td><span class="cp-pill cp-pill--approved">SETTLED</span></td>
         <td><span class="cp-tag">dominated</span></td>
       </tr></tbody>
         </table>
       </div>
+      <div class="cp-meta-replays"><div class="cp-meta-replay-row" data-replay-run="cp3a-driver-veteran-triple-trench-rush-vs-double-bump-banker">
+            <div class="cp-meta-replay-meta">
+              <div class="cp-meta-replay-head">
+                <strong>CP3a Meta (driver=veteran): triple-trench-rush (BLUE) vs double-bump-banker (RED)</strong>
+                <span class="cp-engine-pill cp-engine-pill--physics3d" data-engine="physics3d" title="250 Hz 3D rigid-body &amp; contact dynamics; omits battery sag, thermal derating, and worn-carpet calibration unless coupled">3D Physics · MuJoCo</span>
+              </div>
+              <span class="cp-meta-replay-note">Confirmation seed: BLUE 347 – RED 354 · Tier-2 confirmation replay (distinct from Tier-1 Mean ±SE above)</span>
+              
+            </div>
+            <a class="cta cp-watch-btn" href="replays/index.html?run=cp3a-driver-veteran-triple-trench-rush-vs-double-bump-banker" data-motion-title="CP3a Meta (driver=veteran): triple-trench-rush (BLUE) vs double-bump-banker (RED)">▶ Watch 3D Match</a>
+          </div></div>
     </article>
 <article class="cp-meta-card" data-checkpoint="cp3a" data-param="driver=rookie">
       <h3 style="margin-bottom:6px">driver=rookie</h3>
       <div style="overflow-x:auto">
         <table class="opp-table">
-          <thead><tr><th>Rank</th><th>Archetype</th><th class="n">Mean (±SE)</th><th>Status</th><th>Class</th></tr></thead>
+          <thead><tr><th>Rank</th><th>Alliance</th><th class="n">W-L-T</th><th class="n">Mean (±SE)</th><th class="n">Nash%</th><th>Best Counter</th><th>Bottlenecks</th><th>Status</th><th>Class</th></tr></thead>
           <tbody><tr>
         <td>#1</td>
-        <td><strong>Double Bump Hoarder + Banker</strong></td>
-        <td class="n">66.9 ± 10.9</td>
-        <td><span class="cp-pill cp-pill--approved">SETTLED</span></td>
-        <td><span class="cp-tag">meta-staple</span></td>
+        <td><strong>Triple Trench Rush (2x L3 + Turret)</strong><br><small class="muted"><code>triple-trench-rush</code></small></td>
+        <td class="n">8-0-0</td>
+        <td class="n">38.3 ± 8.3</td>
+        <td class="n">100%</td>
+        <td><code>double-bump-banker</code> (+15.5)</td>
+        <td><div class="cp-diag-chips"><span class="cp-tag">Wait 0.9s</span><span class="cp-tag">Def 1.9s</span><span class="cp-tag">Dbl 2.82</span><span class="cp-tag">Blk 0</span></div></td>
+        <td><span class="cp-pill cp-pill--exploratory">UNSETTLED</span></td>
+        <td><span class="cp-tag">unsettled-leader</span></td>
       </tr>
 <tr>
         <td>#2</td>
-        <td><strong>Triple Trench Rush (2x L3 + Turret)</strong></td>
-        <td class="n">34.1 ± 8</td>
-        <td><span class="cp-pill cp-pill--approved">SETTLED</span></td>
-        <td><span class="cp-tag">dominated</span></td>
+        <td><strong>Double Bump Hoarder + Banker</strong><br><small class="muted"><code>double-bump-banker</code></small></td>
+        <td class="n">6-2-0</td>
+        <td class="n">56.1 ± 11.1</td>
+        <td class="n">0%</td>
+        <td><code>triple-trench-rush</code> (-15.5)</td>
+        <td><div class="cp-diag-chips"><span class="cp-tag">Wait 1.5s</span><span class="cp-tag">Def 0.7s</span><span class="cp-tag">Dbl 4.06</span><span class="cp-tag">Blk 0</span></div></td>
+        <td><span class="cp-pill cp-pill--exploratory">UNSETTLED</span></td>
+        <td><span class="cp-tag">unsettled</span></td>
       </tr>
 <tr>
         <td>#3</td>
-        <td><strong>Bump Hoarder + Trench L3 + Banker</strong></td>
-        <td class="n">7.3 ± 8</td>
+        <td><strong>Bump Hoarder + Trench L3 + Banker</strong><br><small class="muted"><code>bump-trench-banker</code></small></td>
+        <td class="n">4-4-0</td>
+        <td class="n">15.9 ± 7</td>
+        <td class="n">0%</td>
+        <td><code>double-bump-banker</code> (-51.5)</td>
+        <td><div class="cp-diag-chips"><span class="cp-tag">Wait 1.2s</span><span class="cp-tag">Def 1.1s</span><span class="cp-tag">Dbl 5.1</span><span class="cp-tag">Blk 0</span></div></td>
         <td><span class="cp-pill cp-pill--approved">SETTLED</span></td>
         <td><span class="cp-tag">dominated</span></td>
       </tr>
 <tr>
         <td>#4</td>
-        <td><strong>Bump Hoarder + Banker + Chute Local</strong></td>
-        <td class="n">3.6 ± 10.8</td>
-        <td><span class="cp-pill cp-pill--exploratory">UNSETTLED</span></td>
-        <td><span class="cp-tag">unsettled</span></td>
+        <td><strong>Bump Hoarder + Banker + Chute Local</strong><br><small class="muted"><code>outpost-service-chain</code></small></td>
+        <td class="n">2-6-0</td>
+        <td class="n">-16.1 ± 12.6</td>
+        <td class="n">0%</td>
+        <td><code>double-bump-banker</code> (-76.3)</td>
+        <td><div class="cp-diag-chips"><span class="cp-tag">Wait 6.7s</span><span class="cp-tag">Def 0.3s</span><span class="cp-tag">Dbl 6.73</span><span class="cp-tag">Blk 0</span></div></td>
+        <td><span class="cp-pill cp-pill--approved">SETTLED</span></td>
+        <td><span class="cp-tag">dominated</span></td>
       </tr>
 <tr>
         <td>#5</td>
-        <td><strong>Bump Hoarder + Trench L3 + Corridor Warden</strong></td>
-        <td class="n">-111.8 ± 9.4</td>
+        <td><strong>Bump Hoarder + Trench L3 + Corridor Warden</strong><br><small class="muted"><code>trench-warden-defense</code></small></td>
+        <td class="n">0-8-0</td>
+        <td class="n">-94.2 ± 8.2</td>
+        <td class="n">0%</td>
+        <td><code>double-bump-banker</code> (-112)</td>
+        <td><div class="cp-diag-chips"><span class="cp-tag">Wait 0.7s</span><span class="cp-tag">Def 47.4s</span><span class="cp-tag">Dbl 2.24</span><span class="cp-tag">Blk 465</span></div></td>
         <td><span class="cp-pill cp-pill--approved">SETTLED</span></td>
         <td><span class="cp-tag">dominated</span></td>
       </tr></tbody>
         </table>
       </div>
+      <div class="cp-meta-replays"><div class="cp-meta-replay-row" data-replay-run="cp3a-driver-rookie-triple-trench-rush-vs-double-bump-banker">
+            <div class="cp-meta-replay-meta">
+              <div class="cp-meta-replay-head">
+                <strong>CP3a Meta (driver=rookie): triple-trench-rush (BLUE) vs double-bump-banker (RED)</strong>
+                <span class="cp-engine-pill cp-engine-pill--physics3d" data-engine="physics3d" title="250 Hz 3D rigid-body &amp; contact dynamics; omits battery sag, thermal derating, and worn-carpet calibration unless coupled">3D Physics · MuJoCo</span>
+              </div>
+              <span class="cp-meta-replay-note">Confirmation seed: BLUE 346 – RED 317 · Tier-2 confirmation replay (distinct from Tier-1 Mean ±SE above)</span>
+              
+            </div>
+            <a class="cta cp-watch-btn" href="replays/index.html?run=cp3a-driver-rookie-triple-trench-rush-vs-double-bump-banker" data-motion-title="CP3a Meta (driver=rookie): triple-trench-rush (BLUE) vs double-bump-banker (RED)">▶ Watch 3D Match</a>
+          </div></div>
     </article></div>
-    <article class="cp-role-card" id="cp3a-role" data-cp-subnav="Match Role (CP3a)" data-checkpoint="cp3a" data-param="outpost-banker">
+    <article class="cp-role-card" id="cp3a-role" data-cp-subnav="Match Role (CP3a)" data-checkpoint="cp3a" data-param="trench-turret-cycler">
         <div class="cp-card-top">
           <div>
             <p class="eyebrow" style="margin-bottom:3px">CP3a · Match Role Selection</p>
-            <h3>TRENCH-Legal Outpost Banker &amp; Active-HUB Turret Cycler <code class="cp-hash">outpost-banker</code></h3>
+            <h3>TRENCH-Legal High-Volume Active-HUB Cycler <code class="cp-hash">trench-turret-cycler</code></h3>
           </div>
           <div class="cp-tags" style="align-items:center">
             <span class="cp-pill cp-pill--approved">APPROVED · Strategy Subteam</span>
-            <span class="cp-hash">sha256:0bb6e651</span>
+            <span class="cp-hash">sha256:33a257bd</span>
           </div>
         </div>
         
         <p style="margin:.45rem 0 0"><strong>Fallback role:</strong> <code>bump-hoard-l2</code></p>
-        <p style="margin:.45rem 0 0"><strong>Meta pattern narrative:</strong> Closed-Hub banking + lane-split offense dominate across both driver pressures while pure corridor defense finishes -100.5 to -111.8 pts (0-8-0). With floor_feed banking enabled on kernel d21d849, double-bump-banker takes #1 under BOTH Regional Veteran execution (+72.5+/-9.78, 7-1-0, 99.9% Nash) and Week-1 Qualification Rookie pressure (+66.88+/-10.87, 8-0-0, 99.9% Nash, meta-staple), with triple-trench-rush #2 in both (+40.25 and +34.06). outpost-banker anchors #1 in BOTH pressures.</p>
-        <p style="margin:.45rem 0 0"><strong>Rationale:</strong> Strategy Subteam selected outpost-banker (0.50 m TRENCH-legal frame, 24-FUEL unobstructed hopper, trimmed active-HUB turret shooter at 0.10 s/FUEL, and front low-release Outpost Corral banking for closed-HUB windows) because it anchors both #1 meta alliances across Veteran and Rookie driver pressures while preserving TRENCH agility and a lighter 43-48 kg budget. Tall BUMP-only L2 hoarding (bump-hoard-l2) is kept as the fallback role.</p>
+        <p style="margin:.45rem 0 0"><strong>Meta pattern narrative:</strong> Across both Regional Veteran and Week-1 Qualification Rookie pressures, high-volume active-HUB offense + closed-shift hoarding (#1 triple-trench-rush: +56.94+/-6.96, 7-1-0, 99.3% Nash veteran; +38.31+/-8.33, 8-0-0, 99.7% Nash rookie; #2 double-bump-banker: +58.88+/-9.83 and +56.06+/-11.11) dominates pure corridor defense (trench-warden-defense: -106.12 / -94.19, 0-8-0). Low-profile 0.50 m TRENCH-legal cyclers anchor #1 triple-trench-rush without BUMP congestion while collecting through closed 25 s HUB shifts.</p>
+        <p style="margin:.45rem 0 0"><strong>Rationale:</strong> Strategy Subteam selected a 0.50 m TRENCH-legal high-volume active-HUB cycler as our primary match role (with tall BUMP L2 bulk hoarding as fallback) so we can cross freely under the 0.56 m TRENCH arm, hoard a full batch during closed HUB shifts, and unload rapidly during active windows — then co-designed five distinct candidate concepts in CP3b to test fixed-hood drum throughput, 360-deg turret shooting-on-the-move, L3 climbing, Outpost Corral banking, and tall BUMP L2 capacity head-to-head in 3D physics.</p>
       </article>
     <div id="cp3b-pool" data-cp-subnav="Candidate Pool (7)" data-checkpoint="cp3b" style="margin-top:1.2rem">
         <div class="cp-section-head" style="margin-bottom:.4rem">
@@ -2946,12 +3015,12 @@ a.cp-step:focus-visible{outline:2px solid var(--accent,#ff8c42);outline-offset:-
             <h3>Candidate Concept Pool (7)</h3>
           </div>
           <div class="cp-tags" style="align-items:center">
-            <span class="cp-pill cp-pill--exploratory">EXPLORATORY · agent-exploratory</span>
-            <span class="cp-hash">sha256:7c4aa686</span>
+            <span class="cp-pill cp-pill--approved">APPROVED · Mechanical &amp; Strategy Subteams</span>
+            <span class="cp-hash">sha256:58dd614b</span>
           </div>
         </div>
         
-        <div class="cp-rationale"><strong>Candidate pool rationale:</strong> Approved the 6 right-sized post-PR #51 ranking concepts (including median-reference baselineControl) plus bump-hopper L1 baseline, with behavior pins aligned to studies/ranking.json (banker-corral.json on outpost-banker, allowedBehaviors cycler-auto-l1-teleop-l3.json on trench-climber-l3). All 7 concepts pass concept-check.mjs under kernel d21d849997b21cbc4c5d8d1eb9e70ba7f335753c.</div>
+        <div class="cp-rationale"><strong>Candidate pool rationale:</strong> Mechanical &amp; Strategy Subteams approved 6 distinct feasible concept allocations (plus bump-hopper L1 baseline) spanning low-profile 0.50 m TRENCH fixed-hood drum throughput (trench-drum), 360-deg shoot-on-the-move turret (trench-turret), 3-stage Auto L1 + Teleop L3 climber (trench-climber-l3), closed-shift Outpost Corral banking (outpost-banker), tall 0.70 m BUMP 38-FUEL bulk hoarder + L2 climber (bump-hopper-l2), and the seeded median-reference control. All candidates pass concept:check volumetric and R107/R405 envelope screens.</div>
         <div class="cp-pool-grid"><article class="cp-pool-card" data-checkpoint="cp3b" data-param="outpost-banker">
       <div class="cp-card-top">
         <div>
@@ -3829,34 +3898,13 @@ a.cp-step:focus-visible{outline:2px solid var(--accent,#ff8c42);outline-offset:-
         </div>
       </section>
       <div id="candidates-section" data-cp-subnav="Candidates (6)"><h2>Candidate pool</h2>
-    <section class="candidate-grid" id="candidates" data-checkpoint="cp4"><article class="cand-card" data-candidate="outpost-banker">
-      <div class="cand-head">
-        <div>
-          <h3>Outpost Banker</h3>
-          <p class="muted" style="margin:2px 0 0"><code>outpost-banker</code></p>
-        </div>
-        <span class="rank-badge">RANK #5</span>
-      </div>
-      <div class="opp-pills"><span class="opp-pill">Solo foundation PASS</span></div>
-      <dl class="metrics">
-        <div><dt>Mean margin</dt><dd>-5.5</dd></div>
-        <div><dt>Worst margin</dt><dd>-56.2</dd></div>
-        <div><dt>Hopper</dt><dd>24 pcs</dd></div>
-        <div><dt>Mass max</dt><dd>105.8 lb</dd></div>
-      </dl>
-      <div>
-        <p class="eyebrow" style="margin-bottom:6px">Consequential matches (2)</p>
-        <ul class="match-links"><li><a class="match-link" href="replays/index.html?run=outpost-banker-regional-s2&amp;bot=B1"><strong>Watch: #3 outpost-banker [regional] (seed 2, 241-215)</strong><small>Consequential 6-robot 3D MuJoCo match in regional median field (ranking mean margin +66.2 pts, seed 2).</small></a></li>
-<li><a class="match-link" href="replays/index.html?run=outpost-banker-strong-opponents-s1&amp;bot=B1"><strong>Watch: #3 outpost-banker [strong-opponents] (seed 1, 243-211)</strong><small>Consequential 6-robot 3D MuJoCo match in strong-red opponents (ranking mean margin +13.5 pts, seed 1).</small></a></li></ul>
-      </div>
-    </article>
-<article class="cand-card" data-candidate="trench-drum">
+    <section class="candidate-grid" id="candidates" data-checkpoint="cp4"><article class="cand-card is-selected" data-candidate="trench-drum" data-selected="true">
       <div class="cand-head">
         <div>
           <h3>Trench Drum</h3>
           <p class="muted" style="margin:2px 0 0"><code>trench-drum</code></p>
         </div>
-        <span class="rank-badge">RANK #1</span>
+        <span class="selected-badge">SELECTED</span>
       </div>
       <div class="opp-pills"><span class="opp-pill">Solo foundation PASS</span></div>
       <dl class="metrics">
@@ -3932,6 +3980,27 @@ a.cp-step:focus-visible{outline:2px solid var(--accent,#ff8c42);outline-offset:-
         <p class="eyebrow" style="margin-bottom:6px">Consequential matches (2)</p>
         <ul class="match-links"><li><a class="match-link" href="replays/index.html?run=trench-climber-l3-regional-s1&amp;bot=B1"><strong>Watch: #2 trench-climber-l3 [regional] (seed 1, 267-213)</strong><small>Consequential 6-robot 3D MuJoCo match in regional median field (ranking mean margin +71.3 pts, seed 1).</small></a></li>
 <li><a class="match-link" href="replays/index.html?run=trench-climber-l3-strong-opponents-s1&amp;bot=B1"><strong>Watch: #2 trench-climber-l3 [strong-opponents] (seed 1, 265-206)</strong><small>Consequential 6-robot 3D MuJoCo match in strong-red opponents (ranking mean margin +22.7 pts, seed 1).</small></a></li></ul>
+      </div>
+    </article>
+<article class="cand-card" data-candidate="outpost-banker">
+      <div class="cand-head">
+        <div>
+          <h3>Outpost Banker</h3>
+          <p class="muted" style="margin:2px 0 0"><code>outpost-banker</code></p>
+        </div>
+        <span class="rank-badge">RANK #5</span>
+      </div>
+      <div class="opp-pills"><span class="opp-pill">Solo foundation PASS</span></div>
+      <dl class="metrics">
+        <div><dt>Mean margin</dt><dd>-5.5</dd></div>
+        <div><dt>Worst margin</dt><dd>-56.2</dd></div>
+        <div><dt>Hopper</dt><dd>24 pcs</dd></div>
+        <div><dt>Mass max</dt><dd>105.8 lb</dd></div>
+      </dl>
+      <div>
+        <p class="eyebrow" style="margin-bottom:6px">Consequential matches (2)</p>
+        <ul class="match-links"><li><a class="match-link" href="replays/index.html?run=outpost-banker-regional-s2&amp;bot=B1"><strong>Watch: #3 outpost-banker [regional] (seed 2, 241-215)</strong><small>Consequential 6-robot 3D MuJoCo match in regional median field (ranking mean margin +66.2 pts, seed 2).</small></a></li>
+<li><a class="match-link" href="replays/index.html?run=outpost-banker-strong-opponents-s1&amp;bot=B1"><strong>Watch: #3 outpost-banker [strong-opponents] (seed 1, 243-211)</strong><small>Consequential 6-robot 3D MuJoCo match in strong-red opponents (ranking mean margin +13.5 pts, seed 1).</small></a></li></ul>
       </div>
     </article>
 <article class="cand-card" data-candidate="median-reference">
