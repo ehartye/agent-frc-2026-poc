@@ -1,14 +1,14 @@
 {
   "schema": "agent-frc/concept-handoff@1",
   "handoffId": "ch-netted-trench-turret-e72c8d486c",
-  "createdAt": "2026-12-31T20:40:56.413Z",
+  "createdAt": "2026-12-31T23:11:09.394Z",
   "origin": {
     "mode": "promoted",
     "selectionFile": "kickoff/concept-selection.json",
     "studyId": "ranking",
     "candidateId": "netted-trench-turret",
     "architectureName": "Netted Trench Turret",
-    "basis": "Full Student Design Team selected netted-trench-turret (#1 overall at +183.87 +/- 28.74 mean margin across 5 matched 6-robot contexts x 6 seeds = 150 matches, ONLY robot positive in all 5 contexts with +9.83 worst margin, #1 RP 4.60, Pareto-optimal, 0.8 max regret, and 0 focal fouls / 30-for-30 focalQc=True). Combining a 0.50 m stowed TRENCH-legal chassis, zero-extension under-bumper roller intake (0.07 s/FUEL), netted expandable hopper (0.76 m / 0.30 m -> 60 FUEL within R104/R105/R107, automatically routing over BUMP when loaded above stowed capacity), 330-deg coaxial turret shooting on the move (20 FUEL/s), and inactive-shift neutral-zone ferry_stock passing beats bump-hopper-l2 (+140.13), deploying-trench-drum (+122.10), rigid-trench-drum (+83.67 ablation baseline), and trench-climber-l3 (+71.67), while leading solo physics3d scoring at 254.67 pts.",
+    "basis": "Full Student Design Team selected netted-trench-turret (#1 overall at +174.03 mean margin across 5 matched 6-robot contexts x 6 seeds = 150 matches, Pareto-optimal, +436.0 in playoff-shot-blocker-counter, +256.0 regional, +211.83 strong-opponents, 0 rule violations across all 150 matches after ferry-passer-safe.json fixed the inactive-shift-starvation B2 req.g403 AUTO overshoot). Combining a 0.50 m stowed TRENCH-legal chassis, zero-extension under-bumper roller intake (0.07 s/FUEL), netted expandable hopper (0.76 m / 0.30 m -> 60 FUEL within R104/R105/R107), 330-deg coaxial turret shooting on the move (20 FUEL/s), and inactive-shift neutral-zone ferry_stock passing beats bump-hopper-l2 (+148.23, worst +8.00, #1 RP 4.50), deploying-trench-drum (+119.20), rigid-trench-drum (+74.37 ablation baseline), and trench-climber-l3 (+29.87), while leading solo physics3d scoring at 254.67 pts.",
     "actor": {
       "kind": "students",
       "who": "Full Student Design Team"
