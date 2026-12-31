@@ -1,0 +1,175 @@
+{
+  "schema": "agent-frc/layout-judgement@2",
+  "issue": "trench-drum-2.0",
+  "source": {
+    "file": "cad/preliminary-design/releases/2.0/design.json"
+  },
+  "records": {
+    "folder": "cad/preliminary-design/releases/2.0/records"
+  },
+  "requirements": {
+    "file": "cad/preliminary-design/requirements.json"
+  },
+  "narrative": {
+    "file": "cad/preliminary-design/releases/2.0/narrative.md",
+    "objectives": [
+      {
+        "objective": "Stay <= 500 mm TRENCH-legal across all stowed and operating poses",
+        "disposition": "represented",
+        "basis": "Checked across acquire, transfer, deliver_hub, and park against envelope.stowedHeightMm <= 500 mm and envelope.maxHeightMm <= 500 mm (<= 495 mm max across all poses)."
+      },
+      {
+        "objective": "Hold 26 FUEL in an unobstructed low floor hopper with full-load mass accounting",
+        "disposition": "represented",
+        "basis": "Verified via kernel cargo job: full-area Z=120..494 mm walled hopper (bayEnvelopeOk = true, bayContainmentOk = true, packedGridCount = 26 >= 26, 0.1309 m^3 clear bay), 26 discrete non-overlapping FUEL spheres (5.59 kg fuel_payload), passagesOk = true, and 44.59 kg loaded swerve_drive.movingKg (39.0 kg dry, loaded [42.58, 46.60] kg inside 42-47 kg target)."
+      },
+      {
+        "objective": "Acquire 150.1 mm floor FUEL over continuous front bumper within <= 250 mm reach",
+        "disposition": "represented",
+        "basis": "Full-width 620 mm over-bumper roller intake deploys forward within <= 250 mm reach in acquire; floor_acquire planar trial passes across parameter brackets with intake_roller_slot (+/-4 mm) adjustment and unpowered control rejection."
+      },
+      {
+        "objective": "Score 26-FUEL volleys into active Blue HUB via fixed 65 deg 3-wheel drum shooter",
+        "disposition": "represented",
+        "basis": "Fixed 65 deg 3-wheel drum shooter and curved polycarbonate hood stay <= 494 mm; cargo.launchPorts (drum_hub_launcher, ignoreGroups drum_shooter audited to role mechanism) verifies > 10 mm 3D sphere-sweep clearance over stepped drum_well_shroud; drum_hub_launch_planar and 3D MuJoCo drum_hub_launch trials confirm arcing over Z=1829 mm rim into Blue HUB basin with low-speed control rejection."
+      },
+      {
+        "objective": "Endgame TOWER climbing",
+        "disposition": "out-of-scope",
+        "basis": "Selected trench-drum concept has no climber (climb: none); endgame scoring focuses on fast both-active HUB volleys."
+      }
+    ]
+  },
+  "conceptHandoff": {
+    "file": "cad/preliminary-design/releases/2.0/concept-handoff.json"
+  },
+  "premises": [],
+  "rules": {
+    "minGapMm": 1,
+    "depth": 9,
+    "allowanceBasis": "1 mm minimum clearance reserve across blockout envelope and moving groups",
+    "pathToleranceMm": 20
+  },
+  "purposes": {
+    "park": [
+      "park"
+    ],
+    "service": {
+      "service_intake": {
+        "extract": true
+      }
+    }
+  },
+  "motions": {
+    "service_intake": {
+      "absent": [
+        "trench_portal",
+        "hub_target"
+      ]
+    }
+  },
+  "cycle": [
+    {
+      "phase": "acquire",
+      "motions": [
+        "acquire"
+      ]
+    },
+    {
+      "phase": "retain",
+      "notApplicable": "Full-height Z=494 mm hopper walls and front ramp retain 26 FUEL passively while driving through TRENCH and over BUMP."
+    },
+    {
+      "phase": "transfer",
+      "motions": [
+        "transfer"
+      ]
+    },
+    {
+      "phase": "deliver",
+      "motions": [
+        "deliver_hub"
+      ]
+    },
+    {
+      "phase": "reset",
+      "notApplicable": "Fixed-angle 65 deg drum shooter requires no turret or hood reset; intake completes stow in park."
+    },
+    {
+      "phase": "endgame",
+      "notApplicable": "Selected trench-drum architecture has no endgame climber (scores into both-active HUB)."
+    },
+    {
+      "phase": "park",
+      "motions": [
+        "park"
+      ]
+    },
+    {
+      "phase": "service",
+      "motions": [
+        "service_intake"
+      ]
+    }
+  ],
+  "control": {
+    "motion": "acquire",
+    "displaced": "bumper_front",
+    "moving": "intake_arm_l",
+    "offsetMm": [
+      0,
+      0,
+      150
+    ],
+    "basis": "Raise fixed bumper_front 150 mm into the sweeping path of intake_arm_l during acquire to prove collision rejection."
+  },
+  "missionCases": [
+    {
+      "name": "floor-acquire-over-bumper",
+      "trial": "floor_acquire",
+      "accomplishes": "acquired",
+      "objective": "Acquire 150.1 mm floor FUEL over continuous front bumper within <= 250 mm reach"
+    },
+    {
+      "name": "drum-hub-launch-3d",
+      "trial": "drum_hub_launch",
+      "accomplishes": "scored",
+      "objective": "Score 26-FUEL volleys into active Blue HUB via fixed 65 deg 3-wheel drum shooter"
+    }
+  ],
+  "interactions": {
+    "floor_acquire": {
+      "decides": "Whether the full-width 620 mm over-bumper roller intake sweeps 150.1 mm floor FUEL over the 190 mm front bumper across roller friction and urethane stiffness tolerances, and what slotted bearing-block adjustment covers them.",
+      "trial": "floor_acquire"
+    },
+    "drum_hub_launch": {
+      "decides": "Whether the metering feeder roller and fixed 65 deg 3-wheel drum shooter launch 150.1 mm FUEL cleanly over the Z = 1829 mm Blue HUB rim into the catch basin across material and motor tolerances.",
+      "trial": "drum_hub_launch"
+    }
+  },
+  "risks": [
+    {
+      "id": "floor-acquire-over-bumper",
+      "risk": "Over-bumper roller must nip and lift 150.1 mm FUEL cleanly over the 190 mm front bumper across roller friction and urethane stiffness uncertainties.",
+      "closedBy": "Trial floor_acquire (covered by adjustment intake_roller_slot +/-4 mm across parameter brackets with half-step agreement and unpowered control rejection)."
+    },
+    {
+      "id": "drum-hub-trajectory",
+      "risk": "Fixed 65 deg 3-wheel drum shooter must accelerate FUEL reliably over the Z = 1829 mm Blue HUB funnel rim and settle inside the catch basin.",
+      "closedBy": "Trials drum_hub_launch_planar and 3D MuJoCo drum_hub_launch (passing across parameter brackets with half-step agreement and low-speed control rejection)."
+    },
+    {
+      "id": "drum-volley-recovery-bench",
+      "risk": "3-wheel drum speed recovery and metering feeder cadence consistency across full 26-FUEL volleys at 0.08 s/FUEL.",
+      "benchTest": {
+        "measure": "26-FUEL continuous volley HUB entry ratio at 2.0 m standoff and 12.5 FUEL/s feed rate",
+        "pass": 0.88,
+        "fail": 0.7,
+        "unit": "ratio"
+      }
+    }
+  ],
+  "page": {
+    "file": "cad/preliminary-design/releases/2.0/page.json"
+  }
+}

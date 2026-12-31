@@ -1,0 +1,24 @@
+{
+  "schema": "agent-frc/prelim-layout-checkpoint@1",
+  "checkpoint": "PD1",
+  "status": "approved",
+  "recordedAt": "2026-12-31T08:21:53.160Z",
+  "actor": {
+    "kind": "students",
+    "who": "Full Student Design Team"
+  },
+  "rationale": "Layout, mass (39.0 kg dry / 44.59 kg loaded), V_bus (10.57 V min), cargo containment (26 FUEL, 0.1309 m^3), launch cone (56.43 mm clearance), and all 7 conceptual North Star premises verified within bounds.",
+  "objectivesCount": 5,
+  "openObjectivesCount": 0,
+  "unwaivedReopenCount": 0,
+  "reviewedRun": {
+    "issue": "trench-drum-2.0",
+    "commit": "e23e64cd27a4d405c0d7dd6d3122baf7cd0d8231",
+    "status": "layout-checked",
+    "weightRangeKg": [
+      42.583999999999996,
+      46.597
+    ],
+    "minBusV": 10.573702816827822
+  }
+}

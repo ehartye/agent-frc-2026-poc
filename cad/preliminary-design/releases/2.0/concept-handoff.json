@@ -1,0 +1,428 @@
+{
+  "schema": "agent-frc/concept-handoff@1",
+  "handoffId": "ch-trench-drum-78d8732112",
+  "createdAt": "2026-12-31T07:39:12.264Z",
+  "origin": {
+    "mode": "promoted",
+    "selectionFile": "kickoff/concept-selection.json",
+    "studyId": "ranking",
+    "candidateId": "trench-drum",
+    "architectureName": "Trench Drum",
+    "basis": "Full Student Design Team selected trench-drum (#1 overall at +37.38 mean margin across 4 matched 6-robot contexts, tied #1 at 3.75 mean RP with 100% Energized RP, Pareto-optimal, and 0 focal fouls). Pairing a 0.50 m TRENCH-legal swerve chassis and 26-FUEL unobstructed low hopper with a simple fixed 65-deg hood drum shooter (0.08 s/FUEL, ~12.5 FUEL/s) outperforms heavier BUMP Hopper L2 (+16.38), shoot-on-the-move Trench Turret (+14.88), Trench Climber L3 (+12.67), and Outpost Banker (-5.50) while keeping the lightest 42-47 kg mass budget and lowest mechanical risk for Preliminary Design.",
+    "actor": {
+      "kind": "students",
+      "who": "Full Student Design Team"
+    }
+  },
+  "gameRef": {
+    "selectionFile": "kickoff/game-selection.json",
+    "season": "2026",
+    "snapshot": null
+  },
+  "conceptSnapshot": {
+    "schema": "frc-design-kernel/concept@1",
+    "id": "trench-drum",
+    "name": "Trench Drum",
+    "basis": "Low, light robot with a fixed-hood drum shooter and 26-FUEL unobstructed low hopper that empties in ~2.2 s whenever its HUB is active. TRENCH and BUMP access, no turret, no climb.",
+    "body": {
+      "frameLength": {
+        "value": 0.671,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Seeded square swerve frame within 2.794 m perimeter limit"
+      },
+      "frameWidth": {
+        "value": 0.671,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Seeded square swerve frame within 2.794 m perimeter limit"
+      },
+      "bumper": {
+        "value": 0.08,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Seeded standard bumper depth"
+      },
+      "stowedHeight": {
+        "value": 0.5,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Under the 0.5652 m TRENCH arm with margin"
+      },
+      "maxHeight": {
+        "value": 0.5,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Nothing extends upward"
+      },
+      "maxReach": {
+        "value": 0.25,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Seeded intake/mechanism horizontal reach"
+      },
+      "groundClearance": {
+        "value": 0.063,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Seeded bumper-zone high clearance for traversable interior ramps"
+      }
+    },
+    "mass": {
+      "min": 42,
+      "max": 47,
+      "unit": "kg",
+      "label": "assumed",
+      "basis": "No turret, no climber, full-length low hopper; 81-90 % of the 52.16 kg limit"
+    },
+    "drive": {
+      "type": "swerve",
+      "topSpeed": {
+        "value": 4.8,
+        "unit": "m/s",
+        "label": "assumed",
+        "basis": "Lighter robot geared for speed"
+      },
+      "accel": {
+        "value": 4.5,
+        "unit": "m/s2",
+        "label": "assumed",
+        "basis": "Seeded swerve acceleration"
+      },
+      "rotation": {
+        "value": 280,
+        "unit": "deg/s",
+        "label": "assumed",
+        "basis": "Seeded yaw rate"
+      }
+    },
+    "inputs": [
+      {
+        "id": "in",
+        "face": "front",
+        "pieces": [
+          "fuel"
+        ],
+        "width": {
+          "value": 0.62,
+          "unit": "m",
+          "label": "assumed",
+          "basis": "Full-width intake"
+        },
+        "extension": {
+          "value": 0.16,
+          "unit": "m",
+          "label": "assumed",
+          "basis": "Seeded intake deployment reach"
+        },
+        "headingTolerance": {
+          "value": 40,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "Seeded acquisition heading tolerance"
+        },
+        "secondsPerPiece": {
+          "value": 0.2,
+          "unit": "s",
+          "label": "assumed",
+          "basis": "Full-width intake about 5 FUEL/s"
+        },
+        "requiresStop": false,
+        "acquireHeight": {
+          "min": 0,
+          "max": 0.25,
+          "unit": "m",
+          "label": "assumed",
+          "basis": "Floor pickup height band"
+        }
+      }
+    ],
+    "storage": {
+      "capacity": {
+        "fuel": {
+          "value": 26,
+          "unit": "pieces",
+          "label": "assumed",
+          "basis": "Unobstructed low hopper over the 0.671 m frame below 0.50 m after stepping down the front firing-sector wall to clear the 65 deg drum launch cone (26 FUEL packed inside unobstructed bay)"
+        }
+      },
+      "transferTime": {
+        "value": 0.15,
+        "unit": "s",
+        "label": "assumed",
+        "basis": "Seeded internal transfer latency"
+      }
+    },
+    "outputs": [
+      {
+        "id": "out",
+        "face": "front",
+        "kind": "ranged",
+        "pieces": [
+          "fuel"
+        ],
+        "secondsPerPiece": {
+          "value": 0.08,
+          "unit": "s",
+          "label": "assumed",
+          "basis": "Multi-wheel drum about 12 FUEL/s"
+        },
+        "requiresStop": true,
+        "successFraction": {
+          "value": 0.88,
+          "unit": "1",
+          "label": "assumed",
+          "basis": "Assumed stationary accuracy with a fixed hood; a premise to measure"
+        },
+        "ranged": {
+          "releaseHeight": {
+            "value": 0.45,
+            "unit": "m",
+            "label": "assumed",
+            "basis": "Drum exit below the stowed height"
+          },
+          "launchSpeed": {
+            "min": 5,
+            "max": 10.5,
+            "unit": "m/s",
+            "label": "assumed",
+            "basis": "Seeded mid-range launch envelope"
+          },
+          "elevation": {
+            "min": 65,
+            "max": 65,
+            "unit": "deg",
+            "label": "assumed",
+            "basis": "Fixed hood"
+          },
+          "aimTolerance": {
+            "value": 6,
+            "unit": "deg",
+            "label": "assumed",
+            "basis": "Seeded aiming tolerance"
+          },
+          "turret": {
+            "min": -5,
+            "max": 5,
+            "unit": "deg",
+            "label": "assumed",
+            "basis": "No turret: the drivetrain aims"
+          },
+          "turretSlew": {
+            "value": 360,
+            "unit": "deg/s",
+            "label": "assumed",
+            "basis": "Seeded turret slew rate"
+          }
+        }
+      }
+    ],
+    "concurrency": {
+      "intakeWhileScoring": false
+    }
+  },
+  "premises": [
+    {
+      "id": "ranking.trench-drum.envelope.stowedHeight",
+      "scenario": "trench-drum as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, emergent-best-counter.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "geometry",
+      "basis": "Conceptual envelope stowed height 0.5 m (500 mm), labelled assumed: Under the 0.5652 m TRENCH arm with margin.",
+      "unit": "mm",
+      "interfaces": [
+        "robot"
+      ],
+      "criterion": {
+        "range": [
+          0,
+          500
+        ]
+      },
+      "observes": "envelope.stowedHeightMm",
+      "betterDirection": "lower",
+      "base": 500,
+      "authored": {
+        "value": 0.5,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "ranking.trench-drum.envelope.maxHeight",
+      "scenario": "trench-drum as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, emergent-best-counter.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "geometry",
+      "basis": "Conceptual envelope max height 0.5 m (500 mm), labelled assumed: Nothing extends upward.",
+      "unit": "mm",
+      "interfaces": [
+        "robot"
+      ],
+      "criterion": {
+        "range": [
+          0,
+          500
+        ]
+      },
+      "observes": "envelope.maxHeightMm",
+      "betterDirection": "lower",
+      "base": 500,
+      "authored": {
+        "value": 0.5,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "ranking.trench-drum.envelope.frameLength",
+      "scenario": "trench-drum as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, emergent-best-counter.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "geometry",
+      "basis": "Conceptual envelope frame length 0.671 m (671 mm), labelled assumed: Seeded square swerve frame within 2.794 m perimeter limit.",
+      "unit": "mm",
+      "interfaces": [
+        "robot"
+      ],
+      "criterion": {
+        "range": [
+          0,
+          671
+        ]
+      },
+      "observes": "envelope.frameLengthMm",
+      "betterDirection": "lower",
+      "base": 671,
+      "authored": {
+        "value": 0.671,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "ranking.trench-drum.envelope.frameWidth",
+      "scenario": "trench-drum as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, emergent-best-counter.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "geometry",
+      "basis": "Conceptual envelope frame width 0.671 m (671 mm), labelled assumed: Seeded square swerve frame within 2.794 m perimeter limit.",
+      "unit": "mm",
+      "interfaces": [
+        "robot"
+      ],
+      "criterion": {
+        "range": [
+          0,
+          671
+        ]
+      },
+      "observes": "envelope.frameWidthMm",
+      "betterDirection": "lower",
+      "base": 671,
+      "authored": {
+        "value": 0.671,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "ranking.trench-drum.envelope.maxReach",
+      "scenario": "trench-drum as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, emergent-best-counter.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "geometry",
+      "basis": "Conceptual envelope max horizontal reach 0.25 m (250 mm), labelled assumed: Seeded intake/mechanism horizontal reach.",
+      "unit": "mm",
+      "interfaces": [
+        "robot"
+      ],
+      "criterion": {
+        "range": [
+          0,
+          250
+        ]
+      },
+      "observes": "envelope.maxReachMm",
+      "betterDirection": "lower",
+      "base": 250,
+      "authored": {
+        "value": 0.25,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "ranking.trench-drum.storage.capacity.fuel",
+      "scenario": "trench-drum as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, emergent-best-counter.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "storage",
+      "basis": "Conceptual storage capacity 26 pieces of fuel, labelled assumed: Unobstructed low hopper over the 0.671 m frame below 0.50 m after stepping down the front firing-sector wall to clear the 65 deg drum launch cone (26 FUEL packed inside unobstructed bay).",
+      "unit": "pieces",
+      "interfaces": [
+        "storage"
+      ],
+      "criterion": {
+        "range": [
+          26,
+          200
+        ]
+      },
+      "observes": "storage.capacity.fuel",
+      "pointer": "/storage/capacity/fuel/value",
+      "betterDirection": "higher",
+      "base": 26,
+      "authored": {
+        "value": 26,
+        "unit": "pieces"
+      }
+    },
+    {
+      "id": "ranking.trench-drum.massKg",
+      "scenario": "trench-drum as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, emergent-best-counter.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "mass",
+      "basis": "Mass range 42–47 kg (42–47 kg), labelled assumed, from the concept document: No turret, no climber, full-length low hopper; 81-90 % of the 52.16 kg limit. The drive and rate assumptions of trench-drum were made for a robot at most 47 kg.",
+      "unit": "kg",
+      "interfaces": [
+        "robot"
+      ],
+      "criterion": {
+        "range": [
+          0,
+          47
+        ]
+      },
+      "observes": "mass.rangeKg",
+      "betterDirection": "lower",
+      "base": 47,
+      "authored": {
+        "min": 42,
+        "max": 47,
+        "unit": "kg"
+      }
+    }
+  ],
+  "designCriteriaDefaults": {
+    "minBusV": 9,
+    "massAccountingHints": {}
+  }
+}

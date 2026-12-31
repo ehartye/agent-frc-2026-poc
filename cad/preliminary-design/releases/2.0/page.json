@@ -1,0 +1,141 @@
+{
+  "schema": "agent-frc/review-page@1",
+  "title": "Trench Drum 2.0",
+  "context": "2026 REBUILT · Preliminary Design",
+  "architecture": "Rear-chamfered 671 x 671 mm high-clearance (63 mm) swerve drivetrain, lowered belly-pan battery pocket, full-area Z = 494 mm unobstructed 26-FUEL low floor hopper, stepped rear drum_well_shroud clearing the 65 deg drum launch cone, full-width 620 mm over-bumper roller intake, and fixed 65 deg 3-wheel drum shooter (no turret, no climber).",
+  "focus": "Verify all 7 conceptual North Star premises within bounds (<= 500 mm TRENCH height across all poses, 671 x 671 mm frame, <= 250 mm reach, 26-FUEL hopper with bayContainmentOk = true and packedGridCount = 26, 44.59 kg loaded / 39.0 kg dry mass inside 42-47 kg target), 3D sphere-sweep launch clearance 56.43 mm on drum_hub_launcher, planar floor_acquire + 3D MuJoCo drum_hub_launch trials, and official 2026 FIRST field GLB alignment facing the Blue HUB.",
+  "alliance": "blue",
+  "notes": [
+    "Major Architecture 2.0 (67 robot solids + 3 field trial fixtures: 41 chassis/mechanism solids + 26 discrete 150.114 mm FUEL spheres) promotes conceptual winner trench-drum (#1 overall at +37.38 mean margin, 3.75 mean RP, 100% Energized RP) and supersedes Outpost Banker 1.4 while preserving releases 1.0–1.4 intact.",
+    "Fixed 65 deg 3-wheel drum shooter eliminates turret and climber complexity, keeping dry robot mass at 39.0 kg ([37.3, 40.7] kg) and full-load 26-FUEL operating mass at 44.59 kg ([42.58, 46.60] kg <= 47.0 kg) with 10.57 V minimum loaded bus (>= 9.0 V floor).",
+    "Hydrated official 2026 field CAD (viewer-field.glb) aligns the robot at [1.645 m, 0.0 m] facing +X straight at the Blue HUB [3.645 m, 0.0 m] with Blue TRENCH portals flanking via fieldTransformMm, hiding synthetic trial fixtures when the official GLB is active.",
+    "Slotted bearing-block adjustment (intake_roller_slot, +/-4 mm) tunes over-bumper intake compression across 18–30 kN/m urethane stiffness without changing the <= 495 mm stowed envelope."
+  ],
+  "links": [
+    {
+      "label": "Conceptual Showcase",
+      "href": "../../../index.html"
+    },
+    {
+      "label": "Superseded Outpost Banker 1.4",
+      "href": "../../index.html?release=1.4"
+    },
+    {
+      "label": "Superseded 1.3 Pre-LaunchPorts Baseline",
+      "href": "../../index.html?release=1.3"
+    },
+    {
+      "label": "Superseded 1.2 Unstepped Turret Well",
+      "href": "../../index.html?release=1.2"
+    },
+    {
+      "label": "Superseded 1.1 Half-Wall Baseline",
+      "href": "../../index.html?release=1.1"
+    },
+    {
+      "label": "Superseded 1.0 Regression",
+      "href": "../../index.html?release=1.0"
+    }
+  ],
+  "opening": "acquire",
+  "phases": {
+    "acquire": {
+      "title": "Deploy 620 mm over-bumper intake and sweep floor FUEL",
+      "headline": true
+    },
+    "transfer": {
+      "title": "Retract intake under 500 mm TRENCH envelope and stage FUEL",
+      "headline": true
+    },
+    "deliver": {
+      "title": "Launch 26-FUEL volley from fixed 65 deg 3-wheel drum into Blue HUB",
+      "headline": true
+    },
+    "park": {
+      "title": "Seat intake fully stowed inside 500 mm TRENCH envelope",
+      "headline": false
+    },
+    "service": {
+      "title": "Withdraw over-bumper intake assembly for pit roller service",
+      "headline": false
+    }
+  },
+  "solids": {
+    "frame_belly_pan": {
+      "subsystem": "Chassis",
+      "material": "6061-T6 aluminum plate",
+      "description": "Rear-chamfered 671 x 671 mm belly pan at 63 mm R405 ground clearance with lowered battery pocket and electronics deck."
+    },
+    "bumper_front": {
+      "subsystem": "Bumpers",
+      "material": "3/4 in plywood + 2.5 in foam + blue Cordura",
+      "description": "Continuous 80 mm front bumper segment (z = 63–190 mm)."
+    },
+    "intake_roller": {
+      "subsystem": "Intake",
+      "material": "Urethane-treaded 46 mm OD roller",
+      "description": "Full-width 620 mm over-bumper acquisition roller on +/-4 mm slotted bearing blocks."
+    },
+    "drum_wheel_c": {
+      "subsystem": "Drum Shooter",
+      "material": "Urethane-treaded 90 mm OD high-inertia drum",
+      "description": "Three-wheel drum on a common shaft driven at 1.5:1 by Kraken X60 for ~12.5 FUEL/s volleys."
+    },
+    "drum_hood": {
+      "subsystem": "Drum Shooter",
+      "material": "Curved 5 mm polycarbonate hood",
+      "description": "Fixed 65 deg launch hood keeping overall height <= 494 mm for full-speed TRENCH transit."
+    },
+    "drum_feeder_roller": {
+      "subsystem": "Drum Shooter",
+      "material": "Urethane-treaded 44 mm OD metering roller",
+      "description": "NEO 550 metering feeder roller staging FUEL cleanly into the 65 deg drum nip."
+    },
+    "drum_well_shroud": {
+      "subsystem": "Structure",
+      "material": "6061-T6 aluminum shroud",
+      "description": "Stepped rear firing-sector shroud isolating the drum mechanism while clearing the 65 deg launch cone."
+    },
+    "battery_pack": {
+      "subsystem": "Power",
+      "material": "12 V 18 Ah SLA",
+      "description": "Low-CG battery pack nested flat in lowered belly-pan pocket under hopper floor."
+    },
+    "field_carpet": {
+      "subsystem": "Field Fixtures",
+      "material": "Trial fixture fallback",
+      "description": "Physical trial contact fixture (field_carpet); hidden when official 2026 field GLB is active.",
+      "overlayHiddenWhenFieldGlb": true
+    },
+    "trench_portal": {
+      "subsystem": "Field Fixtures",
+      "material": "Trial fixture fallback",
+      "description": "Physical trial contact fixture (trench_portal at Z = 565.15 mm); hidden when official 2026 field GLB is active.",
+      "overlayHiddenWhenFieldGlb": true
+    },
+    "hub_target": {
+      "subsystem": "Field Fixtures",
+      "material": "Trial fixture fallback",
+      "description": "Physical trial contact fixture (Blue HUB funnel rim Z = 1829 mm & catch basin); hidden when official 2026 field GLB is active.",
+      "overlayHiddenWhenFieldGlb": true
+    }
+  },
+  "fieldTransformMm": [
+    1000.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1000.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1000.0,
+    0.0,
+    -1645.0,
+    0.0,
+    0.0,
+    1.0
+  ]
+}

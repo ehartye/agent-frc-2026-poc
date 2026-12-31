@@ -1,0 +1,23 @@
+{
+  "schema": "agent-frc/preliminary-release@1",
+  "release": "2.0",
+  "issue": "trench-drum-2.0",
+  "phase": "preliminary-design",
+  "check": {
+    "project": "cad/preliminary-design/releases/2.0"
+  },
+  "missionCases": [
+    {
+      "name": "floor-acquire-over-bumper",
+      "trial": "floor_acquire",
+      "accomplishes": "acquired",
+      "objective": "Acquire 150.1 mm floor FUEL over continuous front bumper within <= 250 mm reach"
+    },
+    {
+      "name": "drum-hub-launch-3d",
+      "trial": "drum_hub_launch",
+      "accomplishes": "scored",
+      "objective": "Score 26-FUEL volleys into active Blue HUB via fixed 65 deg 3-wheel drum shooter"
+    }
+  ]
+}
