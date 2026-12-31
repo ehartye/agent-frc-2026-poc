@@ -1,0 +1,637 @@
+{
+  "schema": "agent-frc/preliminary-handoff@1",
+  "handoffId": "ph-1-4-96143c13a7",
+  "createdAt": "2026-12-31T07:42:28.767Z",
+  "origin": {
+    "mode": "promoted",
+    "preliminaryRelease": "1.4",
+    "architectureName": "Outpost Banker",
+    "issue": "outpost-banker-1.4",
+    "gateVerdict": "layout-checked",
+    "upstreamConceptHandoffId": null
+  },
+  "frameAndDatums": {
+    "datum": null,
+    "mounts": [
+      {
+        "group": "intake",
+        "member": "intake_arm_l",
+        "on": "intake_pivot_bracket_l",
+        "atMm": [
+          325,
+          315,
+          218
+        ],
+        "note": "Over-bumper intake pivot bearing block."
+      },
+      {
+        "group": "corral_banker",
+        "member": "banker_hood",
+        "on": "banker_mount_l",
+        "atMm": [
+          230,
+          132,
+          392
+        ],
+        "note": "Corral banker hood pivot pin on hopper cheek."
+      },
+      {
+        "group": "turret",
+        "member": "turret_ring",
+        "on": "turret_well_floor",
+        "atMm": [
+          -230,
+          0,
+          326
+        ],
+        "note": "Turret slewing bearing ring mounted on rear turret well floor."
+      },
+      {
+        "group": "hood",
+        "member": "shooter_hood",
+        "on": "turret_cheek_l",
+        "atMm": [
+          -230,
+          38,
+          404
+        ],
+        "note": "Hood elevation pivot axle on turret cheek."
+      }
+    ],
+    "pose": "stowed",
+    "posesChecked": [
+      "stowed",
+      "intake_deployed",
+      "aimed_hub",
+      "bank_corral"
+    ],
+    "stowedHeightMm": 492,
+    "maxHeightMm": 494.214,
+    "frameLengthMm": 671,
+    "frameWidthMm": 671,
+    "bumperLengthMm": 831,
+    "bumperWidthMm": 831,
+    "maxReachMm": 249.522,
+    "stowedBoundsMm": [
+      -415.5,
+      -415.5,
+      0,
+      487.3,
+      415.5,
+      492
+    ],
+    "maxBoundsMm": [
+      -415.5,
+      -415.5,
+      0,
+      585.022,
+      415.5,
+      494.214
+    ]
+  },
+  "envelopesMm": {
+    "pose": "stowed",
+    "posesChecked": [
+      "stowed",
+      "intake_deployed",
+      "aimed_hub",
+      "bank_corral"
+    ],
+    "stowedHeightMm": 492,
+    "maxHeightMm": 494.214,
+    "frameLengthMm": 671,
+    "frameWidthMm": 671,
+    "bumperLengthMm": 831,
+    "bumperWidthMm": 831,
+    "maxReachMm": 249.522,
+    "stowedBoundsMm": [
+      -415.5,
+      -415.5,
+      0,
+      487.3,
+      415.5,
+      492
+    ],
+    "maxBoundsMm": [
+      -415.5,
+      -415.5,
+      0,
+      585.022,
+      415.5,
+      494.214
+    ]
+  },
+  "budgets": {
+    "minBusV": 9,
+    "massRangeKg": [
+      42.322,
+      47.198
+    ],
+    "massLimits": [
+      {
+        "name": "ROBOT weight limit",
+        "rule": "limit.r103",
+        "reading": null,
+        "status": "pass",
+        "nativeStatus": "PASS",
+        "detail": "when INSPECTION; if always",
+        "coverage": "accounted",
+        "reason": "when INSPECTION; if always",
+        "limitKg": 52.16312255,
+        "rangeKg": [
+          29.2,
+          32.8
+        ],
+        "excludesGroups": [
+          "bumper",
+          "battery"
+        ],
+        "countedGroups": [
+          "corral_banker",
+          "drive",
+          "hood",
+          "intake",
+          "structure",
+          "turret"
+        ],
+        "accounting": {
+          "thing.bumpers": {
+            "groups": [
+              "bumper"
+            ],
+            "basis": "The bumper group models all six mitered rear-chamfered bumper segments.",
+            "binding": "BUMPERS"
+          },
+          "thing.robot-battery": {
+            "groups": [
+              "battery"
+            ],
+            "basis": "The battery group models the complete 12 V 18 Ah SLA pack and hold-down assembly.",
+            "binding": "BATTERY"
+          },
+          "thing.event-location-tag": {
+            "groups": [],
+            "basis": "The preliminary blockout contains no separate event location tag; its small mounting allowance is inside structure wiring/hardware.",
+            "binding": "LOCATION_TAG"
+          }
+        },
+        "margin": {
+          "q": "Mass",
+          "si": 19.36312255,
+          "num": 387262451,
+          "den": 20000000,
+          "base": "kg",
+          "shown": "lb"
+        },
+        "marginKg": 19.36312255,
+        "basis": "Drawn mass range at inspection from the layout's measured mass record",
+        "source": {
+          "rows": [
+            "limit.r103"
+          ],
+          "labels": [
+            "ROBOT weight limit"
+          ],
+          "sources": [
+            "R103"
+          ]
+        }
+      },
+      {
+        "name": "Weight limit with BUMPERS",
+        "rule": "limit.r408",
+        "reading": null,
+        "status": "pass",
+        "nativeStatus": "PASS",
+        "detail": "when INSPECTION; if always",
+        "coverage": "accounted",
+        "reason": "when INSPECTION; if always",
+        "limitKg": 61.23496995,
+        "rangeKg": [
+          31.85,
+          35.75
+        ],
+        "excludesGroups": [
+          "battery"
+        ],
+        "countedGroups": [
+          "bumper",
+          "corral_banker",
+          "drive",
+          "hood",
+          "intake",
+          "structure",
+          "turret"
+        ],
+        "accounting": {
+          "thing.robot-battery": {
+            "groups": [
+              "battery"
+            ],
+            "basis": "The battery group models the complete 12 V 18 Ah SLA pack and hold-down assembly.",
+            "binding": "BATTERY"
+          },
+          "thing.event-location-tag": {
+            "groups": [],
+            "basis": "The preliminary blockout contains no separate event location tag; its small mounting allowance is inside structure wiring/hardware.",
+            "binding": "LOCATION_TAG"
+          }
+        },
+        "margin": {
+          "q": "Mass",
+          "si": 25.48496995,
+          "num": 509699399,
+          "den": 20000000,
+          "base": "kg",
+          "shown": "lb"
+        },
+        "marginKg": 25.48496995,
+        "basis": "Drawn mass range at inspection from the layout's measured mass record",
+        "source": {
+          "rows": [
+            "limit.r408"
+          ],
+          "labels": [
+            "Weight limit with BUMPERS"
+          ],
+          "sources": [
+            "8.4",
+            "R103",
+            "R408"
+          ]
+        }
+      }
+    ],
+    "massAccounting": {
+      "BATTERY": {
+        "groups": [
+          "battery"
+        ],
+        "basis": "The battery group models the complete 12 V 18 Ah SLA pack and hold-down assembly."
+      },
+      "BUMPERS": {
+        "groups": [
+          "bumper"
+        ],
+        "basis": "The bumper group models all six mitered rear-chamfered bumper segments."
+      },
+      "LOCATION_TAG": {
+        "groups": [],
+        "basis": "The preliminary blockout contains no separate event location tag; its small mounting allowance is inside structure wiring/hardware."
+      }
+    }
+  },
+  "reservations": {
+    "groups": {
+      "structure": {
+        "role": "structure",
+        "massKg": {
+          "value": 11.5,
+          "assumed": [
+            11,
+            12
+          ]
+        },
+        "note": "Rear-chamfered 6061-T6 frame, belly pan with lowered battery pocket, full-height Z=492 mm walled hopper, stepped rear turret_well shroud (Z=378 mm front lip, stepped side walls clearing the +/-35 deg x 55-72 deg launch cone), brackets, electronics."
+      },
+      "bumper": {
+        "role": "bumper",
+        "massKg": {
+          "value": 2.8,
+          "assumed": [
+            2.65,
+            2.95
+          ]
+        },
+        "note": "Full-perimeter rear-chamfered bumper assembly (127 mm tall, 80 mm deep)."
+      },
+      "drive": {
+        "role": "drive",
+        "massKg": {
+          "value": 9.5,
+          "assumed": [
+            9,
+            10
+          ]
+        },
+        "note": "Four swerve corner modules and eight brushless drive/steer motors."
+      },
+      "battery": {
+        "role": "battery",
+        "massKg": {
+          "value": 5.8,
+          "assumed": [
+            5.6,
+            6
+          ]
+        },
+        "note": "12 V 18 Ah SLA battery pack and Anderson lead assembly."
+      },
+      "intake": {
+        "role": "mechanism",
+        "carriedBy": "structure",
+        "massKg": {
+          "value": 3,
+          "assumed": [
+            2.8,
+            3.2
+          ]
+        },
+        "note": "Over-bumper pivoting roller intake (600 mm active width)."
+      },
+      "corral_banker": {
+        "role": "mechanism",
+        "carriedBy": "structure",
+        "massKg": {
+          "value": 2,
+          "assumed": [
+            1.85,
+            2.15
+          ]
+        },
+        "note": "Front low-release Corral banking kicker and hood."
+      },
+      "turret": {
+        "role": "mechanism",
+        "carriedBy": "structure",
+        "massKg": {
+          "value": 3.4,
+          "assumed": [
+            3.2,
+            3.6
+          ]
+        },
+        "note": "Limited-sweep +/-35 deg turret ring and shooter flywheel."
+      },
+      "hood": {
+        "role": "mechanism",
+        "carriedBy": "turret",
+        "massKg": {
+          "value": 0.9,
+          "assumed": [
+            0.8,
+            1
+          ]
+        },
+        "note": "Adjustable launch hood (55-72 deg elevation, <= 500 mm stowed)."
+      },
+      "fuel_payload": {
+        "role": "payload",
+        "carriedBy": "structure",
+        "massKg": {
+          "value": 5.16,
+          "assumed": [
+            4.872,
+            5.448
+          ]
+        },
+        "note": "Full 24-FUEL hopper load (24 discrete 150.114 mm spheres at 0.215 kg midpoint = 5.16 kg), stationary inside full-height Z=492 mm walled hopper."
+      },
+      "fixtures": {
+        "role": "fixture",
+        "note": "2026 REBUILT field fixtures (Outpost wall/opening, Corral, Trench arm)."
+      }
+    },
+    "solidsCount": 82
+  },
+  "motionContract": {
+    "cycle": [
+      {
+        "phase": "acquire",
+        "motions": [
+          "acquire"
+        ]
+      },
+      {
+        "phase": "retain",
+        "notApplicable": "Hopper walls and intake ramp retain FUEL passively while driving."
+      },
+      {
+        "phase": "transfer",
+        "motions": [
+          "transfer"
+        ]
+      },
+      {
+        "phase": "deliver",
+        "motions": [
+          "deliver_hub",
+          "bank_corral"
+        ]
+      },
+      {
+        "phase": "reset",
+        "notApplicable": "Turret and hood reset during bank_corral; banker resets during park."
+      },
+      {
+        "phase": "endgame",
+        "notApplicable": "Selected outpost-banker architecture has no endgame climber (scores into both-active HUB)."
+      },
+      {
+        "phase": "park",
+        "motions": [
+          "park"
+        ]
+      },
+      {
+        "phase": "service",
+        "motions": [
+          "service_intake"
+        ]
+      }
+    ],
+    "motions": {
+      "acquire": {
+        "from": "stowed",
+        "drive": {
+          "intake_deploy": {
+            "to": "=intake_deploy_deg"
+          }
+        },
+        "alsoRunning": [
+          {
+            "drive": "intake_roller_drive",
+            "currentA": {
+              "value": 14,
+              "assumed": [
+                9,
+                20
+              ]
+            }
+          }
+        ],
+        "durationS": {
+          "value": 0.45,
+          "assumed": [
+            0.38,
+            0.55
+          ]
+        },
+        "note": "Deploy over-bumper intake over front bumper toward floor FUEL."
+      },
+      "transfer": {
+        "from": {
+          "after": "acquire"
+        },
+        "drive": {
+          "intake_deploy": {
+            "to": 0
+          },
+          "turret_slew": {
+            "to": "=turret_trim_deg"
+          },
+          "hood_drive": {
+            "to": "=hood_tilt_deg"
+          }
+        },
+        "durationS": {
+          "value": 0.45,
+          "assumed": [
+            0.38,
+            0.55
+          ]
+        },
+        "note": "Retract intake under 500 mm TRENCH envelope and slew trimmed turret & hood with staged FUEL."
+      },
+      "deliver_hub": {
+        "from": {
+          "after": "transfer"
+        },
+        "drive": {
+          "turret_slew": {
+            "to": 0
+          },
+          "hood_drive": {
+            "to": 0
+          }
+        },
+        "alsoRunning": [
+          {
+            "drive": "shooter_wheel_drive",
+            "currentA": {
+              "value": 24,
+              "assumed": [
+                16,
+                32
+              ]
+            }
+          }
+        ],
+        "durationS": {
+          "value": 0.42,
+          "assumed": [
+            0.34,
+            0.52
+          ]
+        },
+        "note": "Fire FUEL from turret flywheel and reset turret/hood to center for TRENCH transit."
+      },
+      "bank_corral": {
+        "from": {
+          "after": "deliver_hub"
+        },
+        "drive": {
+          "intake_deploy": {
+            "to": "=intake_deploy_deg"
+          },
+          "banker_pivot": {
+            "to": "=banker_tilt_deg"
+          }
+        },
+        "durationS": {
+          "value": 0.45,
+          "assumed": [
+            0.38,
+            0.55
+          ]
+        },
+        "note": "Deploy intake throat and tilt front Corral banker hood for low-release Outpost banking."
+      },
+      "park": {
+        "from": {
+          "after": "bank_corral"
+        },
+        "drive": {
+          "intake_deploy": {
+            "to": 0
+          },
+          "banker_pivot": {
+            "to": 0
+          }
+        },
+        "durationS": {
+          "value": 0.42,
+          "assumed": [
+            0.35,
+            0.5
+          ]
+        },
+        "note": "Retract intake and Corral banker to stowed 500 mm TRENCH envelope."
+      },
+      "service_intake": {
+        "from": "stowed",
+        "by": "hand",
+        "moves": {
+          "intake": [
+            {
+              "kind": "translation",
+              "travelMm": [
+                65,
+                0,
+                300
+              ]
+            }
+          ]
+        },
+        "note": "Unpin and lift over-bumper intake subassembly forward-and-up for pit roller service."
+      }
+    },
+    "control": {
+      "motion": "acquire",
+      "displaced": "bumper_front",
+      "moving": "intake_arm_l",
+      "offsetMm": [
+        0,
+        0,
+        150
+      ],
+      "basis": "Raise fixed bumper_front 150 mm into the sweeping path of intake_arm_l during acquire to prove collision rejection."
+    },
+    "missionCases": [
+      {
+        "name": "floor-acquire-over-bumper",
+        "trial": "floor_acquire",
+        "accomplishes": "acquired",
+        "objective": "Acquire 150.1 mm floor FUEL over continuous front bumper"
+      },
+      {
+        "name": "corral-bank-3d-outpost",
+        "trial": "corral_bank",
+        "accomplishes": "delivered",
+        "objective": "Bank FUEL through Outpost bottom opening into Corral when HUB is closed"
+      }
+    ]
+  },
+  "blockout": {
+    "designFile": "cad/preliminary-design/releases/1.4/design.json",
+    "judgementFile": "cad/preliminary-design/releases/1.4/judgement.json",
+    "verdictFile": "cad/preliminary-design/releases/1.4/records/layout-l_0fcf08/layout-verdict.json"
+  },
+  "benchTests": [
+    {
+      "id": "turret-hub-spinup-bench",
+      "risk": "Limited-sweep +/-35 deg turret shooter recovery and hood exit angle consistency on multi-ball HUB volleys.",
+      "measure": "First-pass HUB entry ratio at 3.2 m range after 450 ms recovery",
+      "pass": 0.9,
+      "fail": 0.7,
+      "unit": "ratio"
+    }
+  ],
+  "firstWorkItems": [
+    {
+      "id": "bench-turret-hub-spinup-bench",
+      "title": "Plan and run bench test: turret-hub-spinup-bench",
+      "basis": "First-pass HUB entry ratio at 3.2 m range after 450 ms recovery (pass 0.9, fail 0.7 ratio)"
+    }
+  ]
+}

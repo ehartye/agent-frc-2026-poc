@@ -1,0 +1,24 @@
+{
+  "schema": "agent-frc/prelim-layout-checkpoint@1",
+  "checkpoint": "PD1",
+  "status": "approved",
+  "recordedAt": "2026-12-31T07:42:28.855Z",
+  "actor": {
+    "kind": "students",
+    "who": "Mechanical & Controls Subteams"
+  },
+  "rationale": "Outpost Banker 1.4 blockout clears all 8 cycle phases with nothing floating, meets inspection weight and V_bus floor, and honors conceptual bounds.",
+  "objectivesCount": 6,
+  "openObjectivesCount": 0,
+  "unwaivedReopenCount": 0,
+  "reviewedRun": {
+    "issue": "outpost-banker-1.4",
+    "commit": "2a22805838edc387c3339ad9e49eabcd1ca24c6a",
+    "status": "layout-checked",
+    "weightRangeKg": [
+      42.322,
+      47.198
+    ],
+    "minBusV": 10.773278115265486
+  }
+}

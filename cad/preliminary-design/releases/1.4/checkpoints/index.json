@@ -1,0 +1,167 @@
+{
+  "schema": "agent-frc/prelim-checkpoints@1",
+  "release": "1.4",
+  "updatedAt": "2026-12-31T07:42:29.021Z",
+  "steps": [
+    {
+      "id": "pd1",
+      "title": "Layout, Mass & Power",
+      "schema": "agent-frc/prelim-layout-checkpoint@1",
+      "status": "approved",
+      "actor": {
+        "kind": "students",
+        "who": "Mechanical & Controls Subteams"
+      },
+      "recordedAt": "2026-12-31T07:42:28.855Z",
+      "rationale": "Outpost Banker 1.4 blockout clears all 8 cycle phases with nothing floating, meets inspection weight and V_bus floor, and honors conceptual bounds.",
+      "reviewedRun": {
+        "issue": "outpost-banker-1.4",
+        "commit": "2a22805838edc387c3339ad9e49eabcd1ca24c6a",
+        "status": "layout-checked",
+        "weightRangeKg": [
+          42.322,
+          47.198
+        ],
+        "minBusV": 10.773278115265486
+      }
+    },
+    {
+      "id": "pd2",
+      "title": "Deciding Trials & Risks",
+      "schema": "agent-frc/prelim-trials-risks-checkpoint@1",
+      "status": "approved",
+      "actor": {
+        "kind": "students",
+        "who": "Mechanical & Controls Subteams"
+      },
+      "recordedAt": "2026-12-31T07:42:28.932Z",
+      "rationale": "Deciding planar/3D trials pass and remaining spin-up risk is carried as a numbered bench test.",
+      "reviewedRun": {
+        "issue": "outpost-banker-1.4",
+        "commit": "2a22805838edc387c3339ad9e49eabcd1ca24c6a",
+        "status": "layout-checked",
+        "weightRangeKg": [
+          42.322,
+          47.198
+        ],
+        "minBusV": 10.773278115265486
+      }
+    },
+    {
+      "id": "pd3",
+      "title": "Effective Gate & Handoff",
+      "schema": "agent-frc/prelim-effective-checkpoint@1",
+      "status": "approved",
+      "actor": {
+        "kind": "students",
+        "who": "Full Student Design Team"
+      },
+      "recordedAt": "2026-12-31T07:42:29.016Z",
+      "rationale": "Effective baseline frozen for Detailed Design handoff (historical Iteration 1 baseline while Conceptual explores trench-drum).",
+      "reviewedRun": {
+        "issue": "outpost-banker-1.4",
+        "commit": "2a22805838edc387c3339ad9e49eabcd1ca24c6a",
+        "status": "layout-checked",
+        "weightRangeKg": [
+          42.322,
+          47.198
+        ],
+        "minBusV": 10.773278115265486
+      }
+    }
+  ],
+  "checkpoints": {
+    "pd1": {
+      "schema": "agent-frc/prelim-layout-checkpoint@1",
+      "checkpoint": "PD1",
+      "status": "approved",
+      "recordedAt": "2026-12-31T07:42:28.855Z",
+      "actor": {
+        "kind": "students",
+        "who": "Mechanical & Controls Subteams"
+      },
+      "rationale": "Outpost Banker 1.4 blockout clears all 8 cycle phases with nothing floating, meets inspection weight and V_bus floor, and honors conceptual bounds.",
+      "objectivesCount": 6,
+      "openObjectivesCount": 0,
+      "unwaivedReopenCount": 0,
+      "reviewedRun": {
+        "issue": "outpost-banker-1.4",
+        "commit": "2a22805838edc387c3339ad9e49eabcd1ca24c6a",
+        "status": "layout-checked",
+        "weightRangeKg": [
+          42.322,
+          47.198
+        ],
+        "minBusV": 10.773278115265486
+      }
+    },
+    "pd2": {
+      "schema": "agent-frc/prelim-trials-risks-checkpoint@1",
+      "checkpoint": "PD2",
+      "status": "approved",
+      "recordedAt": "2026-12-31T07:42:28.932Z",
+      "actor": {
+        "kind": "students",
+        "who": "Mechanical & Controls Subteams"
+      },
+      "rationale": "Deciding planar/3D trials pass and remaining spin-up risk is carried as a numbered bench test.",
+      "interactionsCount": 2,
+      "missionCasesCount": 2,
+      "risksSummary": {
+        "total": 3,
+        "closedByDesign": 2,
+        "benchTests": 1,
+        "open": 0
+      },
+      "reviewedRun": {
+        "issue": "outpost-banker-1.4",
+        "commit": "2a22805838edc387c3339ad9e49eabcd1ca24c6a",
+        "status": "layout-checked",
+        "weightRangeKg": [
+          42.322,
+          47.198
+        ],
+        "minBusV": 10.773278115265486
+      }
+    },
+    "pd3": {
+      "schema": "agent-frc/prelim-effective-checkpoint@1",
+      "checkpoint": "PD3",
+      "status": "approved",
+      "recordedAt": "2026-12-31T07:42:29.016Z",
+      "actor": {
+        "kind": "students",
+        "who": "Full Student Design Team"
+      },
+      "rationale": "Effective baseline frozen for Detailed Design handoff (historical Iteration 1 baseline while Conceptual explores trench-drum).",
+      "prerequisites": {
+        "pd1": {
+          "status": "approved",
+          "actor": {
+            "kind": "students",
+            "who": "Mechanical & Controls Subteams"
+          },
+          "recordedAt": "2026-12-31T07:42:28.855Z"
+        },
+        "pd2": {
+          "status": "approved",
+          "actor": {
+            "kind": "students",
+            "who": "Mechanical & Controls Subteams"
+          },
+          "recordedAt": "2026-12-31T07:42:28.932Z"
+        }
+      },
+      "reviewedRun": {
+        "issue": "outpost-banker-1.4",
+        "commit": "2a22805838edc387c3339ad9e49eabcd1ca24c6a",
+        "status": "layout-checked",
+        "weightRangeKg": [
+          42.322,
+          47.198
+        ],
+        "minBusV": 10.773278115265486
+      }
+    }
+  }
+}

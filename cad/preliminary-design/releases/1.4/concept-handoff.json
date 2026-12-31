@@ -1,0 +1,480 @@
+{
+  "schema": "agent-frc/concept-handoff@1",
+  "handoffId": "ch-outpost-banker-84393ddb45",
+  "createdAt": "2026-12-31T07:42:28.647Z",
+  "origin": {
+    "mode": "promoted",
+    "selectionFile": "kickoff/concept-selection.json",
+    "studyId": "ranking",
+    "candidateId": "outpost-banker",
+    "architectureName": "Outpost Banker",
+    "basis": "Selected outpost-banker (#3 overall in right-sized ranking at +40.08 mean margin, +65.50 regional, 3.583 mean RP; 24-FUEL TRENCH-legal 0.50 m frame, 0.16 s/FUEL intake, 0.10 s/FUEL trimmed turret shooter, and front low-release CORRAL banking).",
+    "actor": null
+  },
+  "gameRef": {
+    "selectionFile": "kickoff/game-selection.json",
+    "season": "2026",
+    "snapshot": null
+  },
+  "conceptSnapshot": {
+    "schema": "frc-design-kernel/concept@1",
+    "id": "outpost-banker",
+    "name": "Outpost Banker",
+    "basis": "Fast TRENCH-capable 24-FUEL collector/feeder with a front low-release corral banking mode and ranged HUB shooter. Banks FUEL into thing.corral via route.robot-to-corral when HUB is closed and scores when HUB opens.",
+    "body": {
+      "frameLength": {
+        "value": 0.671,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Seeded square swerve frame within 2.794 m perimeter limit"
+      },
+      "frameWidth": {
+        "value": 0.671,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Seeded square swerve frame within 2.794 m perimeter limit"
+      },
+      "bumper": {
+        "value": 0.08,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Seeded standard bumper depth"
+      },
+      "stowedHeight": {
+        "value": 0.5,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Under the 0.5652 m TRENCH arm with margin"
+      },
+      "maxHeight": {
+        "value": 0.5,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Nothing extends upward; TRENCH-legal all match"
+      },
+      "maxReach": {
+        "value": 0.25,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Seeded intake/mechanism horizontal reach"
+      },
+      "groundClearance": {
+        "value": 0.063,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Seeded bumper-zone high clearance for traversable interior ramps"
+      }
+    },
+    "mass": {
+      "min": 43,
+      "max": 48,
+      "unit": "kg",
+      "label": "assumed",
+      "basis": "Low 24-FUEL hopper, fast intake, low corral release, and shooter; 82-92 % of 52.16 kg limit"
+    },
+    "drive": {
+      "type": "swerve",
+      "topSpeed": {
+        "value": 4.9,
+        "unit": "m/s",
+        "label": "assumed",
+        "basis": "Fast TRENCH-capable swerve for OUTPOST cycling"
+      },
+      "accel": {
+        "value": 5,
+        "unit": "m/s2",
+        "label": "assumed",
+        "basis": "Crisp acceleration for short-turn banking runs"
+      },
+      "rotation": {
+        "value": 280,
+        "unit": "deg/s",
+        "label": "assumed",
+        "basis": "Seeded yaw rate"
+      }
+    },
+    "inputs": [
+      {
+        "id": "in",
+        "face": "front",
+        "pieces": [
+          "fuel"
+        ],
+        "width": {
+          "value": 0.62,
+          "unit": "m",
+          "label": "assumed",
+          "basis": "Full-width intake"
+        },
+        "extension": {
+          "value": 0.16,
+          "unit": "m",
+          "label": "assumed",
+          "basis": "Seeded intake deployment reach"
+        },
+        "headingTolerance": {
+          "value": 40,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "Seeded acquisition heading tolerance"
+        },
+        "secondsPerPiece": {
+          "value": 0.16,
+          "unit": "s",
+          "label": "assumed",
+          "basis": "Fast full-width roller intake (~6.25 FUEL/s)"
+        },
+        "requiresStop": false,
+        "acquireHeight": {
+          "min": 0,
+          "max": 0.25,
+          "unit": "m",
+          "label": "assumed",
+          "basis": "Floor pickup height band"
+        }
+      }
+    ],
+    "storage": {
+      "capacity": {
+        "fuel": {
+          "value": 24,
+          "unit": "pieces",
+          "label": "assumed",
+          "basis": "Full-length low hopper below 0.50 m stowed height (<= 27 FUEL envelope bound)"
+        }
+      },
+      "transferTime": {
+        "value": 0.15,
+        "unit": "s",
+        "label": "assumed",
+        "basis": "Seeded internal transfer latency"
+      }
+    },
+    "outputs": [
+      {
+        "id": "out",
+        "face": "front",
+        "kind": "ranged",
+        "pieces": [
+          "fuel"
+        ],
+        "secondsPerPiece": {
+          "value": 0.1,
+          "unit": "s",
+          "label": "assumed",
+          "basis": "Fast fixed/hooded HUB shooter (~10 FUEL/s)"
+        },
+        "requiresStop": true,
+        "successFraction": {
+          "value": 0.88,
+          "unit": "1",
+          "label": "assumed",
+          "basis": "Assumed stationary HUB shooting accuracy"
+        },
+        "ranged": {
+          "releaseHeight": {
+            "value": 0.46,
+            "unit": "m",
+            "label": "assumed",
+            "basis": "Shooter exit below the 0.50 m stowed height"
+          },
+          "launchSpeed": {
+            "min": 5,
+            "max": 10.5,
+            "unit": "m/s",
+            "label": "assumed",
+            "basis": "Seeded mid-range launch envelope"
+          },
+          "elevation": {
+            "min": 55,
+            "max": 72,
+            "unit": "deg",
+            "label": "assumed",
+            "basis": "Adjustable hood"
+          },
+          "elevationSlew": {
+            "value": 90,
+            "unit": "deg/s",
+            "label": "assumed",
+            "basis": "Seeded hood elevation slew rate"
+          },
+          "aimTolerance": {
+            "value": 6,
+            "unit": "deg",
+            "label": "assumed",
+            "basis": "Seeded aiming tolerance"
+          },
+          "turret": {
+            "min": -35,
+            "max": 35,
+            "unit": "deg",
+            "label": "assumed",
+            "basis": "Compact limited-sweep aim trim so stationary shots finish cleanly"
+          },
+          "turretSlew": {
+            "value": 360,
+            "unit": "deg/s",
+            "label": "assumed",
+            "basis": "Seeded turret slew rate"
+          }
+        }
+      },
+      {
+        "id": "bank",
+        "face": "front",
+        "kind": "place",
+        "pieces": [
+          "fuel"
+        ],
+        "secondsPerPiece": {
+          "value": 0.12,
+          "unit": "s",
+          "label": "assumed",
+          "basis": "Low-release corral banking ejection cadence (~8 FUEL/s)"
+        },
+        "requiresStop": false,
+        "successFraction": {
+          "value": 0.98,
+          "unit": "1",
+          "label": "assumed",
+          "basis": "Short-range roll through the 0.178 m-tall bottom opening into thing.corral"
+        },
+        "place": {
+          "standOff": {
+            "min": 0.25,
+            "max": 0.55,
+            "unit": "m",
+            "label": "assumed",
+            "basis": "Approach standoff outside the OUTPOST bottom opening"
+          },
+          "headingTolerance": {
+            "value": 25,
+            "unit": "deg",
+            "label": "assumed",
+            "basis": "Angular tolerance facing the bottom opening lanes"
+          },
+          "releaseHeight": {
+            "min": 0.08,
+            "max": 0.22,
+            "unit": "m",
+            "label": "assumed",
+            "basis": "Low floor release inside the [0.048, 0.226] m bottom opening band"
+          },
+          "liftRate": {
+            "value": 1,
+            "unit": "m/s",
+            "label": "assumed",
+            "basis": "No vertical lift required for low corral ejection"
+          }
+        }
+      }
+    ],
+    "concurrency": {
+      "intakeWhileScoring": false
+    }
+  },
+  "premises": [
+    {
+      "id": "ranking.outpost-banker.envelope.stowedHeight",
+      "scenario": "outpost-banker as the focal blue robot in concept study ranking, contexts regional, strong-opponents.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "geometry",
+      "basis": "Conceptual envelope stowed height 0.5 m (500 mm), labelled assumed: Under the 0.5652 m TRENCH arm with margin.",
+      "unit": "mm",
+      "interfaces": [
+        "robot"
+      ],
+      "criterion": {
+        "range": [
+          0,
+          500
+        ]
+      },
+      "observes": "envelope.stowedHeightMm",
+      "betterDirection": "lower",
+      "base": 500,
+      "authored": {
+        "value": 0.5,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "ranking.outpost-banker.envelope.maxHeight",
+      "scenario": "outpost-banker as the focal blue robot in concept study ranking, contexts regional, strong-opponents.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "geometry",
+      "basis": "Conceptual envelope max height 0.5 m (500 mm), labelled assumed: Nothing extends upward; TRENCH-legal all match.",
+      "unit": "mm",
+      "interfaces": [
+        "robot"
+      ],
+      "criterion": {
+        "range": [
+          0,
+          500
+        ]
+      },
+      "observes": "envelope.maxHeightMm",
+      "betterDirection": "lower",
+      "base": 500,
+      "authored": {
+        "value": 0.5,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "ranking.outpost-banker.envelope.frameLength",
+      "scenario": "outpost-banker as the focal blue robot in concept study ranking, contexts regional, strong-opponents.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "geometry",
+      "basis": "Conceptual envelope frame length 0.671 m (671 mm), labelled assumed: Seeded square swerve frame within 2.794 m perimeter limit.",
+      "unit": "mm",
+      "interfaces": [
+        "robot"
+      ],
+      "criterion": {
+        "range": [
+          0,
+          671
+        ]
+      },
+      "observes": "envelope.frameLengthMm",
+      "betterDirection": "lower",
+      "base": 671,
+      "authored": {
+        "value": 0.671,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "ranking.outpost-banker.envelope.frameWidth",
+      "scenario": "outpost-banker as the focal blue robot in concept study ranking, contexts regional, strong-opponents.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "geometry",
+      "basis": "Conceptual envelope frame width 0.671 m (671 mm), labelled assumed: Seeded square swerve frame within 2.794 m perimeter limit.",
+      "unit": "mm",
+      "interfaces": [
+        "robot"
+      ],
+      "criterion": {
+        "range": [
+          0,
+          671
+        ]
+      },
+      "observes": "envelope.frameWidthMm",
+      "betterDirection": "lower",
+      "base": 671,
+      "authored": {
+        "value": 0.671,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "ranking.outpost-banker.envelope.maxReach",
+      "scenario": "outpost-banker as the focal blue robot in concept study ranking, contexts regional, strong-opponents.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "geometry",
+      "basis": "Conceptual envelope max horizontal reach 0.25 m (250 mm), labelled assumed: Seeded intake/mechanism horizontal reach.",
+      "unit": "mm",
+      "interfaces": [
+        "robot"
+      ],
+      "criterion": {
+        "range": [
+          0,
+          250
+        ]
+      },
+      "observes": "envelope.maxReachMm",
+      "betterDirection": "lower",
+      "base": 250,
+      "authored": {
+        "value": 0.25,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "ranking.outpost-banker.storage.capacity.fuel",
+      "scenario": "outpost-banker as the focal blue robot in concept study ranking, contexts regional, strong-opponents.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "storage",
+      "basis": "Conceptual storage capacity 24 pieces of fuel, labelled assumed: Full-length low hopper below 0.50 m stowed height (<= 27 FUEL envelope bound).",
+      "unit": "pieces",
+      "interfaces": [
+        "fuel_payload"
+      ],
+      "criterion": {
+        "range": [
+          24,
+          200
+        ]
+      },
+      "observes": "storage.capacity.fuel",
+      "pointer": "/storage/capacity/fuel/value",
+      "betterDirection": "higher",
+      "base": 24,
+      "authored": {
+        "value": 24,
+        "unit": "pieces"
+      }
+    },
+    {
+      "id": "ranking.outpost-banker.massKg",
+      "scenario": "outpost-banker as the focal blue robot in concept study ranking, contexts regional, strong-opponents.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "mass",
+      "basis": "Mass range 43–48 kg (43–48 kg), labelled assumed, from the concept document: Low 24-FUEL hopper, fast intake, low corral release, and shooter; 82-92 % of 52.16 kg limit. The drive and rate assumptions of outpost-banker were made for a robot at most 48 kg.",
+      "unit": "kg",
+      "interfaces": [
+        "robot"
+      ],
+      "criterion": {
+        "range": [
+          0,
+          48
+        ]
+      },
+      "observes": "mass.rangeKg",
+      "betterDirection": "lower",
+      "base": 48,
+      "authored": {
+        "min": 43,
+        "max": 48,
+        "unit": "kg"
+      }
+    }
+  ],
+  "designCriteriaDefaults": {
+    "minBusV": 9,
+    "massAccountingHints": {}
+  }
+}

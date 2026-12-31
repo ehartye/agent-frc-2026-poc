@@ -1,0 +1,38 @@
+{
+  "schema": "agent-frc/project-phases@1",
+  "title": "Robot Engineering Hub",
+  "subtitle": "Unified Pit Control Deck linking published Conceptual, Preliminary, and Detailed design phases.",
+  "standalone": false,
+  "contracts": {
+    "conceptHandoff": false,
+    "preliminaryHandoff": false,
+    "openReturns": 0
+  },
+  "phases": [
+    {
+      "id": "concept",
+      "label": "Concept",
+      "title": "Conceptual Design",
+      "href": "concept/index.html",
+      "present": true,
+      "version": "CP4",
+      "status": "approved",
+      "statusLabel": "SELECTED",
+      "syncState": "Standalone",
+      "summary": "Selected concept: trench-drum."
+    },
+    {
+      "id": "preliminary",
+      "label": "Preliminary",
+      "title": "Preliminary Design",
+      "href": "preliminary-design/index.html",
+      "present": true,
+      "version": "1.4",
+      "status": "effective",
+      "statusLabel": "EFFECTIVE",
+      "syncState": "Standalone",
+      "summary": "5 published preliminary releases (active: 1.4).",
+      "count": 5
+    }
+  ]
+}

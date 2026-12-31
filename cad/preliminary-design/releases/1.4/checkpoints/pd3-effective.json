@@ -1,0 +1,39 @@
+{
+  "schema": "agent-frc/prelim-effective-checkpoint@1",
+  "checkpoint": "PD3",
+  "status": "approved",
+  "recordedAt": "2026-12-31T07:42:29.016Z",
+  "actor": {
+    "kind": "students",
+    "who": "Full Student Design Team"
+  },
+  "rationale": "Effective baseline frozen for Detailed Design handoff (historical Iteration 1 baseline while Conceptual explores trench-drum).",
+  "prerequisites": {
+    "pd1": {
+      "status": "approved",
+      "actor": {
+        "kind": "students",
+        "who": "Mechanical & Controls Subteams"
+      },
+      "recordedAt": "2026-12-31T07:42:28.855Z"
+    },
+    "pd2": {
+      "status": "approved",
+      "actor": {
+        "kind": "students",
+        "who": "Mechanical & Controls Subteams"
+      },
+      "recordedAt": "2026-12-31T07:42:28.932Z"
+    }
+  },
+  "reviewedRun": {
+    "issue": "outpost-banker-1.4",
+    "commit": "2a22805838edc387c3339ad9e49eabcd1ca24c6a",
+    "status": "layout-checked",
+    "weightRangeKg": [
+      42.322,
+      47.198
+    ],
+    "minBusV": 10.773278115265486
+  }
+}
