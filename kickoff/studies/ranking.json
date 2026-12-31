@@ -2,7 +2,7 @@
   "schema": "agent-frc/concept-study@2",
   "side": "blue",
   "mode": "kinematic",
-  "kernelRevision": "41c9d3dc61ccfd21f84685fabb90ee97a23df37c",
+  "kernelRevision": "f9e87f958d0b99003c23745cd15923ba0ba94f16",
   "seconds": 166,
   "id": "ranking",
   "basis": "Championship-tier 2026 concept study ranking 5 candidates (4 Championship + rigid-trench-drum ablation baseline) across 5 matched 6-robot contexts and 6 seeds, grounded in verified physics3d solo-scoring.",
@@ -109,7 +109,7 @@
       "slot": "B1",
       "ecosystem": {
         "file": "../contexts/inactive-shift-starvation.json",
-        "sha256": "2f299a567644d65783080db201df30d800504196cfb6c4839cf1309dfee20f7c"
+        "sha256": "314a3bdbbd891cab892ad6ddb83b6801c0eeb236380965e803a33b97dab9ace0"
       },
       "basis": "High-rate neutral-zone opponents starve loose stock while BLUE partners run inactive-shift ferry_stock passing."
     },
