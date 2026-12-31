@@ -1,0 +1,28 @@
+{
+  "id": "ranking.outpost-banker.envelope.stowedHeight",
+  "scenario": "outpost-banker as the focal blue robot in concept study ranking, contexts regional, strong-opponents.",
+  "scenarioId": "ranking",
+  "phase": "conceptual-design",
+  "source": {
+    "file": "kickoff/concept-selection.json"
+  },
+  "category": "geometry",
+  "basis": "Conceptual envelope stowed height 0.5 m (500 mm), labelled assumed: Under the 0.5652 m TRENCH arm with margin.",
+  "unit": "mm",
+  "interfaces": [
+    "robot"
+  ],
+  "criterion": {
+    "range": [
+      0,
+      500
+    ]
+  },
+  "observes": "envelope.stowedHeightMm",
+  "betterDirection": "lower",
+  "base": 500,
+  "authored": {
+    "value": 0.5,
+    "unit": "m"
+  }
+}
