@@ -4,8 +4,8 @@
   "subtitle": "Unified Pit Control Deck linking published Conceptual, Preliminary, and Detailed design phases.",
   "standalone": false,
   "contracts": {
-    "conceptHandoff": false,
-    "preliminaryHandoff": false,
+    "conceptHandoff": true,
+    "preliminaryHandoff": true,
     "openReturns": 0
   },
   "phases": [
@@ -18,7 +18,7 @@
       "version": "CP4",
       "status": "approved",
       "statusLabel": "SELECTED",
-      "syncState": "Standalone",
+      "syncState": "Synced",
       "summary": "Selected concept: trench-drum."
     },
     {
@@ -30,7 +30,7 @@
       "version": "2.0",
       "status": "effective",
       "statusLabel": "EFFECTIVE",
-      "syncState": "Standalone",
+      "syncState": "Synced",
       "summary": "6 published preliminary releases (active: 2.0).",
       "count": 6
     }
