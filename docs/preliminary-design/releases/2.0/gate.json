@@ -1,0 +1,12 @@
+{
+  "schema": "agent-frc/stage-gate@1",
+  "phase": "preliminary-design",
+  "design": "2.0",
+  "verdict": "pass",
+  "date": "2026-12-31",
+  "commit": "f6e7b4b188e584a3c549bb091be6f2eb00735468",
+  "elapsedSeconds": 12,
+  "planSha256": "ce00348ab6f01fda7860f93f8cd64f0f1ada7e49f0322fab263f507a63050b65",
+  "physics": "4db6989f871e91f2e048b54901605427c6698e0f1319647bf20a4089c318a74a",
+  "readinessReport": "Effective-readiness report for Trench Drum 2.0 (trench-drum-2.0)\nThe stage gate marks a design effective only when every criterion is met.\n[met]     1. Whole mission cycle checked for clearance, weight and bus voltage\n            · retain: not applicable, Full-height Z=494 mm hopper walls and front ramp retain 26 FUEL passively while driving through TRENCH and over BUMP.\n            · reset: not applicable, Fixed-angle 65 deg drum shooter requires no turret or hood reset; intake completes stow in park.\n            · endgame: not applicable, Selected trench-drum architecture has no endgame climber (scores into both-active HUB).\n[met]     2. Every deciding interaction meets the bar its screen verdict sets, and every mission case is backed by a passing trial\n            · drum_hub_launch: needs 3D; trial drum_hub_launch (mujoco): covered by adjustment; leans most on materials.polycarb_ramp.friction\n            · floor_acquire: planar is enough; trial floor_acquire (planar): covered by adjustment; leans most on drives.intake_roller_drive.inertiaKgM2\n[met]     3. Every open risk closed by a design change or carried as a bench test with numbers\n            · floor-acquire-over-bumper: closed by Trial floor_acquire (covered by adjustment intake_roller_slot +/-4 mm across parameter brackets with half-step agreement and unpowered control rejection).\n            · drum-hub-trajectory: closed by Trials drum_hub_launch_planar and 3D MuJoCo drum_hub_launch (passing across parameter brackets with half-step agreement and low-speed control rejection).\n            · drum-volley-recovery-bench: bench test, 26-FUEL continuous volley HUB entry ratio at 2.0 m standoff and 12.5 FUEL/s feed rate — pass 0.88, fail 0.7 ratio\nBench tests to carry as verification items (results are not required to mark the design effective): drum-volley-recovery-bench\nResult: 3 of 3 criteria met.\n"
+}

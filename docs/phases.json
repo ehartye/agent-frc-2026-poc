@@ -27,12 +27,12 @@
       "title": "Preliminary Design",
       "href": "preliminary-design/index.html",
       "present": true,
-      "version": "1.4",
+      "version": "2.0",
       "status": "effective",
       "statusLabel": "EFFECTIVE",
       "syncState": "Standalone",
-      "summary": "5 published preliminary releases (active: 1.4).",
-      "count": 5
+      "summary": "6 published preliminary releases (active: 2.0).",
+      "count": 6
     }
   ]
 }
