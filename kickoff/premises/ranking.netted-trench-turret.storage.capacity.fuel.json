@@ -1,0 +1,29 @@
+{
+  "id": "ranking.netted-trench-turret.storage.capacity.fuel",
+  "scenario": "netted-trench-turret as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, inactive-shift-starvation, playoff-shot-blocker-counter.",
+  "scenarioId": "ranking",
+  "phase": "conceptual-design",
+  "source": {
+    "file": "kickoff/concept-selection.json"
+  },
+  "category": "storage",
+  "basis": "Conceptual storage capacity 60 pieces of fuel, labelled assumed: Maximum concept:check-verified packable capacity for 330-deg coaxial turret with netted expandable hopper (expandedHeight 0.76 m, expandedReach 0.30 m; stowedRealisticMax=29, expanded realisticMax=67, packed=60). Deployed/netted storage envelope: expandedHeight 0.76 m (760 mm), expandedReach 0.3 m (300 mm).",
+  "unit": "pieces",
+  "interfaces": [
+    "storage"
+  ],
+  "criterion": {
+    "range": [
+      60,
+      200
+    ]
+  },
+  "observes": "storage.capacity.fuel",
+  "pointer": "/storage/capacity/fuel/value",
+  "betterDirection": "higher",
+  "base": 60,
+  "authored": {
+    "value": 60,
+    "unit": "pieces"
+  }
+}

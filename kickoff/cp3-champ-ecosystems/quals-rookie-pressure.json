@@ -1,0 +1,38 @@
+{
+  "schema": "agent-frc/concept-ecosystem@1",
+  "id": "quals-rookie-pressure",
+  "name": "Week-1 Qualification Pressure (champ-netted-pair-passer)",
+  "basis": "Tests B1 with the emergent role structure under rookie/erratic human execution faults.",
+  "slots": {
+    "B2": {
+      "bot": "../concepts/netted-trench-turret.json",
+      "behavior": "../behaviors/ferry-passer.json",
+      "archetypeId": "netted-trench-turret",
+      "driver": "erratic"
+    },
+    "B3": {
+      "bot": "../concepts/deploying-trench-drum.json",
+      "behavior": "../behaviors/cycler-full.json",
+      "archetypeId": "deploying-trench-drum",
+      "driver": "rookie"
+    },
+    "R1": {
+      "bot": "../concepts/bump-hopper-l2.json",
+      "behavior": "../behaviors/cycler-l2-climb.json",
+      "archetypeId": "bump-hoard-l2",
+      "driver": "rookie"
+    },
+    "R2": {
+      "bot": "../concepts/bump-hopper-l2.json",
+      "behavior": "../behaviors/cycler-l2-climb.json",
+      "archetypeId": "bump-hoard-l2",
+      "driver": "rookie"
+    },
+    "R3": {
+      "bot": "../concepts/netted-trench-turret.json",
+      "behavior": "../behaviors/ferry-passer.json",
+      "archetypeId": "netted-trench-turret",
+      "driver": "rookie"
+    }
+  }
+}

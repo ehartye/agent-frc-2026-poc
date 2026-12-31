@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "label": "Playoff Shot Blocker (full-field HUB lane denial)",
+  "arbiter": {
+    "decision_interval_s": 0.25,
+    "commitment_s": 0.45,
+    "confirm_s": 1.2,
+    "recovery_s": 1.0,
+    "cooldown_s": 1.5
+  },
+  "behaviors": [
+    {
+      "module": "shot_blocker",
+      "priority": 4.0,
+      "when": {
+        "phases": [
+          "DRIVER_OPERATED"
+        ]
+      },
+      "params": {
+        "engage_radius_m": 18.0,
+        "standoff_m": 1.45,
+        "pin_margin_frac": 0.78,
+        "reset_s": 1.25,
+        "ally_yield_radius_m": 1.2
+      }
+    }
+  ]
+}

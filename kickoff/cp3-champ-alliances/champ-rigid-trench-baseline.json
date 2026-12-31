@@ -1,0 +1,12 @@
+{
+  "schema": "agent-frc/concept-alliance@1",
+  "id": "champ-rigid-trench-baseline",
+  "name": "Triple Rigid Trench Drum (Baseline Control)",
+  "authors": ["Strategy Subteam"],
+  "basis": "Controlled alliance baseline running three rigid unexpanded 26-FUEL Trench drums to quantify the alliance-level payoff of expandable hoppers and climbing.",
+  "members": [
+    {"slot": 1, "bot": "../concepts/rigid-trench-drum.json", "behavior": "../behaviors/cycler-full.json", "driver": "veteran", "baselineControl": true},
+    {"slot": 2, "bot": "../concepts/rigid-trench-drum.json", "behavior": "../behaviors/cycler-full.json", "driver": "veteran", "baselineControl": true},
+    {"slot": 3, "bot": "../concepts/rigid-trench-drum.json", "behavior": "../behaviors/cycler-full.json", "driver": "veteran", "baselineControl": true}
+  ]
+}

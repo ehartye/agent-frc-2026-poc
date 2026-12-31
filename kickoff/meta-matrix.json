@@ -6,559 +6,279 @@
     {
       "pressure": "driver=veteran",
       "alliances": [
-        "bump-trench-banker",
-        "double-bump-banker",
-        "outpost-service-chain",
-        "trench-warden-defense",
-        "triple-trench-rush"
+        "champ-bump-l2-passer",
+        "champ-deploy-drum-rush",
+        "champ-netted-pair-passer",
+        "champ-rigid-trench-baseline",
+        "champ-shot-blocker-defense"
       ],
       "payoffMatrix": [
         [
           0.0,
-          -33.5,
-          4.75,
-          110.0,
-          -40.0
+          186.0,
+          -56.5,
+          348.0,
+          111.5
         ],
         [
-          33.5,
+          -186.0,
           0.0,
+          -226.0,
+          187.0,
+          -12.25
+        ],
+        [
+          56.5,
+          226.0,
+          0.0,
+          427.0,
+          224.25
+        ],
+        [
+          -348.0,
+          -187.0,
+          -427.0,
+          0.0,
+          -179.25
+        ],
+        [
+          -111.5,
+          12.25,
+          -224.25,
+          179.25,
+          0.0
+        ]
+      ],
+      "cellSeMatrix": [
+        [
+          0.0,
+          42.0,
+          40.5,
+          32.5,
+          41.0
+        ],
+        [
+          42.0,
+          0.0,
+          6.0,
+          84.0,
+          63.75
+        ],
+        [
+          40.5,
+          6.0,
+          0.0,
+          28.5,
+          12.75
+        ],
+        [
+          32.5,
+          84.0,
+          28.5,
+          0.0,
+          24.75
+        ],
+        [
+          41.0,
           63.75,
-          142.25,
-          -4.0
-        ],
-        [
-          -4.75,
-          -63.75,
-          0.0,
-          54.75,
-          -66.25
-        ],
-        [
-          -110.0,
-          -142.25,
-          -54.75,
-          0.0,
-          -117.5
-        ],
-        [
-          40.0,
-          4.0,
-          66.25,
-          117.5,
-          0.0
-        ]
-      ],
-      "cellSeMatrix": [
-        [
-          0.0,
-          28.5,
-          4.25,
-          4.5,
-          13.5
-        ],
-        [
-          28.5,
-          0.0,
-          13.25,
-          22.25,
-          8.0
-        ],
-        [
-          4.25,
-          13.25,
-          0.0,
-          11.75,
-          0.75
-        ],
-        [
-          4.5,
-          22.25,
-          11.75,
-          0.0,
-          23.0
-        ],
-        [
-          13.5,
-          8.0,
-          0.75,
-          23.0,
+          12.75,
+          24.75,
           0.0
         ]
       ],
       "leaderboard": [
         {
-          "id": "triple-trench-rush",
-          "name": "Triple Trench Rush (2x L3 + Turret)",
+          "id": "champ-netted-pair-passer",
+          "name": "Double Netted Turret + Deploying Drum",
           "authors": [
             "Strategy Subteam"
           ],
-          "basis": "All three robots clear the 0.565 m Trench arm flat for maximum midfield lane agility, pairing two L3 climbers with a 360-deg turret cycler.",
-          "nashWeight": 0.993,
-          "meanMargin": 56.94,
-          "meanSe": 6.96,
-          "headToHeadSe": 8.0,
+          "basis": "Two 60-FUEL netted expandable-hopper 330-deg turret robots (one emphasizing inactive-shift ferry_stock passing) paired with one 47-FUEL deploying Trench drum.",
+          "nashWeight": 0.999,
+          "meanMargin": 233.44,
+          "meanSe": 12.87,
+          "headToHeadSe": 40.5,
           "settled": false,
-          "worstMargin": 4.0,
-          "maxRegret": 24.75,
-          "wins": 7,
-          "losses": 1,
-          "ties": 0,
-          "roleClass": "unsettled-leader",
-          "bestCounter": {
-            "id": "double-bump-banker",
-            "margin": 4.0
-          },
-          "bestPrey": {
-            "id": "trench-warden-defense",
-            "margin": 117.5
-          },
-          "diagnostics": {
-            "meanWindowWaitS": 0.7,
-            "meanDefendS": 2.4,
-            "meanDoubleCommits": 0.24,
-            "meanCorridorBlocks": 0.0
-          },
-          "rank": 1,
-          "recordRank": 2
-        },
-        {
-          "id": "double-bump-banker",
-          "name": "Double Bump Hoarder + Banker",
-          "authors": [
-            "Strategy Subteam"
-          ],
-          "basis": "Two high-capacity Bump hoarders (+20 L2 each) fed by one fast Trench Outpost banker during closed Hub shifts.",
-          "nashWeight": 0.0069,
-          "meanMargin": 58.88,
-          "meanSe": 9.83,
-          "headToHeadSe": 8.0,
-          "settled": false,
-          "worstMargin": -4.0,
-          "maxRegret": 6.5,
-          "wins": 7,
-          "losses": 1,
-          "ties": 0,
-          "roleClass": "unsettled",
-          "bestCounter": {
-            "id": "triple-trench-rush",
-            "margin": -4.0
-          },
-          "bestPrey": {
-            "id": "trench-warden-defense",
-            "margin": 142.25
-          },
-          "diagnostics": {
-            "meanWindowWaitS": 1.8,
-            "meanDefendS": 0.7,
-            "meanDoubleCommits": 0.47,
-            "meanCorridorBlocks": 0.0
-          },
-          "rank": 2,
-          "recordRank": 1
-        },
-        {
-          "id": "bump-trench-banker",
-          "name": "Bump Hoarder + Trench L3 + Banker",
-          "authors": [
-            "Strategy Subteam"
-          ],
-          "basis": "Balanced CP2-grounded alliance combining one 38-FUEL Bump bulk hoarder (L2), one 0.50 m Trench climber (L3), and one fast Outpost banker/feeder.",
-          "nashWeight": 0.0001,
-          "meanMargin": 10.31,
-          "meanSe": 8.03,
-          "headToHeadSe": 28.5,
-          "settled": false,
-          "worstMargin": -40.0,
-          "maxRegret": 61.5,
-          "wins": 4,
-          "losses": 4,
-          "ties": 0,
-          "roleClass": "unsettled",
-          "bestCounter": {
-            "id": "triple-trench-rush",
-            "margin": -40.0
-          },
-          "bestPrey": {
-            "id": "trench-warden-defense",
-            "margin": 110.0
-          },
-          "diagnostics": {
-            "meanWindowWaitS": 1.3,
-            "meanDefendS": 1.1,
-            "meanDoubleCommits": 0.65,
-            "meanCorridorBlocks": 0.0
-          },
-          "rank": 3,
-          "recordRank": 3
-        },
-        {
-          "id": "outpost-service-chain",
-          "name": "Bump Hoarder + Banker + Chute Local",
-          "authors": [
-            "Strategy Subteam"
-          ],
-          "basis": "Splits zones cleanly: one Bump hoarder in Neutral Zone, one fast Outpost banker ferrying closed-Hub Fuel, and one local Chute specialist immune to midfield traffic.",
-          "nashWeight": 0.0,
-          "meanMargin": -20.0,
-          "meanSe": 4.56,
-          "headToHeadSe": 4.25,
-          "settled": false,
-          "worstMargin": -66.25,
-          "maxRegret": 87.5,
-          "wins": 2,
-          "losses": 6,
-          "ties": 0,
-          "roleClass": "unsettled",
-          "bestCounter": {
-            "id": "triple-trench-rush",
-            "margin": -66.25
-          },
-          "bestPrey": {
-            "id": "trench-warden-defense",
-            "margin": 54.75
-          },
-          "diagnostics": {
-            "meanWindowWaitS": 8.5,
-            "meanDefendS": 0.5,
-            "meanDoubleCommits": 0.94,
-            "meanCorridorBlocks": 0.0
-          },
-          "rank": 4,
-          "recordRank": 4
-        },
-        {
-          "id": "trench-warden-defense",
-          "name": "Bump Hoarder + Trench L3 + Corridor Warden",
-          "authors": [
-            "Strategy Subteam"
-          ],
-          "basis": "Tests counter-defense pressure: dedicates slot 3 to blocking the narrow Trench corridor while Bump L2 and Trench L3 score.",
-          "nashWeight": 0.0,
-          "meanMargin": -106.12,
-          "meanSe": 8.6,
-          "headToHeadSe": 11.75,
-          "settled": true,
-          "worstMargin": -142.25,
-          "maxRegret": 150.0,
-          "wins": 0,
-          "losses": 8,
-          "ties": 0,
-          "roleClass": "dominated",
-          "bestCounter": {
-            "id": "double-bump-banker",
-            "margin": -142.25
-          },
-          "bestPrey": {
-            "id": "outpost-service-chain",
-            "margin": -54.75
-          },
-          "diagnostics": {
-            "meanWindowWaitS": 1.1,
-            "meanDefendS": 47.5,
-            "meanDoubleCommits": 0.24,
-            "meanCorridorBlocks": 465.41
-          },
-          "rank": 5,
-          "recordRank": 5
-        }
-      ],
-      "activeMetaCycle": false,
-      "championId": "triple-trench-rush",
-      "topCounterId": "double-bump-banker",
-      "featuredReplays": [
-        {
-          "runId": "cp3a-driver-veteran-triple-trench-rush-vs-double-bump-banker",
-          "kind": "champion-vs-counter",
-          "pressure": "driver=veteran",
-          "mode": "physics3d",
-          "seed": 1,
-          "blueAllianceId": "triple-trench-rush",
-          "redAllianceId": "double-bump-banker",
-          "title": "CP3a Meta (driver=veteran): triple-trench-rush (BLUE) vs double-bump-banker (RED)",
-          "score": {
-            "blue": 347.0,
-            "red": 354.0
-          }
-        }
-      ]
-    },
-    {
-      "pressure": "driver=rookie",
-      "alliances": [
-        "bump-trench-banker",
-        "double-bump-banker",
-        "outpost-service-chain",
-        "trench-warden-defense",
-        "triple-trench-rush"
-      ],
-      "payoffMatrix": [
-        [
-          0.0,
-          -51.5,
-          39.25,
-          98.75,
-          -22.75
-        ],
-        [
-          51.5,
-          0.0,
-          76.25,
-          112.0,
-          -15.5
-        ],
-        [
-          -39.25,
-          -76.25,
-          0.0,
-          76.5,
-          -25.5
-        ],
-        [
-          -98.75,
-          -112.0,
-          -76.5,
-          0.0,
-          -89.5
-        ],
-        [
-          22.75,
-          15.5,
-          25.5,
-          89.5,
-          0.0
-        ]
-      ],
-      "cellSeMatrix": [
-        [
-          0.0,
-          4.5,
-          17.25,
-          20.25,
-          6.75
-        ],
-        [
-          4.5,
-          0.0,
-          42.25,
-          6.0,
-          11.5
-        ],
-        [
-          17.25,
-          42.25,
-          0.0,
-          8.0,
-          19.5
-        ],
-        [
-          20.25,
-          6.0,
-          8.0,
-          0.0,
-          23.5
-        ],
-        [
-          6.75,
-          11.5,
-          19.5,
-          23.5,
-          0.0
-        ]
-      ],
-      "leaderboard": [
-        {
-          "id": "triple-trench-rush",
-          "name": "Triple Trench Rush (2x L3 + Turret)",
-          "authors": [
-            "Strategy Subteam"
-          ],
-          "basis": "All three robots clear the 0.565 m Trench arm flat for maximum midfield lane agility, pairing two L3 climbers with a 360-deg turret cycler.",
-          "nashWeight": 0.9971,
-          "meanMargin": 38.31,
-          "meanSe": 8.33,
-          "headToHeadSe": 11.5,
-          "settled": false,
-          "worstMargin": 15.5,
-          "maxRegret": 50.75,
+          "worstMargin": 56.5,
+          "maxRegret": 0.0,
           "wins": 8,
           "losses": 0,
           "ties": 0,
           "roleClass": "unsettled-leader",
           "bestCounter": {
-            "id": "double-bump-banker",
-            "margin": 15.5
+            "id": "champ-bump-l2-passer",
+            "margin": 56.5
           },
           "bestPrey": {
-            "id": "trench-warden-defense",
-            "margin": 89.5
+            "id": "champ-rigid-trench-baseline",
+            "margin": 427.0
           },
           "diagnostics": {
-            "meanWindowWaitS": 0.9,
-            "meanDefendS": 1.9,
-            "meanDoubleCommits": 2.82,
+            "meanWindowWaitS": 2.3,
+            "meanDefendS": 0.7,
+            "meanDoubleCommits": 0.1,
             "meanCorridorBlocks": 0.0
           },
           "rank": 1,
           "recordRank": 1
         },
         {
-          "id": "double-bump-banker",
-          "name": "Double Bump Hoarder + Banker",
+          "id": "champ-bump-l2-passer",
+          "name": "Double Bump L2 + Netted Turret Passer",
           "authors": [
             "Strategy Subteam"
           ],
-          "basis": "Two high-capacity Bump hoarders (+20 L2 each) fed by one fast Trench Outpost banker during closed Hub shifts.",
-          "nashWeight": 0.0028,
-          "meanMargin": 56.06,
-          "meanSe": 11.11,
-          "headToHeadSe": 11.5,
+          "basis": "Two tall rigid 46-FUEL BUMP-only L2 climbers (+20 pt each) fed by one 60-FUEL netted-turret inactive-shift ferry passer.",
+          "nashWeight": 0.001,
+          "meanMargin": 147.25,
+          "meanSe": 19.59,
+          "headToHeadSe": 40.5,
           "settled": false,
-          "worstMargin": -15.5,
-          "maxRegret": 15.5,
+          "worstMargin": -56.5,
+          "maxRegret": 112.75,
           "wins": 6,
           "losses": 2,
           "ties": 0,
           "roleClass": "unsettled",
           "bestCounter": {
-            "id": "triple-trench-rush",
-            "margin": -15.5
+            "id": "champ-netted-pair-passer",
+            "margin": -56.5
           },
           "bestPrey": {
-            "id": "trench-warden-defense",
-            "margin": 112.0
+            "id": "champ-rigid-trench-baseline",
+            "margin": 348.0
           },
           "diagnostics": {
-            "meanWindowWaitS": 1.5,
-            "meanDefendS": 0.7,
-            "meanDoubleCommits": 4.06,
+            "meanWindowWaitS": 2.1,
+            "meanDefendS": 0.9,
+            "meanDoubleCommits": 0.14,
             "meanCorridorBlocks": 0.0
           },
           "rank": 2,
           "recordRank": 2
         },
         {
-          "id": "bump-trench-banker",
-          "name": "Bump Hoarder + Trench L3 + Banker",
+          "id": "champ-shot-blocker-defense",
+          "name": "Netted Turret + Deploying Drum + Shot Blocker",
           "authors": [
             "Strategy Subteam"
           ],
-          "basis": "Balanced CP2-grounded alliance combining one 38-FUEL Bump bulk hoarder (L2), one 0.50 m Trench climber (L3), and one fast Outpost banker/feeder.",
-          "nashWeight": 0.0002,
-          "meanMargin": 15.94,
-          "meanSe": 6.95,
-          "headToHeadSe": 4.5,
+          "basis": "Playoff counter-meta alliance sacrificing slot 3 offense for a dedicated tall 0.75 m shot_blocker denying opposing HUB shooting lanes.",
+          "nashWeight": 0.0,
+          "meanMargin": -36.06,
+          "meanSe": 20.19,
+          "headToHeadSe": 41.0,
           "settled": true,
-          "worstMargin": -51.5,
-          "maxRegret": 67.0,
-          "wins": 4,
-          "losses": 4,
+          "worstMargin": -224.25,
+          "maxRegret": 247.75,
+          "wins": 3,
+          "losses": 5,
           "ties": 0,
           "roleClass": "dominated",
           "bestCounter": {
-            "id": "double-bump-banker",
-            "margin": -51.5
+            "id": "champ-netted-pair-passer",
+            "margin": -224.25
           },
           "bestPrey": {
-            "id": "trench-warden-defense",
-            "margin": 98.75
+            "id": "champ-rigid-trench-baseline",
+            "margin": 179.25
           },
           "diagnostics": {
             "meanWindowWaitS": 1.2,
-            "meanDefendS": 1.1,
-            "meanDoubleCommits": 5.1,
+            "meanDefendS": 46.9,
+            "meanDoubleCommits": 0.06,
             "meanCorridorBlocks": 0.0
           },
           "rank": 3,
           "recordRank": 3
         },
         {
-          "id": "outpost-service-chain",
-          "name": "Bump Hoarder + Banker + Chute Local",
+          "id": "champ-deploy-drum-rush",
+          "name": "Double Deploying Drum + Trench L3",
           "authors": [
             "Strategy Subteam"
           ],
-          "basis": "Splits zones cleanly: one Bump hoarder in Neutral Zone, one fast Outpost banker ferrying closed-Hub Fuel, and one local Chute specialist immune to midfield traffic.",
+          "basis": "Two 47-FUEL deploying expandable Trench drums paired with a compact 22-FUEL Trench L3 climber (+30 pt endgame).",
           "nashWeight": 0.0,
-          "meanMargin": -16.12,
-          "meanSe": 12.57,
-          "headToHeadSe": 17.25,
-          "settled": true,
-          "worstMargin": -76.25,
-          "maxRegret": 91.75,
-          "wins": 2,
-          "losses": 6,
+          "meanMargin": -59.31,
+          "meanSe": 28.42,
+          "headToHeadSe": 63.75,
+          "settled": false,
+          "worstMargin": -226.0,
+          "maxRegret": 242.5,
+          "wins": 3,
+          "losses": 5,
           "ties": 0,
-          "roleClass": "dominated",
+          "roleClass": "unsettled",
           "bestCounter": {
-            "id": "double-bump-banker",
-            "margin": -76.25
+            "id": "champ-netted-pair-passer",
+            "margin": -226.0
           },
           "bestPrey": {
-            "id": "trench-warden-defense",
-            "margin": 76.5
+            "id": "champ-rigid-trench-baseline",
+            "margin": 187.0
           },
           "diagnostics": {
-            "meanWindowWaitS": 6.7,
-            "meanDefendS": 0.3,
-            "meanDoubleCommits": 6.73,
+            "meanWindowWaitS": 1.0,
+            "meanDefendS": 2.1,
+            "meanDoubleCommits": 0.25,
             "meanCorridorBlocks": 0.0
           },
           "rank": 4,
           "recordRank": 4
         },
         {
-          "id": "trench-warden-defense",
-          "name": "Bump Hoarder + Trench L3 + Corridor Warden",
+          "id": "champ-rigid-trench-baseline",
+          "name": "Triple Rigid Trench Drum (Baseline Control)",
           "authors": [
             "Strategy Subteam"
           ],
-          "basis": "Tests counter-defense pressure: dedicates slot 3 to blocking the narrow Trench corridor while Bump L2 and Trench L3 score.",
+          "basis": "Controlled alliance baseline running three rigid unexpanded 26-FUEL Trench drums to quantify the alliance-level payoff of expandable hoppers and climbing.",
           "nashWeight": 0.0,
-          "meanMargin": -94.19,
-          "meanSe": 8.15,
-          "headToHeadSe": 8.0,
+          "meanMargin": -285.31,
+          "meanSe": 24.41,
+          "headToHeadSe": 84.0,
           "settled": true,
-          "worstMargin": -112.0,
-          "maxRegret": 152.75,
+          "worstMargin": -427.0,
+          "maxRegret": 427.0,
           "wins": 0,
           "losses": 8,
           "ties": 0,
           "roleClass": "dominated",
           "bestCounter": {
-            "id": "double-bump-banker",
-            "margin": -112.0
+            "id": "champ-netted-pair-passer",
+            "margin": -427.0
           },
           "bestPrey": {
-            "id": "outpost-service-chain",
-            "margin": -76.5
+            "id": "champ-shot-blocker-defense",
+            "margin": -179.25
           },
           "diagnostics": {
-            "meanWindowWaitS": 0.7,
-            "meanDefendS": 47.4,
-            "meanDoubleCommits": 2.24,
-            "meanCorridorBlocks": 465.0
+            "meanWindowWaitS": 0.4,
+            "meanDefendS": 2.8,
+            "meanDoubleCommits": 0.27,
+            "meanCorridorBlocks": 0.0
           },
           "rank": 5,
           "recordRank": 5
         }
       ],
       "activeMetaCycle": false,
-      "championId": "triple-trench-rush",
-      "topCounterId": "double-bump-banker",
+      "championId": "champ-netted-pair-passer",
+      "topCounterId": "champ-bump-l2-passer",
       "featuredReplays": [
         {
-          "runId": "cp3a-driver-rookie-triple-trench-rush-vs-double-bump-banker",
+          "runId": "cp3a-driver-veteran-champ-netted-pair-passer-vs-champ-bump-l2-passer",
           "kind": "champion-vs-counter",
-          "pressure": "driver=rookie",
+          "pressure": "driver=veteran",
           "mode": "physics3d",
           "seed": 1,
-          "blueAllianceId": "triple-trench-rush",
-          "redAllianceId": "double-bump-banker",
-          "title": "CP3a Meta (driver=rookie): triple-trench-rush (BLUE) vs double-bump-banker (RED)",
+          "blueAllianceId": "champ-netted-pair-passer",
+          "redAllianceId": "champ-bump-l2-passer",
+          "title": "CP3a Meta (driver=veteran): champ-netted-pair-passer (BLUE) vs champ-bump-l2-passer (RED)",
           "score": {
-            "blue": 346.0,
-            "red": 317.0
+            "blue": 582.0,
+            "red": 639.0
           }
         }
       ]
@@ -571,8 +291,8 @@
   ],
   "packedReplayDir": "docs/concept/replays",
   "archetypeCoverage": {
-    "approvedArchetypeSlots": 14,
-    "baselineControlSlots": 1,
+    "approvedArchetypeSlots": 11,
+    "baselineControlSlots": 4,
     "unmatchedSlots": [],
     "appliedOverrides": []
   },

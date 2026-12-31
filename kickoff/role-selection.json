@@ -1,9 +1,9 @@
 {
   "schema": "agent-frc/role-selection@1",
-  "role": "trench-turret-cycler",
-  "title": "TRENCH-Legal High-Volume Active-HUB Cycler",
+  "role": "netted-trench-turret",
+  "title": "Expandable-Hopper TRENCH Turret Scorer + Inactive-Shift Passer",
   "status": "selected",
-  "recordedAt": "2026-12-30T22:36:44.492Z",
+  "recordedAt": "2026-12-31T19:30:17.104Z",
   "recordedBy": "Strategy Subteam",
   "actor": {
     "kind": "students",
@@ -11,20 +11,16 @@
   },
   "upstreamArchetypeApproval": {
     "file": "archetype-approval.json",
-    "sha256": "fd25109411f3a0a226bfa791116bd3bb331650db347eecfe738543b882918903"
+    "sha256": "b3266bbd231c8c4912096881a1211d4d37e1b5ee61f20ebac077bb35966947bd"
   },
   "fallbackRole": "bump-hoard-l2",
-  "patternNarrative": "Across both Regional Veteran and Week-1 Qualification Rookie pressures, high-volume active-HUB offense + closed-shift hoarding (#1 triple-trench-rush: +56.94+/-6.96, 7-1-0, 99.3% Nash veteran; +38.31+/-8.33, 8-0-0, 99.7% Nash rookie; #2 double-bump-banker: +58.88+/-9.83 and +56.06+/-11.11) dominates pure corridor defense (trench-warden-defense: -106.12 / -94.19, 0-8-0). Low-profile 0.50 m TRENCH-legal cyclers anchor #1 triple-trench-rush without BUMP congestion while collecting through closed 25 s HUB shifts.",
+  "patternNarrative": "Across 5 Championship alliances (seeds=2, 45 matches), champ-netted-pair-passer (2x netted 60-FUEL 330-deg turret + deploying 47-FUEL drum, inactive-shift ferry_stock passing) went 8-0-0 (+233.4+/-12.9, worst +56.5, 100% Nash), ahead of #2 champ-bump-l2-passer (+147.2+/-19.6, 6-2-0), #3 champ-shot-blocker-defense (-36.1+/-20.2, 3-5-0), #4 champ-deploy-drum-rush (-59.3+/-28.4, 3-5-0), and #5 champ-rigid-trench-baseline (-285.3+/-24.4, 0-8-0). Notably, dedicating slot 3 to a deployable shot_blocker outperformed the triple-offense deploying-drum+L3 alliance overall by disrupting fixed-drum HUB shots while moving 330-deg turrets maintained +224.2 over it.",
   "season": "2026",
-  "rationale": "Strategy Subteam selected a 0.50 m TRENCH-legal high-volume active-HUB cycler as our primary match role (with tall BUMP L2 bulk hoarding as fallback) so we can cross freely under the 0.56 m TRENCH arm, hoard a full batch during closed HUB shifts, and unload rapidly during active windows — then co-designed five distinct candidate concepts in CP3b to test fixed-hood drum throughput, 360-deg turret shooting-on-the-move, L3 climbing, Outpost Corral banking, and tall BUMP L2 capacity head-to-head in 3D physics.",
+  "rationale": "Strategy Subteam selected an expandable-hopper low-stowed (0.50 m) TRENCH turret scorer with inactive-shift ferry_stock passing as primary Championship role (fallback: rigid tall BUMP L2 bulk hoarder) and co-designed 5 candidates in CP3b to test netted 60-FUEL turret vs deploying 47-FUEL drum vs rigid 26-FUEL ablation vs BUMP L2 vs TRENCH L3 head-to-head across 5 matched contexts.",
   "evidence": [
     {
       "file": "meta-matrix.json",
-      "sha256": "b65be901c351a73f92cdba075d16206b812a563e89dded34a086649bf727423c"
-    },
-    {
-      "file": "results/roles.json",
-      "sha256": "711b251b92f988c9af7ac5ed21c293be1e6b84d160af5a504f31f252f3b88efc"
+      "sha256": "fadc9483efcfc7a7b951eefa866a64927c5e74773207b5fae8b1b527e9d806d8"
     }
   ]
 }

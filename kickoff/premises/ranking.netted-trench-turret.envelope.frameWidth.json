@@ -1,0 +1,28 @@
+{
+  "id": "ranking.netted-trench-turret.envelope.frameWidth",
+  "scenario": "netted-trench-turret as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, inactive-shift-starvation, playoff-shot-blocker-counter.",
+  "scenarioId": "ranking",
+  "phase": "conceptual-design",
+  "source": {
+    "file": "kickoff/concept-selection.json"
+  },
+  "category": "geometry",
+  "basis": "Conceptual envelope frame width 0.698 m (698 mm), labelled assumed: Max square swerve frame within R104 2.794 m perimeter limit (4 x 0.698 = 2.792 m).",
+  "unit": "mm",
+  "interfaces": [
+    "robot"
+  ],
+  "criterion": {
+    "range": [
+      0,
+      698
+    ]
+  },
+  "observes": "envelope.frameWidthMm",
+  "betterDirection": "lower",
+  "base": 698,
+  "authored": {
+    "value": 0.698,
+    "unit": "m"
+  }
+}

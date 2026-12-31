@@ -1,0 +1,12 @@
+{
+  "schema": "agent-frc/concept-alliance@1",
+  "id": "champ-deploy-drum-rush",
+  "name": "Double Deploying Drum + Trench L3",
+  "authors": ["Strategy Subteam"],
+  "basis": "Two 47-FUEL deploying expandable Trench drums paired with a compact 22-FUEL Trench L3 climber (+30 pt endgame).",
+  "members": [
+    {"slot": 1, "bot": "../concepts/deploying-trench-drum.json", "behavior": "../behaviors/cycler-full.json", "driver": "veteran"},
+    {"slot": 2, "bot": "../concepts/deploying-trench-drum.json", "behavior": "../behaviors/cycler-full.json", "driver": "veteran"},
+    {"slot": 3, "bot": "../concepts/trench-climber-l3.json", "behavior": "../behaviors/cycler-auto-l1-teleop-l3.json", "driver": "veteran"}
+  ]
+}

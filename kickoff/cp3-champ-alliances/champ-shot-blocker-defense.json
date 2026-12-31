@@ -1,0 +1,12 @@
+{
+  "schema": "agent-frc/concept-alliance@1",
+  "id": "champ-shot-blocker-defense",
+  "name": "Netted Turret + Deploying Drum + Shot Blocker",
+  "authors": ["Strategy Subteam"],
+  "basis": "Playoff counter-meta alliance sacrificing slot 3 offense for a dedicated tall 0.75 m shot_blocker denying opposing HUB shooting lanes.",
+  "members": [
+    {"slot": 1, "bot": "../concepts/netted-trench-turret.json", "behavior": "../behaviors/ferry-passer.json", "driver": "veteran"},
+    {"slot": 2, "bot": "../concepts/deploying-trench-drum.json", "behavior": "../behaviors/cycler-full.json", "driver": "veteran"},
+    {"slot": 3, "bot": "../concepts/shot-blocker-bot.json", "behavior": "../behaviors/shot-blocker.json", "driver": "veteran", "baselineControl": true}
+  ]
+}

@@ -19,7 +19,7 @@
       "status": "approved",
       "statusLabel": "SELECTED",
       "syncState": "Synced",
-      "summary": "Selected concept: trench-drum."
+      "summary": "Selected concept: netted-trench-turret."
     },
     {
       "id": "preliminary",
@@ -30,7 +30,7 @@
       "version": "2.0",
       "status": "effective",
       "statusLabel": "EFFECTIVE",
-      "syncState": "Synced",
+      "syncState": "Upstream Advanced",
       "summary": "6 published preliminary releases (active: 2.0).",
       "count": 6
     }
