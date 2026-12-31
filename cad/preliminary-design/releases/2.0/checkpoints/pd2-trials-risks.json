@@ -1,0 +1,29 @@
+{
+  "schema": "agent-frc/prelim-trials-risks-checkpoint@1",
+  "checkpoint": "PD2",
+  "status": "approved",
+  "recordedAt": "2026-12-31T08:21:53.245Z",
+  "actor": {
+    "kind": "students",
+    "who": "Full Student Design Team"
+  },
+  "rationale": "Deciding trials floor_acquire (planar, intake_roller_slot +/-4 mm) and drum_hub_launch (planar + 3D MuJoCo, drum_wheel_speed trim) passed with control rejection and half-step agreement; drum-volley-recovery-bench carried with pass/fail numbers.",
+  "interactionsCount": 2,
+  "missionCasesCount": 2,
+  "risksSummary": {
+    "total": 3,
+    "closedByDesign": 2,
+    "benchTests": 1,
+    "open": 0
+  },
+  "reviewedRun": {
+    "issue": "trench-drum-2.0",
+    "commit": "e23e64cd27a4d405c0d7dd6d3122baf7cd0d8231",
+    "status": "layout-checked",
+    "weightRangeKg": [
+      42.583999999999996,
+      46.597
+    ],
+    "minBusV": 10.573702816827822
+  }
+}

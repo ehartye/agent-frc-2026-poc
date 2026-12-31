@@ -1,0 +1,2211 @@
+{
+  "schema": "frc-design-kernel/manifest@1",
+  "design": {
+    "name": "Trench Drum 2.0",
+    "source": "design.json",
+    "sourceSha256": "92749aff9f9f11d6c070c854975c3e9672b3485fb291e09ceb3bc5f4851248e6",
+    "frame": "Origin on floor (Z = 0) at robot center; +X forward, +Y left, +Z up, millimetres."
+  },
+  "units": {
+    "length": "mm",
+    "mass": "kg"
+  },
+  "generator": {
+    "library": "frc-design-kernel",
+    "version": "0.1.0",
+    "commit": null
+  },
+  "pose": null,
+  "files": {
+    "design": "design.step",
+    "fixtures": "fixtures.step"
+  },
+  "robotBoundsMm": [
+    -415.5,
+    -415.5,
+    0.0,
+    487.3,
+    415.5,
+    494.0
+  ],
+  "mass": {
+    "totalKg": 44.59,
+    "rangeKg": [
+      42.584,
+      46.597
+    ],
+    "groups": {
+      "structure": {
+        "massKg": 8.1,
+        "rangeKg": [
+          7.8,
+          8.4
+        ],
+        "from": "group massKg",
+        "extra": []
+      },
+      "storage": {
+        "massKg": 4.0,
+        "rangeKg": [
+          3.8,
+          4.2
+        ],
+        "from": "group massKg",
+        "extra": []
+      },
+      "bumper": {
+        "massKg": 2.8,
+        "rangeKg": [
+          2.65,
+          2.95
+        ],
+        "from": "group massKg",
+        "extra": []
+      },
+      "drive": {
+        "massKg": 9.5,
+        "rangeKg": [
+          9.1,
+          9.9
+        ],
+        "from": "group massKg",
+        "extra": []
+      },
+      "battery": {
+        "massKg": 5.8,
+        "rangeKg": [
+          5.6,
+          6.0
+        ],
+        "from": "group massKg",
+        "extra": []
+      },
+      "intake": {
+        "massKg": 3.4,
+        "rangeKg": [
+          3.2,
+          3.6
+        ],
+        "from": "group massKg",
+        "extra": []
+      },
+      "drum_shooter": {
+        "massKg": 5.4,
+        "rangeKg": [
+          5.15,
+          5.65
+        ],
+        "from": "group massKg",
+        "extra": []
+      },
+      "fuel_payload": {
+        "massKg": 5.59,
+        "rangeKg": [
+          5.284,
+          5.897
+        ],
+        "from": "group massKg",
+        "extra": []
+      }
+    },
+    "unweighed": []
+  },
+  "solids": [
+    {
+      "name": "frame_belly_pan",
+      "group": "structure",
+      "kind": "union",
+      "volumeMm3": 3148731.54,
+      "boundsMm": [
+        -335.5,
+        -335.5,
+        63.0,
+        335.5,
+        335.5,
+        112.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "frame_perimeter_ring",
+      "group": "structure",
+      "kind": "union",
+      "volumeMm3": 6885115.78,
+      "boundsMm": [
+        -335.5,
+        -335.5,
+        69.0,
+        335.5,
+        335.5,
+        115.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "battery_tray",
+      "group": "structure",
+      "kind": "union",
+      "volumeMm3": 246500.0,
+      "boundsMm": [
+        -230.0,
+        -95.0,
+        32.0,
+        -60.0,
+        95.0,
+        69.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "hopper_floor",
+      "group": "storage",
+      "kind": "union",
+      "volumeMm3": 1603750.0,
+      "boundsMm": [
+        -300.0,
+        -302.0,
+        115.0,
+        305.0,
+        302.0,
+        120.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "hopper_wall_l",
+      "group": "storage",
+      "kind": "prism",
+      "volumeMm3": 1722472.0,
+      "boundsMm": [
+        -290.0,
+        302.0,
+        115.0,
+        315.0,
+        310.0,
+        494.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "hopper_wall_r",
+      "group": "storage",
+      "kind": "prism",
+      "volumeMm3": 1722472.0,
+      "boundsMm": [
+        -290.0,
+        -310.0,
+        115.0,
+        315.0,
+        -302.0,
+        494.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "hopper_wall_rear",
+      "group": "storage",
+      "kind": "prism",
+      "volumeMm3": 1406848.0,
+      "boundsMm": [
+        -306.0,
+        -310.0,
+        115.0,
+        -290.0,
+        310.0,
+        494.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "hopper_wall_front",
+      "group": "storage",
+      "kind": "union",
+      "volumeMm3": 1110220.0,
+      "boundsMm": [
+        305.0,
+        -302.0,
+        115.0,
+        315.0,
+        302.0,
+        428.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "intake_ramp",
+      "group": "storage",
+      "kind": "prism",
+      "volumeMm3": 384750.0,
+      "boundsMm": [
+        140.0,
+        -135.0,
+        115.0,
+        330.0,
+        135.0,
+        206.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "intake_pivot_bracket_l",
+      "group": "structure",
+      "kind": "box",
+      "volumeMm3": 21122.5,
+      "boundsMm": [
+        298.0,
+        310.0,
+        115.0,
+        333.5,
+        315.0,
+        234.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "intake_pivot_bracket_r",
+      "group": "structure",
+      "kind": "box",
+      "volumeMm3": 21122.5,
+      "boundsMm": [
+        298.0,
+        -315.0,
+        115.0,
+        333.5,
+        -310.0,
+        234.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "intake_deploy_motor",
+      "group": "structure",
+      "kind": "cylinder",
+      "volumeMm3": 19339.644375,
+      "boundsMm": [
+        294.0,
+        315.0,
+        137.0,
+        330.0,
+        334.0,
+        173.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "drum_well_shroud",
+      "group": "structure",
+      "kind": "union",
+      "volumeMm3": 1706496.0,
+      "boundsMm": [
+        -300.0,
+        -144.0,
+        276.0,
+        -10.0,
+        144.0,
+        460.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "bumper_front",
+      "group": "bumper",
+      "kind": "box",
+      "volumeMm3": 6817360.0,
+      "boundsMm": [
+        335.5,
+        -335.5,
+        63.0,
+        415.5,
+        335.5,
+        190.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "bumper_left",
+      "group": "bumper",
+      "kind": "prism",
+      "volumeMm3": 7116759.96,
+      "boundsMm": [
+        -301.537,
+        335.5,
+        63.0,
+        415.5,
+        415.5,
+        190.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "bumper_right",
+      "group": "bumper",
+      "kind": "prism",
+      "volumeMm3": 7116759.96,
+      "boundsMm": [
+        -301.537,
+        -415.5,
+        63.0,
+        415.5,
+        -335.5,
+        190.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "bumper_rear",
+      "group": "bumper",
+      "kind": "prism",
+      "volumeMm3": 5790559.92,
+      "boundsMm": [
+        -415.5,
+        -301.537,
+        63.0,
+        -335.5,
+        301.537,
+        190.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "bumper_chamfer_rl",
+      "group": "bumper",
+      "kind": "prism",
+      "volumeMm3": 1300792.714069,
+      "boundsMm": [
+        -415.5,
+        268.4,
+        63.0,
+        -268.4,
+        415.5,
+        190.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "bumper_chamfer_rr",
+      "group": "bumper",
+      "kind": "prism",
+      "volumeMm3": 1300792.714069,
+      "boundsMm": [
+        -415.5,
+        -415.5,
+        63.0,
+        -268.4,
+        -268.4,
+        190.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "module_fl",
+      "group": "drive",
+      "kind": "box",
+      "volumeMm3": 558900.0,
+      "boundsMm": [
+        195.0,
+        195.0,
+        0.0,
+        285.0,
+        285.0,
+        69.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "module_fr",
+      "group": "drive",
+      "kind": "box",
+      "volumeMm3": 558900.0,
+      "boundsMm": [
+        195.0,
+        -285.0,
+        0.0,
+        285.0,
+        -195.0,
+        69.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "module_bl",
+      "group": "drive",
+      "kind": "box",
+      "volumeMm3": 558900.0,
+      "boundsMm": [
+        -255.0,
+        195.0,
+        0.0,
+        -165.0,
+        285.0,
+        69.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "module_br",
+      "group": "drive",
+      "kind": "box",
+      "volumeMm3": 558900.0,
+      "boundsMm": [
+        -255.0,
+        -285.0,
+        0.0,
+        -165.0,
+        -195.0,
+        69.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "swerve_motor_fl",
+      "group": "drive",
+      "kind": "cylinder",
+      "volumeMm3": 95567.248522,
+      "boundsMm": [
+        214.0,
+        206.0,
+        69.0,
+        266.0,
+        258.0,
+        114.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "swerve_motor_fr",
+      "group": "drive",
+      "kind": "cylinder",
+      "volumeMm3": 95567.248522,
+      "boundsMm": [
+        214.0,
+        -258.0,
+        69.0,
+        266.0,
+        -206.0,
+        114.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "swerve_motor_bl",
+      "group": "drive",
+      "kind": "cylinder",
+      "volumeMm3": 95567.248522,
+      "boundsMm": [
+        -236.0,
+        206.0,
+        69.0,
+        -184.0,
+        258.0,
+        114.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "swerve_motor_br",
+      "group": "drive",
+      "kind": "cylinder",
+      "volumeMm3": 95567.248522,
+      "boundsMm": [
+        -236.0,
+        -258.0,
+        69.0,
+        -184.0,
+        -206.0,
+        114.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "battery_pack",
+      "group": "battery",
+      "kind": "box",
+      "volumeMm3": 2140160.0,
+      "boundsMm": [
+        -225.0,
+        -88.0,
+        38.0,
+        -65.0,
+        88.0,
+        114.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "intake_arm_l",
+      "group": "intake",
+      "kind": "prism",
+      "volumeMm3": 327644.395,
+      "boundsMm": [
+        130.0,
+        315.0,
+        206.0,
+        487.3,
+        328.0,
+        474.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "intake_arm_r",
+      "group": "intake",
+      "kind": "prism",
+      "volumeMm3": 327644.395,
+      "boundsMm": [
+        130.0,
+        -328.0,
+        206.0,
+        487.3,
+        -315.0,
+        474.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "intake_scoop",
+      "group": "intake",
+      "kind": "prism",
+      "volumeMm3": 520254.0,
+      "boundsMm": [
+        319.2,
+        -315.0,
+        232.5,
+        487.3,
+        315.0,
+        427.8
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "intake_roller",
+      "group": "intake",
+      "kind": "cylinder",
+      "volumeMm3": 987170.093167,
+      "boundsMm": [
+        289.0,
+        -315.0,
+        436.9,
+        335.0,
+        279.0,
+        482.9
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "intake_upper_roller",
+      "group": "intake",
+      "kind": "cylinder",
+      "volumeMm3": 334485.369828,
+      "boundsMm": [
+        127.0,
+        -315.0,
+        402.0,
+        153.0,
+        315.0,
+        428.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "intake_roller_motor",
+      "group": "intake",
+      "kind": "cylinder",
+      "volumeMm3": 33589.908652,
+      "boundsMm": [
+        294.0,
+        282.0,
+        441.9,
+        330.0,
+        315.0,
+        477.9
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "drum_wheel_l",
+      "group": "drum_shooter",
+      "kind": "cylinder",
+      "volumeMm3": 661619.412846,
+      "boundsMm": [
+        -110.0,
+        32.0,
+        330.0,
+        -20.0,
+        136.0,
+        420.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "drum_wheel_c",
+      "group": "drum_shooter",
+      "kind": "cylinder",
+      "volumeMm3": 407150.407905,
+      "boundsMm": [
+        -110.0,
+        -32.0,
+        330.0,
+        -20.0,
+        32.0,
+        420.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "drum_wheel_r",
+      "group": "drum_shooter",
+      "kind": "cylinder",
+      "volumeMm3": 661619.412846,
+      "boundsMm": [
+        -110.0,
+        -136.0,
+        330.0,
+        -20.0,
+        -32.0,
+        420.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "drum_shaft_motor",
+      "group": "drum_shooter",
+      "kind": "cylinder",
+      "volumeMm3": 51522.119519,
+      "boundsMm": [
+        -65.0,
+        95.0,
+        286.0,
+        -25.0,
+        136.0,
+        326.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "drum_hood",
+      "group": "drum_shooter",
+      "kind": "prism",
+      "volumeMm3": 214765.9504,
+      "boundsMm": [
+        -292.44,
+        -136.0,
+        346.54,
+        -221.14,
+        136.0,
+        491.85
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "drum_feeder_roller",
+      "group": "drum_shooter",
+      "kind": "cylinder",
+      "volumeMm3": 413584.38966,
+      "boundsMm": [
+        -138.58,
+        -136.0,
+        294.3,
+        -94.58,
+        136.0,
+        338.3
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "drum_feeder_motor",
+      "group": "drum_shooter",
+      "kind": "cylinder",
+      "volumeMm3": 32974.156492,
+      "boundsMm": [
+        -61.0,
+        -136.0,
+        290.0,
+        -29.0,
+        -95.0,
+        322.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "fuel_01",
+      "group": "fuel_payload",
+      "kind": "sphere",
+      "volumeMm3": 1697398.321944,
+      "boundsMm": [
+        -296.5,
+        -298.5,
+        121.5,
+        -148.5,
+        -150.5,
+        269.5
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "fuel_02",
+      "group": "fuel_payload",
+      "kind": "sphere",
+      "volumeMm3": 1697398.321944,
+      "boundsMm": [
+        -296.5,
+        -148.5,
+        121.5,
+        -148.5,
+        -0.5,
+        269.5
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "fuel_03",
+      "group": "fuel_payload",
+      "kind": "sphere",
+      "volumeMm3": 1697398.321944,
+      "boundsMm": [
+        -296.5,
+        0.5,
+        121.5,
+        -148.5,
+        148.5,
+        269.5
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "fuel_04",
+      "group": "fuel_payload",
+      "kind": "sphere",
+      "volumeMm3": 1697398.321944,
+      "boundsMm": [
+        -296.5,
+        150.5,
+        121.5,
+        -148.5,
+        298.5,
+        269.5
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "fuel_05",
+      "group": "fuel_payload",
+      "kind": "sphere",
+      "volumeMm3": 1697398.321944,
+      "boundsMm": [
+        -146.5,
+        -298.5,
+        121.5,
+        1.5,
+        -150.5,
+        269.5
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "fuel_06",
+      "group": "fuel_payload",
+      "kind": "sphere",
+      "volumeMm3": 1697398.321944,
+      "boundsMm": [
+        -146.5,
+        -148.5,
+        121.5,
+        1.5,
+        -0.5,
+        269.5
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "fuel_07",
+      "group": "fuel_payload",
+      "kind": "sphere",
+      "volumeMm3": 1697398.321944,
+      "boundsMm": [
+        -146.5,
+        0.5,
+        121.5,
+        1.5,
+        148.5,
+        269.5
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "fuel_08",
+      "group": "fuel_payload",
+      "kind": "sphere",
+      "volumeMm3": 1697398.321944,
+      "boundsMm": [
+        -146.5,
+        150.5,
+        121.5,
+        1.5,
+        298.5,
+        269.5
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "fuel_09",
+      "group": "fuel_payload",
+      "kind": "sphere",
+      "volumeMm3": 1697398.321944,
+      "boundsMm": [
+        3.5,
+        -298.5,
+        121.5,
+        151.5,
+        -150.5,
+        269.5
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "fuel_10",
+      "group": "fuel_payload",
+      "kind": "sphere",
+      "volumeMm3": 1697398.321944,
+      "boundsMm": [
+        3.5,
+        -148.5,
+        121.5,
+        151.5,
+        -0.5,
+        269.5
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "fuel_11",
+      "group": "fuel_payload",
+      "kind": "sphere",
+      "volumeMm3": 1697398.321944,
+      "boundsMm": [
+        3.5,
+        0.5,
+        121.5,
+        151.5,
+        148.5,
+        269.5
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "fuel_12",
+      "group": "fuel_payload",
+      "kind": "sphere",
+      "volumeMm3": 1697398.321944,
+      "boundsMm": [
+        3.5,
+        150.5,
+        121.5,
+        151.5,
+        298.5,
+        269.5
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "fuel_13",
+      "group": "fuel_payload",
+      "kind": "sphere",
+      "volumeMm3": 1697398.321944,
+      "boundsMm": [
+        153.5,
+        -298.5,
+        121.5,
+        301.5,
+        -150.5,
+        269.5
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "fuel_14",
+      "group": "fuel_payload",
+      "kind": "sphere",
+      "volumeMm3": 1697398.321944,
+      "boundsMm": [
+        153.5,
+        150.5,
+        121.5,
+        301.5,
+        298.5,
+        269.5
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "fuel_15",
+      "group": "fuel_payload",
+      "kind": "sphere",
+      "volumeMm3": 1697398.321944,
+      "boundsMm": [
+        153.5,
+        -148.5,
+        176.0,
+        301.5,
+        -0.5,
+        324.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "fuel_16",
+      "group": "fuel_payload",
+      "kind": "sphere",
+      "volumeMm3": 1697398.321944,
+      "boundsMm": [
+        153.5,
+        0.5,
+        176.0,
+        301.5,
+        148.5,
+        324.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "fuel_17",
+      "group": "fuel_payload",
+      "kind": "sphere",
+      "volumeMm3": 1697398.321944,
+      "boundsMm": [
+        -296.5,
+        -298.5,
+        271.5,
+        -148.5,
+        -150.5,
+        419.5
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "fuel_18",
+      "group": "fuel_payload",
+      "kind": "sphere",
+      "volumeMm3": 1697398.321944,
+      "boundsMm": [
+        -146.5,
+        -298.5,
+        271.5,
+        1.5,
+        -150.5,
+        419.5
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "fuel_19",
+      "group": "fuel_payload",
+      "kind": "sphere",
+      "volumeMm3": 1697398.321944,
+      "boundsMm": [
+        -296.5,
+        150.5,
+        271.5,
+        -148.5,
+        298.5,
+        419.5
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "fuel_20",
+      "group": "fuel_payload",
+      "kind": "sphere",
+      "volumeMm3": 1697398.321944,
+      "boundsMm": [
+        -146.5,
+        150.5,
+        271.5,
+        1.5,
+        298.5,
+        419.5
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "fuel_21",
+      "group": "fuel_payload",
+      "kind": "sphere",
+      "volumeMm3": 1697398.321944,
+      "boundsMm": [
+        3.5,
+        -298.5,
+        271.5,
+        151.5,
+        -150.5,
+        419.5
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "fuel_22",
+      "group": "fuel_payload",
+      "kind": "sphere",
+      "volumeMm3": 1697398.321944,
+      "boundsMm": [
+        3.5,
+        -148.5,
+        271.5,
+        151.5,
+        -0.5,
+        419.5
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "fuel_23",
+      "group": "fuel_payload",
+      "kind": "sphere",
+      "volumeMm3": 1697398.321944,
+      "boundsMm": [
+        3.5,
+        0.5,
+        271.5,
+        151.5,
+        148.5,
+        419.5
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "fuel_24",
+      "group": "fuel_payload",
+      "kind": "sphere",
+      "volumeMm3": 1697398.321944,
+      "boundsMm": [
+        3.5,
+        150.5,
+        271.5,
+        151.5,
+        298.5,
+        419.5
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "fuel_25",
+      "group": "fuel_payload",
+      "kind": "sphere",
+      "volumeMm3": 1697398.321944,
+      "boundsMm": [
+        153.5,
+        -298.5,
+        271.5,
+        301.5,
+        -150.5,
+        419.5
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    },
+    {
+      "name": "fuel_26",
+      "group": "fuel_payload",
+      "kind": "sphere",
+      "volumeMm3": 1697398.321944,
+      "boundsMm": [
+        153.5,
+        150.5,
+        271.5,
+        301.5,
+        298.5,
+        419.5
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null
+    }
+  ],
+  "fixtures": [
+    {
+      "name": "field_carpet",
+      "group": "fixtures",
+      "kind": "box",
+      "volumeMm3": 30100000.0,
+      "boundsMm": [
+        450.0,
+        -700.0,
+        -10.0,
+        2600.0,
+        700.0,
+        0.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null,
+      "note": "Field carpet slab in front of robot for 3D MuJoCo HUB scoring."
+    },
+    {
+      "name": "trench_portal",
+      "group": "fixtures",
+      "kind": "union",
+      "volumeMm3": 42754800.0,
+      "boundsMm": [
+        -1050.0,
+        -680.0,
+        0.0,
+        -900.0,
+        680.0,
+        675.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null,
+      "note": "2026 REBUILT TRENCH clearance arm (565.15 mm underside above carpet)."
+    },
+    {
+      "name": "hub_target",
+      "group": "fixtures",
+      "kind": "union",
+      "volumeMm3": 271340000.0,
+      "boundsMm": [
+        1500.0,
+        -600.0,
+        0.0,
+        2500.0,
+        600.0,
+        1829.0
+      ],
+      "massKg": null,
+      "massRangeKg": null,
+      "massFrom": null,
+      "note": "2026 Blue HUB funnel rim (Z = 1829 mm) and catch basin (X in [1550, 2450], Z in [1275, 1829]) on side support legs."
+    }
+  ],
+  "groups": {
+    "structure": {
+      "role": "structure",
+      "carriedBy": null,
+      "members": [
+        "frame_belly_pan",
+        "frame_perimeter_ring",
+        "battery_tray",
+        "intake_pivot_bracket_l",
+        "intake_pivot_bracket_r",
+        "intake_deploy_motor",
+        "drum_well_shroud"
+      ]
+    },
+    "storage": {
+      "role": "structure",
+      "carriedBy": null,
+      "members": [
+        "hopper_floor",
+        "hopper_wall_l",
+        "hopper_wall_r",
+        "hopper_wall_rear",
+        "hopper_wall_front",
+        "intake_ramp"
+      ]
+    },
+    "bumper": {
+      "role": "bumper",
+      "carriedBy": null,
+      "members": [
+        "bumper_front",
+        "bumper_left",
+        "bumper_right",
+        "bumper_rear",
+        "bumper_chamfer_rl",
+        "bumper_chamfer_rr"
+      ]
+    },
+    "drive": {
+      "role": "drive",
+      "carriedBy": null,
+      "members": [
+        "module_fl",
+        "module_fr",
+        "module_bl",
+        "module_br",
+        "swerve_motor_fl",
+        "swerve_motor_fr",
+        "swerve_motor_bl",
+        "swerve_motor_br"
+      ]
+    },
+    "battery": {
+      "role": "battery",
+      "carriedBy": null,
+      "members": [
+        "battery_pack"
+      ]
+    },
+    "intake": {
+      "role": "mechanism",
+      "carriedBy": "structure",
+      "members": [
+        "intake_arm_l",
+        "intake_arm_r",
+        "intake_scoop",
+        "intake_roller",
+        "intake_upper_roller",
+        "intake_roller_motor"
+      ]
+    },
+    "drum_shooter": {
+      "role": "mechanism",
+      "carriedBy": "structure",
+      "members": [
+        "drum_wheel_l",
+        "drum_wheel_c",
+        "drum_wheel_r",
+        "drum_shaft_motor",
+        "drum_hood",
+        "drum_feeder_roller",
+        "drum_feeder_motor"
+      ]
+    },
+    "fuel_payload": {
+      "role": "payload",
+      "carriedBy": "storage",
+      "members": [
+        "fuel_01",
+        "fuel_02",
+        "fuel_03",
+        "fuel_04",
+        "fuel_05",
+        "fuel_06",
+        "fuel_07",
+        "fuel_08",
+        "fuel_09",
+        "fuel_10",
+        "fuel_11",
+        "fuel_12",
+        "fuel_13",
+        "fuel_14",
+        "fuel_15",
+        "fuel_16",
+        "fuel_17",
+        "fuel_18",
+        "fuel_19",
+        "fuel_20",
+        "fuel_21",
+        "fuel_22",
+        "fuel_23",
+        "fuel_24",
+        "fuel_25",
+        "fuel_26"
+      ]
+    },
+    "fixtures": {
+      "role": "fixture",
+      "carriedBy": null,
+      "members": [
+        "field_carpet",
+        "trench_portal",
+        "hub_target"
+      ]
+    }
+  },
+  "extraMass": [],
+  "mounts": [
+    {
+      "group": "drum_shooter",
+      "member": "drum_hood",
+      "on": "drum_well_shroud",
+      "atMm": [
+        -235.0,
+        136.0,
+        455.0
+      ],
+      "note": "Fixed 65 deg drum hood cheek mount on left drum well shroud."
+    },
+    {
+      "group": "intake",
+      "member": "intake_arm_l",
+      "on": "intake_pivot_bracket_l",
+      "atMm": [
+        325.0,
+        315.0,
+        218.0
+      ],
+      "note": "Over-bumper intake pivot bearing block."
+    }
+  ],
+  "contacts": [
+    {
+      "pair": [
+        "battery_pack",
+        "battery_tray"
+      ],
+      "note": "12 V SLA battery seated in lowered belly-pan pocket."
+    },
+    {
+      "pair": [
+        "bumper_chamfer_rl",
+        "frame_belly_pan"
+      ],
+      "note": "Rear-left chamfer bumper flush with belly pan."
+    },
+    {
+      "pair": [
+        "bumper_chamfer_rl",
+        "frame_perimeter_ring"
+      ],
+      "note": "Rear-left chamfer bumper backed against chamfer rail."
+    },
+    {
+      "pair": [
+        "bumper_chamfer_rr",
+        "frame_belly_pan"
+      ],
+      "note": "Rear-right chamfer bumper flush with belly pan."
+    },
+    {
+      "pair": [
+        "bumper_chamfer_rr",
+        "frame_perimeter_ring"
+      ],
+      "note": "Rear-right chamfer bumper backed against chamfer rail."
+    },
+    {
+      "pair": [
+        "bumper_front",
+        "bumper_left"
+      ],
+      "note": "Mitered bumper corner."
+    },
+    {
+      "pair": [
+        "bumper_front",
+        "bumper_right"
+      ],
+      "note": "Mitered bumper corner."
+    },
+    {
+      "pair": [
+        "bumper_front",
+        "frame_belly_pan"
+      ],
+      "note": "Front bumper flush with belly pan."
+    },
+    {
+      "pair": [
+        "bumper_front",
+        "frame_perimeter_ring"
+      ],
+      "note": "Front bumper backed against front frame rail."
+    },
+    {
+      "pair": [
+        "bumper_left",
+        "bumper_chamfer_rl"
+      ],
+      "note": "Mitered rear chamfer corner."
+    },
+    {
+      "pair": [
+        "bumper_left",
+        "frame_belly_pan"
+      ],
+      "note": "Left bumper flush with belly pan."
+    },
+    {
+      "pair": [
+        "bumper_left",
+        "frame_perimeter_ring"
+      ],
+      "note": "Left bumper backed against left frame rail."
+    },
+    {
+      "pair": [
+        "bumper_rear",
+        "bumper_chamfer_rl"
+      ],
+      "note": "Mitered rear chamfer corner."
+    },
+    {
+      "pair": [
+        "bumper_rear",
+        "bumper_chamfer_rr"
+      ],
+      "note": "Mitered rear chamfer corner."
+    },
+    {
+      "pair": [
+        "bumper_rear",
+        "frame_belly_pan"
+      ],
+      "note": "Rear bumper flush with belly pan."
+    },
+    {
+      "pair": [
+        "bumper_rear",
+        "frame_perimeter_ring"
+      ],
+      "note": "Rear bumper backed against rear frame rail."
+    },
+    {
+      "pair": [
+        "bumper_right",
+        "bumper_chamfer_rr"
+      ],
+      "note": "Mitered rear chamfer corner."
+    },
+    {
+      "pair": [
+        "bumper_right",
+        "frame_belly_pan"
+      ],
+      "note": "Right bumper flush with belly pan."
+    },
+    {
+      "pair": [
+        "bumper_right",
+        "frame_perimeter_ring"
+      ],
+      "note": "Right bumper backed against right frame rail."
+    },
+    {
+      "pair": [
+        "drum_feeder_motor",
+        "drum_well_shroud"
+      ],
+      "note": "Metering feeder motor mounted on right drum well cheek."
+    },
+    {
+      "pair": [
+        "drum_feeder_roller",
+        "drum_well_shroud"
+      ],
+      "note": "Metering feeder roller bearings seated in drum well cheeks."
+    },
+    {
+      "pair": [
+        "drum_hood",
+        "drum_well_shroud"
+      ],
+      "note": "Fixed 65 deg polycarbonate hood bolted to drum well cheeks."
+    },
+    {
+      "pair": [
+        "drum_shaft_motor",
+        "drum_well_shroud"
+      ],
+      "note": "Drum drive motor mounted on left drum well cheek."
+    },
+    {
+      "pair": [
+        "drum_well_shroud",
+        "hopper_wall_rear"
+      ],
+      "note": "Stepped drum well shroud gusseted to rear hopper wall."
+    },
+    {
+      "pair": [
+        "drum_wheel_l",
+        "drum_well_shroud"
+      ],
+      "note": "Left drum wheel shaft bearing in drum well shroud."
+    },
+    {
+      "pair": [
+        "drum_wheel_l",
+        "drum_wheel_c"
+      ],
+      "note": "Center drum wheel coupled on common shaft to left wheel."
+    },
+    {
+      "pair": [
+        "drum_wheel_r",
+        "drum_well_shroud"
+      ],
+      "note": "Right drum wheel shaft bearing in drum well shroud."
+    },
+    {
+      "pair": [
+        "drum_wheel_r",
+        "drum_wheel_c"
+      ],
+      "note": "Center drum wheel coupled on common shaft to right wheel."
+    },
+    {
+      "pair": [
+        "field_carpet",
+        "hub_target"
+      ],
+      "note": "Blue HUB target fixture rests on field carpet."
+    },
+    {
+      "pair": [
+        "frame_belly_pan",
+        "battery_tray"
+      ],
+      "note": "Lowered battery tray hangers bolted to belly pan."
+    },
+    {
+      "pair": [
+        "frame_belly_pan",
+        "frame_perimeter_ring"
+      ],
+      "note": "Belly pan riveted to perimeter frame."
+    },
+    {
+      "pair": [
+        "frame_belly_pan",
+        "swerve_motor_bl"
+      ],
+      "note": "BL swerve motor seats on belly pan."
+    },
+    {
+      "pair": [
+        "frame_belly_pan",
+        "swerve_motor_br"
+      ],
+      "note": "BR swerve motor seats on belly pan."
+    },
+    {
+      "pair": [
+        "frame_belly_pan",
+        "swerve_motor_fl"
+      ],
+      "note": "FL swerve motor seats on belly pan."
+    },
+    {
+      "pair": [
+        "frame_belly_pan",
+        "swerve_motor_fr"
+      ],
+      "note": "FR swerve motor seats on belly pan."
+    },
+    {
+      "pair": [
+        "hopper_floor",
+        "frame_perimeter_ring"
+      ],
+      "note": "Hopper floor bolted to perimeter frame."
+    },
+    {
+      "pair": [
+        "hopper_floor",
+        "hopper_wall_front"
+      ],
+      "note": "Front hopper wall joined to floor."
+    },
+    {
+      "pair": [
+        "hopper_floor",
+        "hopper_wall_l"
+      ],
+      "note": "Left hopper wall joined to floor."
+    },
+    {
+      "pair": [
+        "hopper_floor",
+        "hopper_wall_r"
+      ],
+      "note": "Right hopper wall joined to floor."
+    },
+    {
+      "pair": [
+        "hopper_floor",
+        "hopper_wall_rear"
+      ],
+      "note": "Rear hopper wall joined to floor."
+    },
+    {
+      "pair": [
+        "hopper_floor",
+        "intake_ramp"
+      ],
+      "note": "Intake ramp meets hopper floor."
+    },
+    {
+      "pair": [
+        "hopper_wall_front",
+        "frame_perimeter_ring"
+      ],
+      "note": "Front hopper wall gusseted to frame rail."
+    },
+    {
+      "pair": [
+        "hopper_wall_front",
+        "intake_ramp"
+      ],
+      "note": "Intake ramp bolted to front hopper wall."
+    },
+    {
+      "pair": [
+        "hopper_wall_l",
+        "frame_perimeter_ring"
+      ],
+      "note": "Left hopper wall gusseted to frame rail."
+    },
+    {
+      "pair": [
+        "hopper_wall_l",
+        "hopper_wall_front"
+      ],
+      "note": "Front-left hopper corner."
+    },
+    {
+      "pair": [
+        "hopper_wall_l",
+        "hopper_wall_rear"
+      ],
+      "note": "Rear-left hopper corner."
+    },
+    {
+      "pair": [
+        "hopper_wall_r",
+        "frame_perimeter_ring"
+      ],
+      "note": "Right hopper wall gusseted to frame rail."
+    },
+    {
+      "pair": [
+        "hopper_wall_r",
+        "hopper_wall_front"
+      ],
+      "note": "Front-right hopper corner."
+    },
+    {
+      "pair": [
+        "hopper_wall_r",
+        "hopper_wall_rear"
+      ],
+      "note": "Rear-right hopper corner."
+    },
+    {
+      "pair": [
+        "hopper_wall_rear",
+        "frame_perimeter_ring"
+      ],
+      "note": "Rear hopper wall gusseted to frame rail."
+    },
+    {
+      "pair": [
+        "intake_arm_l",
+        "intake_pivot_bracket_l"
+      ],
+      "note": "Intake left pivot bearing."
+    },
+    {
+      "pair": [
+        "intake_arm_l",
+        "intake_scoop"
+      ],
+      "note": "Intake scoop bolted to left arm."
+    },
+    {
+      "pair": [
+        "intake_arm_l",
+        "intake_upper_roller"
+      ],
+      "note": "Upper roller shaft in left arm."
+    },
+    {
+      "pair": [
+        "intake_arm_r",
+        "intake_pivot_bracket_r"
+      ],
+      "note": "Intake right pivot bearing."
+    },
+    {
+      "pair": [
+        "intake_arm_r",
+        "intake_roller"
+      ],
+      "note": "Intake roller shaft in right arm bearing."
+    },
+    {
+      "pair": [
+        "intake_arm_r",
+        "intake_scoop"
+      ],
+      "note": "Intake scoop bolted to right arm."
+    },
+    {
+      "pair": [
+        "intake_arm_r",
+        "intake_upper_roller"
+      ],
+      "note": "Upper roller shaft in right arm."
+    },
+    {
+      "pair": [
+        "intake_deploy_motor",
+        "intake_pivot_bracket_l"
+      ],
+      "note": "Intake deploy motor bolted to left pivot bracket."
+    },
+    {
+      "pair": [
+        "intake_pivot_bracket_l",
+        "frame_perimeter_ring"
+      ],
+      "note": "Left intake pivot bracket on front frame rail."
+    },
+    {
+      "pair": [
+        "intake_pivot_bracket_l",
+        "hopper_wall_l"
+      ],
+      "note": "Left intake pivot bracket gusseted to left hopper wall."
+    },
+    {
+      "pair": [
+        "intake_pivot_bracket_r",
+        "frame_perimeter_ring"
+      ],
+      "note": "Right intake pivot bracket on front frame rail."
+    },
+    {
+      "pair": [
+        "intake_pivot_bracket_r",
+        "hopper_wall_r"
+      ],
+      "note": "Right intake pivot bracket gusseted to right hopper wall."
+    },
+    {
+      "pair": [
+        "intake_roller_motor",
+        "intake_arm_l"
+      ],
+      "note": "Intake roller motor bolted to left arm."
+    },
+    {
+      "pair": [
+        "module_bl",
+        "frame_belly_pan"
+      ],
+      "note": "BL swerve module bolted to belly pan."
+    },
+    {
+      "pair": [
+        "module_bl",
+        "frame_perimeter_ring"
+      ],
+      "note": "BL swerve module seated in frame corner."
+    },
+    {
+      "pair": [
+        "module_bl",
+        "swerve_motor_bl"
+      ],
+      "note": "BL swerve motor bolted to module."
+    },
+    {
+      "pair": [
+        "module_br",
+        "frame_belly_pan"
+      ],
+      "note": "BR swerve module bolted to belly pan."
+    },
+    {
+      "pair": [
+        "module_br",
+        "frame_perimeter_ring"
+      ],
+      "note": "BR swerve module seated in frame corner."
+    },
+    {
+      "pair": [
+        "module_br",
+        "swerve_motor_br"
+      ],
+      "note": "BR swerve motor bolted to module."
+    },
+    {
+      "pair": [
+        "module_fl",
+        "frame_belly_pan"
+      ],
+      "note": "FL swerve module bolted to belly pan."
+    },
+    {
+      "pair": [
+        "module_fl",
+        "frame_perimeter_ring"
+      ],
+      "note": "FL swerve module seated in frame corner."
+    },
+    {
+      "pair": [
+        "module_fl",
+        "swerve_motor_fl"
+      ],
+      "note": "FL swerve motor bolted to module."
+    },
+    {
+      "pair": [
+        "module_fr",
+        "frame_belly_pan"
+      ],
+      "note": "FR swerve module bolted to belly pan."
+    },
+    {
+      "pair": [
+        "module_fr",
+        "frame_perimeter_ring"
+      ],
+      "note": "FR swerve module seated in frame corner."
+    },
+    {
+      "pair": [
+        "module_fr",
+        "swerve_motor_fr"
+      ],
+      "note": "FR swerve motor bolted to module."
+    }
+  ],
+  "poses": {
+    "stowed": {
+      "groups": {},
+      "robotBoundsMm": [
+        -415.5,
+        -415.5,
+        0.0,
+        487.3,
+        415.5,
+        494.0
+      ]
+    },
+    "intake_deployed": {
+      "groups": {
+        "intake": [
+          {
+            "kind": "rotation",
+            "originMm": [
+              325.0,
+              0.0,
+              218.0
+            ],
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "travelDeg": 105.0
+          }
+        ]
+      },
+      "robotBoundsMm": [
+        -415.5,
+        -415.5,
+        0.0,
+        585.022105,
+        415.5,
+        494.0
+      ]
+    }
+  },
+  "motions": {
+    "acquire": {
+      "from": "stowed",
+      "drive": {
+        "intake_deploy": {
+          "to": 105.0
+        }
+      },
+      "alsoRunning": [
+        {
+          "drive": "intake_roller_drive",
+          "currentA": {
+            "value": 14.0,
+            "assumed": [
+              9.0,
+              20.0
+            ]
+          }
+        }
+      ],
+      "durationS": {
+        "value": 0.45,
+        "assumed": [
+          0.38,
+          0.55
+        ]
+      },
+      "note": "Deploy full-width over-bumper roller intake forward to sweep floor FUEL.",
+      "commands": {
+        "intake_deploy": {
+          "group": "intake",
+          "kind": "rotation",
+          "from": 0.0,
+          "to": 105.0,
+          "change": 105.0,
+          "motorTurns": 10.5
+        }
+      }
+    },
+    "transfer": {
+      "from": {
+        "after": "acquire"
+      },
+      "drive": {
+        "intake_deploy": {
+          "to": 10.0
+        }
+      },
+      "alsoRunning": [
+        {
+          "drive": "drum_feeder_drive",
+          "currentA": {
+            "value": 8.0,
+            "assumed": [
+              5.0,
+              12.0
+            ]
+          }
+        }
+      ],
+      "durationS": {
+        "value": 0.42,
+        "assumed": [
+          0.35,
+          0.52
+        ]
+      },
+      "note": "Retract intake under 500 mm TRENCH envelope and stage FUEL via metering feeder.",
+      "commands": {
+        "intake_deploy": {
+          "group": "intake",
+          "kind": "rotation",
+          "from": 105.0,
+          "to": 10.0,
+          "change": -95.0,
+          "motorTurns": -9.5
+        }
+      }
+    },
+    "deliver_hub": {
+      "from": {
+        "after": "transfer"
+      },
+      "drive": {
+        "intake_deploy": {
+          "to": 5.0
+        }
+      },
+      "alsoRunning": [
+        {
+          "drive": "drum_wheel_drive",
+          "currentA": {
+            "value": 28.0,
+            "assumed": [
+              20.0,
+              38.0
+            ]
+          }
+        },
+        {
+          "drive": "drum_feeder_drive",
+          "currentA": {
+            "value": 10.0,
+            "assumed": [
+              6.0,
+              14.0
+            ]
+          }
+        }
+      ],
+      "durationS": {
+        "value": 0.4,
+        "assumed": [
+          0.32,
+          0.5
+        ]
+      },
+      "note": "Fire 26-FUEL volley through fixed 65 deg 3-wheel drum shooter into active HUB.",
+      "commands": {
+        "intake_deploy": {
+          "group": "intake",
+          "kind": "rotation",
+          "from": 10.0,
+          "to": 5.0,
+          "change": -5.0,
+          "motorTurns": -0.5
+        }
+      }
+    },
+    "park": {
+      "from": {
+        "after": "deliver_hub"
+      },
+      "drive": {
+        "intake_deploy": {
+          "to": 0.0
+        }
+      },
+      "durationS": {
+        "value": 0.3,
+        "assumed": [
+          0.24,
+          0.38
+        ]
+      },
+      "note": "Seat intake fully stowed inside 500 mm TRENCH transit envelope.",
+      "commands": {
+        "intake_deploy": {
+          "group": "intake",
+          "kind": "rotation",
+          "from": 5.0,
+          "to": 0.0,
+          "change": -5.0,
+          "motorTurns": -0.5
+        }
+      }
+    },
+    "service_intake": {
+      "from": "stowed",
+      "by": "hand",
+      "moves": {
+        "intake": [
+          {
+            "kind": "translation",
+            "travelMm": [
+              65.0,
+              0.0,
+              300.0
+            ]
+          }
+        ]
+      },
+      "note": "Unpin and lift over-bumper intake subassembly forward-and-up for pit roller service."
+    }
+  },
+  "parameters": {
+    "intake_deploy_deg": 105.0,
+    "intake_slot_mm": 0.0,
+    "drum_speed_mps": 12.85
+  },
+  "parts": [],
+  "custom": []
+}

@@ -1,0 +1,584 @@
+{
+  "schema": "agent-frc/preliminary-handoff@1",
+  "handoffId": "ph-2-0-7d30a4d807",
+  "createdAt": "2026-12-31T08:23:11.087Z",
+  "origin": {
+    "mode": "promoted",
+    "preliminaryRelease": "2.0",
+    "architectureName": "Trench Drum",
+    "issue": "trench-drum-2.0",
+    "gateVerdict": "layout-checked",
+    "upstreamConceptHandoffId": "ch-trench-drum-78d8732112"
+  },
+  "frameAndDatums": {
+    "datum": null,
+    "mounts": [
+      {
+        "group": "intake",
+        "member": "intake_arm_l",
+        "on": "intake_pivot_bracket_l",
+        "atMm": [
+          325,
+          315,
+          218
+        ],
+        "note": "Over-bumper intake pivot bearing block."
+      },
+      {
+        "group": "drum_shooter",
+        "member": "drum_hood",
+        "on": "drum_well_shroud",
+        "atMm": [
+          -235,
+          136,
+          455
+        ],
+        "note": "Fixed 65 deg drum hood cheek mount on left drum well shroud."
+      }
+    ],
+    "pose": "stowed",
+    "posesChecked": [
+      "stowed",
+      "intake_deployed"
+    ],
+    "stowedHeightMm": 494,
+    "maxHeightMm": 494,
+    "frameLengthMm": 671,
+    "frameWidthMm": 671,
+    "bumperLengthMm": 831,
+    "bumperWidthMm": 831,
+    "maxReachMm": 249.522,
+    "stowedBoundsMm": [
+      -415.5,
+      -415.5,
+      0,
+      487.3,
+      415.5,
+      494
+    ],
+    "maxBoundsMm": [
+      -415.5,
+      -415.5,
+      0,
+      585.022,
+      415.5,
+      494
+    ]
+  },
+  "envelopesMm": {
+    "pose": "stowed",
+    "posesChecked": [
+      "stowed",
+      "intake_deployed"
+    ],
+    "stowedHeightMm": 494,
+    "maxHeightMm": 494,
+    "frameLengthMm": 671,
+    "frameWidthMm": 671,
+    "bumperLengthMm": 831,
+    "bumperWidthMm": 831,
+    "maxReachMm": 249.522,
+    "stowedBoundsMm": [
+      -415.5,
+      -415.5,
+      0,
+      487.3,
+      415.5,
+      494
+    ],
+    "maxBoundsMm": [
+      -415.5,
+      -415.5,
+      0,
+      585.022,
+      415.5,
+      494
+    ]
+  },
+  "budgets": {
+    "minBusV": 9,
+    "massRangeKg": [
+      42.583999999999996,
+      46.597
+    ],
+    "massLimits": [
+      {
+        "name": "ROBOT weight limit",
+        "rule": "limit.r103",
+        "reading": null,
+        "status": "pass",
+        "nativeStatus": "PASS",
+        "detail": "when INSPECTION; if always",
+        "coverage": "accounted",
+        "reason": "when INSPECTION; if always",
+        "limitKg": 52.16312255,
+        "rangeKg": [
+          29.05,
+          31.75
+        ],
+        "excludesGroups": [
+          "bumper",
+          "battery"
+        ],
+        "countedGroups": [
+          "drive",
+          "drum_shooter",
+          "intake",
+          "storage",
+          "structure"
+        ],
+        "accounting": {
+          "thing.bumpers": {
+            "groups": [
+              "bumper"
+            ],
+            "basis": "The bumper group models all six mitered rear-chamfered bumper segments.",
+            "binding": "BUMPERS"
+          },
+          "thing.robot-battery": {
+            "groups": [
+              "battery"
+            ],
+            "basis": "The battery group models the complete 12 V 18 Ah SLA pack and hold-down assembly.",
+            "binding": "BATTERY"
+          },
+          "thing.event-location-tag": {
+            "groups": [],
+            "basis": "The preliminary blockout contains no separate event location tag; its small mounting allowance is inside structure wiring/hardware.",
+            "binding": "LOCATION_TAG"
+          }
+        },
+        "margin": {
+          "q": "Mass",
+          "si": 20.41312255,
+          "num": 408262451,
+          "den": 20000000,
+          "base": "kg",
+          "shown": "lb"
+        },
+        "marginKg": 20.41312255,
+        "basis": "Drawn mass range at inspection from the layout's measured mass record",
+        "source": {
+          "rows": [
+            "limit.r103"
+          ],
+          "labels": [
+            "ROBOT weight limit"
+          ],
+          "sources": [
+            "R103"
+          ]
+        }
+      },
+      {
+        "name": "Weight limit with BUMPERS",
+        "rule": "limit.r408",
+        "reading": null,
+        "status": "pass",
+        "nativeStatus": "PASS",
+        "detail": "when INSPECTION; if always",
+        "coverage": "accounted",
+        "reason": "when INSPECTION; if always",
+        "limitKg": 61.23496995,
+        "rangeKg": [
+          31.7,
+          34.7
+        ],
+        "excludesGroups": [
+          "battery"
+        ],
+        "countedGroups": [
+          "bumper",
+          "drive",
+          "drum_shooter",
+          "intake",
+          "storage",
+          "structure"
+        ],
+        "accounting": {
+          "thing.robot-battery": {
+            "groups": [
+              "battery"
+            ],
+            "basis": "The battery group models the complete 12 V 18 Ah SLA pack and hold-down assembly.",
+            "binding": "BATTERY"
+          },
+          "thing.event-location-tag": {
+            "groups": [],
+            "basis": "The preliminary blockout contains no separate event location tag; its small mounting allowance is inside structure wiring/hardware.",
+            "binding": "LOCATION_TAG"
+          }
+        },
+        "margin": {
+          "q": "Mass",
+          "si": 26.53496995,
+          "num": 530699399,
+          "den": 20000000,
+          "base": "kg",
+          "shown": "lb"
+        },
+        "marginKg": 26.53496995,
+        "basis": "Drawn mass range at inspection from the layout's measured mass record",
+        "source": {
+          "rows": [
+            "limit.r408"
+          ],
+          "labels": [
+            "Weight limit with BUMPERS"
+          ],
+          "sources": [
+            "8.4",
+            "R103",
+            "R408"
+          ]
+        }
+      }
+    ],
+    "massAccounting": {
+      "BATTERY": {
+        "groups": [
+          "battery"
+        ],
+        "basis": "The battery group models the complete 12 V 18 Ah SLA pack and hold-down assembly."
+      },
+      "BUMPERS": {
+        "groups": [
+          "bumper"
+        ],
+        "basis": "The bumper group models all six mitered rear-chamfered bumper segments."
+      },
+      "LOCATION_TAG": {
+        "groups": [],
+        "basis": "The preliminary blockout contains no separate event location tag; its small mounting allowance is inside structure wiring/hardware."
+      }
+    }
+  },
+  "reservations": {
+    "groups": {
+      "structure": {
+        "role": "structure",
+        "massKg": {
+          "value": 8.1,
+          "assumed": [
+            7.8,
+            8.4
+          ]
+        },
+        "note": "Rear-chamfered 6061-T6 frame, belly pan with lowered battery pocket, stepped drum_well_shroud clearing the 65 deg drum launch cone, brackets, electronics."
+      },
+      "storage": {
+        "role": "structure",
+        "massKg": {
+          "value": 4,
+          "assumed": [
+            3.8,
+            4.2
+          ]
+        },
+        "note": "Unobstructed full-area Z=120..494 mm low floor hopper walls, floor, and intake entry ramp."
+      },
+      "bumper": {
+        "role": "bumper",
+        "massKg": {
+          "value": 2.8,
+          "assumed": [
+            2.65,
+            2.95
+          ]
+        },
+        "note": "Six mitered rear-chamfered alliance-blue bumper segments (127 mm tall, 80 mm deep)."
+      },
+      "drive": {
+        "role": "drive",
+        "massKg": {
+          "value": 9.5,
+          "assumed": [
+            9.1,
+            9.9
+          ]
+        },
+        "note": "Four corner swerve modules and eight brushless drive/steer motors."
+      },
+      "battery": {
+        "role": "battery",
+        "massKg": {
+          "value": 5.8,
+          "assumed": [
+            5.6,
+            6
+          ]
+        },
+        "note": "12 V 18 Ah SLA battery pack and Anderson lead assembly."
+      },
+      "intake": {
+        "role": "mechanism",
+        "carriedBy": "structure",
+        "massKg": {
+          "value": 3.4,
+          "assumed": [
+            3.2,
+            3.6
+          ]
+        },
+        "note": "Full-width 620 mm over-bumper pivoting roller intake with +/-4 mm slotted bearing blocks."
+      },
+      "drum_shooter": {
+        "role": "mechanism",
+        "carriedBy": "structure",
+        "massKg": {
+          "value": 5.4,
+          "assumed": [
+            5.15,
+            5.65
+          ]
+        },
+        "note": "Fixed-angle 65 deg 3-wheel drum shooter on common shaft, curved polycarbonate hood (Z <= 494 mm), and metering feeder roller."
+      },
+      "fuel_payload": {
+        "role": "payload",
+        "carriedBy": "storage",
+        "massKg": {
+          "value": 5.59,
+          "assumed": [
+            5.284,
+            5.897
+          ]
+        },
+        "note": "Full 26-FUEL hopper load (26 discrete 150.114 mm spheres at 0.215 kg midpoint = 5.59 kg)."
+      },
+      "fixtures": {
+        "role": "fixture",
+        "note": "2026 REBUILT field fixtures (field carpet, TRENCH portal at Z = 565.15 mm, Blue HUB funnel target at X = 2000 mm)."
+      }
+    },
+    "solidsCount": 67
+  },
+  "motionContract": {
+    "cycle": [
+      {
+        "phase": "acquire",
+        "motions": [
+          "acquire"
+        ]
+      },
+      {
+        "phase": "retain",
+        "notApplicable": "Full-height Z=494 mm hopper walls and front ramp retain 26 FUEL passively while driving through TRENCH and over BUMP."
+      },
+      {
+        "phase": "transfer",
+        "motions": [
+          "transfer"
+        ]
+      },
+      {
+        "phase": "deliver",
+        "motions": [
+          "deliver_hub"
+        ]
+      },
+      {
+        "phase": "reset",
+        "notApplicable": "Fixed-angle 65 deg drum shooter requires no turret or hood reset; intake completes stow in park."
+      },
+      {
+        "phase": "endgame",
+        "notApplicable": "Selected trench-drum architecture has no endgame climber (scores into both-active HUB)."
+      },
+      {
+        "phase": "park",
+        "motions": [
+          "park"
+        ]
+      },
+      {
+        "phase": "service",
+        "motions": [
+          "service_intake"
+        ]
+      }
+    ],
+    "motions": {
+      "acquire": {
+        "from": "stowed",
+        "drive": {
+          "intake_deploy": {
+            "to": "=intake_deploy_deg"
+          }
+        },
+        "alsoRunning": [
+          {
+            "drive": "intake_roller_drive",
+            "currentA": {
+              "value": 14,
+              "assumed": [
+                9,
+                20
+              ]
+            }
+          }
+        ],
+        "durationS": {
+          "value": 0.45,
+          "assumed": [
+            0.38,
+            0.55
+          ]
+        },
+        "note": "Deploy full-width over-bumper roller intake forward to sweep floor FUEL."
+      },
+      "transfer": {
+        "from": {
+          "after": "acquire"
+        },
+        "drive": {
+          "intake_deploy": {
+            "to": 10
+          }
+        },
+        "alsoRunning": [
+          {
+            "drive": "drum_feeder_drive",
+            "currentA": {
+              "value": 8,
+              "assumed": [
+                5,
+                12
+              ]
+            }
+          }
+        ],
+        "durationS": {
+          "value": 0.42,
+          "assumed": [
+            0.35,
+            0.52
+          ]
+        },
+        "note": "Retract intake under 500 mm TRENCH envelope and stage FUEL via metering feeder."
+      },
+      "deliver_hub": {
+        "from": {
+          "after": "transfer"
+        },
+        "drive": {
+          "intake_deploy": {
+            "to": 5
+          }
+        },
+        "alsoRunning": [
+          {
+            "drive": "drum_wheel_drive",
+            "currentA": {
+              "value": 28,
+              "assumed": [
+                20,
+                38
+              ]
+            }
+          },
+          {
+            "drive": "drum_feeder_drive",
+            "currentA": {
+              "value": 10,
+              "assumed": [
+                6,
+                14
+              ]
+            }
+          }
+        ],
+        "durationS": {
+          "value": 0.4,
+          "assumed": [
+            0.32,
+            0.5
+          ]
+        },
+        "note": "Fire 26-FUEL volley through fixed 65 deg 3-wheel drum shooter into active HUB."
+      },
+      "park": {
+        "from": {
+          "after": "deliver_hub"
+        },
+        "drive": {
+          "intake_deploy": {
+            "to": 0
+          }
+        },
+        "durationS": {
+          "value": 0.3,
+          "assumed": [
+            0.24,
+            0.38
+          ]
+        },
+        "note": "Seat intake fully stowed inside 500 mm TRENCH transit envelope."
+      },
+      "service_intake": {
+        "from": "stowed",
+        "by": "hand",
+        "moves": {
+          "intake": [
+            {
+              "kind": "translation",
+              "travelMm": [
+                65,
+                0,
+                300
+              ]
+            }
+          ]
+        },
+        "note": "Unpin and lift over-bumper intake subassembly forward-and-up for pit roller service."
+      }
+    },
+    "control": {
+      "motion": "acquire",
+      "displaced": "bumper_front",
+      "moving": "intake_arm_l",
+      "offsetMm": [
+        0,
+        0,
+        150
+      ],
+      "basis": "Raise fixed bumper_front 150 mm into the sweeping path of intake_arm_l during acquire to prove collision rejection."
+    },
+    "missionCases": [
+      {
+        "name": "floor-acquire-over-bumper",
+        "trial": "floor_acquire",
+        "accomplishes": "acquired",
+        "objective": "Acquire 150.1 mm floor FUEL over continuous front bumper within <= 250 mm reach"
+      },
+      {
+        "name": "drum-hub-launch-3d",
+        "trial": "drum_hub_launch",
+        "accomplishes": "scored",
+        "objective": "Score 26-FUEL volleys into active Blue HUB via fixed 65 deg 3-wheel drum shooter"
+      }
+    ]
+  },
+  "blockout": {
+    "designFile": "cad/preliminary-design/releases/2.0/design.json",
+    "judgementFile": "cad/preliminary-design/releases/2.0/judgement.json",
+    "verdictFile": "cad/preliminary-design/releases/2.0/records/layout-jk4r6utt/layout-verdict.json"
+  },
+  "benchTests": [
+    {
+      "id": "drum-volley-recovery-bench",
+      "risk": "3-wheel drum speed recovery and metering feeder cadence consistency across full 26-FUEL volleys at 0.08 s/FUEL.",
+      "measure": "26-FUEL continuous volley HUB entry ratio at 2.0 m standoff and 12.5 FUEL/s feed rate",
+      "pass": 0.88,
+      "fail": 0.7,
+      "unit": "ratio"
+    }
+  ],
+  "firstWorkItems": [
+    {
+      "id": "bench-drum-volley-recovery-bench",
+      "title": "Plan and run bench test: drum-volley-recovery-bench",
+      "basis": "26-FUEL continuous volley HUB entry ratio at 2.0 m standoff and 12.5 FUEL/s feed rate (pass 0.88, fail 0.7 ratio)"
+    }
+  ]
+}

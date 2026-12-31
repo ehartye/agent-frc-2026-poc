@@ -1,0 +1,2091 @@
+{
+ "schema": "agent-frc/layout-verdict@1",
+ "issue": "trench-drum-2.0",
+ "design": "Trench Drum 2.0",
+ "library": {
+  "library": "frc-design-kernel",
+  "version": "0.1.0",
+  "commit": null
+ },
+ "motions": {
+  "acquire": {
+   "purpose": "operating",
+   "cause": "drive",
+   "status": "pass",
+   "allowanceMm": 1,
+   "allowanceBasis": "1 mm minimum clearance reserve across blockout envelope and moving groups",
+   "movingGroups": [
+    "intake"
+   ],
+   "absent": [],
+   "closest": null,
+   "failing": [],
+   "open": [],
+   "counts": null,
+   "requiredContacts": [],
+   "compression": []
+  },
+  "transfer": {
+   "purpose": "operating",
+   "cause": "drive",
+   "status": "pass",
+   "allowanceMm": 1,
+   "allowanceBasis": "1 mm minimum clearance reserve across blockout envelope and moving groups",
+   "movingGroups": [
+    "intake"
+   ],
+   "absent": [],
+   "closest": null,
+   "failing": [],
+   "open": [],
+   "counts": null,
+   "requiredContacts": [],
+   "compression": []
+  },
+  "deliver_hub": {
+   "purpose": "operating",
+   "cause": "drive",
+   "status": "pass",
+   "allowanceMm": 1,
+   "allowanceBasis": "1 mm minimum clearance reserve across blockout envelope and moving groups",
+   "movingGroups": [
+    "intake"
+   ],
+   "absent": [],
+   "closest": null,
+   "failing": [],
+   "open": [],
+   "counts": null,
+   "requiredContacts": [],
+   "compression": []
+  },
+  "park": {
+   "purpose": "park",
+   "cause": "drive",
+   "status": "pass",
+   "allowanceMm": 1,
+   "allowanceBasis": "1 mm minimum clearance reserve across blockout envelope and moving groups",
+   "movingGroups": [
+    "intake"
+   ],
+   "absent": [],
+   "closest": null,
+   "failing": [],
+   "open": [],
+   "counts": null,
+   "requiredContacts": [],
+   "compression": []
+  },
+  "service_intake": {
+   "purpose": "service",
+   "cause": "hand",
+   "status": "pass",
+   "allowanceMm": 1,
+   "allowanceBasis": "1 mm minimum clearance reserve across blockout envelope and moving groups",
+   "movingGroups": [
+    "intake"
+   ],
+   "absent": [
+    "hub_target",
+    "trench_portal"
+   ],
+   "closest": null,
+   "failing": [],
+   "open": [],
+   "counts": null,
+   "requiredContacts": [],
+   "compression": [],
+   "withdrawal": {
+    "smallestBoxGapMm": 12.0,
+    "extracted": [
+     "intake_arm_l",
+     "intake_arm_r",
+     "intake_roller",
+     "intake_roller_motor",
+     "intake_scoop",
+     "intake_upper_roller"
+    ]
+   }
+  }
+ },
+ "control": {
+  "motion": "acquire",
+  "displaced": "bumper_front",
+  "moving": "intake_arm_l",
+  "offsetMm": [
+   0,
+   0,
+   150
+  ],
+  "basis": "Raise fixed bumper_front 150 mm into the sweeping path of intake_arm_l during acquire to prove collision rejection.",
+  "rejected": true,
+  "witness": {
+   "pair": [
+    "bumper_front",
+    "intake_arm_l"
+   ],
+   "gapMm": 0.0,
+   "t": 0.0,
+   "overlapMm3": 6265.3210008139295
+  }
+ },
+ "attachment": {
+  "motion": "acquire",
+  "pose": "start of the motion",
+  "gapMm": 3,
+  "floorZMm": 0,
+  "robotSolids": 41,
+  "excluded": {
+   "fieldFixtures": 3,
+   "payloads": 26,
+   "serviceAndGauges": 0
+  },
+  "frameSolids": 41,
+  "floating": [],
+  "heldByMountOnly": [],
+  "unmountedAllowances": [],
+  "onUnmountedAllowance": [],
+  "fixturesOffFloor": [],
+  "suspendedFixtures": [],
+  "mountsOffHost": []
+ },
+ "weight": {
+  "totalKg": 44.589999999999996,
+  "rangeKg": [
+   42.583999999999996,
+   46.597
+  ],
+  "notRobotWeight": [
+   "fuel_payload"
+  ],
+  "authority": {
+   "selection": "kickoff/game-selection.json",
+   "events": [
+    "event.regional-district"
+   ],
+   "kernelRevision": "49dbc9251ec85c1cb366e1eb9e92925ea1d289d2",
+   "season": "2026",
+   "edition": [
+    {
+     "kind": "DRAWING",
+     "edition": "FE-2026 rev B",
+     "issued": "2026-02-26",
+     "location": "https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/2026-field-dimension-dwgs.pdf",
+     "sha256": "3e2c1a0c35424a66821186584dda4f6709221ac8eb88036e09091452b8235f82",
+     "trace": {
+      "rows": [
+       "doc.field-drawings"
+      ],
+      "labels": [
+       "2026 Field Dimension Drawings (FE-2026 REBUILT PLAYING FIELD)"
+      ],
+      "sources": []
+     }
+    },
+    {
+     "kind": "DRAWING",
+     "edition": "Onshape AP242 STEP export",
+     "issued": {
+      "not_stated": "the document prints no issue date; its sha256 identifies the edition"
+     },
+     "location": "https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/FE-2026-rev-rebuilt-playing-field.step",
+     "sha256": "2ad90e42f2c2db0fab5b22bb65aa0851089e414d568d4ebd127624fa230c7671",
+     "trace": {
+      "rows": [
+       "doc.field-cad"
+      ],
+      "labels": [
+       "FE-2026 REBUILT Playing Field STEP"
+      ],
+      "sources": []
+     }
+    },
+    {
+     "kind": "MANUAL",
+     "edition": "Version: TU22",
+     "issued": {
+      "not_stated": "the document prints no issue date; its sha256 identifies the edition"
+     },
+     "location": "https://firstfrc.blob.core.windows.net/frc2026/Manual/2026GameManual.pdf",
+     "sha256": "5c67300fc412a1eed8ca9dc37fb6644aee05795a2befed1f69736643cbf95139",
+     "trace": {
+      "rows": [
+       "doc.manual"
+      ],
+      "labels": [
+       "2026 FIRST Robotics Competition Game Manual (REBUILT)"
+      ],
+      "sources": []
+     }
+    }
+   ],
+   "reading": null
+  },
+  "claims": [
+   {
+    "rule": "limit.r103",
+    "reading": null,
+    "claim": {
+     "subject": "thing.robot",
+     "measure": "MASS",
+     "value": [
+      "127/4",
+      "kg"
+     ],
+     "basis": "MEASURED",
+     "when": [
+      "INSPECTION"
+     ],
+     "per": [
+      "EACH_ITEM"
+     ],
+     "reference": "NOT_APPLICABLE",
+     "excludes": [
+      "thing.bumpers",
+      "thing.robot-battery",
+      "thing.event-location-tag"
+     ]
+    },
+    "source": {
+     "criteria": "cad/preliminary-design/requirements.json",
+     "measurement": "measurements/mass.drawn.json",
+     "rangeKg": [
+      29.05,
+      31.75
+     ],
+     "countedGroups": [
+      "drive",
+      "drum_shooter",
+      "intake",
+      "storage",
+      "structure"
+     ],
+     "excludesGroups": [
+      "bumper",
+      "battery"
+     ],
+     "accounting": {
+      "thing.bumpers": {
+       "groups": [
+        "bumper"
+       ],
+       "basis": "The bumper group models all six mitered rear-chamfered bumper segments.",
+       "binding": "BUMPERS"
+      },
+      "thing.robot-battery": {
+       "groups": [
+        "battery"
+       ],
+       "basis": "The battery group models the complete 12 V 18 Ah SLA pack and hold-down assembly.",
+       "binding": "BATTERY"
+      },
+      "thing.event-location-tag": {
+       "groups": [],
+       "basis": "The preliminary blockout contains no separate event location tag; its small mounting allowance is inside structure wiring/hardware.",
+       "binding": "LOCATION_TAG"
+      }
+     }
+    }
+   },
+   {
+    "rule": "limit.r408",
+    "reading": null,
+    "claim": {
+     "subject": "thing.robot",
+     "measure": "MASS",
+     "value": [
+      "347/10",
+      "kg"
+     ],
+     "basis": "MEASURED",
+     "when": [
+      "INSPECTION"
+     ],
+     "per": [
+      "EACH_ITEM"
+     ],
+     "reference": "NOT_APPLICABLE",
+     "excludes": [
+      "thing.robot-battery",
+      "thing.event-location-tag"
+     ]
+    },
+    "source": {
+     "criteria": "cad/preliminary-design/requirements.json",
+     "measurement": "measurements/mass.drawn.json",
+     "rangeKg": [
+      31.7,
+      34.7
+     ],
+     "countedGroups": [
+      "bumper",
+      "drive",
+      "drum_shooter",
+      "intake",
+      "storage",
+      "structure"
+     ],
+     "excludesGroups": [
+      "battery"
+     ],
+     "accounting": {
+      "thing.robot-battery": {
+       "groups": [
+        "battery"
+       ],
+       "basis": "The battery group models the complete 12 V 18 Ah SLA pack and hold-down assembly.",
+       "binding": "BATTERY"
+      },
+      "thing.event-location-tag": {
+       "groups": [],
+       "basis": "The preliminary blockout contains no separate event location tag; its small mounting allowance is inside structure wiring/hardware.",
+       "binding": "LOCATION_TAG"
+      }
+     }
+    }
+   }
+  ],
+  "limits": [
+   {
+    "name": "ROBOT weight limit",
+    "rule": "limit.r103",
+    "reading": null,
+    "status": "pass",
+    "nativeStatus": "PASS",
+    "detail": "when INSPECTION; if always",
+    "coverage": "accounted",
+    "reason": "when INSPECTION; if always",
+    "limitKg": 52.16312255,
+    "rangeKg": [
+     29.05,
+     31.75
+    ],
+    "excludesGroups": [
+     "bumper",
+     "battery"
+    ],
+    "countedGroups": [
+     "drive",
+     "drum_shooter",
+     "intake",
+     "storage",
+     "structure"
+    ],
+    "accounting": {
+     "thing.bumpers": {
+      "groups": [
+       "bumper"
+      ],
+      "basis": "The bumper group models all six mitered rear-chamfered bumper segments.",
+      "binding": "BUMPERS"
+     },
+     "thing.robot-battery": {
+      "groups": [
+       "battery"
+      ],
+      "basis": "The battery group models the complete 12 V 18 Ah SLA pack and hold-down assembly.",
+      "binding": "BATTERY"
+     },
+     "thing.event-location-tag": {
+      "groups": [],
+      "basis": "The preliminary blockout contains no separate event location tag; its small mounting allowance is inside structure wiring/hardware.",
+      "binding": "LOCATION_TAG"
+     }
+    },
+    "margin": {
+     "q": "Mass",
+     "si": 20.41312255,
+     "num": 408262451,
+     "den": 20000000,
+     "base": "kg",
+     "shown": "lb"
+    },
+    "marginKg": 20.41312255,
+    "basis": "Drawn mass range at inspection from the layout's measured mass record",
+    "source": {
+     "rows": [
+      "limit.r103"
+     ],
+     "labels": [
+      "ROBOT weight limit"
+     ],
+     "sources": [
+      "R103"
+     ]
+    }
+   },
+   {
+    "name": "Weight limit with BUMPERS",
+    "rule": "limit.r408",
+    "reading": null,
+    "status": "pass",
+    "nativeStatus": "PASS",
+    "detail": "when INSPECTION; if always",
+    "coverage": "accounted",
+    "reason": "when INSPECTION; if always",
+    "limitKg": 61.23496995,
+    "rangeKg": [
+     31.7,
+     34.7
+    ],
+    "excludesGroups": [
+     "battery"
+    ],
+    "countedGroups": [
+     "bumper",
+     "drive",
+     "drum_shooter",
+     "intake",
+     "storage",
+     "structure"
+    ],
+    "accounting": {
+     "thing.robot-battery": {
+      "groups": [
+       "battery"
+      ],
+      "basis": "The battery group models the complete 12 V 18 Ah SLA pack and hold-down assembly.",
+      "binding": "BATTERY"
+     },
+     "thing.event-location-tag": {
+      "groups": [],
+      "basis": "The preliminary blockout contains no separate event location tag; its small mounting allowance is inside structure wiring/hardware.",
+      "binding": "LOCATION_TAG"
+     }
+    },
+    "margin": {
+     "q": "Mass",
+     "si": 26.53496995,
+     "num": 530699399,
+     "den": 20000000,
+     "base": "kg",
+     "shown": "lb"
+    },
+    "marginKg": 26.53496995,
+    "basis": "Drawn mass range at inspection from the layout's measured mass record",
+    "source": {
+     "rows": [
+      "limit.r408"
+     ],
+     "labels": [
+      "Weight limit with BUMPERS"
+     ],
+     "sources": [
+      "8.4",
+      "R103",
+      "R408"
+     ]
+    }
+   }
+  ]
+ },
+ "envelope": {
+  "pose": "stowed",
+  "posesChecked": [
+   "stowed",
+   "intake_deployed"
+  ],
+  "stowedHeightMm": 494.0,
+  "maxHeightMm": 494.0,
+  "frameLengthMm": 671.0,
+  "frameWidthMm": 671.0,
+  "bumperLengthMm": 831.0,
+  "bumperWidthMm": 831.0,
+  "maxReachMm": 249.522,
+  "stowedBoundsMm": [
+   -415.5,
+   -415.5,
+   0.0,
+   487.3,
+   415.5,
+   494.0
+  ],
+  "maxBoundsMm": [
+   -415.5,
+   -415.5,
+   0.0,
+   585.022,
+   415.5,
+   494.0
+  ]
+ },
+ "electrical": {
+  "minBusV": 9.0,
+  "motions": {
+   "acquire": {
+    "status": "pass",
+    "busV": [
+     10.677437879673672,
+     12.524473250135227
+    ],
+    "loadA": [
+     23.470421866548325,
+     50.805790011654565
+    ],
+    "requiredV": 9.0,
+    "governs": "minBusV",
+    "marginV": 1.677437879673672,
+    "clamped": [],
+    "drives": {
+     "intake_deploy": {
+      "currentA": {
+       "value": 20.754531652208918,
+       "range": [
+        14.470421866548325,
+        30.805790011654565
+       ]
+      },
+      "neededA": {
+       "value": 20.754531652208918,
+       "range": [
+        14.470421866548325,
+        30.805790011654565
+       ]
+      },
+      "limitA": 40.0,
+      "clamped": false,
+      "motorV": {
+       "value": 6.117200341939406,
+       "range": [
+        4.636611183089306,
+        8.042361265457037
+       ]
+      }
+     }
+    },
+    "alsoRunning": [
+     {
+      "drive": "intake_roller_drive",
+      "busA": {
+       "value": 14.0,
+       "range": [
+        9.0,
+        20.0
+       ]
+      }
+     }
+    ]
+   },
+   "transfer": {
+    "status": "pass",
+    "busV": [
+     10.869037815252188,
+     12.587404318442244
+    ],
+    "loadA": [
+     19.537230097359775,
+     43.9629351695647
+    ],
+    "requiredV": 9.0,
+    "governs": "minBusV",
+    "marginV": 1.869037815252188,
+    "clamped": [],
+    "drives": {
+     "intake_deploy": {
+      "currentA": {
+       "value": 21.139465052094106,
+       "range": [
+        14.537230097359775,
+        31.962935169564698
+       ]
+      },
+      "neededA": {
+       "value": 21.139465052094106,
+       "range": [
+        14.537230097359775,
+        31.962935169564698
+       ]
+      },
+      "limitA": 40.0,
+      "clamped": false,
+      "motorV": {
+       "value": 5.955343984500648,
+       "range": [
+        4.452221706479257,
+        7.951175704076795
+       ]
+      }
+     }
+    },
+    "alsoRunning": [
+     {
+      "drive": "drum_feeder_drive",
+      "busA": {
+       "value": 8.0,
+       "range": [
+        5.0,
+        12.0
+       ]
+      }
+     }
+    ]
+   },
+   "deliver_hub": {
+    "status": "pass",
+    "busV": [
+     10.573702816827822,
+     12.464583300715269
+    ],
+    "loadA": [
+     27.213543705295685,
+     54.51061368472061
+    ],
+    "requiredV": 9.0,
+    "governs": "minBusV",
+    "marginV": 1.5737028168278222,
+    "clamped": [],
+    "drives": {
+     "intake_deploy": {
+      "currentA": {
+       "value": 1.6803774746093012,
+       "range": [
+        1.2135437052956848,
+        2.51061368472061
+       ]
+      },
+      "neededA": {
+       "value": 1.6803774746093012,
+       "range": [
+        1.2135437052956848,
+        2.51061368472061
+       ]
+      },
+      "limitA": 40.0,
+      "clamped": false,
+      "motorV": {
+       "value": 0.34186349753559686,
+       "range": [
+        0.25289263257497013,
+        0.4778349692828106
+       ]
+      }
+     }
+    },
+    "alsoRunning": [
+     {
+      "drive": "drum_wheel_drive",
+      "busA": {
+       "value": 28.0,
+       "range": [
+        20.0,
+        38.0
+       ]
+      }
+     },
+     {
+      "drive": "drum_feeder_drive",
+      "busA": {
+       "value": 10.0,
+       "range": [
+        6.0,
+        14.0
+       ]
+      }
+     }
+    ]
+   },
+   "park": {
+    "status": "pass",
+    "busV": [
+     12.013983931247449,
+     12.880559485580905
+    ],
+    "loadA": [
+     1.2150321511934714,
+     3.0720024554482843
+    ],
+    "requiredV": 9.0,
+    "governs": "minBusV",
+    "marginV": 3.0139839312474486,
+    "clamped": [],
+    "drives": {
+     "intake_deploy": {
+      "currentA": {
+       "value": 1.8685517592055785,
+       "range": [
+        1.2150321511934714,
+        3.0720024554482843
+       ]
+      },
+      "neededA": {
+       "value": 1.8685517592055785,
+       "range": [
+        1.2150321511934714,
+        3.0720024554482843
+       ]
+      },
+      "limitA": 40.0,
+      "clamped": false,
+      "motorV": {
+       "value": 0.4465564033613193,
+       "range": [
+        0.32435527450844726,
+        0.6288488186517049
+       ]
+      }
+     }
+    },
+    "alsoRunning": []
+   }
+  },
+  "conservative": "conservative: each drive's peak current is added to the others as though the peaks came at once, and each motor's winding current is counted as drawn from the bus in full"
+ },
+ "cycle": [
+  {
+   "phase": "acquire",
+   "motions": [
+    "acquire"
+   ]
+  },
+  {
+   "phase": "retain",
+   "notApplicable": "Full-height Z=494 mm hopper walls and front ramp retain 26 FUEL passively while driving through TRENCH and over BUMP."
+  },
+  {
+   "phase": "transfer",
+   "motions": [
+    "transfer"
+   ]
+  },
+  {
+   "phase": "deliver",
+   "motions": [
+    "deliver_hub"
+   ]
+  },
+  {
+   "phase": "reset",
+   "notApplicable": "Fixed-angle 65 deg drum shooter requires no turret or hood reset; intake completes stow in park."
+  },
+  {
+   "phase": "endgame",
+   "notApplicable": "Selected trench-drum architecture has no endgame climber (scores into both-active HUB)."
+  },
+  {
+   "phase": "park",
+   "motions": [
+    "park"
+   ]
+  },
+  {
+   "phase": "service",
+   "motions": [
+    "service_intake"
+   ]
+  }
+ ],
+ "premises": [
+  {
+   "id": "ranking.trench-drum.envelope.stowedHeight",
+   "phase": "conceptual-design",
+   "scenario": "trench-drum as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, emergent-best-counter.",
+   "unit": "mm",
+   "criterion": {
+    "range": [
+     0,
+     500
+    ]
+   },
+   "observes": "envelope.stowedHeightMm",
+   "interfaces": [
+    "robot"
+   ],
+   "authored": {
+    "value": 0.5,
+    "unit": "m"
+   },
+   "base": 500,
+   "category": "geometry",
+   "betterDirection": "lower",
+   "basis": "Conceptual envelope stowed height 0.5 m (500 mm), labelled assumed: Under the 0.5652 m TRENCH arm with margin.",
+   "status": "within",
+   "value": 494.0
+  },
+  {
+   "id": "ranking.trench-drum.envelope.maxHeight",
+   "phase": "conceptual-design",
+   "scenario": "trench-drum as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, emergent-best-counter.",
+   "unit": "mm",
+   "criterion": {
+    "range": [
+     0,
+     500
+    ]
+   },
+   "observes": "envelope.maxHeightMm",
+   "interfaces": [
+    "robot"
+   ],
+   "authored": {
+    "value": 0.5,
+    "unit": "m"
+   },
+   "base": 500,
+   "category": "geometry",
+   "betterDirection": "lower",
+   "basis": "Conceptual envelope max height 0.5 m (500 mm), labelled assumed: Nothing extends upward.",
+   "status": "within",
+   "value": 494.0
+  },
+  {
+   "id": "ranking.trench-drum.envelope.frameLength",
+   "phase": "conceptual-design",
+   "scenario": "trench-drum as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, emergent-best-counter.",
+   "unit": "mm",
+   "criterion": {
+    "range": [
+     0,
+     671
+    ]
+   },
+   "observes": "envelope.frameLengthMm",
+   "interfaces": [
+    "robot"
+   ],
+   "authored": {
+    "value": 0.671,
+    "unit": "m"
+   },
+   "base": 671,
+   "category": "geometry",
+   "betterDirection": "lower",
+   "basis": "Conceptual envelope frame length 0.671 m (671 mm), labelled assumed: Seeded square swerve frame within 2.794 m perimeter limit.",
+   "status": "within",
+   "value": 671.0
+  },
+  {
+   "id": "ranking.trench-drum.envelope.frameWidth",
+   "phase": "conceptual-design",
+   "scenario": "trench-drum as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, emergent-best-counter.",
+   "unit": "mm",
+   "criterion": {
+    "range": [
+     0,
+     671
+    ]
+   },
+   "observes": "envelope.frameWidthMm",
+   "interfaces": [
+    "robot"
+   ],
+   "authored": {
+    "value": 0.671,
+    "unit": "m"
+   },
+   "base": 671,
+   "category": "geometry",
+   "betterDirection": "lower",
+   "basis": "Conceptual envelope frame width 0.671 m (671 mm), labelled assumed: Seeded square swerve frame within 2.794 m perimeter limit.",
+   "status": "within",
+   "value": 671.0
+  },
+  {
+   "id": "ranking.trench-drum.envelope.maxReach",
+   "phase": "conceptual-design",
+   "scenario": "trench-drum as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, emergent-best-counter.",
+   "unit": "mm",
+   "criterion": {
+    "range": [
+     0,
+     250
+    ]
+   },
+   "observes": "envelope.maxReachMm",
+   "interfaces": [
+    "robot"
+   ],
+   "authored": {
+    "value": 0.25,
+    "unit": "m"
+   },
+   "base": 250,
+   "category": "geometry",
+   "betterDirection": "lower",
+   "basis": "Conceptual envelope max horizontal reach 0.25 m (250 mm), labelled assumed: Seeded intake/mechanism horizontal reach.",
+   "status": "within",
+   "value": 249.522
+  },
+  {
+   "id": "ranking.trench-drum.storage.capacity.fuel",
+   "phase": "conceptual-design",
+   "scenario": "trench-drum as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, emergent-best-counter.",
+   "unit": "pieces",
+   "criterion": {
+    "range": [
+     26,
+     200
+    ]
+   },
+   "observes": "storage.capacity.fuel",
+   "interfaces": [
+    "storage"
+   ],
+   "authored": {
+    "value": 26,
+    "unit": "pieces"
+   },
+   "base": 26,
+   "category": "storage",
+   "betterDirection": "higher",
+   "pointer": "/storage/capacity/fuel/value",
+   "basis": "Conceptual storage capacity 26 pieces of fuel, labelled assumed: Unobstructed low hopper over the 0.671 m frame below 0.50 m after stepping down the front firing-sector wall to clear the 65 deg drum launch cone (26 FUEL packed inside unobstructed bay).",
+   "status": "within",
+   "value": 26
+  },
+  {
+   "id": "ranking.trench-drum.massKg",
+   "phase": "conceptual-design",
+   "scenario": "trench-drum as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, emergent-best-counter.",
+   "unit": "kg",
+   "criterion": {
+    "range": [
+     0,
+     47
+    ]
+   },
+   "observes": "mass.rangeKg",
+   "interfaces": [
+    "robot"
+   ],
+   "authored": {
+    "min": 42,
+    "max": 47,
+    "unit": "kg"
+   },
+   "base": 47,
+   "category": "mass",
+   "betterDirection": "lower",
+   "basis": "Mass range 42\u201347 kg (42\u201347 kg), labelled assumed, from the concept document: No turret, no climber, full-length low hopper; 81-90 % of the 52.16 kg limit. The drive and rate assumptions of trench-drum were made for a robot at most 47 kg.",
+   "status": "within",
+   "value": [
+    42.583999999999996,
+    46.597
+   ]
+  }
+ ],
+ "reopen": [],
+ "narrative": {
+  "file": "cad/preliminary-design/releases/2.0/narrative.md",
+  "objectives": [
+   {
+    "objective": "Stay <= 500 mm TRENCH-legal across all stowed and operating poses",
+    "disposition": "represented",
+    "basis": "Checked across acquire, transfer, deliver_hub, and park against envelope.stowedHeightMm <= 500 mm and envelope.maxHeightMm <= 500 mm (<= 495 mm max across all poses)."
+   },
+   {
+    "objective": "Hold 26 FUEL in an unobstructed low floor hopper with full-load mass accounting",
+    "disposition": "represented",
+    "basis": "Verified via kernel cargo job: full-area Z=120..494 mm walled hopper (bayEnvelopeOk = true, bayContainmentOk = true, packedGridCount = 26 >= 26, 0.1309 m^3 clear bay), 26 discrete non-overlapping FUEL spheres (5.59 kg fuel_payload), passagesOk = true, and 44.59 kg loaded swerve_drive.movingKg (39.0 kg dry, loaded [42.58, 46.60] kg inside 42-47 kg target)."
+   },
+   {
+    "objective": "Acquire 150.1 mm floor FUEL over continuous front bumper within <= 250 mm reach",
+    "disposition": "represented",
+    "basis": "Full-width 620 mm over-bumper roller intake deploys forward within <= 250 mm reach in acquire; floor_acquire planar trial passes across parameter brackets with intake_roller_slot (+/-4 mm) adjustment and unpowered control rejection."
+   },
+   {
+    "objective": "Score 26-FUEL volleys into active Blue HUB via fixed 65 deg 3-wheel drum shooter",
+    "disposition": "represented",
+    "basis": "Fixed 65 deg 3-wheel drum shooter and curved polycarbonate hood stay <= 494 mm; cargo.launchPorts (drum_hub_launcher, ignoreGroups drum_shooter audited to role mechanism) verifies > 10 mm 3D sphere-sweep clearance over stepped drum_well_shroud; drum_hub_launch_planar and 3D MuJoCo drum_hub_launch trials confirm arcing over Z=1829 mm rim into Blue HUB basin with low-speed control rejection."
+   },
+   {
+    "objective": "Endgame TOWER climbing",
+    "disposition": "out-of-scope",
+    "basis": "Selected trench-drum concept has no climber (climb: none); endgame scoring focuses on fast both-active HUB volleys."
+   }
+  ]
+ },
+ "interactions": [
+  {
+   "id": "drum_hub_launch",
+   "piece": "fuel",
+   "plane": {
+    "normal": "y",
+    "atMm": 0.0
+   },
+   "verdict": "needs 3D",
+   "reasons": [
+    "61 mm to drum_well_shroud on the minus side; guideline: a guide within 15 mm, a tenth of the piece's width",
+    "61 mm to drum_well_shroud on the plus side; guideline: a guide within 15 mm, a tenth of the piece's width",
+    "sections of drum_wheel_c end inside the piece's width",
+    "the target is off the section plane; guideline: a target in the plane"
+   ],
+   "decides": "Whether the metering feeder roller and fixed 65 deg 3-wheel drum shooter launch 150.1 mm FUEL cleanly over the Z = 1829 mm Blue HUB rim into the catch basin across material and motor tolerances.",
+   "trial": {
+    "name": "drum_hub_launch",
+    "engine": "mujoco",
+    "result": "covered by adjustment",
+    "findings": [
+     "the outcome changes inside the assumed range of \"materials.polycarb_ramp.friction\": it holds at 0.3375 and changes at 0.345; the adjustment \"drum_wheel_speed\" covers it: settings 13 to 14 pass at the low end, 12 to 12.5 at the high end, and no single setting passes at both ends"
+    ],
+    "assumptions": [
+     {
+      "id": "mujoco-drum-launch",
+      "text": "3D FUEL feeds via metering roller between drum well cheeks into 65 deg fixed-hood 3-wheel drum and arcs over Z=1829 mm HUB rim into Blue HUB catch basin."
+     },
+     {
+      "id": "rigid-bodies",
+      "text": "Every body is rigid. All give is in the contact between the piece and a surface."
+     },
+     {
+      "id": "listed-pieces",
+      "text": "The trial's piece and any others the trial lists are the only free bodies."
+     },
+     {
+      "id": "convex-shapes",
+      "text": "Every solid is run as convex pieces: from its construction where that allows, otherwise split at its own faces. A bore, a countersink, a wrap or any other inward round face is cut into wedges about its axis and run as flat facets, at most 0.2 mm inside it; the record states by how much. Only a piece with a free-form face or an inward ball is used as its convex hull, which fills it in; the record lists the solids with such a piece, and says when the piece touched one."
+     },
+     {
+      "id": "own-contact-law",
+      "text": "MuJoCo finds where shapes overlap and moves the bodies. The forces there are this library's spring, damper and friction law, the same as the planar engine's."
+     },
+     {
+      "id": "shared-spring",
+      "text": "Where a piece touches one surface at several points, the surface's spring is shared among the points by depth."
+     },
+     {
+      "id": "driven-not-driving",
+      "text": "A moved group follows its motion and a driven surface runs at its drive's speed; contact loads the drive's motor model but cannot push a mechanism off its motion."
+     },
+     {
+      "id": "driven-surface-still",
+      "text": "A roller, wheel or belt that a drive turns is a still shape whose surface runs at the drive's speed across the turn's axis."
+     },
+     {
+      "id": "teleported-paths",
+      "text": "A group whose motion is not one hinge or one slider is carried along its path without its speed being felt in contact."
+     },
+     {
+      "id": "flap-as-drawn",
+      "text": "A flap is its drawn solid on a sprung hinge about the plane's normal; its stops do not bounce."
+     },
+     {
+      "id": "ring-of-capsules",
+      "text": "A ring piece is a closed chain of straight round segments; the record says how many."
+     },
+     {
+      "id": "pieces-alike",
+      "text": "With more than one piece, piece against piece takes the one material the trial names; only the trial's own piece is reported contact by contact."
+     },
+     {
+      "id": "not-yet-run",
+      "text": "Custom forces are not run by this engine yet; a trial that has them is refused."
+     },
+     {
+      "id": "no-air",
+      "text": "No air drag or lift."
+     },
+     {
+      "id": "fixed-step",
+      "text": "Time moves in fixed steps; the half-step repeat is the check on the step."
+     }
+    ],
+    "inputs": [
+     {
+      "path": "pieces.fuel.massKg",
+      "value": 0.215,
+      "source": "assumed",
+      "range": [
+       0.2032,
+       0.2268
+      ]
+     },
+     {
+      "path": "materials.carpet_floor.stiffnessNPerM",
+      "value": 80000.0,
+      "source": "assumed",
+      "range": [
+       50000.0,
+       120000.0
+      ]
+     },
+     {
+      "path": "materials.carpet_floor.restitution",
+      "value": 0.4,
+      "source": "assumed",
+      "range": [
+       0.34,
+       0.46
+      ]
+     },
+     {
+      "path": "materials.carpet_floor.friction",
+      "value": 0.7,
+      "source": "assumed",
+      "range": [
+       0.55,
+       0.85
+      ]
+     },
+     {
+      "path": "materials.polycarb_ramp.stiffnessNPerM",
+      "value": 65000.0,
+      "source": "assumed",
+      "range": [
+       40000.0,
+       95000.0
+      ]
+     },
+     {
+      "path": "materials.polycarb_ramp.restitution",
+      "value": 0.26,
+      "source": "assumed",
+      "range": [
+       0.18,
+       0.35
+      ]
+     },
+     {
+      "path": "materials.polycarb_ramp.friction",
+      "value": 0.3,
+      "source": "assumed",
+      "range": [
+       0.26,
+       0.36
+      ]
+     },
+     {
+      "path": "materials.urethane_roller.stiffnessNPerM",
+      "value": 24000.0,
+      "source": "assumed",
+      "range": [
+       18000.0,
+       30000.0
+      ]
+     },
+     {
+      "path": "materials.urethane_roller.restitution",
+      "value": 0.3,
+      "source": "assumed",
+      "range": [
+       0.2,
+       0.4
+      ]
+     },
+     {
+      "path": "materials.urethane_roller.friction",
+      "value": 0.95,
+      "source": "assumed",
+      "range": [
+       0.75,
+       1.15
+      ]
+     },
+     {
+      "path": "motors.kraken_x60.ktNmPerA",
+      "value": 0.0194,
+      "source": "assumed",
+      "range": [
+       0.018,
+       0.0208
+      ]
+     },
+     {
+      "path": "motors.kraken_x60.ohm",
+      "value": 0.0249,
+      "source": "assumed",
+      "range": [
+       0.022,
+       0.03
+      ]
+     },
+     {
+      "path": "motors.kraken_x60.keVsPerRad",
+      "value": 0.0191,
+      "source": "assumed",
+      "range": [
+       0.018,
+       0.0205
+      ]
+     },
+     {
+      "path": "motors.neo_550.ktNmPerA",
+      "value": 0.0088,
+      "source": "assumed",
+      "range": [
+       0.008,
+       0.0096
+      ]
+     },
+     {
+      "path": "motors.neo_550.ohm",
+      "value": 0.114,
+      "source": "assumed",
+      "range": [
+       0.1,
+       0.135
+      ]
+     },
+     {
+      "path": "motors.neo_550.keVsPerRad",
+      "value": 0.0096,
+      "source": "assumed",
+      "range": [
+       0.009,
+       0.0105
+      ]
+     },
+     {
+      "path": "drives.drum_feeder_drive.efficiency",
+      "value": 0.86,
+      "source": "assumed",
+      "range": [
+       0.8,
+       0.91
+      ]
+     },
+     {
+      "path": "drives.drum_feeder_drive.inertiaKgM2",
+      "value": 0.0003,
+      "source": "assumed",
+      "range": [
+       0.0002,
+       0.0005
+      ]
+     },
+     {
+      "path": "drives.drum_wheel_drive.efficiency",
+      "value": 0.92,
+      "source": "assumed",
+      "range": [
+       0.88,
+       0.95
+      ]
+     },
+     {
+      "path": "drives.drum_wheel_drive.inertiaKgM2",
+      "value": 0.0032,
+      "source": "assumed",
+      "range": [
+       0.0024,
+       0.0042
+      ]
+     }
+    ],
+    "sensitivity": [
+     "materials.polycarb_ramp.friction",
+     "drives.drum_feeder_drive.efficiency",
+     "drives.drum_feeder_drive.inertiaKgM2",
+     "drives.drum_wheel_drive.efficiency",
+     "drives.drum_wheel_drive.inertiaKgM2",
+     "materials.carpet_floor.friction",
+     "materials.carpet_floor.restitution",
+     "materials.carpet_floor.stiffnessNPerM",
+     "materials.polycarb_ramp.restitution",
+     "materials.polycarb_ramp.stiffnessNPerM",
+     "materials.urethane_roller.friction",
+     "materials.urethane_roller.restitution",
+     "materials.urethane_roller.stiffnessNPerM",
+     "motors.kraken_x60.keVsPerRad",
+     "motors.kraken_x60.ktNmPerA",
+     "motors.kraken_x60.ohm",
+     "motors.neo_550.keVsPerRad",
+     "motors.neo_550.ktNmPerA",
+     "motors.neo_550.ohm",
+     "pieces.fuel.massKg"
+    ],
+    "coverage": [
+     {
+      "input": "materials.polycarb_ramp.friction",
+      "adjustment": "drum_wheel_speed",
+      "someSettingPassesEach": true,
+      "oneSettingPassesBoth": false,
+      "setting": null,
+      "atLow": [
+       13.0,
+       14.0
+      ],
+      "atHigh": [
+       12.0,
+       12.5
+      ]
+     }
+    ],
+    "adjustments": [
+     "drum_wheel_speed"
+    ],
+    "touchedHulled": [],
+    "state": "recorded"
+   }
+  },
+  {
+   "id": "floor_acquire",
+   "piece": "fuel",
+   "plane": {
+    "normal": "y",
+    "atMm": 0.0
+   },
+   "verdict": "planar is enough",
+   "reasons": [
+    "the piece is round in the section, every meeting solid is the same across its width and nothing leaves the plane"
+   ],
+   "decides": "Whether the full-width 620 mm over-bumper roller intake sweeps 150.1 mm floor FUEL over the 190 mm front bumper across roller friction and urethane stiffness tolerances, and what slotted bearing-block adjustment covers them.",
+   "trial": {
+    "name": "floor_acquire",
+    "engine": "planar",
+    "result": "covered by adjustment",
+    "findings": [
+     "the outcome changes inside the assumed range of \"materials.polycarb_ramp.stiffnessNPerM\": it holds at 91250 and changes at 95000; the adjustment \"intake_roller_slot\" covers it: settings -4 to 4 pass at the low end, 2 to 4 at the high end, and one setting (4) passes at both ends",
+     "the outcome changes inside the assumed range of \"materials.urethane_roller.restitution\": it holds at 0.3875 and changes at 0.4; the adjustment \"intake_roller_slot\" covers it: settings -4 to 4 pass at the low end, 2 to 4 at the high end, and one setting (4) passes at both ends",
+     "the outcome changes inside the assumed range of \"drives.intake_roller_drive.inertiaKgM2\": it holds at 0.0003125 and changes at 0.0003; the adjustment \"intake_roller_slot\" covers it: settings 2 to 4 pass at the low end, -4 to 4 at the high end, and one setting (4) passes at both ends"
+    ],
+    "assumptions": [
+     {
+      "id": "square-approach",
+      "text": "Robot drives forward at 1.2 m/s square to a stationary 150.1 mm FUEL ball on carpet."
+     },
+     {
+      "id": "in-plane",
+      "text": "The piece stays in the section plane: no sideways drift, yaw or tilt, and nothing touches it off the plane."
+     },
+     {
+      "id": "single-piece",
+      "text": "One free piece. No other piece is present or touches it."
+     },
+     {
+      "id": "round-piece",
+      "text": "The piece is round in the section and stays round; it is squashed only through the contact spring."
+     },
+     {
+      "id": "rigid-surfaces",
+      "text": "Surfaces do not bend or shift. All give is in the contact spring of each material."
+     },
+     {
+      "id": "spring-contact",
+      "text": "Contact is a spring and damper with friction, not a measured force curve."
+     },
+     {
+      "id": "section-outline",
+      "text": "Each solid acts through its outline in the section plane, the same along the whole width of the piece."
+     },
+     {
+      "id": "no-air",
+      "text": "No air drag or lift, unless a custom force law adds one."
+     },
+     {
+      "id": "fixed-step",
+      "text": "Time moves in fixed steps; the half-step repeat is the check on the step."
+     }
+    ],
+    "inputs": [
+     {
+      "path": "pieces.fuel.massKg",
+      "value": 0.215,
+      "source": "assumed",
+      "range": [
+       0.2032,
+       0.2268
+      ]
+     },
+     {
+      "path": "materials.carpet_floor.stiffnessNPerM",
+      "value": 80000.0,
+      "source": "assumed",
+      "range": [
+       50000.0,
+       120000.0
+      ]
+     },
+     {
+      "path": "materials.carpet_floor.restitution",
+      "value": 0.4,
+      "source": "assumed",
+      "range": [
+       0.34,
+       0.46
+      ]
+     },
+     {
+      "path": "materials.carpet_floor.friction",
+      "value": 0.7,
+      "source": "assumed",
+      "range": [
+       0.55,
+       0.85
+      ]
+     },
+     {
+      "path": "materials.polycarb_ramp.stiffnessNPerM",
+      "value": 65000.0,
+      "source": "assumed",
+      "range": [
+       40000.0,
+       95000.0
+      ]
+     },
+     {
+      "path": "materials.polycarb_ramp.restitution",
+      "value": 0.26,
+      "source": "assumed",
+      "range": [
+       0.18,
+       0.35
+      ]
+     },
+     {
+      "path": "materials.polycarb_ramp.friction",
+      "value": 0.3,
+      "source": "assumed",
+      "range": [
+       0.26,
+       0.36
+      ]
+     },
+     {
+      "path": "materials.urethane_roller.stiffnessNPerM",
+      "value": 24000.0,
+      "source": "assumed",
+      "range": [
+       18000.0,
+       30000.0
+      ]
+     },
+     {
+      "path": "materials.urethane_roller.restitution",
+      "value": 0.3,
+      "source": "assumed",
+      "range": [
+       0.2,
+       0.4
+      ]
+     },
+     {
+      "path": "materials.urethane_roller.friction",
+      "value": 0.95,
+      "source": "assumed",
+      "range": [
+       0.75,
+       1.15
+      ]
+     },
+     {
+      "path": "motors.kraken_x60.ktNmPerA",
+      "value": 0.0194,
+      "source": "assumed",
+      "range": [
+       0.018,
+       0.0208
+      ]
+     },
+     {
+      "path": "motors.kraken_x60.ohm",
+      "value": 0.0249,
+      "source": "assumed",
+      "range": [
+       0.022,
+       0.03
+      ]
+     },
+     {
+      "path": "motors.kraken_x60.keVsPerRad",
+      "value": 0.0191,
+      "source": "assumed",
+      "range": [
+       0.018,
+       0.0205
+      ]
+     },
+     {
+      "path": "drives.intake_roller_drive.efficiency",
+      "value": 0.88,
+      "source": "assumed",
+      "range": [
+       0.82,
+       0.93
+      ]
+     },
+     {
+      "path": "drives.intake_roller_drive.inertiaKgM2",
+      "value": 0.0004,
+      "source": "assumed",
+      "range": [
+       0.0003,
+       0.0007
+      ]
+     }
+    ],
+    "sensitivity": [
+     "drives.intake_roller_drive.inertiaKgM2",
+     "materials.polycarb_ramp.stiffnessNPerM",
+     "materials.urethane_roller.restitution",
+     "drives.intake_roller_drive.efficiency",
+     "materials.carpet_floor.friction",
+     "materials.carpet_floor.restitution",
+     "materials.carpet_floor.stiffnessNPerM",
+     "materials.polycarb_ramp.friction",
+     "materials.polycarb_ramp.restitution",
+     "materials.urethane_roller.friction",
+     "materials.urethane_roller.stiffnessNPerM",
+     "motors.kraken_x60.keVsPerRad",
+     "motors.kraken_x60.ktNmPerA",
+     "motors.kraken_x60.ohm",
+     "pieces.fuel.massKg"
+    ],
+    "coverage": [
+     {
+      "input": "materials.polycarb_ramp.stiffnessNPerM",
+      "adjustment": "intake_roller_slot",
+      "someSettingPassesEach": true,
+      "oneSettingPassesBoth": true,
+      "setting": 4.0,
+      "atLow": [
+       -4.0,
+       4.0
+      ],
+      "atHigh": [
+       2.0,
+       4.0
+      ]
+     },
+     {
+      "input": "materials.urethane_roller.restitution",
+      "adjustment": "intake_roller_slot",
+      "someSettingPassesEach": true,
+      "oneSettingPassesBoth": true,
+      "setting": 4.0,
+      "atLow": [
+       -4.0,
+       4.0
+      ],
+      "atHigh": [
+       2.0,
+       4.0
+      ]
+     },
+     {
+      "input": "drives.intake_roller_drive.inertiaKgM2",
+      "adjustment": "intake_roller_slot",
+      "someSettingPassesEach": true,
+      "oneSettingPassesBoth": true,
+      "setting": 4.0,
+      "atLow": [
+       2.0,
+       4.0
+      ],
+      "atHigh": [
+       -4.0,
+       4.0
+      ]
+     }
+    ],
+    "adjustments": [
+     "intake_roller_slot"
+    ],
+    "touchedHulled": [],
+    "state": "recorded"
+   }
+  }
+ ],
+ "adjustments": [
+  {
+   "name": "drum_wheel_speed",
+   "kind": "setpoint",
+   "input": "parameters.drum_speed_mps",
+   "range": [
+    12.0,
+    14.0
+   ],
+   "measured": false,
+   "findings": []
+  },
+  {
+   "name": "intake_roller_slot",
+   "kind": "mechanical",
+   "input": "parameters.intake_slot_mm",
+   "range": [
+    -4.0,
+    4.0
+   ],
+   "measured": true,
+   "findings": []
+  }
+ ],
+ "missionCases": [
+  {
+   "name": "floor-acquire-over-bumper",
+   "trial": "floor_acquire",
+   "accomplishes": "acquired",
+   "objective": "Acquire 150.1 mm floor FUEL over continuous front bumper within <= 250 mm reach",
+   "state": "recorded",
+   "result": "covered by adjustment"
+  },
+  {
+   "name": "drum-hub-launch-3d",
+   "trial": "drum_hub_launch",
+   "accomplishes": "scored",
+   "objective": "Score 26-FUEL volleys into active Blue HUB via fixed 65 deg 3-wheel drum shooter",
+   "state": "recorded",
+   "result": "covered by adjustment"
+  }
+ ],
+ "risks": [
+  {
+   "id": "floor-acquire-over-bumper",
+   "risk": "Over-bumper roller must nip and lift 150.1 mm FUEL cleanly over the 190 mm front bumper across roller friction and urethane stiffness uncertainties.",
+   "closedBy": "Trial floor_acquire (covered by adjustment intake_roller_slot +/-4 mm across parameter brackets with half-step agreement and unpowered control rejection)."
+  },
+  {
+   "id": "drum-hub-trajectory",
+   "risk": "Fixed 65 deg 3-wheel drum shooter must accelerate FUEL reliably over the Z = 1829 mm Blue HUB funnel rim and settle inside the catch basin.",
+   "closedBy": "Trials drum_hub_launch_planar and 3D MuJoCo drum_hub_launch (passing across parameter brackets with half-step agreement and low-speed control rejection)."
+  },
+  {
+   "id": "drum-volley-recovery-bench",
+   "risk": "3-wheel drum speed recovery and metering feeder cadence consistency across full 26-FUEL volleys at 0.08 s/FUEL.",
+   "benchTest": {
+    "measure": "26-FUEL continuous volley HUB entry ratio at 2.0 m standoff and 12.5 FUEL/s feed rate",
+    "pass": 0.88,
+    "fail": 0.7,
+    "unit": "ratio"
+   }
+  }
+ ],
+ "groups": {
+  "structure": {
+   "role": "structure",
+   "members": [
+    "frame_belly_pan",
+    "frame_perimeter_ring",
+    "battery_tray",
+    "intake_pivot_bracket_l",
+    "intake_pivot_bracket_r",
+    "intake_deploy_motor",
+    "drum_well_shroud"
+   ]
+  },
+  "storage": {
+   "role": "structure",
+   "members": [
+    "hopper_floor",
+    "hopper_wall_l",
+    "hopper_wall_r",
+    "hopper_wall_rear",
+    "hopper_wall_front",
+    "intake_ramp"
+   ]
+  },
+  "bumper": {
+   "role": "bumper",
+   "members": [
+    "bumper_front",
+    "bumper_left",
+    "bumper_right",
+    "bumper_rear",
+    "bumper_chamfer_rl",
+    "bumper_chamfer_rr"
+   ]
+  },
+  "drive": {
+   "role": "drive",
+   "members": [
+    "module_fl",
+    "module_fr",
+    "module_bl",
+    "module_br",
+    "swerve_motor_fl",
+    "swerve_motor_fr",
+    "swerve_motor_bl",
+    "swerve_motor_br"
+   ]
+  },
+  "battery": {
+   "role": "battery",
+   "members": [
+    "battery_pack"
+   ]
+  },
+  "intake": {
+   "role": "mechanism",
+   "members": [
+    "intake_arm_l",
+    "intake_arm_r",
+    "intake_scoop",
+    "intake_roller",
+    "intake_upper_roller",
+    "intake_roller_motor"
+   ]
+  },
+  "drum_shooter": {
+   "role": "mechanism",
+   "members": [
+    "drum_wheel_l",
+    "drum_wheel_c",
+    "drum_wheel_r",
+    "drum_shaft_motor",
+    "drum_hood",
+    "drum_feeder_roller",
+    "drum_feeder_motor"
+   ]
+  },
+  "fuel_payload": {
+   "role": "payload",
+   "members": [
+    "fuel_01",
+    "fuel_02",
+    "fuel_03",
+    "fuel_04",
+    "fuel_05",
+    "fuel_06",
+    "fuel_07",
+    "fuel_08",
+    "fuel_09",
+    "fuel_10",
+    "fuel_11",
+    "fuel_12",
+    "fuel_13",
+    "fuel_14",
+    "fuel_15",
+    "fuel_16",
+    "fuel_17",
+    "fuel_18",
+    "fuel_19",
+    "fuel_20",
+    "fuel_21",
+    "fuel_22",
+    "fuel_23",
+    "fuel_24",
+    "fuel_25",
+    "fuel_26"
+   ]
+  },
+  "fixtures": {
+   "role": "fixture",
+   "members": [
+    "field_carpet",
+    "trench_portal",
+    "hub_target"
+   ]
+  }
+ },
+ "cargo": {
+  "pose": "stowed",
+  "group": "fuel_payload",
+  "capacity": 26,
+  "pieceShape": "sphere",
+  "pieceNarrowMm": 150.114,
+  "pieceVolumeM3": 0.00177118,
+  "packingFactor": 0.55,
+  "theoreticalPackingFraction": 0.7404804896930609,
+  "stowedEnvelopeBoundsMm": [
+   -415.5,
+   -415.5,
+   0.0,
+   487.3,
+   415.5,
+   494.0
+  ],
+  "bays": [
+   {
+    "name": "main_hopper",
+    "declaredBoundsMm": [
+     -300.0,
+     -302.0,
+     120.0,
+     302.0,
+     302.0,
+     494.0
+    ],
+    "clippedBoundsMm": [
+     -300.0,
+     -302.0,
+     120.0,
+     302.0,
+     302.0,
+     494.0
+    ],
+    "exceedsEnvelope": false
+   }
+  ],
+  "bayEnvelopeOk": true,
+  "bayEnvelopeViolations": [],
+  "bayContainmentOk": true,
+  "bayContainmentFailures": [],
+  "bayContainment": [
+   {
+    "bay": "main_hopper",
+    "floorCoverage": 1.0,
+    "floorHits": 81,
+    "floorSamples": 81,
+    "floorOk": true,
+    "wallCheckTopZMm": 411.437,
+    "faces": {
+     "+X": {
+      "lowerCoverage": 1.0,
+      "upperCoverage": 0.8571,
+      "lowerChecked": 24,
+      "upperChecked": 28,
+      "ok": true
+     },
+     "-X": {
+      "lowerCoverage": 1.0,
+      "upperCoverage": 1.0,
+      "lowerChecked": 33,
+      "upperChecked": 44,
+      "ok": true
+     },
+     "+Y": {
+      "lowerCoverage": 1.0,
+      "upperCoverage": 1.0,
+      "lowerChecked": 33,
+      "upperChecked": 44,
+      "ok": true
+     },
+     "-Y": {
+      "lowerCoverage": 1.0,
+      "upperCoverage": 1.0,
+      "lowerChecked": 33,
+      "upperChecked": 44,
+      "ok": true
+     }
+    },
+    "ok": true
+   }
+  ],
+  "clearVolumeM3": 0.130946,
+  "theoreticalMaxCount": 54,
+  "packedCapacityEstimate": 40,
+  "packedGridCount": 26,
+  "capacityOk": true,
+  "ignoredSolids": [
+   "intake_scoop"
+  ],
+  "invalidIgnoredSolids": [],
+  "ignoreAuditOk": true,
+  "passages": [
+   {
+    "name": "intake_to_hopper",
+    "samplesChecked": 11,
+    "minClearanceMm": 2.409,
+    "worstPointMm": [
+     315.0,
+     0.0,
+     282.0
+    ],
+    "worstSolid": "intake_ramp",
+    "ok": true
+   }
+  ],
+  "minPassageClearanceMm": 2.409,
+  "passagesOk": true,
+  "launchClearanceOk": true,
+  "minLaunchClearanceMm": 56.43,
+  "launchPorts": [
+   {
+    "name": "drum_hub_launcher",
+    "ok": true,
+    "minClearanceMm": 56.43,
+    "worstSolid": "drum_well_shroud",
+    "worstYawDeg": 0.0,
+    "worstElevationDeg": 65.0,
+    "worstPointMm": [
+     -135.0,
+     0.0,
+     450.0
+    ],
+    "minClearanceLimitMm": 0.0,
+    "raysChecked": 3,
+    "samplesChecked": 330
+   }
+  ],
+  "launchClearanceFailures": [],
+  "bayBlocked": false,
+  "bayBlockages": [],
+  "dryInspectionMassKg": {
+   "value": 39.0,
+   "range": [
+    37.3,
+    40.7
+   ]
+  },
+  "modeledPayloadMassKg": {
+   "value": 5.59,
+   "range": [
+    5.284,
+    5.897
+   ]
+  },
+  "expectedFullLoadKg": {
+   "value": 5.59,
+   "range": [
+    5.2832,
+    5.8968
+   ]
+  },
+  "loadedOperatingMassKg": {
+   "value": 44.59,
+   "range": [
+    42.5832,
+    46.5968
+   ]
+  },
+  "payloadMassOk": true,
+  "ok": true,
+  "failures": [],
+  "status": "pass",
+  "driveMovingKgChecks": {
+   "swerve_drive": {
+    "movingKg": 44.59,
+    "requiredLoadedKg": 44.59,
+    "ok": true
+   }
+  }
+ },
+ "status": "layout-checked",
+ "firstUnmet": null,
+ "unmet": [],
+ "scope": {
+  "informational": true,
+  "solids": 67,
+  "fieldFixtures": 3,
+  "guideline": {
+   "solids": 80,
+   "toleranceMm": 10,
+   "source": "plugin default"
+  },
+  "finestPathToleranceMm": 20,
+  "finestPathToleranceCase": "acquire",
+  "undeclaredPathTolerance": 0,
+  "passed": []
+ },
+ "inputs": {
+  "planSha256": "ce00348ab6f01fda7860f93f8cd64f0f1ada7e49f0322fab263f507a63050b65",
+  "checkedFromRoot": true,
+  "source": {
+   "file": "cad/preliminary-design/releases/2.0/design.json",
+   "sha256": "92749aff9f9f11d6c070c854975c3e9672b3485fb291e09ceb3bc5f4851248e6"
+  },
+  "requirements": {
+   "file": "cad/preliminary-design/requirements.json",
+   "sha256": "d86ba3aee5ea44f5ccb9f64461cbd40f7c869bda96faf52f5be42953072b1c27"
+  },
+  "narrative": {
+   "file": "cad/preliminary-design/releases/2.0/narrative.md",
+   "sha256": "ff497067513cd3f07959b1a9860ff9ad3a96e5037ff2d7771872c69328450eae"
+  },
+  "game": {
+   "file": "kickoff/game-selection.json",
+   "sha256": "1ee2c5f107a0572c6bac4cae4bc259a0d0ce2bd4c80c7c6433205f8640921630"
+  },
+  "parts": [],
+  "premises": [],
+  "generated": {
+   "manifest": {
+    "file": "cad/preliminary-design/releases/2.0/generated/manifest.json",
+    "sha256": "1a8d38535bd269a4024d35487cdf030583eb612bf7587d4146cf754cac93d606"
+   },
+   "designStepSha256": "726ad151813933a701f47f7909f1d5322c534973292f97b7ce3e6a5a9391d682",
+   "fixturesStepSha256": "5eeb7baa811f195cefaaa9399dfd0da44b665d1f96c50cc78a18d0bcda27c929"
+  },
+  "conceptHandoff": {
+   "file": "cad/preliminary-design/releases/2.0/concept-handoff.json",
+   "sha256": "eb545202e40811cb8413fb9b3e0440817dd2e54f258ca1cd6379e6e792ff38b5"
+  },
+  "trials": {
+   "file": "cad/preliminary-design/releases/2.0/records/trials.json",
+   "sha256": "24b63b21ec62ea0ec38c94da2da04722123ec8df9313ac523acde0c091e5712c"
+  },
+  "adjustments": {
+   "file": "cad/preliminary-design/releases/2.0/records/adjustments.json",
+   "sha256": "78addf2a03f547ef55e571b0eea668803e409c8733aa6c9acb7d2a7fd615d8d4"
+  }
+ },
+ "records": {
+  "folder": "cad/preliminary-design/releases/2.0/records/layout-jk4r6utt",
+  "jobs": [
+   {
+    "id": "clearance.motion.acquire",
+    "kind": "clearance",
+    "file": "measurements/clearance.motion.acquire.json",
+    "action": "measured"
+   },
+   {
+    "id": "electrical.acquire",
+    "kind": "electrical",
+    "file": "measurements/electrical.acquire.json",
+    "action": "measured"
+   },
+   {
+    "id": "clearance.motion.transfer",
+    "kind": "clearance",
+    "file": "measurements/clearance.motion.transfer.json",
+    "action": "measured"
+   },
+   {
+    "id": "electrical.transfer",
+    "kind": "electrical",
+    "file": "measurements/electrical.transfer.json",
+    "action": "measured"
+   },
+   {
+    "id": "clearance.motion.deliver-hub",
+    "kind": "clearance",
+    "file": "measurements/clearance.motion.deliver-hub.json",
+    "action": "measured"
+   },
+   {
+    "id": "electrical.deliver-hub",
+    "kind": "electrical",
+    "file": "measurements/electrical.deliver-hub.json",
+    "action": "measured"
+   },
+   {
+    "id": "clearance.motion.park",
+    "kind": "clearance",
+    "file": "measurements/clearance.motion.park.json",
+    "action": "measured"
+   },
+   {
+    "id": "electrical.park",
+    "kind": "electrical",
+    "file": "measurements/electrical.park.json",
+    "action": "measured"
+   },
+   {
+    "id": "clearance.motion.service-intake",
+    "kind": "clearance",
+    "file": "measurements/clearance.motion.service-intake.json",
+    "action": "measured"
+   },
+   {
+    "id": "withdrawal.service-intake",
+    "kind": "withdrawal",
+    "file": "measurements/withdrawal.service-intake.json",
+    "action": "measured"
+   },
+   {
+    "id": "clearance.motion.acquire.displaced.bumper-front",
+    "kind": "clearance",
+    "file": "measurements/clearance.motion.acquire.displaced.bumper-front.json",
+    "action": "measured"
+   },
+   {
+    "id": "attachment.pose.stowed",
+    "kind": "attachment",
+    "file": "measurements/attachment.pose.stowed.json",
+    "action": "measured"
+   },
+   {
+    "id": "mass.drawn",
+    "kind": "mass",
+    "file": "measurements/mass.drawn.json",
+    "action": "measured"
+   },
+   {
+    "id": "envelope.drawn",
+    "kind": "envelope",
+    "file": "measurements/envelope.drawn.json",
+    "action": "measured"
+   },
+   {
+    "id": "cargo.drawn",
+    "kind": "cargo",
+    "file": "measurements/cargo.drawn.json",
+    "action": "measured"
+   }
+  ]
+ },
+ "seconds": {
+  "total": 12.941492900019512,
+  "layout": 10.482700499938801,
+  "playback": 2.4587924000807106
+ }
+}

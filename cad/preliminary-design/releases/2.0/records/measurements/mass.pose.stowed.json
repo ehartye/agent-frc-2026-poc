@@ -1,0 +1,150 @@
+{
+ "schema": "frc-design-kernel/measurement-job@2",
+ "generator": {
+  "library": "frc-design-kernel",
+  "version": "0.1.0",
+  "commit": null
+ },
+ "id": "mass.pose.stowed",
+ "job": {
+  "kind": "mass",
+  "pose": "stowed",
+  "absent": []
+ },
+ "result": {
+  "pose": "stowed",
+  "totalKg": 44.589999999999996,
+  "rangeKg": [
+   42.583999999999996,
+   46.597
+  ],
+  "groups": {
+   "structure": {
+    "massKg": 8.1,
+    "rangeKg": [
+     7.8,
+     8.4
+    ],
+    "from": "group massKg",
+    "extra": [],
+    "centreMm": [
+     -27.972862965030007,
+     0.520874143780854,
+     119.69489190143922
+    ],
+    "solids": 7
+   },
+   "storage": {
+    "massKg": 4.0,
+    "rangeKg": [
+     3.8,
+     4.2
+    ],
+    "from": "group massKg",
+    "extra": [],
+    "centreMm": [
+     -3.9967087654228903,
+     2.254944028931465e-15,
+     252.29022495658143
+    ],
+    "solids": 6
+   },
+   "bumper": {
+    "massKg": 2.8,
+    "rangeKg": [
+     2.65,
+     2.95
+    ],
+    "from": "group massKg",
+    "extra": [],
+    "centreMm": [
+     15.067240910212877,
+     -3.5305936928737285e-15,
+     126.5
+    ],
+    "solids": 6
+   },
+   "drive": {
+    "massKg": 9.5,
+    "rangeKg": [
+     9.1,
+     9.9
+    ],
+    "from": "group massKg",
+    "extra": [],
+    "centreMm": [
+     15.0,
+     0.0,
+     42.82330903962827
+    ],
+    "solids": 8
+   },
+   "battery": {
+    "massKg": 5.8,
+    "rangeKg": [
+     5.6,
+     6.0
+    ],
+    "from": "group massKg",
+    "extra": [],
+    "centreMm": [
+     -145.0,
+     1.495879443705474e-16,
+     76.0
+    ],
+    "solids": 1
+   },
+   "intake": {
+    "massKg": 3.4,
+    "rangeKg": [
+     3.2,
+     3.6
+    ],
+    "from": "group massKg",
+    "extra": [],
+    "centreMm": [
+     310.77742752754983,
+     -3.0593133244664563,
+     409.25575148631566
+    ],
+    "solids": 6
+   },
+   "drum_shooter": {
+    "massKg": 5.4,
+    "rangeKg": [
+     5.15,
+     5.65
+    ],
+    "from": "group massKg",
+    "extra": [],
+    "centreMm": [
+     -89.89842269378747,
+     0.876824777225592,
+     366.5619830387399
+    ],
+    "solids": 7
+   },
+   "fuel_payload": {
+    "massKg": 5.59,
+    "rangeKg": [
+     5.284,
+     5.897
+    ],
+    "from": "group massKg",
+    "extra": [],
+    "centreMm": [
+     8.269230769230774,
+     5.084384513489089e-15,
+     257.38461538461536
+    ],
+    "solids": 26
+   }
+  },
+  "unweighed": [],
+  "centreMm": [
+   -6.312222011272066,
+   -0.03246761474641866,
+   179.19253697167798
+  ]
+ }
+}

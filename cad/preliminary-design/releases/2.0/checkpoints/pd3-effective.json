@@ -1,0 +1,43 @@
+{
+  "schema": "agent-frc/prelim-effective-checkpoint@1",
+  "checkpoint": "PD3",
+  "status": "approved",
+  "recordedAt": "2026-12-31T08:23:11.090Z",
+  "actor": {
+    "kind": "mentor",
+    "who": "Lead Mechanical Mentor"
+  },
+  "rationale": "Effective-readiness 3 of 3 criteria met; Trench Drum 2.0 supersedes Outpost Banker 1.4 and is approved for Detailed Design handoff.",
+  "prerequisites": {
+    "pd1": {
+      "status": "approved",
+      "actor": {
+        "kind": "students",
+        "who": "Full Student Design Team"
+      },
+      "recordedAt": "2026-12-31T08:21:53.160Z"
+    },
+    "pd2": {
+      "status": "approved",
+      "actor": {
+        "kind": "students",
+        "who": "Full Student Design Team"
+      },
+      "recordedAt": "2026-12-31T08:21:53.245Z"
+    }
+  },
+  "handoff": {
+    "file": "preliminary-handoff.json",
+    "handoffId": "ph-2-0-7d30a4d807"
+  },
+  "reviewedRun": {
+    "issue": "trench-drum-2.0",
+    "commit": "77837aa45b187d93bcf89ca326789bd2268a8d39",
+    "status": "layout-checked",
+    "weightRangeKg": [
+      42.583999999999996,
+      46.597
+    ],
+    "minBusV": 10.573702816827822
+  }
+}
