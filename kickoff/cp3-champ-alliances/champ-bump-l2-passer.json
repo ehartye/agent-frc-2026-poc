@@ -1,0 +1,12 @@
+{
+  "schema": "agent-frc/concept-alliance@1",
+  "id": "champ-bump-l2-passer",
+  "name": "Double Bump L2 + Netted Turret Passer",
+  "authors": ["Strategy Subteam"],
+  "basis": "Two tall rigid 46-FUEL BUMP-only L2 climbers (+20 pt each) fed by one 60-FUEL netted-turret inactive-shift ferry passer.",
+  "members": [
+    {"slot": 1, "bot": "../concepts/bump-hopper-l2.json", "behavior": "../behaviors/cycler-l2-climb.json", "driver": "veteran"},
+    {"slot": 2, "bot": "../concepts/bump-hopper-l2.json", "behavior": "../behaviors/cycler-l2-climb.json", "driver": "veteran"},
+    {"slot": 3, "bot": "../concepts/netted-trench-turret.json", "behavior": "../behaviors/ferry-passer.json", "driver": "veteran"}
+  ]
+}

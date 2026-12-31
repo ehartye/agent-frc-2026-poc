@@ -1,0 +1,28 @@
+{
+  "id": "ranking.netted-trench-turret.envelope.maxHeight",
+  "scenario": "netted-trench-turret as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, inactive-shift-starvation, playoff-shot-blocker-counter.",
+  "scenarioId": "ranking",
+  "phase": "conceptual-design",
+  "source": {
+    "file": "kickoff/concept-selection.json"
+  },
+  "category": "geometry",
+  "basis": "Conceptual envelope max height 0.76 m (760 mm), labelled assumed: Right under R107 0.762 m vertical limit (2 mm margin).",
+  "unit": "mm",
+  "interfaces": [
+    "robot"
+  ],
+  "criterion": {
+    "range": [
+      0,
+      760
+    ]
+  },
+  "observes": "envelope.maxHeightMm",
+  "betterDirection": "lower",
+  "base": 760,
+  "authored": {
+    "value": 0.76,
+    "unit": "m"
+  }
+}

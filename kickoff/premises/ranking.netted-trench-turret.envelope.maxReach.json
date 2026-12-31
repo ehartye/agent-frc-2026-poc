@@ -1,0 +1,28 @@
+{
+  "id": "ranking.netted-trench-turret.envelope.maxReach",
+  "scenario": "netted-trench-turret as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, inactive-shift-starvation, playoff-shot-blocker-counter.",
+  "scenarioId": "ranking",
+  "phase": "conceptual-design",
+  "source": {
+    "file": "kickoff/concept-selection.json"
+  },
+  "category": "geometry",
+  "basis": "Conceptual envelope max horizontal reach 0.3 m (300 mm), labelled assumed: Right under R105 0.3048 m horizontal extension limit (4.8 mm margin).",
+  "unit": "mm",
+  "interfaces": [
+    "robot"
+  ],
+  "criterion": {
+    "range": [
+      0,
+      300
+    ]
+  },
+  "observes": "envelope.maxReachMm",
+  "betterDirection": "lower",
+  "base": 300,
+  "authored": {
+    "value": 0.3,
+    "unit": "m"
+  }
+}

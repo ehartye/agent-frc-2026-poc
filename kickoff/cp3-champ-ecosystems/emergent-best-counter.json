@@ -1,0 +1,38 @@
+{
+  "schema": "agent-frc/concept-ecosystem@1",
+  "id": "emergent-best-counter",
+  "name": "Emergent Best Counter (champ-netted-pair-passer vs champ-bump-l2-passer)",
+  "basis": "Tests B1 inside champ-netted-pair-passer's partner structure against its strongest empirical counter (champ-bump-l2-passer).",
+  "slots": {
+    "B2": {
+      "bot": "../concepts/netted-trench-turret.json",
+      "behavior": "../behaviors/ferry-passer.json",
+      "archetypeId": "netted-trench-turret",
+      "driver": "veteran"
+    },
+    "B3": {
+      "bot": "../concepts/deploying-trench-drum.json",
+      "behavior": "../behaviors/cycler-full.json",
+      "archetypeId": "deploying-trench-drum",
+      "driver": "veteran"
+    },
+    "R1": {
+      "bot": "../concepts/bump-hopper-l2.json",
+      "behavior": "../behaviors/cycler-l2-climb.json",
+      "archetypeId": "bump-hoard-l2",
+      "driver": "veteran"
+    },
+    "R2": {
+      "bot": "../concepts/bump-hopper-l2.json",
+      "behavior": "../behaviors/cycler-l2-climb.json",
+      "archetypeId": "bump-hoard-l2",
+      "driver": "veteran"
+    },
+    "R3": {
+      "bot": "../concepts/netted-trench-turret.json",
+      "behavior": "../behaviors/ferry-passer.json",
+      "archetypeId": "netted-trench-turret",
+      "driver": "veteran"
+    }
+  }
+}

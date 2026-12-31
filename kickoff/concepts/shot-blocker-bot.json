@@ -1,0 +1,184 @@
+{
+  "schema": "frc-design-kernel/concept@1",
+  "id": "shot-blocker-bot",
+  "name": "Playoff Shot Blocker (Tall Defense)",
+  "basis": "Low-stowed (0.50 m) TRENCH-capable swerve defender with a deployable 0.75 m blocking mast (R107-compliant) built to occlude opposing ranged HUB firing lanes and contest midfield corridors.",
+  "body": {
+    "frameLength": {
+      "value": 0.698,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Max square swerve frame within R104 2.794 m perimeter limit"
+    },
+    "frameWidth": {
+      "value": 0.698,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Max square swerve frame within R104 2.794 m perimeter limit"
+    },
+    "bumper": {
+      "value": 0.08,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Standard bumper depth"
+    },
+    "stowedHeight": {
+      "value": 0.5,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Ducks under 0.565 m TRENCH while transiting; deploys blocking mast to 0.75 m in TELEOP (triggers MuJoCo blocker plate)"
+    },
+    "maxHeight": {
+      "value": 0.75,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "R107-compliant deployable blocking mast headroom below 0.762 m"
+    },
+    "maxReach": {
+      "value": 0.25,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Within R105 0.3048 m extension limit"
+    },
+    "groundClearance": {
+      "value": 0.063,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "High clearance for interior BUMP traversal"
+    }
+  },
+  "mass": {
+    "min": 49.0,
+    "max": 52.0,
+    "unit": "kg",
+    "label": "assumed",
+    "basis": "Heavy stiffened defense swerve near R103 52.16 kg limit for pushing stability"
+  },
+  "drive": {
+    "type": "swerve",
+    "topSpeed": {
+      "value": 5.0,
+      "unit": "m/s",
+      "label": "assumed",
+      "basis": "Fast defense intercept swerve speed"
+    },
+    "accel": {
+      "value": 5.2,
+      "unit": "m/s2",
+      "label": "assumed",
+      "basis": "High-traction defense acceleration"
+    },
+    "rotation": {
+      "value": 360.0,
+      "unit": "deg/s",
+      "label": "assumed",
+      "basis": "Snappy yaw tracking"
+    }
+  },
+  "inputs": [
+    {
+      "id": "in",
+      "face": "front",
+      "mount": "under-bumper",
+      "pieces": [
+        "fuel"
+      ],
+      "width": {
+        "value": 0.55,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Minimal placeholder pickup face"
+      },
+      "extension": {
+        "value": 0.0,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Zero-extension defense bumper"
+      },
+      "headingTolerance": {
+        "value": 40.0,
+        "unit": "deg",
+        "label": "assumed",
+        "basis": "Pickup heading tolerance"
+      },
+      "secondsPerPiece": {
+        "value": 0.3,
+        "unit": "s",
+        "label": "assumed",
+        "basis": "Defense-only robot minimal pickup cadence"
+      },
+      "requiresStop": false,
+      "acquireHeight": {
+        "min": 0.0,
+        "max": 0.25,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Floor band"
+      }
+    }
+  ],
+  "storage": {
+    "capacity": {
+      "fuel": {
+        "value": 4.0,
+        "unit": "pieces",
+        "label": "assumed",
+        "basis": "Minimal ballast/defense chassis"
+      }
+    },
+    "transferTime": {
+      "value": 0.2,
+      "unit": "s",
+      "label": "assumed",
+      "basis": "Minimal transfer"
+    }
+  },
+  "outputs": [
+    {
+      "id": "out",
+      "face": "front",
+      "kind": "place",
+      "pieces": [
+        "fuel"
+      ],
+      "secondsPerPiece": {
+        "value": 0.5,
+        "unit": "s",
+        "label": "assumed",
+        "basis": "Minimal drop output"
+      },
+      "requiresStop": true,
+      "successFraction": {
+        "value": 0.9,
+        "unit": "1",
+        "label": "assumed",
+        "basis": "Assumed"
+      },
+      "place": {
+        "standOff": {
+          "min": 0.05,
+          "max": 0.2,
+          "unit": "m",
+          "label": "assumed",
+          "basis": "Standard"
+        },
+        "headingTolerance": {
+          "value": 15.0,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "Standard"
+        },
+        "releaseHeight": {
+          "min": 0.1,
+          "max": 0.4,
+          "unit": "m",
+          "label": "assumed",
+          "basis": "Low drop"
+        }
+      }
+    }
+  ],
+  "concurrency": {
+    "intakeWhileScoring": false
+  }
+}

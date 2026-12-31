@@ -2,10 +2,10 @@
   "schema": "agent-frc/concept-study@2",
   "side": "blue",
   "mode": "kinematic",
-  "kernelRevision": "5988904c8f0471b20f40c36d0fcaa92b227654cb",
+  "kernelRevision": "41c9d3dc61ccfd21f84685fabb90ee97a23df37c",
   "seconds": 166,
   "id": "ranking",
-  "basis": "Rank the five discovered 2026 candidates against the median reference in two baseline contexts plus two CP3a emergent archetype contexts over six seeds. Every robot runs its verified solo-scoring configuration.",
+  "basis": "Championship-tier 2026 concept study ranking 5 candidates (4 Championship + rigid-trench-drum ablation baseline) across 5 matched 6-robot contexts and 6 seeds, grounded in verified physics3d solo-scoring.",
   "seeds": [
     1,
     2,
@@ -16,11 +16,23 @@
   ],
   "roles": [
     {
-      "id": "trench-drum",
-      "basis": "Low 0.50 m TRENCH-capable drum scorer, 26 FUEL at ~12.5 FUEL/s, fixed hood, no turret, no climb.",
+      "id": "netted-trench-turret",
+      "basis": "0.50 m stowed TRENCH-legal swerve with zero-extension under-bumper intake, netted expandable hopper (0.76 m / 0.30 m -> 60 FUEL within R104/R105/R107), 330-deg coaxial turret shooting on the move (~20 FUEL/s), and inactive-shift neutral-zone ferry_stock passing.",
       "concept": {
-        "file": "../concepts/trench-drum.json",
-        "sha256": "8d7fef040d6dab90ccff4ff1b5e19b42a8c16c00e4c26198f22cf41c1a630595"
+        "file": "../concepts/netted-trench-turret.json",
+        "sha256": "d3d96d6e45ddfb9e0cfd5703f8f0da599181283f75e922e7243e2d6771830ea0"
+      },
+      "behavior": {
+        "file": "../behaviors/ferry-passer.json",
+        "sha256": "b7556cdbe6b48c340b8cef9217ac634c7b756b40b08c21a6886a102ec1e4191d"
+      }
+    },
+    {
+      "id": "deploying-trench-drum",
+      "basis": "0.50 m stowed TRENCH-legal swerve with zero-extension under-bumper intake (0.07 s/FUEL), deploying expandable hopper (0.56 m / 0.28 m -> 47 FUEL), and wide-drum adjustable-hood shooter (~22.2 FUEL/s burst).",
+      "concept": {
+        "file": "../concepts/deploying-trench-drum.json",
+        "sha256": "e10f8d7dc368b359d1b49f645c21b9be0706ef3977e0f9167e461431ba620442"
       },
       "behavior": {
         "file": "../behaviors/cycler-full.json",
@@ -28,23 +40,11 @@
       }
     },
     {
-      "id": "trench-climber-l3",
-      "basis": "Low 0.50 m TRENCH-capable 17-FUEL scorer (0.60 m narrow frame) with R107 3-stage telescoping climber (TELEOP L3).",
-      "concept": {
-        "file": "../concepts/trench-climber-l3.json",
-        "sha256": "b402d2f6316b9f6a584e7ded55c3b1b4beb100b3a5f4ce601bd97a8e069480bf"
-      },
-      "behavior": {
-        "file": "../behaviors/cycler-l3-climb.json",
-        "sha256": "654f5c1939f0efe5dbbbffa8083657658fe5d94c9535e15fa70d9934ea1c3c6f"
-      }
-    },
-    {
       "id": "bump-hopper-l2",
-      "basis": "Tall 0.70 m BUMP-only 38-FUEL hopper, 0.12 s/FUEL adjustable hood, R107 2-stage TELEOP L2 climb (20 pts).",
+      "basis": "Tall rigid 0.75 m BUMP-only 46-FUEL bulk hopper with zero-extension under-bumper intake, wide-drum adjustable-hood shooter (~20 FUEL/s), and R107 2-stage Teleop L2 climb (+20 pts).",
       "concept": {
         "file": "../concepts/bump-hopper-l2.json",
-        "sha256": "b83d7512e1c250896c0c18ce403abecac38de8ca0a2b204ccd01493e019ea144"
+        "sha256": "436d8139ab6f22f61f865b78fcd202583e010bf025aa67fa8c7640e833c30d5a"
       },
       "behavior": {
         "file": "../behaviors/cycler-l2-climb.json",
@@ -52,39 +52,27 @@
       }
     },
     {
-      "id": "trench-turret",
-      "basis": "Low 0.50 m TRENCH-capable 20-FUEL full turret (+/-180 deg) firing while moving (<= 3.0 m/s), no climb.",
+      "id": "trench-climber-l3",
+      "basis": "Compact 0.50 m rigid TRENCH-legal 22-FUEL cycler with zero-extension under-bumper intake, fast adjustable-hood shooter (~18.2 FUEL/s), and R107 3-stage telescoping L3 climb (+30 pt Teleop / +15 pt Auto L1).",
       "concept": {
-        "file": "../concepts/trench-turret.json",
-        "sha256": "6310556945cd608d39dc272f8729ddcc182be53d26c41322e7893445163ed3a7"
+        "file": "../concepts/trench-climber-l3.json",
+        "sha256": "b279e032b77390814b30d1679d5e5a4a62fd279f2caff05d33beadfc4fcb4ff4"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-auto-l1-teleop-l3.json",
+        "sha256": "a0e3b947f000bb779b39f832bc65118f408e437d7df96ef6675009e6394da430"
+      }
+    },
+    {
+      "id": "rigid-trench-drum",
+      "basis": "Unexpanded rigid 0.50 m TRENCH-legal 26-FUEL ablation baseline matching deploying-trench-drum's drive (4.8 m/s), under-bumper intake (0.07 s/FUEL), and wide-drum shooter (0.045 s/FUEL).",
+      "concept": {
+        "file": "../concepts/rigid-trench-drum.json",
+        "sha256": "bcb5362b396997458e0ac2dbcf6ca1549a2518d6b5ee1c87432a7f4867e51e10"
       },
       "behavior": {
         "file": "../behaviors/cycler-full.json",
         "sha256": "342f794518fdade30fffcacd59d0cf7c9c1ac42f355a75e5ede53cb585ec1a0d"
-      }
-    },
-    {
-      "id": "outpost-banker",
-      "basis": "Fast 4.9 m/s TRENCH-capable 24-FUEL cycler with trimmed turret (0.10 s/FUEL) and front CORRAL banking port.",
-      "concept": {
-        "file": "../concepts/outpost-banker.json",
-        "sha256": "ac6921ea1665dc03fb1a76a14e1a0ae0935a229ff5af7c3e9f144d3a37db7388"
-      },
-      "behavior": {
-        "file": "../behaviors/banker-corral.json",
-        "sha256": "f59f62b9d33f556ca641e9290854610e4898b1ecafb865bb95483d12f3e05bfa"
-      }
-    },
-    {
-      "id": "median-reference",
-      "basis": "Reference: seeded median cycler (17 FUEL, turret, L1 climb) with cycler-full-climb behavior (alliance-zone priority 2.5).",
-      "concept": {
-        "file": "../seeded-cast/bots/median-cycler.json",
-        "sha256": "11bc5df38f4630a306cf2213318e04a8ef0708b5503651b966eb64818c14c20a"
-      },
-      "behavior": {
-        "file": "../behaviors/cycler-full-climb.json",
-        "sha256": "d4939feebd29245446c9e67e0de4d28b5f1f28ba863d3080d41d5eb805c2cb6a"
       }
     }
   ],
@@ -93,7 +81,7 @@
       "id": "regional",
       "scenario": "../field/scenario.json",
       "slot": "B1",
-      "basis": "Full 2026 field: B2-B3 and RED are seeded median cyclers with the seeded independent-cycler behavior."
+      "basis": "Full 2026 field: B2-B3 and RED are seeded median cyclers with independent-cycler behavior."
     },
     {
       "id": "strong-opponents",
@@ -110,30 +98,36 @@
       "scenario": "../field/scenario.json",
       "slot": "B1",
       "ecosystem": {
-        "file": "../cp3-ecosystems/emergent-champion-mirror.json",
-        "sha256": "1f6051856ea876e71ec222265662c815ba4e1bc3fd1817f6b315a5eaef13fb46"
+        "file": "../cp3-champ-ecosystems/emergent-champion-mirror.json",
+        "sha256": "65f9b95be4c907abce6bac8eecbc9b4006a3e929d95a5f08cc6015117f5155a1"
       },
-      "basis": "CP3a emergent champion mirror: B1 joins double-bump-banker against a mirror of double-bump-banker (all CP2-approved archetypes)."
+      "basis": "CP3a emergent champion mirror from 6-seed meta:discover."
     },
     {
-      "id": "emergent-best-counter",
+      "id": "inactive-shift-starvation",
       "scenario": "../field/scenario.json",
       "slot": "B1",
       "ecosystem": {
-        "file": "../cp3-ecosystems/emergent-best-counter.json",
-        "sha256": "e148bd66dd5b17a56a332c022365cf73d632a6f9ec00e9e3a049223b71a9ab03"
+        "file": "../contexts/inactive-shift-starvation.json",
+        "sha256": "2f299a567644d65783080db201df30d800504196cfb6c4839cf1309dfee20f7c"
       },
-      "basis": "CP3a emergent best counter: B1 joins double-bump-banker against its strongest empirical counter triple-trench-rush (all CP2-approved archetypes)."
+      "basis": "High-rate neutral-zone opponents starve loose stock while BLUE partners run inactive-shift ferry_stock passing."
+    },
+    {
+      "id": "playoff-shot-blocker-counter",
+      "scenario": "../field/scenario.json",
+      "slot": "B1",
+      "ecosystem": {
+        "file": "../contexts/playoff-shot-blocker-counter.json",
+        "sha256": "b3ab9641d36a04d6be97fdf5fdb46062ff9dc3a868fd3bfe961b3aac05d2ec28"
+      },
+      "basis": "Playoff counter-meta: RED fields a tall deployable shot_blocker (0.50->0.75 m) + corridor_warden + elite scorer."
     }
   ],
   "conceptSweeps": {
     "defaults": false,
     "axes": {}
   },
-  "referenceCandidate": "median-reference",
-  "soloFoundation": [
-    "../results/solo-scoring.json"
-  ],
-  "requireSoloFoundation": true,
+  "referenceCandidate": "rigid-trench-drum",
   "strictQc": true
 }

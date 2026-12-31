@@ -1,0 +1,38 @@
+{
+  "schema": "agent-frc/concept-ecosystem@1",
+  "id": "emergent-champion-mirror",
+  "name": "Emergent Champion Mirror (champ-netted-pair-passer)",
+  "basis": "Places B1 into the #1 emergent alliance (champ-netted-pair-passer) against a full mirror of champ-netted-pair-passer to prevent 1-vs-5 roster imbalance.",
+  "slots": {
+    "B2": {
+      "bot": "../concepts/netted-trench-turret.json",
+      "behavior": "../behaviors/ferry-passer.json",
+      "archetypeId": "netted-trench-turret",
+      "driver": "veteran"
+    },
+    "B3": {
+      "bot": "../concepts/deploying-trench-drum.json",
+      "behavior": "../behaviors/cycler-full.json",
+      "archetypeId": "deploying-trench-drum",
+      "driver": "veteran"
+    },
+    "R1": {
+      "bot": "../concepts/netted-trench-turret.json",
+      "behavior": "../behaviors/ferry-passer.json",
+      "archetypeId": "netted-trench-turret",
+      "driver": "veteran"
+    },
+    "R2": {
+      "bot": "../concepts/netted-trench-turret.json",
+      "behavior": "../behaviors/ferry-passer.json",
+      "archetypeId": "netted-trench-turret",
+      "driver": "veteran"
+    },
+    "R3": {
+      "bot": "../concepts/deploying-trench-drum.json",
+      "behavior": "../behaviors/cycler-full.json",
+      "archetypeId": "deploying-trench-drum",
+      "driver": "veteran"
+    }
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "schema": "frc-design-kernel/concept@1",
+  "id": "rigid-trench-drum",
+  "name": "Rigid Trench Drum (Ablation Baseline)",
+  "basis": "Unexpanded rigid 0.50 m TRENCH-legal 26-FUEL baseline matching deploying-trench-drum's drive, zero-extension under-bumper intake (0.07 s/FUEL), and wide-drum shooter (0.045 s/FUEL) to isolate the exact marginal value of expandable hopper storage.",
+  "body": {
+    "frameLength": {
+      "value": 0.671,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Standard square swerve frame within R104 2.794 m perimeter limit"
+    },
+    "frameWidth": {
+      "value": 0.671,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Standard square swerve frame within R104 2.794 m perimeter limit"
+    },
+    "bumper": {
+      "value": 0.08,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Standard bumper depth"
+    },
+    "stowedHeight": {
+      "value": 0.5,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Under the 0.5652 m TRENCH arm with clearance margin all match"
+    },
+    "maxHeight": {
+      "value": 0.5,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Rigid envelope — nothing expands upward"
+    },
+    "maxReach": {
+      "value": 0.25,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Within R105 0.3048 m extension limit"
+    },
+    "groundClearance": {
+      "value": 0.063,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Bumper-zone high clearance for traversable interior BUMP ramps"
+    }
+  },
+  "mass": {
+    "min": 42.0,
+    "max": 47.0,
+    "unit": "kg",
+    "label": "assumed",
+    "basis": "No turret, no climber, no expandable hopper panels; 81-90% of 52.16 kg R103 limit"
+  },
+  "drive": {
+    "type": "swerve",
+    "topSpeed": {
+      "value": 4.8,
+      "unit": "m/s",
+      "label": "assumed",
+      "basis": "Matched to deploying-trench-drum for controlled expandable-storage ablation"
+    },
+    "accel": {
+      "value": 4.8,
+      "unit": "m/s2",
+      "label": "assumed",
+      "basis": "Matched to deploying-trench-drum"
+    },
+    "rotation": {
+      "value": 300.0,
+      "unit": "deg/s",
+      "label": "assumed",
+      "basis": "Matched to deploying-trench-drum"
+    }
+  },
+  "inputs": [
+    {
+      "id": "in",
+      "face": "front",
+      "mount": "under-bumper",
+      "pieces": [
+        "fuel"
+      ],
+      "width": {
+        "value": 0.62,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Full-width under-bumper roller intake matched to deploying-trench-drum"
+      },
+      "extension": {
+        "value": 0.0,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Zero-extension under-bumper packaging"
+      },
+      "headingTolerance": {
+        "value": 42.0,
+        "unit": "deg",
+        "label": "assumed",
+        "basis": "Matched to deploying-trench-drum"
+      },
+      "secondsPerPiece": {
+        "value": 0.07,
+        "unit": "s",
+        "label": "assumed",
+        "basis": "Matched to deploying-trench-drum (~14.3 FUEL/s)"
+      },
+      "requiresStop": false,
+      "acquireHeight": {
+        "min": 0.0,
+        "max": 0.25,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Floor pickup height band"
+      }
+    }
+  ],
+  "storage": {
+    "capacity": {
+      "fuel": {
+        "value": 26.0,
+        "unit": "pieces",
+        "label": "assumed",
+        "basis": "Rigid unexpanded low hopper below 0.50 m (stowedRealisticMax=27, packed=26)"
+      }
+    },
+    "transferTime": {
+      "value": 0.15,
+      "unit": "s",
+      "label": "assumed",
+      "basis": "Internal feeder transfer latency"
+    }
+  },
+  "outputs": [
+    {
+      "id": "out",
+      "face": "front",
+      "kind": "ranged",
+      "pieces": [
+        "fuel"
+      ],
+      "secondsPerPiece": {
+        "value": 0.045,
+        "unit": "s",
+        "label": "assumed",
+        "basis": "Matched to deploying-trench-drum (~22.2 FUEL/s burst)"
+      },
+      "requiresStop": true,
+      "successFraction": {
+        "value": 0.9,
+        "unit": "1",
+        "label": "assumed",
+        "basis": "Matched to deploying-trench-drum"
+      },
+      "ranged": {
+        "releaseHeight": {
+          "value": 0.45,
+          "unit": "m",
+          "label": "assumed",
+          "basis": "Drum exit below 0.50 m stowed height"
+        },
+        "launchSpeed": {
+          "min": 5.0,
+          "max": 10.5,
+          "unit": "m/s",
+          "label": "assumed",
+          "basis": "Mid-range launch envelope"
+        },
+        "elevation": {
+          "min": 55.0,
+          "max": 72.0,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "Matched adjustable hood"
+        },
+        "elevationSlew": {
+          "value": 90.0,
+          "unit": "deg/s",
+          "label": "assumed",
+          "basis": "Hood elevation slew rate"
+        },
+        "aimTolerance": {
+          "value": 6.0,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "Aiming tolerance"
+        },
+        "turret": {
+          "min": -5.0,
+          "max": 5.0,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "No turret: drivetrain aims"
+        },
+        "turretSlew": {
+          "value": 360.0,
+          "unit": "deg/s",
+          "label": "assumed",
+          "basis": "Yaw rate placeholder"
+        }
+      }
+    }
+  ],
+  "concurrency": {
+    "intakeWhileScoring": false
+  }
+}

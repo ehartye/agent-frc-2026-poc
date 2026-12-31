@@ -1,6 +1,6 @@
 {
   "schema": "agent-frc/concept-replay-manifest@1",
-  "seasonLabel": "CP4 Candidate Concept Tournament & Break-Even Sensitivity",
+  "seasonLabel": "ranking",
   "runs": [
     {
       "id": "cp1-score-fuel-scored-in-an-active-hub-chute",
@@ -2825,27 +2825,28 @@
       }
     },
     {
-      "id": "cp3a-driver-veteran-triple-trench-rush-vs-double-bump-banker",
-      "title": "CP3a Meta (driver=veteran): triple-trench-rush (BLUE) vs double-bump-banker (RED)",
+      "id": "cp3a-driver-veteran-champ-netted-pair-passer-vs-champ-bump-l2-passer",
+      "title": "CP3a Meta (driver=veteran): champ-netted-pair-passer (BLUE) vs champ-bump-l2-passer (RED)",
       "mode": "physics3d",
-      "trace": "cp3a-driver-veteran-triple-trench-rush-vs-double-bump-banker.trace.json.gz",
-      "native": "cp3a-driver-veteran-triple-trench-rush-vs-double-bump-banker.native.json",
+      "trace": "cp3a-driver-veteran-champ-netted-pair-passer-vs-champ-bump-l2-passer.trace.json.gz",
+      "native": "cp3a-driver-veteran-champ-netted-pair-passer-vs-champ-bump-l2-passer.native.json",
       "score": {
-        "blue": 347.0,
-        "red": 354.0
+        "blue": 582.0,
+        "red": 639.0
       },
       "candidates": [
         {
-          "id": "trench-climber-l3",
-          "name": "Trench Climber L3",
+          "id": "netted-trench-turret",
+          "name": "Netted Trench Turret",
           "slots": [
             "B1",
-            "B2"
+            "B2",
+            "R3"
           ]
         },
         {
-          "id": "trench-turret",
-          "name": "Trench Turret",
+          "id": "deploying-trench-drum",
+          "name": "Deploying Trench Drum",
           "slots": [
             "B3"
           ]
@@ -2857,13 +2858,6 @@
             "R1",
             "R2"
           ]
-        },
-        {
-          "id": "outpost-banker",
-          "name": "Outpost Banker",
-          "slots": [
-            "R3"
-          ]
         }
       ],
       "phase": "cp3a",
@@ -2873,62 +2867,55 @@
       "offFocalViolationCount": 0,
       "focalQcPassed": true,
       "fleetQcPassed": false,
-      "peakPitchDeg": 20.18,
+      "peakPitchDeg": 20.43,
       "missedShots": {
         "B1": {
-          "total": 14,
-          "accuracyRollMiss": 14,
-          "rimOrWallCollision": 0
-        },
-        "B2": {
-          "total": 11,
-          "accuracyRollMiss": 11,
-          "rimOrWallCollision": 0
-        },
-        "B3": {
           "total": 22,
           "accuracyRollMiss": 22,
           "rimOrWallCollision": 0
         },
+        "B2": {
+          "total": 37,
+          "accuracyRollMiss": 37,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 17,
+          "accuracyRollMiss": 17,
+          "rimOrWallCollision": 0
+        },
         "R1": {
-          "total": 14,
-          "accuracyRollMiss": 14,
+          "total": 17,
+          "accuracyRollMiss": 17,
           "rimOrWallCollision": 0
         },
         "R2": {
-          "total": 9,
-          "accuracyRollMiss": 9,
+          "total": 25,
+          "accuracyRollMiss": 25,
           "rimOrWallCollision": 0
         },
         "R3": {
-          "total": 6,
-          "accuracyRollMiss": 6,
+          "total": 31,
+          "accuracyRollMiss": 31,
           "rimOrWallCollision": 0
         }
       },
       "rankingPoints": {
-        "blue": 1.0,
-        "red": 4.0
+        "blue": 2.0,
+        "red": 5.0
       },
       "bonusRankingPoints": {
         "BLUE": [
-          "award.energized-rp"
+          "award.energized-rp",
+          "award.supercharged-rp"
         ],
         "RED": [
-          "award.energized-rp"
+          "award.energized-rp",
+          "award.supercharged-rp"
         ]
       },
       "climbs": {
-        "B1": [
-          {
-            "period": "TELEOP",
-            "targetKey": "thing.rung-high blue 1",
-            "levelRank": 3,
-            "latchedAtS": 156.0,
-            "unlatchedAtS": null,
-            "awardId": "award.tower-level-3"
-          }
-        ],
+        "B1": [],
         "B2": [],
         "B3": [],
         "R1": [
@@ -2936,7 +2923,7 @@
             "period": "TELEOP",
             "targetKey": "thing.rung-mid red 1",
             "levelRank": 2,
-            "latchedAtS": 157.5,
+            "latchedAtS": 153.9,
             "unlatchedAtS": null,
             "awardId": "award.tower-level-2"
           }
@@ -2950,80 +2937,382 @@
         "B3": 0,
         "R1": 0,
         "R2": 0,
-        "R3": 23
+        "R3": 0
       },
       "deliveryRoutes": {
-        "ALLOWED": {
-          "route.g425-b-bottom-opening": 23
-        },
+        "ALLOWED": {},
         "UNRESOLVED": {},
         "VIOLATION": {}
       }
     },
     {
-      "id": "cp3a-driver-rookie-triple-trench-rush-vs-double-bump-banker",
-      "title": "CP3a Meta (driver=rookie): triple-trench-rush (BLUE) vs double-bump-banker (RED)",
+      "id": "solo-netted-trench-turret-s2",
+      "title": "#1 netted-trench-turret [solo] (seed 2, 230-0)",
       "mode": "physics3d",
-      "trace": "cp3a-driver-rookie-triple-trench-rush-vs-double-bump-banker.trace.json.gz",
-      "native": "cp3a-driver-rookie-triple-trench-rush-vs-double-bump-banker.native.json",
+      "trace": "solo-netted-trench-turret-s2.trace.json.gz",
+      "native": "solo-netted-trench-turret-s2.native.json",
       "score": {
-        "blue": 346.0,
-        "red": 317.0
+        "blue": 230.0,
+        "red": 0.0
       },
       "candidates": [
         {
-          "id": "trench-climber-l3",
-          "name": "Trench Climber L3",
+          "id": "netted-trench-turret",
+          "name": "Netted Trench Turret",
           "slots": [
-            "B1",
-            "B2"
-          ]
-        },
-        {
-          "id": "trench-turret",
-          "name": "Trench Turret",
-          "slots": [
-            "B3"
-          ]
-        },
-        {
-          "id": "bump-hopper-l2",
-          "name": "Bump Hopper L2",
-          "slots": [
-            "R1",
-            "R2"
-          ]
-        },
-        {
-          "id": "outpost-banker",
-          "name": "Outpost Banker",
-          "slots": [
-            "R3"
+            "B1"
           ]
         }
       ],
-      "phase": "cp3a",
-      "qcPassed": false,
+      "why": "Rank #1 (netted-trench-turret) neighboring-seed trial on solo (seed 2, margin +230 pts; fallback after QC failure on median seed 3).",
+      "roleId": "netted-trench-turret",
+      "contextId": "solo",
+      "studyId": "solo-scoring",
+      "focalSlot": "B1",
+      "solo": true,
+      "qcPassed": true,
       "violationCount": 0,
       "focalViolationCount": 0,
       "offFocalViolationCount": 0,
       "focalQcPassed": true,
-      "fleetQcPassed": false,
-      "peakPitchDeg": 28.73,
+      "fleetQcPassed": true,
+      "peakPitchDeg": 19.01,
       "missedShots": {
         "B1": {
-          "total": 6,
-          "accuracyRollMiss": 6,
+          "total": 22,
+          "accuracyRollMiss": 22,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 4.0,
+        "red": 0.0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp"
+        ],
+        "RED": []
+      },
+      "climbs": {
+        "B1": []
+      },
+      "bankedCounts": {
+        "B1": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {},
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      },
+      "soloAudit": {
+        "runId": "solo-netted-trench-turret-s2",
+        "studyId": "solo-scoring",
+        "contextId": "solo",
+        "candidateId": "netted-trench-turret",
+        "botId": "B1",
+        "expectedTotalPts": 182.0,
+        "expectedRangePts": [
+          127.4,
+          236.6
+        ],
+        "actualTotalPts": 230.0,
+        "deltaPts": 48.0,
+        "autoPts": 168.0,
+        "teleopPts": 62.0,
+        "climbPts": 0,
+        "humanPts": 0,
+        "captured": 283,
+        "shots": 252,
+        "placed": 0,
+        "banked": 0,
+        "primaryLane": "under-trench-arm-blue-1",
+        "laneSummary": "under-trench-arm-blue-1 67% (12/18)",
+        "sharpReversals": 6,
+        "uncommandedReversals": 1,
+        "minInwardFacingDot": 0.991,
+        "mannequinAlliances": [
+          "BLUE"
+        ],
+        "serialIntakeOk": true,
+        "pathSmoothnessOk": true,
+        "laneFidelityOk": true,
+        "climbDockingOk": true,
+        "routeExercisedOk": true,
+        "humanPlayersOk": true,
+        "expectedVsActualExplainedOk": true,
+        "allChecksPassed": true,
+        "failureCodes": [],
+        "explanation": "PASS: actual 230.0 pts vs expected 182.0 [127.4, 236.6] (under-trench-arm-blue-1 67% (12/18))."
+      }
+    },
+    {
+      "id": "solo-bump-hopper-l2-s1",
+      "title": "#3 bump-hopper-l2 [solo] (seed 1, 177-0)",
+      "mode": "physics3d",
+      "trace": "solo-bump-hopper-l2-s1.trace.json.gz",
+      "native": "solo-bump-hopper-l2-s1.native.json",
+      "score": {
+        "blue": 177.0,
+        "red": 0.0
+      },
+      "candidates": [
+        {
+          "id": "bump-hopper-l2",
+          "name": "Bump Hopper L2",
+          "slots": [
+            "B1"
+          ]
+        }
+      ],
+      "why": "Rank #3 (bump-hopper-l2) median-margin trial on solo (seed 1, margin +177 pts).",
+      "roleId": "bump-hopper-l2",
+      "contextId": "solo",
+      "studyId": "solo-scoring",
+      "focalSlot": "B1",
+      "solo": true,
+      "qcPassed": true,
+      "violationCount": 0,
+      "focalViolationCount": 0,
+      "offFocalViolationCount": 0,
+      "focalQcPassed": true,
+      "fleetQcPassed": true,
+      "peakPitchDeg": 19.26,
+      "missedShots": {
+        "B1": {
+          "total": 13,
+          "accuracyRollMiss": 13,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 4.0,
+        "red": 0.0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp"
+        ],
+        "RED": []
+      },
+      "climbs": {
+        "B1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-mid blue 1",
+            "levelRank": 2,
+            "latchedAtS": 154.0,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-2"
+          }
+        ]
+      },
+      "bankedCounts": {
+        "B1": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {},
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      },
+      "soloAudit": {
+        "runId": "solo-bump-hopper-l2-s1",
+        "studyId": "solo-scoring",
+        "contextId": "solo",
+        "candidateId": "bump-hopper-l2",
+        "botId": "B1",
+        "expectedTotalPts": 170.0,
+        "expectedRangePts": [
+          119.0,
+          221.0
+        ],
+        "actualTotalPts": 177.0,
+        "deltaPts": 7.0,
+        "autoPts": 116.0,
+        "teleopPts": 61.0,
+        "climbPts": 20.0,
+        "humanPts": 0,
+        "captured": 213,
+        "shots": 176,
+        "placed": 0,
+        "banked": 0,
+        "primaryLane": "bump",
+        "laneSummary": "ramp 92% (11/12)",
+        "sharpReversals": 6,
+        "uncommandedReversals": 1,
+        "minInwardFacingDot": 0.647,
+        "mannequinAlliances": [
+          "BLUE"
+        ],
+        "serialIntakeOk": true,
+        "pathSmoothnessOk": true,
+        "laneFidelityOk": true,
+        "climbDockingOk": true,
+        "routeExercisedOk": true,
+        "humanPlayersOk": true,
+        "expectedVsActualExplainedOk": true,
+        "allChecksPassed": true,
+        "failureCodes": [],
+        "explanation": "PASS: actual 177.0 pts vs expected 170.0 [119.0, 221.0] (ramp 92% (11/12))."
+      }
+    },
+    {
+      "id": "solo-rigid-trench-drum-s1",
+      "title": "#4 rigid-trench-drum [solo] (seed 1, 181-0)",
+      "mode": "physics3d",
+      "trace": "solo-rigid-trench-drum-s1.trace.json.gz",
+      "native": "solo-rigid-trench-drum-s1.native.json",
+      "score": {
+        "blue": 181.0,
+        "red": 0.0
+      },
+      "candidates": [
+        {
+          "id": "rigid-trench-drum",
+          "name": "Rigid Trench Drum (Ablation Baseline)",
+          "slots": [
+            "B1"
+          ]
+        }
+      ],
+      "why": "Rank #4 (rigid-trench-drum) neighboring-seed trial on solo (seed 1, margin +181 pts; fallback after QC failure on median seed 3).",
+      "roleId": "rigid-trench-drum",
+      "contextId": "solo",
+      "studyId": "solo-scoring",
+      "focalSlot": "B1",
+      "solo": true,
+      "qcPassed": true,
+      "violationCount": 0,
+      "focalViolationCount": 0,
+      "offFocalViolationCount": 0,
+      "focalQcPassed": true,
+      "fleetQcPassed": true,
+      "peakPitchDeg": 18.47,
+      "missedShots": {
+        "B1": {
+          "total": 11,
+          "accuracyRollMiss": 11,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 4.0,
+        "red": 0.0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp"
+        ],
+        "RED": []
+      },
+      "climbs": {
+        "B1": []
+      },
+      "bankedCounts": {
+        "B1": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {},
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      },
+      "soloAudit": {
+        "runId": "solo-rigid-trench-drum-s1",
+        "studyId": "solo-scoring",
+        "contextId": "solo",
+        "candidateId": "rigid-trench-drum",
+        "botId": "B1",
+        "expectedTotalPts": 160.2,
+        "expectedRangePts": [
+          112.1,
+          208.3
+        ],
+        "actualTotalPts": 181.0,
+        "deltaPts": 20.8,
+        "autoPts": 110.0,
+        "teleopPts": 71.0,
+        "climbPts": 0,
+        "humanPts": 0,
+        "captured": 236,
+        "shots": 192,
+        "placed": 0,
+        "banked": 0,
+        "primaryLane": "under-trench-arm-blue-2",
+        "laneSummary": "under-trench-arm-blue-2 85% (11/13)",
+        "sharpReversals": 8,
+        "uncommandedReversals": 0,
+        "minInwardFacingDot": 0.647,
+        "mannequinAlliances": [
+          "BLUE"
+        ],
+        "serialIntakeOk": true,
+        "pathSmoothnessOk": true,
+        "laneFidelityOk": true,
+        "climbDockingOk": true,
+        "routeExercisedOk": true,
+        "humanPlayersOk": true,
+        "expectedVsActualExplainedOk": true,
+        "allChecksPassed": true,
+        "failureCodes": [],
+        "explanation": "PASS: actual 181.0 pts vs expected 160.2 [112.1, 208.3] (under-trench-arm-blue-2 85% (11/13))."
+      }
+    },
+    {
+      "id": "netted-trench-turret-s5",
+      "title": "#1 netted-trench-turret (seed 5, 577-287)",
+      "mode": "physics3d",
+      "trace": "netted-trench-turret-s5.trace.json.gz",
+      "native": "netted-trench-turret-s5.native.json",
+      "score": {
+        "blue": 376.0,
+        "red": 260.0
+      },
+      "candidates": [
+        {
+          "id": "netted-trench-turret",
+          "name": "Netted Trench Turret",
+          "slots": [
+            "B1"
+          ]
+        },
+        {
+          "id": "median-cycler",
+          "name": "Median Regional Cycler (Seeded Reference)",
+          "slots": [
+            "B2",
+            "B3",
+            "R1",
+            "R2",
+            "R3"
+          ]
+        }
+      ],
+      "why": "Rank #1 (netted-trench-turret) median-margin trial on regional (seed 5, margin +290 pts).",
+      "roleId": "netted-trench-turret",
+      "contextId": "regional",
+      "studyId": "ranking",
+      "focalSlot": "B1",
+      "qcPassed": true,
+      "violationCount": 0,
+      "focalViolationCount": 0,
+      "offFocalViolationCount": 0,
+      "focalQcPassed": true,
+      "fleetQcPassed": true,
+      "peakPitchDeg": 21.12,
+      "missedShots": {
+        "B1": {
+          "total": 19,
+          "accuracyRollMiss": 19,
           "rimOrWallCollision": 0
         },
         "B2": {
-          "total": 16,
-          "accuracyRollMiss": 16,
+          "total": 7,
+          "accuracyRollMiss": 7,
           "rimOrWallCollision": 0
         },
         "B3": {
-          "total": 23,
-          "accuracyRollMiss": 23,
+          "total": 11,
+          "accuracyRollMiss": 11,
           "rimOrWallCollision": 0
         },
         "R1": {
@@ -3032,13 +3321,510 @@
           "rimOrWallCollision": 0
         },
         "R2": {
+          "total": 12,
+          "accuracyRollMiss": 12,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 10,
+          "accuracyRollMiss": 10,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 5.0,
+        "red": 1.0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp",
+          "award.supercharged-rp"
+        ],
+        "RED": [
+          "award.energized-rp"
+        ]
+      },
+      "climbs": {
+        "B1": [],
+        "B2": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-low blue 1",
+            "levelRank": 1,
+            "latchedAtS": 154.2,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-1-teleop"
+          }
+        ],
+        "B3": [],
+        "R1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-low red 1",
+            "levelRank": 1,
+            "latchedAtS": 152.5,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-1-teleop"
+          }
+        ],
+        "R2": [],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {},
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
+    },
+    {
+      "id": "bump-hopper-l2-s5",
+      "title": "#2 bump-hopper-l2 (seed 5, 479-273)",
+      "mode": "physics3d",
+      "trace": "bump-hopper-l2-s5.trace.json.gz",
+      "native": "bump-hopper-l2-s5.native.json",
+      "score": {
+        "blue": 392.0,
+        "red": 238.0
+      },
+      "candidates": [
+        {
+          "id": "bump-hopper-l2",
+          "name": "Bump Hopper L2",
+          "slots": [
+            "B1"
+          ]
+        },
+        {
+          "id": "median-cycler",
+          "name": "Median Regional Cycler (Seeded Reference)",
+          "slots": [
+            "B2",
+            "B3",
+            "R1",
+            "R2",
+            "R3"
+          ]
+        }
+      ],
+      "why": "Rank #2 (bump-hopper-l2) median-margin trial on regional (seed 5, margin +206 pts).",
+      "roleId": "bump-hopper-l2",
+      "contextId": "regional",
+      "studyId": "ranking",
+      "focalSlot": "B1",
+      "qcPassed": true,
+      "violationCount": 0,
+      "focalViolationCount": 0,
+      "offFocalViolationCount": 0,
+      "focalQcPassed": true,
+      "fleetQcPassed": true,
+      "peakPitchDeg": 20.51,
+      "missedShots": {
+        "B1": {
+          "total": 15,
+          "accuracyRollMiss": 15,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 12,
+          "accuracyRollMiss": 12,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 6,
+          "accuracyRollMiss": 6,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
           "total": 9,
           "accuracyRollMiss": 9,
           "rimOrWallCollision": 0
         },
+        "R2": {
+          "total": 8,
+          "accuracyRollMiss": 8,
+          "rimOrWallCollision": 0
+        },
         "R3": {
+          "total": 8,
+          "accuracyRollMiss": 8,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 5.0,
+        "red": 1.0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp",
+          "award.supercharged-rp"
+        ],
+        "RED": [
+          "award.energized-rp"
+        ]
+      },
+      "climbs": {
+        "B1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-mid blue 1",
+            "levelRank": 2,
+            "latchedAtS": 153.6,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-2"
+          }
+        ],
+        "B2": [],
+        "B3": [],
+        "R1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-low red 1",
+            "levelRank": 1,
+            "latchedAtS": 157.7,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-1-teleop"
+          }
+        ],
+        "R2": [],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {},
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
+    },
+    {
+      "id": "deploying-trench-drum-s1",
+      "title": "#3 deploying-trench-drum (seed 1, 498-278)",
+      "mode": "physics3d",
+      "trace": "deploying-trench-drum-s1.trace.json.gz",
+      "native": "deploying-trench-drum-s1.native.json",
+      "score": {
+        "blue": 362.0,
+        "red": 250.0
+      },
+      "candidates": [
+        {
+          "id": "deploying-trench-drum",
+          "name": "Deploying Trench Drum",
+          "slots": [
+            "B1"
+          ]
+        },
+        {
+          "id": "median-cycler",
+          "name": "Median Regional Cycler (Seeded Reference)",
+          "slots": [
+            "B2",
+            "B3",
+            "R1",
+            "R2",
+            "R3"
+          ]
+        }
+      ],
+      "why": "Rank #3 (deploying-trench-drum) median-margin trial on regional (seed 1, margin +220 pts).",
+      "roleId": "deploying-trench-drum",
+      "contextId": "regional",
+      "studyId": "ranking",
+      "focalSlot": "B1",
+      "qcPassed": false,
+      "violationCount": 0,
+      "focalViolationCount": 0,
+      "offFocalViolationCount": 0,
+      "focalQcPassed": true,
+      "fleetQcPassed": false,
+      "peakPitchDeg": 21.35,
+      "missedShots": {
+        "B1": {
+          "total": 10,
+          "accuracyRollMiss": 10,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 11,
+          "accuracyRollMiss": 11,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 12,
+          "accuracyRollMiss": 12,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 15,
+          "accuracyRollMiss": 15,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 11,
+          "accuracyRollMiss": 11,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 1,
+          "accuracyRollMiss": 1,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 4.0,
+        "red": 1.0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp"
+        ],
+        "RED": [
+          "award.energized-rp"
+        ]
+      },
+      "climbs": {
+        "B1": [],
+        "B2": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-low blue 1",
+            "levelRank": 1,
+            "latchedAtS": 155.6,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-1-teleop"
+          }
+        ],
+        "B3": [],
+        "R1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-low red 1",
+            "levelRank": 1,
+            "latchedAtS": 155.2,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-1-teleop"
+          }
+        ],
+        "R2": [],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {},
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
+    },
+    {
+      "id": "rigid-trench-drum-s1",
+      "title": "#4 rigid-trench-drum (seed 1, 453-290)",
+      "mode": "physics3d",
+      "trace": "rigid-trench-drum-s1.trace.json.gz",
+      "native": "rigid-trench-drum-s1.native.json",
+      "score": {
+        "blue": 304.0,
+        "red": 231.0
+      },
+      "candidates": [
+        {
+          "id": "rigid-trench-drum",
+          "name": "Rigid Trench Drum (Ablation Baseline)",
+          "slots": [
+            "B1"
+          ]
+        },
+        {
+          "id": "median-cycler",
+          "name": "Median Regional Cycler (Seeded Reference)",
+          "slots": [
+            "B2",
+            "B3",
+            "R1",
+            "R2",
+            "R3"
+          ]
+        }
+      ],
+      "why": "Rank #4 (rigid-trench-drum) median-margin trial on regional (seed 1, margin +163 pts).",
+      "roleId": "rigid-trench-drum",
+      "contextId": "regional",
+      "studyId": "ranking",
+      "focalSlot": "B1",
+      "qcPassed": false,
+      "violationCount": 0,
+      "focalViolationCount": 0,
+      "offFocalViolationCount": 0,
+      "focalQcPassed": true,
+      "fleetQcPassed": false,
+      "peakPitchDeg": 19.75,
+      "missedShots": {
+        "B1": {
+          "total": 10,
+          "accuracyRollMiss": 10,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 15,
+          "accuracyRollMiss": 15,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 13,
+          "accuracyRollMiss": 13,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 11,
+          "accuracyRollMiss": 11,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 19,
+          "accuracyRollMiss": 19,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 13,
+          "accuracyRollMiss": 13,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 4.0,
+        "red": 1.0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.energized-rp"
+        ],
+        "RED": [
+          "award.energized-rp"
+        ]
+      },
+      "climbs": {
+        "B1": [],
+        "B2": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung-low blue 1",
+            "levelRank": 1,
+            "latchedAtS": 154.6,
+            "unlatchedAtS": null,
+            "awardId": "award.tower-level-1-teleop"
+          }
+        ],
+        "B3": [],
+        "R1": [],
+        "R2": [],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {},
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
+    },
+    {
+      "id": "trench-climber-l3-s5",
+      "title": "#5 trench-climber-l3 (seed 5, 425-294)",
+      "mode": "physics3d",
+      "trace": "trench-climber-l3-s5.trace.json.gz",
+      "native": "trench-climber-l3-s5.native.json",
+      "score": {
+        "blue": 313.0,
+        "red": 219.0
+      },
+      "candidates": [
+        {
+          "id": "trench-climber-l3",
+          "name": "Trench Climber L3",
+          "slots": [
+            "B1"
+          ]
+        },
+        {
+          "id": "median-cycler",
+          "name": "Median Regional Cycler (Seeded Reference)",
+          "slots": [
+            "B2",
+            "B3",
+            "R1",
+            "R2",
+            "R3"
+          ]
+        }
+      ],
+      "why": "Rank #5 (trench-climber-l3) median-margin trial on regional (seed 5, margin +131 pts).",
+      "roleId": "trench-climber-l3",
+      "contextId": "regional",
+      "studyId": "ranking",
+      "focalSlot": "B1",
+      "qcPassed": true,
+      "violationCount": 0,
+      "focalViolationCount": 0,
+      "offFocalViolationCount": 0,
+      "focalQcPassed": true,
+      "fleetQcPassed": true,
+      "peakPitchDeg": 22.81,
+      "missedShots": {
+        "B1": {
           "total": 4,
           "accuracyRollMiss": 4,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 12,
+          "accuracyRollMiss": 12,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 14,
+          "accuracyRollMiss": 14,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 14,
+          "accuracyRollMiss": 14,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 7,
+          "accuracyRollMiss": 7,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 12,
+          "accuracyRollMiss": 12,
           "rimOrWallCollision": 0
         }
       },
@@ -3060,7 +3846,7 @@
             "period": "TELEOP",
             "targetKey": "thing.rung-high blue 1",
             "levelRank": 3,
-            "latchedAtS": 158.5,
+            "latchedAtS": 157.3,
             "unlatchedAtS": null,
             "awardId": "award.tower-level-3"
           }
@@ -3070,11 +3856,11 @@
         "R1": [
           {
             "period": "TELEOP",
-            "targetKey": "thing.rung-mid red 1",
-            "levelRank": 2,
-            "latchedAtS": 161.3,
+            "targetKey": "thing.rung-low red 1",
+            "levelRank": 1,
+            "latchedAtS": 152.6,
             "unlatchedAtS": null,
-            "awardId": "award.tower-level-2"
+            "awardId": "award.tower-level-1-teleop"
           }
         ],
         "R2": [],
@@ -3086,12 +3872,10 @@
         "B3": 0,
         "R1": 0,
         "R2": 0,
-        "R3": 26
+        "R3": 0
       },
       "deliveryRoutes": {
-        "ALLOWED": {
-          "route.g425-b-bottom-opening": 21
-        },
+        "ALLOWED": {},
         "UNRESOLVED": {},
         "VIOLATION": {}
       }

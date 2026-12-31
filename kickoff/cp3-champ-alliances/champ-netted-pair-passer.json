@@ -1,0 +1,12 @@
+{
+  "schema": "agent-frc/concept-alliance@1",
+  "id": "champ-netted-pair-passer",
+  "name": "Double Netted Turret + Deploying Drum",
+  "authors": ["Strategy Subteam"],
+  "basis": "Two 60-FUEL netted expandable-hopper 330-deg turret robots (one emphasizing inactive-shift ferry_stock passing) paired with one 47-FUEL deploying Trench drum.",
+  "members": [
+    {"slot": 1, "bot": "../concepts/netted-trench-turret.json", "behavior": "../behaviors/ferry-passer.json", "driver": "veteran"},
+    {"slot": 2, "bot": "../concepts/netted-trench-turret.json", "behavior": "../behaviors/ferry-passer.json", "driver": "veteran"},
+    {"slot": 3, "bot": "../concepts/deploying-trench-drum.json", "behavior": "../behaviors/cycler-full.json", "driver": "veteran"}
+  ]
+}

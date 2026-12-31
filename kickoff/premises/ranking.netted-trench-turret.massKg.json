@@ -1,0 +1,29 @@
+{
+  "id": "ranking.netted-trench-turret.massKg",
+  "scenario": "netted-trench-turret as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, inactive-shift-starvation, playoff-shot-blocker-counter.",
+  "scenarioId": "ranking",
+  "phase": "conceptual-design",
+  "source": {
+    "file": "kickoff/concept-selection.json"
+  },
+  "category": "mass",
+  "basis": "Mass range 47–51.5 kg (47–51.5 kg), labelled assumed, from the concept document: 330-deg coaxial turret, dual-stream shooter, under-bumper intake, and netted expandable hopper; 90-99% of 52.16 kg R103 limit (pre-cutoff median 51.3 kg). The drive and rate assumptions of netted-trench-turret were made for a robot at most 51.5 kg.",
+  "unit": "kg",
+  "interfaces": [
+    "robot"
+  ],
+  "criterion": {
+    "range": [
+      0,
+      51.5
+    ]
+  },
+  "observes": "mass.rangeKg",
+  "betterDirection": "lower",
+  "base": 51.5,
+  "authored": {
+    "min": 47,
+    "max": 51.5,
+    "unit": "kg"
+  }
+}

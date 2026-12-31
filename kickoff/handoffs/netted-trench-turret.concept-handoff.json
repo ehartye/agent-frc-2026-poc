@@ -1,0 +1,461 @@
+{
+  "schema": "agent-frc/concept-handoff@1",
+  "handoffId": "ch-netted-trench-turret-e72c8d486c",
+  "createdAt": "2026-12-31T20:40:56.413Z",
+  "origin": {
+    "mode": "promoted",
+    "selectionFile": "kickoff/concept-selection.json",
+    "studyId": "ranking",
+    "candidateId": "netted-trench-turret",
+    "architectureName": "Netted Trench Turret",
+    "basis": "Full Student Design Team selected netted-trench-turret (#1 overall at +183.87 +/- 28.74 mean margin across 5 matched 6-robot contexts x 6 seeds = 150 matches, ONLY robot positive in all 5 contexts with +9.83 worst margin, #1 RP 4.60, Pareto-optimal, 0.8 max regret, and 0 focal fouls / 30-for-30 focalQc=True). Combining a 0.50 m stowed TRENCH-legal chassis, zero-extension under-bumper roller intake (0.07 s/FUEL), netted expandable hopper (0.76 m / 0.30 m -> 60 FUEL within R104/R105/R107, automatically routing over BUMP when loaded above stowed capacity), 330-deg coaxial turret shooting on the move (20 FUEL/s), and inactive-shift neutral-zone ferry_stock passing beats bump-hopper-l2 (+140.13), deploying-trench-drum (+122.10), rigid-trench-drum (+83.67 ablation baseline), and trench-climber-l3 (+71.67), while leading solo physics3d scoring at 254.67 pts.",
+    "actor": {
+      "kind": "students",
+      "who": "Full Student Design Team"
+    }
+  },
+  "gameRef": {
+    "selectionFile": "kickoff/game-selection.json",
+    "season": "2026",
+    "snapshot": null
+  },
+  "conceptSnapshot": {
+    "schema": "frc-design-kernel/concept@1",
+    "id": "netted-trench-turret",
+    "name": "Netted Trench Turret",
+    "basis": "Championship-tier low-profile (0.50 m stowed) swerve robot with zero-extension under-bumper intake, expandable netted hopper (0.76 m height, 0.30 m reach) packing 60 FUEL legally under R104/R105/R107, and a 330-deg coaxial turret with adjustable hood firing while moving (~20 FUEL/s). Ducks under TRENCH when stowed (<= 29 FUEL), routes over BUMP when over-filled, ferries neutral-zone stock during inactive HUB shifts, and tracks/lofts around shot_blocker defenders.",
+    "body": {
+      "frameLength": {
+        "value": 0.698,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Max square swerve frame within R104 2.794 m perimeter limit (4 x 0.698 = 2.792 m)"
+      },
+      "frameWidth": {
+        "value": 0.698,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Max square swerve frame within R104 2.794 m perimeter limit (4 x 0.698 = 2.792 m)"
+      },
+      "bumper": {
+        "value": 0.08,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Standard bumper depth"
+      },
+      "stowedHeight": {
+        "value": 0.5,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Under the 0.5652 m TRENCH arm with clearance margin when stowed"
+      },
+      "maxHeight": {
+        "value": 0.76,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Right under R107 0.762 m vertical limit (2 mm margin)"
+      },
+      "maxReach": {
+        "value": 0.3,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Right under R105 0.3048 m horizontal extension limit (4.8 mm margin)"
+      },
+      "groundClearance": {
+        "value": 0.063,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Bumper-zone high clearance for traversable interior BUMP ramps"
+      }
+    },
+    "mass": {
+      "min": 47,
+      "max": 51.5,
+      "unit": "kg",
+      "label": "assumed",
+      "basis": "330-deg coaxial turret, dual-stream shooter, under-bumper intake, and netted expandable hopper; 90-99% of 52.16 kg R103 limit (pre-cutoff median 51.3 kg)"
+    },
+    "drive": {
+      "type": "swerve",
+      "topSpeed": {
+        "value": 4.7,
+        "unit": "m/s",
+        "label": "assumed",
+        "basis": "Slightly heavier turreted swerve cruise between pre-cutoff p25 (4.57 m/s) and median (4.88 m/s)"
+      },
+      "accel": {
+        "value": 4.6,
+        "unit": "m/s2",
+        "label": "assumed",
+        "basis": "Current-limited four-module swerve acceleration"
+      },
+      "rotation": {
+        "value": 300,
+        "unit": "deg/s",
+        "label": "assumed",
+        "basis": "Swerve yaw rate"
+      }
+    },
+    "inputs": [
+      {
+        "id": "in",
+        "face": "front",
+        "mount": "under-bumper",
+        "pieces": [
+          "fuel"
+        ],
+        "width": {
+          "value": 0.64,
+          "unit": "m",
+          "label": "assumed",
+          "basis": "Full-width under-bumper roller intake inside the 0.698 m frame"
+        },
+        "extension": {
+          "value": 0,
+          "unit": "m",
+          "label": "assumed",
+          "basis": "Zero-extension under-bumper packaging protects rollers during heavy defense"
+        },
+        "headingTolerance": {
+          "value": 42,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "Wide roller acquisition heading tolerance"
+        },
+        "secondsPerPiece": {
+          "value": 0.07,
+          "unit": "s",
+          "label": "assumed",
+          "basis": "High-speed full-width under-bumper roller (~14.3 FUEL/s)"
+        },
+        "requiresStop": false,
+        "acquireHeight": {
+          "min": 0,
+          "max": 0.25,
+          "unit": "m",
+          "label": "assumed",
+          "basis": "Floor pickup height band"
+        }
+      }
+    ],
+    "storage": {
+      "capacity": {
+        "fuel": {
+          "value": 60,
+          "unit": "pieces",
+          "label": "assumed",
+          "basis": "Maximum concept:check-verified packable capacity for 330-deg coaxial turret with netted expandable hopper (expandedHeight 0.76 m, expandedReach 0.30 m; stowedRealisticMax=29, expanded realisticMax=67, packed=60)"
+        }
+      },
+      "expandedHeight": {
+        "value": 0.76,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Netted vertical hopper expands to 0.76 m (below R107 0.762 m); automatically routes over BUMP when held exceeds stowed capacity"
+      },
+      "expandedReach": {
+        "value": 0.3,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Deployable forward netting envelope within R105 0.3048 m limit"
+      },
+      "transferTime": {
+        "value": 0.15,
+        "unit": "s",
+        "label": "assumed",
+        "basis": "Internal turret feed latency (near pre-cutoff p25 0.20 s)"
+      }
+    },
+    "outputs": [
+      {
+        "id": "out",
+        "face": "front",
+        "kind": "ranged",
+        "pieces": [
+          "fuel"
+        ],
+        "secondsPerPiece": {
+          "value": 0.05,
+          "unit": "s",
+          "label": "assumed",
+          "basis": "High-cadence coaxial turret feeder (~20 FUEL/s burst)"
+        },
+        "requiresStop": false,
+        "successFraction": {
+          "value": 0.9,
+          "unit": "1",
+          "label": "assumed",
+          "basis": "Assumed stationary accuracy; premise to measure"
+        },
+        "ranged": {
+          "releaseHeight": {
+            "value": 0.48,
+            "unit": "m",
+            "label": "assumed",
+            "basis": "Coaxial turret exit below 0.50 m stowed height"
+          },
+          "launchSpeed": {
+            "min": 5,
+            "max": 10.5,
+            "unit": "m/s",
+            "label": "assumed",
+            "basis": "Mid-range launch envelope"
+          },
+          "elevation": {
+            "min": 45,
+            "max": 75,
+            "unit": "deg",
+            "label": "assumed",
+            "basis": "Wide adjustable hood enabling high-arc re-solve over shot_blocker defenders"
+          },
+          "elevationSlew": {
+            "value": 90,
+            "unit": "deg/s",
+            "label": "assumed",
+            "basis": "Hood elevation slew rate"
+          },
+          "aimTolerance": {
+            "value": 6,
+            "unit": "deg",
+            "label": "assumed",
+            "basis": "Aiming tolerance"
+          },
+          "turret": {
+            "min": -165,
+            "max": 165,
+            "unit": "deg",
+            "label": "assumed",
+            "basis": "330-deg coaxial turret attenuates close-contact aim perturbation (0.35x) and shoots on the move"
+          },
+          "turretSlew": {
+            "value": 360,
+            "unit": "deg/s",
+            "label": "assumed",
+            "basis": "Turret slew rate"
+          },
+          "firesWhileMoving": {
+            "maxRobotSpeed": {
+              "value": 3,
+              "unit": "m/s",
+              "label": "assumed",
+              "basis": "Shoot-on-the-move speed limit"
+            },
+            "successFraction": {
+              "value": 0.82,
+              "unit": "1",
+              "label": "assumed",
+              "basis": "Assumed moving accuracy; premise to measure"
+            }
+          }
+        }
+      }
+    ],
+    "concurrency": {
+      "intakeWhileScoring": false
+    }
+  },
+  "premises": [
+    {
+      "id": "ranking.netted-trench-turret.envelope.stowedHeight",
+      "scenario": "netted-trench-turret as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, inactive-shift-starvation, playoff-shot-blocker-counter.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "geometry",
+      "basis": "Conceptual envelope stowed height 0.5 m (500 mm), labelled assumed: Under the 0.5652 m TRENCH arm with clearance margin when stowed.",
+      "unit": "mm",
+      "interfaces": [
+        "robot"
+      ],
+      "criterion": {
+        "range": [
+          0,
+          500
+        ]
+      },
+      "observes": "envelope.stowedHeightMm",
+      "betterDirection": "lower",
+      "base": 500,
+      "authored": {
+        "value": 0.5,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "ranking.netted-trench-turret.envelope.maxHeight",
+      "scenario": "netted-trench-turret as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, inactive-shift-starvation, playoff-shot-blocker-counter.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "geometry",
+      "basis": "Conceptual envelope max height 0.76 m (760 mm), labelled assumed: Right under R107 0.762 m vertical limit (2 mm margin).",
+      "unit": "mm",
+      "interfaces": [
+        "robot"
+      ],
+      "criterion": {
+        "range": [
+          0,
+          760
+        ]
+      },
+      "observes": "envelope.maxHeightMm",
+      "betterDirection": "lower",
+      "base": 760,
+      "authored": {
+        "value": 0.76,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "ranking.netted-trench-turret.envelope.frameLength",
+      "scenario": "netted-trench-turret as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, inactive-shift-starvation, playoff-shot-blocker-counter.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "geometry",
+      "basis": "Conceptual envelope frame length 0.698 m (698 mm), labelled assumed: Max square swerve frame within R104 2.794 m perimeter limit (4 x 0.698 = 2.792 m).",
+      "unit": "mm",
+      "interfaces": [
+        "robot"
+      ],
+      "criterion": {
+        "range": [
+          0,
+          698
+        ]
+      },
+      "observes": "envelope.frameLengthMm",
+      "betterDirection": "lower",
+      "base": 698,
+      "authored": {
+        "value": 0.698,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "ranking.netted-trench-turret.envelope.frameWidth",
+      "scenario": "netted-trench-turret as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, inactive-shift-starvation, playoff-shot-blocker-counter.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "geometry",
+      "basis": "Conceptual envelope frame width 0.698 m (698 mm), labelled assumed: Max square swerve frame within R104 2.794 m perimeter limit (4 x 0.698 = 2.792 m).",
+      "unit": "mm",
+      "interfaces": [
+        "robot"
+      ],
+      "criterion": {
+        "range": [
+          0,
+          698
+        ]
+      },
+      "observes": "envelope.frameWidthMm",
+      "betterDirection": "lower",
+      "base": 698,
+      "authored": {
+        "value": 0.698,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "ranking.netted-trench-turret.envelope.maxReach",
+      "scenario": "netted-trench-turret as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, inactive-shift-starvation, playoff-shot-blocker-counter.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "geometry",
+      "basis": "Conceptual envelope max horizontal reach 0.3 m (300 mm), labelled assumed: Right under R105 0.3048 m horizontal extension limit (4.8 mm margin).",
+      "unit": "mm",
+      "interfaces": [
+        "robot"
+      ],
+      "criterion": {
+        "range": [
+          0,
+          300
+        ]
+      },
+      "observes": "envelope.maxReachMm",
+      "betterDirection": "lower",
+      "base": 300,
+      "authored": {
+        "value": 0.3,
+        "unit": "m"
+      }
+    },
+    {
+      "id": "ranking.netted-trench-turret.storage.capacity.fuel",
+      "scenario": "netted-trench-turret as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, inactive-shift-starvation, playoff-shot-blocker-counter.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "storage",
+      "basis": "Conceptual storage capacity 60 pieces of fuel, labelled assumed: Maximum concept:check-verified packable capacity for 330-deg coaxial turret with netted expandable hopper (expandedHeight 0.76 m, expandedReach 0.30 m; stowedRealisticMax=29, expanded realisticMax=67, packed=60). Deployed/netted storage envelope: expandedHeight 0.76 m (760 mm), expandedReach 0.3 m (300 mm).",
+      "unit": "pieces",
+      "interfaces": [
+        "storage"
+      ],
+      "criterion": {
+        "range": [
+          60,
+          200
+        ]
+      },
+      "observes": "storage.capacity.fuel",
+      "pointer": "/storage/capacity/fuel/value",
+      "betterDirection": "higher",
+      "base": 60,
+      "authored": {
+        "value": 60,
+        "unit": "pieces"
+      }
+    },
+    {
+      "id": "ranking.netted-trench-turret.massKg",
+      "scenario": "netted-trench-turret as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, inactive-shift-starvation, playoff-shot-blocker-counter.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "mass",
+      "basis": "Mass range 47–51.5 kg (47–51.5 kg), labelled assumed, from the concept document: 330-deg coaxial turret, dual-stream shooter, under-bumper intake, and netted expandable hopper; 90-99% of 52.16 kg R103 limit (pre-cutoff median 51.3 kg). The drive and rate assumptions of netted-trench-turret were made for a robot at most 51.5 kg.",
+      "unit": "kg",
+      "interfaces": [
+        "robot"
+      ],
+      "criterion": {
+        "range": [
+          0,
+          51.5
+        ]
+      },
+      "observes": "mass.rangeKg",
+      "betterDirection": "lower",
+      "base": 51.5,
+      "authored": {
+        "min": 47,
+        "max": 51.5,
+        "unit": "kg"
+      }
+    }
+  ],
+  "designCriteriaDefaults": {
+    "minBusV": 9,
+    "massAccountingHints": {}
+  }
+}
