@@ -1,10 +1,15 @@
 {
   "schema": "agent-frc/kickoff-blind-seal@1",
   "season": 2026,
-  "compendiumCutoffBefore": 2025,
-  "kernelRevision": "a9cb9b0166200716ca61bffcf7840817ff7be5ed",
-  "pluginVersion": "0.229.4",
-  "sealedAtUtc": "2027-01-01T09:18:23.388Z",
+  "compendiumCutoffBefore": 2026,
+  "cutoffMode": "exclusive-before",
+  "kernelRevision": "e57861dea3c00d910391e976bfca399581a44055",
+  "pluginVersion": "0.230.1",
+  "sealedAtUtc": "2027-01-01T14:58:35.226Z",
+  "isolation": {
+    "verified": false,
+    "reason": "no-transcript-supplied"
+  },
   "files": {
     "concept-selection.json": "134186012663f8bb3597fa5d3cc7f054e49a230afb112291c96933463d7e6141",
     "morphological-coverage.json": "264e91c6b5478e6dcddc1241c28ee30beda348cc431f349fa207818f2b1fb332",
