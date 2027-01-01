@@ -1,0 +1,112 @@
+{
+  "schema": "agent-frc/concept-study@2",
+  "side": "blue",
+  "mode": "kinematic",
+  "kernelRevision": "a9cb9b0166200716ca61bffcf7840817ff7be5ed",
+  "seconds": 166,
+  "id": "fire-rate-13fps-paired",
+  "basis": "Dedicated 18-seed (90-pair) head-to-head kinematic study comparing bumper-net-turret-13fps (80 FUEL, bumper-containment rectangular 0.761 x 0.635 m rear-chamfer frame) against netted-trench-turret (60 FUEL, square 0.698 m frame) at the exact same sustained firing rate (0.075 s/FUEL = 13.33 FUEL/s) across all 5 matched 6-robot contexts.",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "roles": [
+    {
+      "id": "bumper-net-turret-13fps",
+      "basis": "0.50 m stowed rectangular 0.761 x 0.635 m rear-chamfer TRENCH-legal swerve with zero-extension under-bumper intake (0.065 s/FUEL), two-tier bumper-containment netted expandable hopper (0.76 m / 0.28 m -> 80 FUEL within R104/R105/R107), 330-deg coaxial turret at 0.075 s/FUEL (13.33 FUEL/s), and inactive-shift neutral-zone ferry_stock passing.",
+      "concept": {
+        "file": "../concepts/bumper-net-turret-13fps.json",
+        "sha256": "38a5aad2411a2517abdd770acb2a3bf924815b61a703f60c0367bcaae0a8894e"
+      },
+      "behavior": {
+        "file": "../behaviors/ferry-passer.json",
+        "sha256": "b7556cdbe6b48c340b8cef9217ac634c7b756b40b08c21a6886a102ec1e4191d"
+      }
+    },
+    {
+      "id": "netted-trench-turret",
+      "basis": "0.50 m stowed square 0.698 m TRENCH-legal swerve with zero-extension under-bumper intake (0.07 s/FUEL), netted expandable hopper (0.76 m / 0.30 m -> 60 FUEL within R104/R105/R107), 330-deg coaxial turret overridden to identical 0.075 s/FUEL (13.33 FUEL/s), and inactive-shift neutral-zone ferry_stock passing.",
+      "concept": {
+        "file": "../concepts/netted-trench-turret.json",
+        "sha256": "d3d96d6e45ddfb9e0cfd5703f8f0da599181283f75e922e7243e2d6771830ea0"
+      },
+      "behavior": {
+        "file": "../behaviors/ferry-passer.json",
+        "sha256": "b7556cdbe6b48c340b8cef9217ac634c7b756b40b08c21a6886a102ec1e4191d"
+      },
+      "overrides": {
+        "outputs.0.secondsPerPiece": 0.075
+      }
+    }
+  ],
+  "contexts": [
+    {
+      "id": "regional",
+      "scenario": "../field/scenario.json",
+      "slot": "B1",
+      "basis": "Full 2026 field: B2-B3 and RED are seeded median cyclers with independent-cycler behavior."
+    },
+    {
+      "id": "strong-opponents",
+      "scenario": "../field/scenario.json",
+      "slot": "B1",
+      "ecosystem": {
+        "file": "../contexts/strong-red.json",
+        "sha256": "63f614d3fc8b7796d813f36ee4d434943b0c6999064257196e97b1cc9ae93163"
+      },
+      "basis": "Same field and partners; RED is three seeded strong cyclers with elite drivers."
+    },
+    {
+      "id": "emergent-champion-mirror",
+      "scenario": "../field/scenario.json",
+      "slot": "B1",
+      "ecosystem": {
+        "file": "../cp3-champ-ecosystems/emergent-champion-mirror.json",
+        "sha256": "65f9b95be4c907abce6bac8eecbc9b4006a3e929d95a5f08cc6015117f5155a1"
+      },
+      "basis": "CP3a emergent champion mirror from 6-seed meta:discover."
+    },
+    {
+      "id": "inactive-shift-starvation",
+      "scenario": "../field/scenario.json",
+      "slot": "B1",
+      "ecosystem": {
+        "file": "../contexts/inactive-shift-starvation.json",
+        "sha256": "314a3bdbbd891cab892ad6ddb83b6801c0eeb236380965e803a33b97dab9ace0"
+      },
+      "basis": "High-rate neutral-zone opponents starve loose stock while BLUE partners run inactive-shift ferry_stock passing."
+    },
+    {
+      "id": "playoff-shot-blocker-counter",
+      "scenario": "../field/scenario.json",
+      "slot": "B1",
+      "ecosystem": {
+        "file": "../contexts/playoff-shot-blocker-counter.json",
+        "sha256": "b3ab9641d36a04d6be97fdf5fdb46062ff9dc3a868fd3bfe961b3aac05d2ec28"
+      },
+      "basis": "Playoff counter-meta: RED fields a tall deployable shot_blocker (0.50->0.75 m) + corridor_warden + elite scorer."
+    }
+  ],
+  "conceptSweeps": {
+    "defaults": false,
+    "axes": {}
+  },
+  "referenceCandidate": "netted-trench-turret",
+  "strictQc": true
+}
