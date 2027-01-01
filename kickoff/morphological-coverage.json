@@ -1,0 +1,215 @@
+{
+  "schema": "agent-frc/morphological-coverage@1",
+  "conceptsDir": "concepts",
+  "conceptCount": 11,
+  "axes": {
+    "clearance": {
+      "low": 9,
+      "tall": 2
+    },
+    "aiming": {
+      "non-turret-moving": 0,
+      "turret-moving": 3,
+      "stationary": 8
+    },
+    "scoringFaces": {
+      "single-face": 11,
+      "multi-face": 0
+    },
+    "packaging": {
+      "standard": 8,
+      "expandable": 3,
+      "bumper-containment": 1,
+      "between-modules": 0
+    },
+    "endgame": {
+      "climb": 3,
+      "no-climb": 8
+    }
+  },
+  "populatedCells": [
+    {
+      "id": "bump-hopper-l2",
+      "file": "bump-hopper-l2.json",
+      "clearance": "tall",
+      "aiming": "stationary",
+      "scoringFaces": "single-face",
+      "packaging": [
+        "standard"
+      ],
+      "endgame": "climb",
+      "stowedHeightM": 0.75,
+      "signature": "tall + stationary + single-face + standard + climb"
+    },
+    {
+      "id": "bump-hopper",
+      "file": "bump-hopper.json",
+      "clearance": "tall",
+      "aiming": "stationary",
+      "scoringFaces": "single-face",
+      "packaging": [
+        "standard"
+      ],
+      "endgame": "climb",
+      "stowedHeightM": 0.7,
+      "signature": "tall + stationary + single-face + standard + climb"
+    },
+    {
+      "id": "bumper-net-turret-13fps",
+      "file": "bumper-net-turret-13fps.json",
+      "clearance": "low",
+      "aiming": "turret-moving",
+      "scoringFaces": "single-face",
+      "packaging": [
+        "bumper-containment",
+        "expandable"
+      ],
+      "endgame": "no-climb",
+      "stowedHeightM": 0.5,
+      "signature": "low + turret-moving + single-face + bumper-containment/expandable + no-climb"
+    },
+    {
+      "id": "deploying-trench-drum",
+      "file": "deploying-trench-drum.json",
+      "clearance": "low",
+      "aiming": "stationary",
+      "scoringFaces": "single-face",
+      "packaging": [
+        "expandable"
+      ],
+      "endgame": "no-climb",
+      "stowedHeightM": 0.5,
+      "signature": "low + stationary + single-face + expandable + no-climb"
+    },
+    {
+      "id": "netted-trench-turret",
+      "file": "netted-trench-turret.json",
+      "clearance": "low",
+      "aiming": "turret-moving",
+      "scoringFaces": "single-face",
+      "packaging": [
+        "expandable"
+      ],
+      "endgame": "no-climb",
+      "stowedHeightM": 0.5,
+      "signature": "low + turret-moving + single-face + expandable + no-climb"
+    },
+    {
+      "id": "outpost-banker",
+      "file": "outpost-banker.json",
+      "clearance": "low",
+      "aiming": "stationary",
+      "scoringFaces": "single-face",
+      "packaging": [
+        "standard"
+      ],
+      "endgame": "no-climb",
+      "stowedHeightM": 0.5,
+      "signature": "low + stationary + single-face + standard + no-climb"
+    },
+    {
+      "id": "rigid-trench-drum",
+      "file": "rigid-trench-drum.json",
+      "clearance": "low",
+      "aiming": "stationary",
+      "scoringFaces": "single-face",
+      "packaging": [
+        "standard"
+      ],
+      "endgame": "no-climb",
+      "stowedHeightM": 0.5,
+      "signature": "low + stationary + single-face + standard + no-climb"
+    },
+    {
+      "id": "shot-blocker-bot",
+      "file": "shot-blocker-bot.json",
+      "clearance": "low",
+      "aiming": "stationary",
+      "scoringFaces": "single-face",
+      "packaging": [
+        "standard"
+      ],
+      "endgame": "no-climb",
+      "stowedHeightM": 0.5,
+      "signature": "low + stationary + single-face + standard + no-climb"
+    },
+    {
+      "id": "trench-climber-l3",
+      "file": "trench-climber-l3.json",
+      "clearance": "low",
+      "aiming": "stationary",
+      "scoringFaces": "single-face",
+      "packaging": [
+        "standard"
+      ],
+      "endgame": "climb",
+      "stowedHeightM": 0.5,
+      "signature": "low + stationary + single-face + standard + climb"
+    },
+    {
+      "id": "trench-drum",
+      "file": "trench-drum.json",
+      "clearance": "low",
+      "aiming": "stationary",
+      "scoringFaces": "single-face",
+      "packaging": [
+        "standard"
+      ],
+      "endgame": "no-climb",
+      "stowedHeightM": 0.5,
+      "signature": "low + stationary + single-face + standard + no-climb"
+    },
+    {
+      "id": "trench-turret",
+      "file": "trench-turret.json",
+      "clearance": "low",
+      "aiming": "turret-moving",
+      "scoringFaces": "single-face",
+      "packaging": [
+        "standard"
+      ],
+      "endgame": "no-climb",
+      "stowedHeightM": 0.5,
+      "signature": "low + turret-moving + single-face + standard + no-climb"
+    }
+  ],
+  "missingHighValue": [
+    {
+      "id": "non-turret-moving",
+      "label": "non-turret moving-shot",
+      "priority": "high",
+      "rationale": "Only turreted moving-shot candidates are present; a lighter non-turret holonomic lead-aiming candidate may be undominated on cost/mass."
+    },
+    {
+      "id": "multi-face-place",
+      "label": "multi-face placement output",
+      "priority": "high",
+      "rationale": "Placement candidates only declare a single scoring face; a bi-directional (two-face) placer can cut turnaround time."
+    },
+    {
+      "id": "between-modules-packaging",
+      "label": "between-modules belly packaging",
+      "priority": "medium",
+      "rationale": "No candidate lowers the central bay between swerve modules to gain low-CG volume under low ceilings."
+    },
+    {
+      "id": "low+non-turret-moving+climb",
+      "label": "low + non-turret-moving + climb",
+      "priority": "high",
+      "rationale": "Missing compact all-rounder combining low clearance, simple non-turret moving shot, and endgame climb."
+    }
+  ],
+  "recommendations": [
+    "Add a non-turret moving-shot candidate to test whether chassis yaw lead aiming replaces turret complexity.",
+    "Evaluate a multi-face placement output (`outputs[].faces: [\"front\", \"back\"]`) to measure turnaround savings.",
+    "Evaluate `body.bellyPackaging: \"between-modules\"` on a swerve candidate (>= 0.50 m frame) if interior volume is tight.",
+    "Test a `low + non-turret-moving + climb` concept to check whether a simpler low-profile build is Pareto-competitive."
+  ],
+  "complete": false,
+  "historicalCheck": {
+    "before": 2026,
+    "status": "review",
+    "exampleCount": 5,
+    "reason": null
+  }
+}
