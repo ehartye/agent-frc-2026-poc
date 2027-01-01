@@ -10,7 +10,7 @@
     "file": "role-selection.json",
     "sha256": "c016da50616f33ae789665e7a1c7dfcf5460c9f2bcceb6e295f2c4c76310c5fa"
   },
-  "rationale": "Approved 5 physically verified Championship candidates (all R103/R104/R105/R107 concept:check feasible=true, unob=true) spanning netted expandable turret (60 FUEL), deploying expandable drum (47 FUEL), tall rigid BUMP L2 (46 FUEL), rigid TRENCH L3 (22 FUEL), and rigid 26-FUEL ablation baseline.",
+  "rationale": "Approved 6 physically verified Championship candidates (all R103/R104/R105/R107 concept:check feasible=true, unob=true) spanning netted expandable turret (60 FUEL), rectangular rear-chamfer bumper-containment turret at realistic 13.3 FUEL/s (80 FUEL), deploying expandable drum (47 FUEL), tall rigid BUMP L2 (46 FUEL), rigid TRENCH L3 (22 FUEL), and rigid 26-FUEL ablation baseline.",
   "candidates": [
     {
       "id": "netted-trench-turret",
@@ -30,6 +30,25 @@
       },
       "betsOn": "0.50 m stowed TRENCH-legal swerve with zero-extension under-bumper intake, netted expandable hopper (0.76 m / 0.30 m -> 60 FUEL within R104/R105/R107), 330-deg coaxial turret shooting on the move (~20 FUEL/s), and inactive-shift neutral-zone ferry_stock passing.",
       "givesUp": "No climber; routes over BUMP when loaded above stowed capacity (~29 FUEL); heaviest turret/hopper packaging (47-51.5 kg)."
+    },
+    {
+      "id": "bumper-net-turret-13fps",
+      "name": "Bumper-Net Turret 13.3/s",
+      "concept": {
+        "file": "concepts/bumper-net-turret-13fps.json",
+        "sha256": "38a5aad2411a2517abdd770acb2a3bf924815b61a703f60c0367bcaae0a8894e"
+      },
+      "behavior": {
+        "file": "behaviors/ferry-passer.json",
+        "sha256": "b7556cdbe6b48c340b8cef9217ac634c7b756b40b08c21a6886a102ec1e4191d"
+      },
+      "checkReceipt": {
+        "file": "concepts/checks/bumper-net-turret-13fps.json",
+        "sha256": "46572324fcfd7246903cc99178119058ff313e46e71fb189ecfb20dce8908948",
+        "feasible": true
+      },
+      "betsOn": "0.50 m stowed rectangular 0.761 x 0.635 m rear-chamfer swerve with zero-extension under-bumper intake (0.065 s/FUEL), two-tier bumper-containment netted expandable hopper (0.76 m / 0.28 m -> 80 FUEL within R104/R105/R107), 330-deg coaxial turret at realistic sustained 0.075 s/FUEL (~13.3 FUEL/s), and inactive-shift neutral-zone ferry_stock passing.",
+      "givesUp": "No climber; slower realistic sustained shooting cadence (13.3 vs 20 FUEL/s); routes over BUMP when loaded above stowed capacity (29 stowed slots); rectangular 25 x 30 in frame narrows front intake aperture to 0.58 m."
     },
     {
       "id": "deploying-trench-drum",

@@ -2,10 +2,10 @@
   "schema": "agent-frc/concept-study@2",
   "side": "blue",
   "mode": "kinematic",
-  "kernelRevision": "f9e87f958d0b99003c23745cd15923ba0ba94f16",
+  "kernelRevision": "bdb1be7cb2ecc7df472d45d0aea21b8fd538e6cd",
   "seconds": 166,
   "id": "ranking",
-  "basis": "Championship-tier 2026 concept study ranking 5 candidates (4 Championship + rigid-trench-drum ablation baseline) across 5 matched 6-robot contexts and 6 seeds, grounded in verified physics3d solo-scoring.",
+  "basis": "Championship-tier 2026 concept study ranking 6 candidates (5 Championship incl. bumper-containment 13.3 FUEL/s turret + rigid-trench-drum ablation baseline) with shooting-rate secondsPerPiece sensitivity sweep across 5 matched 6-robot contexts and 6 seeds, grounded in verified physics3d solo-scoring.",
   "seeds": [
     1,
     2,
@@ -21,6 +21,18 @@
       "concept": {
         "file": "../concepts/netted-trench-turret.json",
         "sha256": "d3d96d6e45ddfb9e0cfd5703f8f0da599181283f75e922e7243e2d6771830ea0"
+      },
+      "behavior": {
+        "file": "../behaviors/ferry-passer.json",
+        "sha256": "b7556cdbe6b48c340b8cef9217ac634c7b756b40b08c21a6886a102ec1e4191d"
+      }
+    },
+    {
+      "id": "bumper-net-turret-13fps",
+      "basis": "0.50 m stowed rectangular 0.761 x 0.635 m rear-chamfer TRENCH-legal swerve with zero-extension under-bumper intake (0.065 s/FUEL), two-tier bumper-containment netted expandable hopper (0.76 m / 0.28 m -> 80 FUEL within R104/R105/R107), 330-deg coaxial turret at realistic sustained 0.075 s/FUEL (~13.3 FUEL/s), and inactive-shift neutral-zone ferry_stock passing.",
+      "concept": {
+        "file": "../concepts/bumper-net-turret-13fps.json",
+        "sha256": "38a5aad2411a2517abdd770acb2a3bf924815b61a703f60c0367bcaae0a8894e"
       },
       "behavior": {
         "file": "../behaviors/ferry-passer.json",
@@ -126,7 +138,19 @@
   ],
   "conceptSweeps": {
     "defaults": false,
-    "axes": {}
+    "axes": {
+      "netted-trench-turret": [
+        {
+          "pointer": "/outputs/0/secondsPerPiece/value",
+          "values": [
+            0.05,
+            0.0625,
+            0.077,
+            0.1
+          ]
+        }
+      ]
+    }
   },
   "referenceCandidate": "rigid-trench-drum",
   "strictQc": true

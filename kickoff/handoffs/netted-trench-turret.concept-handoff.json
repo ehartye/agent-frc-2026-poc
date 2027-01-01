@@ -1,14 +1,14 @@
 {
   "schema": "agent-frc/concept-handoff@1",
-  "handoffId": "ch-netted-trench-turret-e72c8d486c",
-  "createdAt": "2026-12-31T23:11:09.394Z",
+  "handoffId": "ch-netted-trench-turret-046d6ad6b5",
+  "createdAt": "2027-01-01T02:43:58.182Z",
   "origin": {
     "mode": "promoted",
     "selectionFile": "kickoff/concept-selection.json",
     "studyId": "ranking",
     "candidateId": "netted-trench-turret",
     "architectureName": "Netted Trench Turret",
-    "basis": "Full Student Design Team selected netted-trench-turret (#1 overall at +174.03 mean margin across 5 matched 6-robot contexts x 6 seeds = 150 matches, Pareto-optimal, +436.0 in playoff-shot-blocker-counter, +256.0 regional, +211.83 strong-opponents, 0 rule violations across all 150 matches after ferry-passer-safe.json fixed the inactive-shift-starvation B2 req.g403 AUTO overshoot). Combining a 0.50 m stowed TRENCH-legal chassis, zero-extension under-bumper roller intake (0.07 s/FUEL), netted expandable hopper (0.76 m / 0.30 m -> 60 FUEL within R104/R105/R107), 330-deg coaxial turret shooting on the move (20 FUEL/s), and inactive-shift neutral-zone ferry_stock passing beats bump-hopper-l2 (+148.23, worst +8.00, #1 RP 4.50), deploying-trench-drum (+119.20), rigid-trench-drum (+74.37 ablation baseline), and trench-climber-l3 (+29.87), while leading solo physics3d scoring at 254.67 pts.",
+    "basis": "Full Student Design Team selected netted-trench-turret (#1 overall at +213.23 mean margin, worst +9.00, 4.667 RP, pareto=true across 5 matched 6-robot contexts x 6 seeds + secondsPerPiece sensitivity sweep = 270 kinematic matches, totalViolations=0). Note statisticalStatus=pareto-co-leaders (leaderSeparatedFromRunnerUp=false; fragile=true on secondsPerPiece): shooting-rate sensitivity sweep proves netted-trench-turret drops from +213.23 (0.05 s = 20/s) to +168.33 (0.0625 s = 16/s), +148.57 (0.077 s = 13/s), and +108.10 (0.10 s = 10/s, non-noise flip to bumper-net-turret-13fps, pairedSE=16.54). Rectangular 0.761 x 0.635 m rear-chamfer bumper-containment turret bumper-net-turret-13fps (80 FUEL @ 13.3/s) ranked #2 overall (+186.07, worst -24.00, 4.433 RP), beating 60-FUEL netted-trench-turret at equivalent 13/s by +37.50 pts and leading strong-opponents (+227.50), emergent-champion-mirror (+23.00), playoff-shot-blocker-counter (+429.17), and 3D MuJoCo solo scoring (287.67 vs 271.33). Post-hoc soloFoundation documents honest 1/6 soloExpectation (both turret bots exceeded solo_audit.py static expectedRangePts with qc=true, v=0; trench-climber-l3 landed AUTO:L1 3/3 + TELEOP:L3 2/3).",
     "actor": {
       "kind": "students",
       "who": "Full Student Design Team"
@@ -255,6 +255,39 @@
     }
   },
   "premises": [
+    {
+      "id": "ranking.netted-trench-turret.outputs.0.secondsPerPiece",
+      "scenario": "netted-trench-turret as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, inactive-shift-starvation, playoff-shot-blocker-counter.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "capability",
+      "basis": "Concept study ranking: netted-trench-turret stays competitive with runner-up bumper-net-turret-13fps (mean margin at least 186.067 paid match points) for /outputs/0/secondsPerPiece/value up to 0.05 s, base 0.05 s; it stops being competitive at 0.063 s; lower is better for this quantity, so the premise bounds only the upper side; the lower bound is the validity limit 0.01 s. Other quantities held at base.",
+      "unit": "s",
+      "interfaces": [
+        "out"
+      ],
+      "criterion": {
+        "range": [
+          0.01,
+          0.05
+        ]
+      },
+      "pointer": "/outputs/0/secondsPerPiece/value",
+      "betterDirection": "lower",
+      "base": 0.05,
+      "breakEven": 0.0625,
+      "runnerUp": "bumper-net-turret-13fps",
+      "studyMeanMargin": 186.066666667,
+      "authored": {
+        "value": 0.05,
+        "bound": 0.05,
+        "breakEven": 0.0625,
+        "unit": "s"
+      }
+    },
     {
       "id": "ranking.netted-trench-turret.envelope.stowedHeight",
       "scenario": "netted-trench-turret as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, inactive-shift-starvation, playoff-shot-blocker-counter.",

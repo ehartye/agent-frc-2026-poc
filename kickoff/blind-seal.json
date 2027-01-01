@@ -1,0 +1,25 @@
+{
+  "schema": "agent-frc/kickoff-blind-seal@1",
+  "season": 2026,
+  "compendiumCutoffBefore": 2025,
+  "kernelRevision": "bdb1be7cb2ecc7df472d45d0aea21b8fd538e6cd",
+  "pluginVersion": "0.229.1",
+  "sealedAtUtc": "2027-01-01T02:44:08.465Z",
+  "files": {
+    "concept-selection.json": "543c7ab5d5537f70e1698a8e673dc6fb603868ccb96147a3c4b345c49a389a9c",
+    "morphological-coverage.json": "264e91c6b5478e6dcddc1241c28ee30beda348cc431f349fa207818f2b1fb332",
+    "concepts/bump-hopper-l2.json": "436d8139ab6f22f61f865b78fcd202583e010bf025aa67fa8c7640e833c30d5a",
+    "concepts/bump-hopper.json": "c4b2964ad90af8d359890708145474b290082c9f7575651544f4df995b3b7f31",
+    "concepts/bumper-net-turret-13fps.json": "38a5aad2411a2517abdd770acb2a3bf924815b61a703f60c0367bcaae0a8894e",
+    "concepts/deploying-trench-drum.json": "e10f8d7dc368b359d1b49f645c21b9be0706ef3977e0f9167e461431ba620442",
+    "concepts/netted-trench-turret.json": "d3d96d6e45ddfb9e0cfd5703f8f0da599181283f75e922e7243e2d6771830ea0",
+    "concepts/outpost-banker.json": "ac6921ea1665dc03fb1a76a14e1a0ae0935a229ff5af7c3e9f144d3a37db7388",
+    "concepts/rigid-trench-drum.json": "bcb5362b396997458e0ac2dbcf6ca1549a2518d6b5ee1c87432a7f4867e51e10",
+    "concepts/shot-blocker-bot.json": "7f406ac6d2236e39877fd9bad693c47f2ac7ad817aae977119261ca01768bd24",
+    "concepts/trench-climber-l3.json": "b279e032b77390814b30d1679d5e5a4a62fd279f2caff05d33beadfc4fcb4ff4",
+    "concepts/trench-drum.json": "8d7fef040d6dab90ccff4ff1b5e19b42a8c16c00e4c26198f22cf41c1a630595",
+    "concepts/trench-turret.json": "6310556945cd608d39dc272f8729ddcc182be53d26c41322e7893445163ed3a7",
+    "handoffs/netted-trench-turret.concept-handoff.json": "31e8414527ad6cc9257c63fbe2e1db049caeeb7e82c97f47fe21e5d3d8a388e3",
+    "handoffs/trench-drum.concept-handoff.json": "eb545202e40811cb8413fb9b3e0440817dd2e54f258ca1cd6379e6e792ff38b5"
+  }
+}

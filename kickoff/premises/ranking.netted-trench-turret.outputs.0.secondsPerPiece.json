@@ -1,0 +1,33 @@
+{
+  "id": "ranking.netted-trench-turret.outputs.0.secondsPerPiece",
+  "scenario": "netted-trench-turret as the focal blue robot in concept study ranking, contexts regional, strong-opponents, emergent-champion-mirror, inactive-shift-starvation, playoff-shot-blocker-counter.",
+  "scenarioId": "ranking",
+  "phase": "conceptual-design",
+  "source": {
+    "file": "kickoff/concept-selection.json"
+  },
+  "category": "capability",
+  "basis": "Concept study ranking: netted-trench-turret stays competitive with runner-up bumper-net-turret-13fps (mean margin at least 186.067 paid match points) for /outputs/0/secondsPerPiece/value up to 0.05 s, base 0.05 s; it stops being competitive at 0.063 s; lower is better for this quantity, so the premise bounds only the upper side; the lower bound is the validity limit 0.01 s. Other quantities held at base.",
+  "unit": "s",
+  "interfaces": [
+    "out"
+  ],
+  "criterion": {
+    "range": [
+      0.01,
+      0.05
+    ]
+  },
+  "pointer": "/outputs/0/secondsPerPiece/value",
+  "betterDirection": "lower",
+  "base": 0.05,
+  "breakEven": 0.0625,
+  "runnerUp": "bumper-net-turret-13fps",
+  "studyMeanMargin": 186.066666667,
+  "authored": {
+    "value": 0.05,
+    "bound": 0.05,
+    "breakEven": 0.0625,
+    "unit": "s"
+  }
+}

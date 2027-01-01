@@ -1,0 +1,243 @@
+{
+  "schema": "frc-design-kernel/concept@1",
+  "id": "bumper-net-turret-13fps",
+  "name": "Bumper-Net Turret 13.3/s",
+  "basis": "Low-profile (0.50 m stowed) rectangular rear-chamfer swerve robot testing a two-tier bumper-containment expandable netted hopper (0.76 m height, 0.28 m reach) with zero-extension under-bumper intake (0.065 s/FUEL) and a realistic sustained 330-deg coaxial turret rate of 0.075 s/FUEL (13.3 FUEL/s) with inactive-shift neutral-zone ferry_stock passing.",
+  "body": {
+    "frameLength": {
+      "value": 0.761,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Rectangular 30 x 25 in (0.761 x 0.635 m) rear-chamfer swerve frame within R104 2.794 m perimeter limit (2*(0.761+0.635) = 2.792 m bounding, 2.718 m chamfered)"
+    },
+    "frameWidth": {
+      "value": 0.635,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Rectangular 30 x 25 in (0.761 x 0.635 m) rear-chamfer swerve frame within R104 2.794 m perimeter limit (2*(0.761+0.635) = 2.792 m bounding, 2.718 m chamfered)"
+    },
+    "frameProfile": {
+      "kind": "rear-chamfer",
+      "shortSideFractions": [
+        0.1,
+        0.1
+      ]
+    },
+    "bumper": {
+      "value": 0.08,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Standard bumper depth supporting upper bumper-containment tray overhang"
+    },
+    "stowedHeight": {
+      "value": 0.5,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Under the 0.5652 m TRENCH arm with clearance margin when stowed"
+    },
+    "maxHeight": {
+      "value": 0.76,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Right under R107 0.762 m vertical limit (2 mm margin)"
+    },
+    "maxReach": {
+      "value": 0.28,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Within R105 0.3048 m horizontal extension limit (24.8 mm margin)"
+    },
+    "groundClearance": {
+      "value": 0.063,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Bumper-zone high clearance for traversable interior BUMP ramps"
+    }
+  },
+  "mass": {
+    "min": 47.0,
+    "max": 51.5,
+    "unit": "kg",
+    "label": "assumed",
+    "basis": "330-deg coaxial turret, dual-stream shooter, under-bumper intake, and bumper-containment netted expandable hopper; 90-99% of 52.16 kg R103 limit"
+  },
+  "drive": {
+    "type": "swerve",
+    "topSpeed": {
+      "value": 4.7,
+      "unit": "m/s",
+      "label": "assumed",
+      "basis": "Loaded turreted swerve cruise between pre-cutoff p25 (4.57 m/s) and median (4.88 m/s)"
+    },
+    "accel": {
+      "value": 4.6,
+      "unit": "m/s2",
+      "label": "assumed",
+      "basis": "Current-limited four-module swerve acceleration"
+    },
+    "rotation": {
+      "value": 300.0,
+      "unit": "deg/s",
+      "label": "assumed",
+      "basis": "Swerve yaw rate"
+    }
+  },
+  "inputs": [
+    {
+      "id": "in",
+      "face": "front",
+      "mount": "under-bumper",
+      "pieces": [
+        "fuel"
+      ],
+      "width": {
+        "value": 0.58,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Wide under-bumper roller intake fitted cleanly inside the 0.635 m front frame"
+      },
+      "extension": {
+        "value": 0.0,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Zero-extension under-bumper packaging protects rollers during heavy defense"
+      },
+      "headingTolerance": {
+        "value": 42.0,
+        "unit": "deg",
+        "label": "assumed",
+        "basis": "Wide roller acquisition heading tolerance"
+      },
+      "secondsPerPiece": {
+        "value": 0.065,
+        "unit": "s",
+        "label": "assumed",
+        "basis": "High-speed under-bumper roller intake (~15.4 FUEL/s)"
+      },
+      "requiresStop": false,
+      "acquireHeight": {
+        "min": 0.0,
+        "max": 0.25,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Floor pickup height band"
+      }
+    }
+  ],
+  "storage": {
+    "capacity": {
+      "fuel": {
+        "value": 80.0,
+        "unit": "pieces",
+        "label": "assumed",
+        "basis": "Maximum concept:check-verified packable capacity for bumper-containment expandable netted hopper on 0.761 x 0.635 m rear-chamfer frame (expandedHeight 0.76 m, expandedReach 0.28 m; stowedRealisticMax=38, stowedSlots=29, expanded realisticMax=80, packed=80, upperTrayVolumeM3=0.1205)"
+      }
+    },
+    "bumperContainment": true,
+    "expandedHeight": {
+      "value": 0.76,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Netted vertical hopper expands to 0.76 m (below R107 0.762 m); routes over BUMP when loaded above stowed capacity"
+    },
+    "expandedReach": {
+      "value": 0.28,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Deployable forward netting envelope within R105 0.3048 m limit"
+    },
+    "transferTime": {
+      "value": 0.15,
+      "unit": "s",
+      "label": "assumed",
+      "basis": "Internal turret feed latency (near pre-cutoff p25 0.20 s)"
+    }
+  },
+  "outputs": [
+    {
+      "id": "out",
+      "face": "front",
+      "kind": "ranged",
+      "pieces": [
+        "fuel"
+      ],
+      "secondsPerPiece": {
+        "value": 0.075,
+        "unit": "s",
+        "label": "assumed",
+        "basis": "Realistic sustained coaxial turret feed rate (~13.3 FUEL/s)"
+      },
+      "requiresStop": false,
+      "successFraction": {
+        "value": 0.9,
+        "unit": "1",
+        "label": "assumed",
+        "basis": "Assumed stationary accuracy; premise to measure"
+      },
+      "ranged": {
+        "releaseHeight": {
+          "value": 0.48,
+          "unit": "m",
+          "label": "assumed",
+          "basis": "Coaxial turret exit below 0.50 m stowed height"
+        },
+        "launchSpeed": {
+          "min": 5.0,
+          "max": 10.5,
+          "unit": "m/s",
+          "label": "assumed",
+          "basis": "Mid-range launch envelope"
+        },
+        "elevation": {
+          "min": 45.0,
+          "max": 75.0,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "Wide adjustable hood enabling high-arc re-solve over shot_blocker defenders"
+        },
+        "elevationSlew": {
+          "value": 90.0,
+          "unit": "deg/s",
+          "label": "assumed",
+          "basis": "Hood elevation slew rate"
+        },
+        "aimTolerance": {
+          "value": 6.0,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "Aiming tolerance"
+        },
+        "turret": {
+          "min": -165.0,
+          "max": 165.0,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "330-deg coaxial turret attenuates close-contact aim perturbation (0.35x) and shoots on the move"
+        },
+        "turretSlew": {
+          "value": 360.0,
+          "unit": "deg/s",
+          "label": "assumed",
+          "basis": "Turret slew rate"
+        },
+        "firesWhileMoving": {
+          "maxRobotSpeed": {
+            "value": 3.0,
+            "unit": "m/s",
+            "label": "assumed",
+            "basis": "Shoot-on-the-move speed limit"
+          },
+          "successFraction": {
+            "value": 0.82,
+            "unit": "1",
+            "label": "assumed",
+            "basis": "Assumed moving accuracy; premise to measure"
+          }
+        }
+      }
+    }
+  ],
+  "concurrency": {
+    "intakeWhileScoring": false
+  }
+}
