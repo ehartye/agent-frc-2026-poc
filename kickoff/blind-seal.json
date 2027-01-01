@@ -4,8 +4,8 @@
   "compendiumCutoffBefore": 2026,
   "cutoffMode": "exclusive-before",
   "kernelRevision": "e57861dea3c00d910391e976bfca399581a44055",
-  "pluginVersion": "0.230.1",
-  "sealedAtUtc": "2027-01-01T14:58:35.226Z",
+  "pluginVersion": "0.231.0",
+  "sealedAtUtc": "2027-01-01T15:48:29.341Z",
   "isolation": {
     "verified": false,
     "reason": "no-transcript-supplied"
