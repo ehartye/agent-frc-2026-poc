@@ -3,9 +3,9 @@
   "season": 2026,
   "compendiumCutoffBefore": 2026,
   "cutoffMode": "exclusive-before",
-  "kernelRevision": "e57861dea3c00d910391e976bfca399581a44055",
-  "pluginVersion": "0.231.0",
-  "sealedAtUtc": "2027-01-01T15:48:29.341Z",
+  "kernelRevision": "543f8aff23030b3c039b6f323526640111797626",
+  "pluginVersion": "0.233.1",
+  "sealedAtUtc": "2027-01-01T19:07:44.035Z",
   "isolation": {
     "verified": false,
     "reason": "no-transcript-supplied"
