@@ -1,14 +1,14 @@
 {
   "schema": "agent-frc/concept-handoff@1",
   "handoffId": "ch-netted-trench-turret-046d6ad6b5",
-  "createdAt": "2027-01-01T02:43:58.182Z",
+  "createdAt": "2027-01-01T09:18:12.835Z",
   "origin": {
     "mode": "promoted",
     "selectionFile": "kickoff/concept-selection.json",
     "studyId": "ranking",
     "candidateId": "netted-trench-turret",
     "architectureName": "Netted Trench Turret",
-    "basis": "Full Student Design Team selected netted-trench-turret (#1 overall at +213.23 mean margin, worst +9.00, 4.667 RP, pareto=true across 5 matched 6-robot contexts x 6 seeds + secondsPerPiece sensitivity sweep = 270 kinematic matches, totalViolations=0). Note statisticalStatus=pareto-co-leaders (leaderSeparatedFromRunnerUp=false; fragile=true on secondsPerPiece): shooting-rate sensitivity sweep proves netted-trench-turret drops from +213.23 (0.05 s = 20/s) to +168.33 (0.0625 s = 16/s), +148.57 (0.077 s = 13/s), and +108.10 (0.10 s = 10/s, non-noise flip to bumper-net-turret-13fps, pairedSE=16.54). Rectangular 0.761 x 0.635 m rear-chamfer bumper-containment turret bumper-net-turret-13fps (80 FUEL @ 13.3/s) ranked #2 overall (+186.07, worst -24.00, 4.433 RP), beating 60-FUEL netted-trench-turret at equivalent 13/s by +37.50 pts and leading strong-opponents (+227.50), emergent-champion-mirror (+23.00), playoff-shot-blocker-counter (+429.17), and 3D MuJoCo solo scoring (287.67 vs 271.33). Post-hoc soloFoundation documents honest 1/6 soloExpectation (both turret bots exceeded solo_audit.py static expectedRangePts with qc=true, v=0; trench-climber-l3 landed AUTO:L1 3/3 + TELEOP:L3 2/3).",
+    "basis": "Full Student Design Team retains netted-trench-turret (#1 in ranking.json at +213.23 mean margin, worst +9.00, 4.667 RP across 5 matched 6-robot contexts x 6 seeds + secondsPerPiece sweep = 270 kinematic matches on kernel a9cb9b0, totalViolations=0). Corrected paired-t coLeaders=[netted-trench-turret, bumper-net-turret-13fps] (deploying-trench-drum excluded at -90.23 pts, SE=26.32, statisticallyTiedWithLeader=false). Dedicated 18-seed (90-pair, 180-match, totalViolations=0) head-to-head study at identical 0.075 s/FUEL (13.33 FUEL/s) shows bumper-net-turret-13fps (80 FUEL, 0.761 x 0.635 m rear-chamfer, 0.065 s intake) separates decisively from netted-trench-turret@0.075 (60 FUEL, 0.698 m square, 0.070 s intake): +201.64 vs +135.16 pts (meanDiff=+66.49, pairedGapSE=10.66, t=6.236 vs tCrit95(89)=1.987 exact / 1.990 interpolated, 72W-17L-1T, leaderSeparatedFromRunnerUp=true, coLeaders=[]). Physics3d solo-scoring (18/18, totalViolations=0, qcFailureCount=7) reports honest 2/6 median-seed soloExpectation: both turret candidates passed 3/3 matchQc and 3/3 soloAudit (bumper-net-turret-13fps 287.67 mean vs 328.2 [229.7, 426.7]; netted-trench-turret 271.33 mean vs 293.0 [205.1, 380.9]).",
     "actor": {
       "kind": "students",
       "who": "Full Student Design Team"

@@ -1,14 +1,14 @@
 {
   "schema": "agent-frc/concept-selection@1",
   "selected": "netted-trench-turret",
-  "basis": "Full Student Design Team selected netted-trench-turret (#1 overall at +213.23 mean margin, worst +9.00, 4.667 RP, pareto=true across 5 matched 6-robot contexts x 6 seeds + secondsPerPiece sensitivity sweep = 270 kinematic matches, totalViolations=0). Note statisticalStatus=pareto-co-leaders (leaderSeparatedFromRunnerUp=false; fragile=true on secondsPerPiece): shooting-rate sensitivity sweep proves netted-trench-turret drops from +213.23 (0.05 s = 20/s) to +168.33 (0.0625 s = 16/s), +148.57 (0.077 s = 13/s), and +108.10 (0.10 s = 10/s, non-noise flip to bumper-net-turret-13fps, pairedSE=16.54). Rectangular 0.761 x 0.635 m rear-chamfer bumper-containment turret bumper-net-turret-13fps (80 FUEL @ 13.3/s) ranked #2 overall (+186.07, worst -24.00, 4.433 RP), beating 60-FUEL netted-trench-turret at equivalent 13/s by +37.50 pts and leading strong-opponents (+227.50), emergent-champion-mirror (+23.00), playoff-shot-blocker-counter (+429.17), and 3D MuJoCo solo scoring (287.67 vs 271.33). Post-hoc soloFoundation documents honest 1/6 soloExpectation (both turret bots exceeded solo_audit.py static expectedRangePts with qc=true, v=0; trench-climber-l3 landed AUTO:L1 3/3 + TELEOP:L3 2/3).",
+  "basis": "Full Student Design Team retains netted-trench-turret (#1 in ranking.json at +213.23 mean margin, worst +9.00, 4.667 RP across 5 matched 6-robot contexts x 6 seeds + secondsPerPiece sweep = 270 kinematic matches on kernel a9cb9b0, totalViolations=0). Corrected paired-t coLeaders=[netted-trench-turret, bumper-net-turret-13fps] (deploying-trench-drum excluded at -90.23 pts, SE=26.32, statisticallyTiedWithLeader=false). Dedicated 18-seed (90-pair, 180-match, totalViolations=0) head-to-head study at identical 0.075 s/FUEL (13.33 FUEL/s) shows bumper-net-turret-13fps (80 FUEL, 0.761 x 0.635 m rear-chamfer, 0.065 s intake) separates decisively from netted-trench-turret@0.075 (60 FUEL, 0.698 m square, 0.070 s intake): +201.64 vs +135.16 pts (meanDiff=+66.49, pairedGapSE=10.66, t=6.236 vs tCrit95(89)=1.987 exact / 1.990 interpolated, 72W-17L-1T, leaderSeparatedFromRunnerUp=true, coLeaders=[]). Physics3d solo-scoring (18/18, totalViolations=0, qcFailureCount=7) reports honest 2/6 median-seed soloExpectation: both turret candidates passed 3/3 matchQc and 3/3 soloAudit (bumper-net-turret-13fps 287.67 mean vs 328.2 [229.7, 426.7]; netted-trench-turret 271.33 mean vs 293.0 [205.1, 380.9]).",
   "actor": {
     "kind": "students",
     "who": "Full Student Design Team"
   },
   "results": {
     "file": "kickoff/results/ranking.json",
-    "sha256": "4f4d52475ce5eee0f2278722588d51d7af071f41f9ac34f0bc7ee776e1afd27b"
+    "sha256": "3f7796551ddbbf3b19c12d80277b524a78474676659981be528c4f644ae64706"
   },
   "concept": {
     "id": "netted-trench-turret",
@@ -36,24 +36,28 @@
       "pareto": true,
       "featureCount": 5,
       "turret": true,
-      "massLbMax": 113.538065025
+      "massLbMax": 113.538065025,
+      "pairedGapFromLeader": 0,
+      "pairedGapSE": 0
     },
     {
-      "id": "deploying-trench-drum",
-      "concept": "deploying-trench-drum",
-      "rank": 3,
-      "meanMargin": 123,
-      "worstMargin": -134.166666667,
-      "meanRp": 4.133,
-      "pairedSE": 38.514,
+      "id": "bumper-net-turret-13fps",
+      "concept": "bumper-net-turret-13fps",
+      "rank": 2,
+      "meanMargin": 186.066666667,
+      "worstMargin": -24,
+      "meanRp": 4.433,
+      "pairedSE": 32.77,
       "marginCI95": [
-        44.216,
-        201.784
+        119.032,
+        253.101
       ],
-      "pareto": true,
-      "featureCount": 4,
+      "pareto": false,
+      "featureCount": 5,
       "turret": true,
-      "massLbMax": 108.026508471
+      "massLbMax": 113.538065025,
+      "pairedGapFromLeader": 27.167,
+      "pairedGapSE": 20.657
     }
   ],
   "pareto": true,
@@ -134,6 +138,9 @@
       },
       "featureCount": 5,
       "pareto": true,
+      "pairedGapFromLeader": 0,
+      "pairedGapSE": 0,
+      "statisticallyTiedWithLeader": true,
       "massLb": {
         "min": 103.617263,
         "max": 113.538065,
@@ -213,6 +220,9 @@
       },
       "featureCount": 5,
       "pareto": false,
+      "pairedGapFromLeader": 27.167,
+      "pairedGapSE": 20.657,
+      "statisticallyTiedWithLeader": true,
       "massLb": {
         "min": 103.617263,
         "max": 113.538065,
@@ -293,6 +303,9 @@
       },
       "featureCount": 4,
       "pareto": true,
+      "pairedGapFromLeader": 90.233,
+      "pairedGapSE": 26.324,
+      "statisticallyTiedWithLeader": false,
       "massLb": {
         "min": 97.003395,
         "max": 108.026508,
@@ -372,6 +385,9 @@
       },
       "featureCount": 4,
       "pareto": false,
+      "pairedGapFromLeader": 104.133,
+      "pairedGapSE": 17.426,
+      "statisticallyTiedWithLeader": false,
       "massLb": {
         "min": 109.12882,
         "max": 114.640376,
@@ -449,6 +465,9 @@
       },
       "featureCount": 4,
       "pareto": true,
+      "pairedGapFromLeader": 155,
+      "pairedGapSE": 17.028,
+      "statisticallyTiedWithLeader": false,
       "massLb": {
         "min": 92.59415,
         "max": 103.617263,
@@ -530,6 +549,9 @@
       },
       "featureCount": 4,
       "pareto": false,
+      "pairedGapFromLeader": 201.367,
+      "pairedGapSE": 20.368,
+      "statisticallyTiedWithLeader": false,
       "massLb": {
         "min": 103.617263,
         "max": 112.435754,
@@ -650,8 +672,8 @@
         ]
       },
       "reading": null,
-      "modelVersion": 33,
-      "kernelRevision": "bdb1be7cb2ecc7df472d45d0aea21b8fd538e6cd"
+      "modelVersion": 34,
+      "kernelRevision": "a9cb9b0166200716ca61bffcf7840817ff7be5ed"
     },
     "mode": "kinematic",
     "seeds": [
@@ -662,7 +684,7 @@
       5,
       6
     ],
-    "workers": 2,
+    "workers": 8,
     "openAxes": [],
     "openRefereeTests": [
       {
@@ -40955,7 +40977,7 @@
   },
   "officialLimits": {
     "basis": {
-      "kernelRevision": "bdb1be7cb2ecc7df472d45d0aea21b8fd538e6cd",
+      "kernelRevision": "a9cb9b0166200716ca61bffcf7840817ff7be5ed",
       "season": "2026",
       "edition": [
         {
@@ -41019,7 +41041,7 @@
     "claims": [],
     "reply": {
       "format": "game_model robot",
-      "model_version": 33,
+      "model_version": 34,
       "statuses": {
         "PASS": "The claimed value obeys the limit (one of its ways, if it has several); margin is how far inside it.",
         "FAIL": "Every way to obey the limit has a claim, and each breaks it; margin is negative (or zero at a bound that breaks).",

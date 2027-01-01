@@ -97,7 +97,7 @@
   },
   "study": {
     "file": "../studies/ranking.json",
-    "sha256": "ec94f7a175a2fd49bbecf67319a458c97d130763ba67eac6a0149c7380139604"
+    "sha256": "3b55427f5b53d7cf92902da1393faf5d2dcc6a58962680e8eb6c9f4123a45c37"
   },
   "concepts": [
     {
@@ -228,8 +228,8 @@
         ]
       },
       "reading": null,
-      "modelVersion": 33,
-      "kernelRevision": "bdb1be7cb2ecc7df472d45d0aea21b8fd538e6cd"
+      "modelVersion": 34,
+      "kernelRevision": "a9cb9b0166200716ca61bffcf7840817ff7be5ed"
     },
     "mode": "kinematic",
     "seeds": [
@@ -240,7 +240,7 @@
       5,
       6
     ],
-    "workers": 2,
+    "workers": 8,
     "openAxes": [],
     "openRefereeTests": [
       {
@@ -40534,7 +40534,7 @@
   "officialLimits": {
     "netted-trench-turret": {
       "basis": {
-        "kernelRevision": "bdb1be7cb2ecc7df472d45d0aea21b8fd538e6cd",
+        "kernelRevision": "a9cb9b0166200716ca61bffcf7840817ff7be5ed",
         "season": "2026",
         "edition": [
           {
@@ -40598,7 +40598,7 @@
       "claims": [],
       "reply": {
         "format": "game_model robot",
-        "model_version": 33,
+        "model_version": 34,
         "statuses": {
           "PASS": "The claimed value obeys the limit (one of its ways, if it has several); margin is how far inside it.",
           "FAIL": "Every way to obey the limit has a claim, and each breaks it; margin is negative (or zero at a bound that breaks).",
@@ -46032,7 +46032,7 @@
     },
     "bumper-net-turret-13fps": {
       "basis": {
-        "kernelRevision": "bdb1be7cb2ecc7df472d45d0aea21b8fd538e6cd",
+        "kernelRevision": "a9cb9b0166200716ca61bffcf7840817ff7be5ed",
         "season": "2026",
         "edition": [
           {
@@ -46096,7 +46096,7 @@
       "claims": [],
       "reply": {
         "format": "game_model robot",
-        "model_version": 33,
+        "model_version": 34,
         "statuses": {
           "PASS": "The claimed value obeys the limit (one of its ways, if it has several); margin is how far inside it.",
           "FAIL": "Every way to obey the limit has a claim, and each breaks it; margin is negative (or zero at a bound that breaks).",
@@ -51531,7 +51531,7 @@
     },
     "deploying-trench-drum": {
       "basis": {
-        "kernelRevision": "bdb1be7cb2ecc7df472d45d0aea21b8fd538e6cd",
+        "kernelRevision": "a9cb9b0166200716ca61bffcf7840817ff7be5ed",
         "season": "2026",
         "edition": [
           {
@@ -51595,7 +51595,7 @@
       "claims": [],
       "reply": {
         "format": "game_model robot",
-        "model_version": 33,
+        "model_version": 34,
         "statuses": {
           "PASS": "The claimed value obeys the limit (one of its ways, if it has several); margin is how far inside it.",
           "FAIL": "Every way to obey the limit has a claim, and each breaks it; margin is negative (or zero at a bound that breaks).",
@@ -57029,7 +57029,7 @@
     },
     "bump-hopper-l2": {
       "basis": {
-        "kernelRevision": "bdb1be7cb2ecc7df472d45d0aea21b8fd538e6cd",
+        "kernelRevision": "a9cb9b0166200716ca61bffcf7840817ff7be5ed",
         "season": "2026",
         "edition": [
           {
@@ -57093,7 +57093,7 @@
       "claims": [],
       "reply": {
         "format": "game_model robot",
-        "model_version": 33,
+        "model_version": 34,
         "statuses": {
           "PASS": "The claimed value obeys the limit (one of its ways, if it has several); margin is how far inside it.",
           "FAIL": "Every way to obey the limit has a claim, and each breaks it; margin is negative (or zero at a bound that breaks).",
@@ -62545,7 +62545,7 @@
     },
     "trench-climber-l3": {
       "basis": {
-        "kernelRevision": "bdb1be7cb2ecc7df472d45d0aea21b8fd538e6cd",
+        "kernelRevision": "a9cb9b0166200716ca61bffcf7840817ff7be5ed",
         "season": "2026",
         "edition": [
           {
@@ -62609,7 +62609,7 @@
       "claims": [],
       "reply": {
         "format": "game_model robot",
-        "model_version": 33,
+        "model_version": 34,
         "statuses": {
           "PASS": "The claimed value obeys the limit (one of its ways, if it has several); margin is how far inside it.",
           "FAIL": "Every way to obey the limit has a claim, and each breaks it; margin is negative (or zero at a bound that breaks).",
@@ -68061,7 +68061,7 @@
     },
     "rigid-trench-drum": {
       "basis": {
-        "kernelRevision": "bdb1be7cb2ecc7df472d45d0aea21b8fd538e6cd",
+        "kernelRevision": "a9cb9b0166200716ca61bffcf7840817ff7be5ed",
         "season": "2026",
         "edition": [
           {
@@ -68125,7 +68125,7 @@
       "claims": [],
       "reply": {
         "format": "game_model robot",
-        "model_version": 33,
+        "model_version": 34,
         "statuses": {
           "PASS": "The claimed value obeys the limit (one of its ways, if it has several); margin is how far inside it.",
           "FAIL": "Every way to obey the limit has a claim, and each breaks it; margin is negative (or zero at a bound that breaks).",
@@ -73559,7 +73559,7 @@
     },
     "netted-trench-turret@/outputs/0/secondsPerPiece/value=0.0625": {
       "basis": {
-        "kernelRevision": "bdb1be7cb2ecc7df472d45d0aea21b8fd538e6cd",
+        "kernelRevision": "a9cb9b0166200716ca61bffcf7840817ff7be5ed",
         "season": "2026",
         "edition": [
           {
@@ -73623,7 +73623,7 @@
       "claims": [],
       "reply": {
         "format": "game_model robot",
-        "model_version": 33,
+        "model_version": 34,
         "statuses": {
           "PASS": "The claimed value obeys the limit (one of its ways, if it has several); margin is how far inside it.",
           "FAIL": "Every way to obey the limit has a claim, and each breaks it; margin is negative (or zero at a bound that breaks).",
@@ -79057,7 +79057,7 @@
     },
     "netted-trench-turret@/outputs/0/secondsPerPiece/value=0.077": {
       "basis": {
-        "kernelRevision": "bdb1be7cb2ecc7df472d45d0aea21b8fd538e6cd",
+        "kernelRevision": "a9cb9b0166200716ca61bffcf7840817ff7be5ed",
         "season": "2026",
         "edition": [
           {
@@ -79121,7 +79121,7 @@
       "claims": [],
       "reply": {
         "format": "game_model robot",
-        "model_version": 33,
+        "model_version": 34,
         "statuses": {
           "PASS": "The claimed value obeys the limit (one of its ways, if it has several); margin is how far inside it.",
           "FAIL": "Every way to obey the limit has a claim, and each breaks it; margin is negative (or zero at a bound that breaks).",
@@ -84555,7 +84555,7 @@
     },
     "netted-trench-turret@/outputs/0/secondsPerPiece/value=0.1": {
       "basis": {
-        "kernelRevision": "bdb1be7cb2ecc7df472d45d0aea21b8fd538e6cd",
+        "kernelRevision": "a9cb9b0166200716ca61bffcf7840817ff7be5ed",
         "season": "2026",
         "edition": [
           {
@@ -84619,7 +84619,7 @@
       "claims": [],
       "reply": {
         "format": "game_model robot",
-        "model_version": 33,
+        "model_version": 34,
         "statuses": {
           "PASS": "The claimed value obeys the limit (one of its ways, if it has several); margin is how far inside it.",
           "FAIL": "Every way to obey the limit has a claim, and each breaks it; margin is negative (or zero at a bound that breaks).",
@@ -90120,6 +90120,9 @@
       },
       "featureCount": 5,
       "pareto": true,
+      "pairedGapFromLeader": 0,
+      "pairedGapSE": 0,
+      "statisticallyTiedWithLeader": true,
       "massLb": {
         "min": 103.617263,
         "max": 113.538065,
@@ -90199,6 +90202,9 @@
       },
       "featureCount": 5,
       "pareto": false,
+      "pairedGapFromLeader": 27.167,
+      "pairedGapSE": 20.657,
+      "statisticallyTiedWithLeader": true,
       "massLb": {
         "min": 103.617263,
         "max": 113.538065,
@@ -90279,6 +90285,9 @@
       },
       "featureCount": 4,
       "pareto": true,
+      "pairedGapFromLeader": 90.233,
+      "pairedGapSE": 26.324,
+      "statisticallyTiedWithLeader": false,
       "massLb": {
         "min": 97.003395,
         "max": 108.026508,
@@ -90358,6 +90367,9 @@
       },
       "featureCount": 4,
       "pareto": false,
+      "pairedGapFromLeader": 104.133,
+      "pairedGapSE": 17.426,
+      "statisticallyTiedWithLeader": false,
       "massLb": {
         "min": 109.12882,
         "max": 114.640376,
@@ -90435,6 +90447,9 @@
       },
       "featureCount": 4,
       "pareto": true,
+      "pairedGapFromLeader": 155,
+      "pairedGapSE": 17.028,
+      "statisticallyTiedWithLeader": false,
       "massLb": {
         "min": 92.59415,
         "max": 103.617263,
@@ -90516,6 +90531,9 @@
       },
       "featureCount": 4,
       "pareto": false,
+      "pairedGapFromLeader": 201.367,
+      "pairedGapSE": 20.368,
+      "statisticallyTiedWithLeader": false,
       "massLb": {
         "min": 103.617263,
         "max": 112.435754,
@@ -167747,7 +167765,7 @@
     "study": "ranking",
     "status": "complete",
     "plannedMatches": 270,
-    "workers": 2,
+    "workers": 8,
     "strictQc": true,
     "strictQcAllBots": false,
     "allowViolations": false,
@@ -167849,16 +167867,16 @@
       "kickoff/results/solo-scoring.json"
     ],
     "coveredCandidates": [
-      "bump-hopper-l2"
+      "netted-trench-turret",
+      "bumper-net-turret-13fps"
     ],
     "missingCandidates": [],
     "failedCandidates": [
-      "netted-trench-turret",
-      "bumper-net-turret-13fps",
       "deploying-trench-drum",
+      "bump-hopper-l2",
       "rigid-trench-drum",
       "trench-climber-l3"
     ],
-    "note": "Attached post-hoc per Option A (#669): physics3d solo-scoring ran 18/18 with totalViolations=0; bumper-net-turret-13fps (#1 @ 287.67 mean, 3/3 qc=true) and netted-trench-turret (#2 @ 271.33 mean, 3/3 qc=true) exceeded solo_audit.py static expectedRangePts ([126.1, 234.3] / [121.2, 225.2]); trench-climber-l3 landed AUTO:L1 3/3 + TELEOP:L3 2/3 (seed 3 stalled)."
+    "note": "Attached transparently from physics3d solo-scoring on kernel a9cb9b0 (18/18, totalViolations=0, qcFailureCount=7): soloExpectation=2/6 median-seed (bumper-net-turret-13fps 3/3 qc+soloAudit pass, 287.67 mean vs 328.2 [229.7, 426.7]; netted-trench-turret 3/3 qc+soloAudit pass, 271.33 mean vs 293.0 [205.1, 380.9]). The 4 non-turret/smaller candidates fell below the bulk-hopper expectedRangePts lower bound (deploying-trench-drum 2/3, bump-hopper-l2 2/3, rigid-trench-drum 1/3, trench-climber-l3 0/3)."
   }
 }
